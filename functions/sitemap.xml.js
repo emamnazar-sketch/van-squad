@@ -214,6 +214,7 @@ var STATIC_URLS = [
   ['https://vansquads.com/blog/how-much-does-mobile-car-detailing-cost-in-grand-forks/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-a-handyman-cost-in-boulder/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-mobile-car-detailing-cost-in-billings/', 'monthly', '0.7'],
+  ['https://vansquads.com/blog/how-much-does-a-handyman-cost-in-provo/', 'monthly', '0.7'],
   ['https://vansquads.com/services/mobile-car-detailing/', 'monthly', '0.7'],
   ['https://vansquads.com/services/mobile-pet-grooming/', 'monthly', '0.7'],
   ['https://vansquads.com/services/home-cleaning/', 'monthly', '0.7']
