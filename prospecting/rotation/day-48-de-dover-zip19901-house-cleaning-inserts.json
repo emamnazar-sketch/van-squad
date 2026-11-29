@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "fcd42208-887c-4427-a256-56b658f151c2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "KleaNeat LLC",
+      "category": "House cleaning",
+      "phone": "(302) 306-6356",
+      "website": "https://www.kleaneatllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19901"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3326c8a9-ded0-4e74-a05d-cf1dcdd3748e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kathleen Clean",
+      "category": "House cleaning",
+      "phone": "(302) 222-5593",
+      "website": "https://blizzardnights.wixsite.com/kathleenclean",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19901"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "c9472b6c-8c42-41a4-93c6-39bb4f5a1948",
+      "business_id": "fcd42208-887c-4427-a256-56b658f151c2",
+      "title": "House cleaning in Dover",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "42f6b818-da78-44f8-9fb0-3ba9ce3c0ed4",
+      "business_id": "3326c8a9-ded0-4e74-a05d-cf1dcdd3748e",
+      "title": "House cleaning in Dover",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

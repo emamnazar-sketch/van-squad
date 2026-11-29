@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "b856cbf0-53bd-4189-b434-2c1961718ffb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handii Services, LLC",
+      "category": "Handyman",
+      "phone": "(302) 293-9874",
+      "website": "http://handiiservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19904"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "54927886-85ee-49e5-93d7-40a21c134d5e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Universal Assembling Enterprise",
+      "category": "Handyman",
+      "phone": "(302) 543-3629",
+      "website": "http://www.universalassembling.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19904",
+        "19901"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7c468bfd-5fe6-4b7d-8a55-c03df15cbf08",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dover Handyman",
+      "category": "Handyman",
+      "phone": "(302) 309-9904",
+      "website": "http://delhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19904",
+        "19901"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "94227ab8-03b3-451e-a05f-3fcfd4b16a0e",
+      "business_id": "b856cbf0-53bd-4189-b434-2c1961718ffb",
+      "title": "Handyman in Dover",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fc832a0a-6947-43d6-9e20-048bf35b2e7e",
+      "business_id": "54927886-85ee-49e5-93d7-40a21c134d5e",
+      "title": "Handyman in Dover",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d9ef49ce-ae97-4721-9abd-7fe92295714c",
+      "business_id": "7c468bfd-5fe6-4b7d-8a55-c03df15cbf08",
+      "title": "Handyman in Dover",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

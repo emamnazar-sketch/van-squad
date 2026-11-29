@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "c6070c99-fda9-469c-8882-c67b089890b7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr Royal Touch Mobile Detailing and Power Washing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 256-3103",
+      "website": "https://mrroyaltouchpro.services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19803"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "992ee486-dddb-4bc8-b82e-c2ae6451c5b8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Resurrection Auto Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 515-7511",
+      "website": "https://resurrectiondetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19803"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "85022f20-59ff-4293-b4b9-530005cdb6a4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Detail Enthusiast LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 510-0014",
+      "website": "https://www.detailenthusiastllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19803"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cf5b78ae-8393-4380-931d-1e9d86410f70",
+      "business_id": "c6070c99-fda9-469c-8882-c67b089890b7",
+      "title": "Mobile auto detailing in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d50dfb39-249e-464a-8893-7d141e72ca86",
+      "business_id": "992ee486-dddb-4bc8-b82e-c2ae6451c5b8",
+      "title": "Mobile auto detailing in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "be86ec39-1736-4b3f-b860-dbab2a12bd41",
+      "business_id": "85022f20-59ff-4293-b4b9-530005cdb6a4",
+      "title": "Mobile auto detailing in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

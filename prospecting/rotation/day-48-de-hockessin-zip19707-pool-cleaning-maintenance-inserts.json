@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "e8b225f8-f629-4a33-9af7-7d140f11b363",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chlorine Clean Pool Services",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(302) 652-9794",
+      "website": "https://chlorineclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19707"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "292d364b-c388-443c-b03c-078282055952",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Delaware Pool Service LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(302) 455-7882",
+      "website": "https://www.delawarepoolservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19707"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6f4e7844-e617-4f3f-b57f-64da3ee3b80a",
+      "business_id": "e8b225f8-f629-4a33-9af7-7d140f11b363",
+      "title": "Pool cleaning & maintenance in Hockessin",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "63bc5b6e-06b3-4ab4-8d3f-7b664aab1210",
+      "business_id": "292d364b-c388-443c-b03c-078282055952",
+      "title": "Pool cleaning & maintenance in Hockessin",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

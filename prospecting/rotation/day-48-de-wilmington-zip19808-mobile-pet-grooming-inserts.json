@@ -1,0 +1,34 @@
+{
+ "businesses": [
+  {
+   "id": "5b2ac1d2-7d72-45c0-bdb8-bb013ed9e663",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Paw Perfect Mobile Grooming",
+   "category": "Mobile pet grooming",
+   "phone": "(302) 223-9752",
+   "website": "https://pawperfectgrooming.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "19808"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "f0df12ca-d5ee-49e6-b764-1b87ac51f027",
+   "business_id": "5b2ac1d2-7d72-45c0-bdb8-bb013ed9e663",
+   "title": "Mobile pet grooming in Wilmington",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

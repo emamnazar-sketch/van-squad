@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "1bbc240a-55db-41c5-b9e3-6a80db583579",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Done Right Handyman",
+      "category": "Handyman",
+      "phone": "(302) 994-0844",
+      "website": "https://donerighthandyman.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6357c769-9b7a-4de5-8db2-10f6a36563c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Toms Handyman Services",
+      "category": "Handyman",
+      "phone": "(302) 658-3009",
+      "website": "http://tomthehandyman.org/services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1370208e-5f8f-4254-aac3-fd67b612a4d3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Handyman Service",
+      "category": "Handyman",
+      "phone": "(302) 750-2490",
+      "website": "http://delawarehandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f65ea40b-9764-4954-ab18-2d54d89363c8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HandyManLand",
+      "category": "Handyman",
+      "phone": "(302) 535-3139",
+      "website": "https://handymanland.pro/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3fe81a79-2416-4405-bc1a-ddcc3cafe8b4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dawsons Repair & Remodel Service",
+      "category": "Handyman",
+      "phone": "(302) 598-3406",
+      "website": "https://dawsonshandymanservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f6aa3bf6-2aec-42f1-86d1-6d4c7d8a775c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Great Scott Handyman",
+      "category": "Handyman",
+      "phone": "(302) 993-6774",
+      "website": "https://greatscotthandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "65fa5dfa-cce4-48ba-8ff3-847a4a9ba311",
+      "business_id": "1bbc240a-55db-41c5-b9e3-6a80db583579",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "18f66881-f2be-49d8-81e7-b0cd9699e360",
+      "business_id": "6357c769-9b7a-4de5-8db2-10f6a36563c5",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "803872ec-434a-4cf0-94d6-6a1138f92b9d",
+      "business_id": "1370208e-5f8f-4254-aac3-fd67b612a4d3",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ea11e626-7f24-4261-8400-495aca8f3452",
+      "business_id": "f65ea40b-9764-4954-ab18-2d54d89363c8",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9bcacacc-8e7e-470e-8ffc-4e871d83fa04",
+      "business_id": "3fe81a79-2416-4405-bc1a-ddcc3cafe8b4",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a6b49af7-fc46-4b33-a555-b7eddbcf15e0",
+      "business_id": "f6aa3bf6-2aec-42f1-86d1-6d4c7d8a775c",
+      "title": "Handyman in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "74b1577a-2924-4f95-8ae3-dac8d0a286be",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Anbrean Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(302) 252-7397",
+      "website": "https://anbrean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19709"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e2af47e9-ca26-440a-bdc0-e23fc2323fbc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shinosaur Professional Services",
+      "category": "House cleaning",
+      "phone": "(302) 497-4463",
+      "website": "https://www.shinosaur.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19709",
+        "19977"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7b7faad3-3ce7-48fe-9995-e722f7c71481",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "KO's Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(302) 420-2204",
+      "website": "https://ko-s-cleaning-services-llc.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19709",
+        "19734"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a8082d3c-4b3f-4e50-84bd-64ba2b145e9a",
+      "business_id": "74b1577a-2924-4f95-8ae3-dac8d0a286be",
+      "title": "House cleaning in Middletown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a9295547-9d60-4365-bfd9-e7c888589d61",
+      "business_id": "e2af47e9-ca26-440a-bdc0-e23fc2323fbc",
+      "title": "House cleaning in Middletown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8ccfd1dd-f0ab-4d1c-8f43-434012e9349a",
+      "business_id": "7b7faad3-3ce7-48fe-9995-e722f7c71481",
+      "title": "House cleaning in Middletown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -2266,7 +2266,31 @@
     '08820': 'Edison',
     '08837': 'Edison',
     '08901': 'New Brunswick',
-};
+    '19701': 'Bear',
+    '19707': 'Hockessin',
+    '19709': 'Middletown',
+    '19711': 'Newark',
+    '19713': 'Newark',
+    '19720': 'New Castle',
+    '19734': 'Townsend',
+    '19801': 'Wilmington',
+    '19802': 'Wilmington',
+    '19803': 'Wilmington',
+    '19804': 'Wilmington',
+    '19805': 'Wilmington',
+    '19806': 'Wilmington',
+    '19808': 'Wilmington',
+    '19810': 'Wilmington',
+    '19850': 'Wilmington',
+    '19899': 'Wilmington',
+    '19901': 'Dover',
+    '19904': 'Dover',
+    '19947': 'Georgetown',
+    '19952': 'Harrington',
+    '19958': 'Lewes',
+    '19963': 'Milford',
+    '19977': 'Smyrna'
+  };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
   var SERVICE_GROUPS = [

@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "598911e0-3e72-4756-af54-950fdbcbf7c7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mobile Foam",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 605-6900",
+      "website": "http://www.themobilefoam.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2d56f82e-e93a-4de6-9752-c39066e2f79c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mike's Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 220-7610",
+      "website": "https://mikesmobiledetailde.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c1ae31eb-f2dd-43db-b90b-0b40dfdcdcea",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Alex Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 883-7161",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5c02cca5-20b2-49fb-acff-326d011c840a",
+      "business_id": "598911e0-3e72-4756-af54-950fdbcbf7c7",
+      "title": "Mobile auto detailing in Bear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "31d8e7e8-5f3d-473f-abfe-bdcb3ec18d48",
+      "business_id": "2d56f82e-e93a-4de6-9752-c39066e2f79c",
+      "title": "Mobile auto detailing in Bear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "144dedca-1073-4603-b49b-816bcfc58901",
+      "business_id": "c1ae31eb-f2dd-43db-b90b-0b40dfdcdcea",
+      "title": "Mobile auto detailing in Bear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

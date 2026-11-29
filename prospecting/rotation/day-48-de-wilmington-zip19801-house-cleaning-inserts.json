@@ -1,0 +1,99 @@
+{
+  "businesses": [
+    {
+      "id": "22e5a7a9-bdd8-4df6-996f-43cf65e83732",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bruna's Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(302) 500-9137",
+      "website": "https://brunascleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19801",
+        "19802",
+        "19803",
+        "19804",
+        "19805",
+        "19806",
+        "19808",
+        "19810",
+        "19850",
+        "19899"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3f974c07-124c-45da-8864-8a6e17b7439a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunshine Cleaning of Delaware",
+      "category": "House cleaning",
+      "phone": "(302) 277-6948",
+      "website": "https://www.sunshinecleaningde.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19801"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6721cd18-735c-4f6a-a3cd-ff62d0f8ea61",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Partners & Grime Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(302) 669-8453",
+      "website": "https://partners-and-grime-cleaning-services-llc.vercel.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19801"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "d2577599-31a7-44c8-8903-a5ec61117685",
+      "business_id": "22e5a7a9-bdd8-4df6-996f-43cf65e83732",
+      "title": "House cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f6cdc1da-4e7b-47d6-aab0-df9acabecdad",
+      "business_id": "3f974c07-124c-45da-8864-8a6e17b7439a",
+      "title": "House cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "35d31811-184a-4ff9-90f2-e6275a743d32",
+      "business_id": "6721cd18-735c-4f6a-a3cd-ff62d0f8ea61",
+      "title": "House cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

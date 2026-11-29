@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "e9372512-dcea-46b4-a362-923169e16d42",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Onyx Cleaning Service",
+      "category": "Deep cleaning",
+      "phone": "(302) 239-5768",
+      "website": "https://www.cleanwithonyx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19802",
+        "19805"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7cc332e9-bb1e-483d-b9c3-17b22e172534",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "H&G Pristine Cleaning Services",
+      "category": "Deep cleaning",
+      "phone": "(302) 533-8247",
+      "website": "https://hgpristinecleaning.wixsite.com/delaware",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19802"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "799bd1c8-854b-451d-b781-4db3dc581d0a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Delaware Shine Cleaning Services",
+      "category": "Deep cleaning",
+      "phone": "(475) 339-3902",
+      "website": "https://www.delmarvashine.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19802"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "86751bd9-119a-4398-9429-71332549c38c",
+      "business_id": "e9372512-dcea-46b4-a362-923169e16d42",
+      "title": "Deep cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fcef0141-01eb-4274-af51-a7a47711474b",
+      "business_id": "7cc332e9-bb1e-483d-b9c3-17b22e172534",
+      "title": "Deep cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5b90ae06-3532-4fd7-b29d-262673bb2536",
+      "business_id": "799bd1c8-854b-451d-b781-4db3dc581d0a",
+      "title": "Deep cleaning in Wilmington",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

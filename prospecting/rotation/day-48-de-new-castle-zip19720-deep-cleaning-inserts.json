@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "f588b728-438c-47ec-b67d-9b123cccf10f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Magic Cleaning Services",
+      "category": "Deep cleaning",
+      "phone": "(302) 620-9403",
+      "website": "https://magiccleaningservices.us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19720"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bf4a3158-680f-4311-b6bf-d8e90418780f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleanasaurus",
+      "category": "Deep cleaning",
+      "phone": "(302) 257-0686",
+      "website": "https://www.cleanasaurus.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19720",
+        "19701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8b0cb50a-140a-4ae5-a8cf-d4e9ac204a61",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Elevare Cleaning & Services",
+      "category": "Deep cleaning",
+      "phone": "(484) 818-2243",
+      "website": "https://elevarecleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19720"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "15c72aa9-5ec8-4de7-8f9f-872db4a5531d",
+      "business_id": "f588b728-438c-47ec-b67d-9b123cccf10f",
+      "title": "Deep cleaning in New Castle",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "725faece-8549-4495-83f7-cee2e3d74c77",
+      "business_id": "bf4a3158-680f-4311-b6bf-d8e90418780f",
+      "title": "Deep cleaning in New Castle",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "06365d70-71ff-40c4-952f-c8fede6fcb7a",
+      "business_id": "8b0cb50a-140a-4ae5-a8cf-d4e9ac204a61",
+      "title": "Deep cleaning in New Castle",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

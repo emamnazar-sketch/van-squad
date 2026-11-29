@@ -350,6 +350,16 @@
   "blog": "how-much-does-deep-cleaning-cost-in-wichita"
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 6,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/albuquerque/",
   "metro": "Albuquerque",
   "metroSlug": "albuquerque",
@@ -687,6 +697,16 @@
   "categorySlug": "handyman",
   "count": 10,
   "zips": 68,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/dover/",
+  "metro": "Dover",
+  "metroSlug": "dover",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 8,
+  "zips": 3,
   "blog": null
  },
  {
@@ -1470,6 +1490,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 10,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/alamogordo/",
   "metro": "Alamogordo",
   "metroSlug": "alamogordo",
@@ -1887,6 +1917,16 @@
   "categorySlug": "house-cleaning",
   "count": 15,
   "zips": 16,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/dover/",
+  "metro": "Dover",
+  "metroSlug": "dover",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 4,
   "blog": null
  },
  {
@@ -2930,6 +2970,16 @@
   "blog": "how-much-does-house-cleaning-cost-in-williston"
  },
  {
+  "url": "https://vansquads.com/house-cleaning/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 12,
+  "zips": 13,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/albuquerque/",
   "metro": "Albuquerque",
   "metroSlug": "albuquerque",
@@ -2997,7 +3047,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 3,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-billings"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/birmingham/",
@@ -3196,6 +3246,16 @@
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
   "count": 13,
+  "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/dover/",
+  "metro": "Dover",
+  "metroSlug": "dover",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 10,
   "zips": 2,
   "blog": null
  },
@@ -3828,6 +3888,16 @@
   "count": 10,
   "zips": 2,
   "blog": "how-much-does-mobile-car-detailing-cost-in-wichita"
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 6,
+  "zips": 2,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/winston-salem/",
@@ -5268,5 +5338,15 @@
   "count": 4,
   "zips": 1,
   "blog": "how-much-does-pressure-washing-cost-in-wichita"
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 4,
+  "zips": 1,
+  "blog": null
  }
 ]

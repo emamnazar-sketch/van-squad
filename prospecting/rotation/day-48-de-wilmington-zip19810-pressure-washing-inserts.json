@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "3555bca4-2943-44b5-b4d7-98290e709a30",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "True Blue Pro Wash",
+   "category": "Pressure washing",
+   "phone": "(302) 757-9755",
+   "website": "https://truebluede.com/pages/quote-form",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "19810"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "769c63c0-9232-45ec-ac36-a2530da6933e",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Total Power Wash",
+   "category": "Pressure washing",
+   "phone": "(302) 985-6525",
+   "website": "https://totalpowerwash.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "19810"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "f2b836f1-e729-4697-a378-384b25c398e8",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Pristine Exterior Cleaning LLC",
+   "category": "Pressure washing",
+   "phone": "(302) 304-2704",
+   "website": "https://www.pristineexc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "19810"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "bcae9f2a-acf9-49ea-9a83-7b4daec6407f",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Modern Image Painting LLC",
+   "category": "Pressure washing",
+   "phone": "(302) 740-1020",
+   "website": "https://www.modernimagepainting.net/services/pressure-washing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "19810"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "d3b739eb-4e02-4050-912c-4fea2d10d67c",
+   "business_id": "3555bca4-2943-44b5-b4d7-98290e709a30",
+   "title": "Pressure washing in Wilmington",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "0caa0497-5fc0-499a-ac0f-1bb0aef5ea41",
+   "business_id": "769c63c0-9232-45ec-ac36-a2530da6933e",
+   "title": "Pressure washing in Wilmington",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "b59b92dc-f41f-44c2-84a7-96b6da087985",
+   "business_id": "f2b836f1-e729-4697-a378-384b25c398e8",
+   "title": "Pressure washing in Wilmington",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f9442349-8711-473b-ab1a-1f4a8e841717",
+   "business_id": "bcae9f2a-acf9-49ea-9a83-7b4daec6407f",
+   "title": "Pressure washing in Wilmington",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

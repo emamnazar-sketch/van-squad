@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "6604af1f-900f-466b-a500-8290b27bc143",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Price Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 454-5437",
+      "website": "https://pricemobiledetailing.weebly.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19977"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "265e372e-eddd-4f9c-aa8e-3f38d1a743ec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "VIP Mobile Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 363-5448",
+      "website": "http://vipdetailingpro.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19977"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7fa94f87-22ed-458e-bf20-79f3c12ca405",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pristine Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 273-8008",
+      "website": "https://pristinemode.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19977"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4b4538f2-f1c6-40ff-9a89-e75d20b319af",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Delaware's Finest Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 535-0557",
+      "website": "https://www.delawaresfinestautodetailing.com/detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19977"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "78301c75-3238-4aed-bfd4-2876241a87c2",
+      "business_id": "6604af1f-900f-466b-a500-8290b27bc143",
+      "title": "Mobile auto detailing in Smyrna",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "de0ba654-46f3-4c41-b0b0-352e49c3b9df",
+      "business_id": "265e372e-eddd-4f9c-aa8e-3f38d1a743ec",
+      "title": "Mobile auto detailing in Smyrna",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "868710be-2fa7-403b-9f62-4b782223a5e2",
+      "business_id": "7fa94f87-22ed-458e-bf20-79f3c12ca405",
+      "title": "Mobile auto detailing in Smyrna",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "09e9f62f-b957-4666-9d92-cf708c524d4e",
+      "business_id": "4b4538f2-f1c6-40ff-9a89-e75d20b319af",
+      "title": "Mobile auto detailing in Smyrna",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

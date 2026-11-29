@@ -1,0 +1,63 @@
+{
+  "businesses": [
+    {
+      "id": "a3ca9aff-3d39-4b5d-8592-92f40fdd6f85",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aromatic Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(302) 249-5124",
+      "website": "https://aromatic-cleaning-llc.lovable.app/#services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19963"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9b74a709-cd37-4b8a-8635-48668283c955",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Melissa's Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(302) 922-1987",
+      "website": "http://www.melissascleaningservices.weebly.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19963",
+        "19952"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f48b238d-a2d5-4f24-a3cd-5dfe85a5bf2d",
+      "business_id": "a3ca9aff-3d39-4b5d-8592-92f40fdd6f85",
+      "title": "House cleaning in Milford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7918e59d-fba4-4565-a397-2e9b2d43dbae",
+      "business_id": "9b74a709-cd37-4b8a-8635-48668283c955",
+      "title": "House cleaning in Milford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "c76955de-4de2-4a1a-8dba-0f04328c70f7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Benjamin's Brush and More",
+      "category": "Handyman",
+      "phone": "(302) 228-8305",
+      "website": "https://www.benjaminsbrushandmore.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19947"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9249b96a-21fb-4d50-a94a-a59dd458159c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Services Inc",
+      "category": "Handyman",
+      "phone": "(302) 228-4301",
+      "website": "http://Handyservicesde.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19947"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a2ffb5d7-b2c6-48b4-b2cd-d49ace87d689",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "My Delaware Handyman, LLC",
+      "category": "Handyman",
+      "phone": "(302) 331-7392",
+      "website": "https://mydelawarehandyman.com/handyman-in-millsboro-de/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19947"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "49cc8e2e-783d-442c-8de0-676ecd8aeaa4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Not Your Average Joe's Handyman Services LLC",
+      "category": "Handyman",
+      "phone": "(302) 569-2633",
+      "website": "https://www.notyouraveragejoeshandymanservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19947"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d646843a-819d-4c6a-a5fa-07d9a0d66b0e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ace Handyman Services Rehoboth",
+      "category": "Handyman",
+      "phone": "(302) 212-0978",
+      "website": "https://www.acehandymanservices.com/offices/seaford-rehoboth",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19947"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4f5f8512-6df9-48a6-8029-6d8d24748251",
+      "business_id": "c76955de-4de2-4a1a-8dba-0f04328c70f7",
+      "title": "Handyman in Georgetown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b40a1d40-3bde-4e81-a3fd-d6000c634230",
+      "business_id": "9249b96a-21fb-4d50-a94a-a59dd458159c",
+      "title": "Handyman in Georgetown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e0208b98-8f4f-47a2-848d-e98f9fadf4b6",
+      "business_id": "a2ffb5d7-b2c6-48b4-b2cd-d49ace87d689",
+      "title": "Handyman in Georgetown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6ebfc4f6-33d5-4257-ae00-8ff4c076c87b",
+      "business_id": "49cc8e2e-783d-442c-8de0-676ecd8aeaa4",
+      "title": "Handyman in Georgetown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8ad87d06-7a4f-4ff8-82b7-704dae5efeb7",
+      "business_id": "d646843a-819d-4c6a-a5fa-07d9a0d66b0e",
+      "title": "Handyman in Georgetown",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

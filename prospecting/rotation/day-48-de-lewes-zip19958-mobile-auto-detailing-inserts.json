@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "25e1c6e4-7a0b-4dc6-859b-dc2e926deb35",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cams Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 367-5013",
+      "website": "https://www.camsmobiledetailingde.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "66e8ce8e-7b2a-4671-8cca-375c19ef7895",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Coastal Shield Protective Coatings & Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 515-6345",
+      "website": "https://www.coastalshield302.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c8abe2b5-322f-4d99-8a58-a565c91465b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Beach Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 241-6845",
+      "website": "https://www.beachdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2f005d51-46a7-4bcd-93db-ddb048d143cd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sussex County Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 251-9733",
+      "website": "https://sussexcountydetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "56b6cf16-28f4-4ccb-85a9-ff2cd1f7b77a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rubber Ducky's Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 470-7243",
+      "website": "https://www.rubberduckysdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dd990af9-b869-42c0-8458-8501f5883760",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Custom Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(302) 313-6810",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19958"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "1d6e6d1f-3096-4096-9cd1-e2d3bce086c2",
+      "business_id": "25e1c6e4-7a0b-4dc6-859b-dc2e926deb35",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "24d476ba-ef91-47a0-99fa-635a5c91fc10",
+      "business_id": "66e8ce8e-7b2a-4671-8cca-375c19ef7895",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7c6afc98-2cec-42f8-8a4c-29a0d7286f63",
+      "business_id": "c8abe2b5-322f-4d99-8a58-a565c91465b6",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "99c9e084-a5b7-4fd8-b0be-c6108dfaedd3",
+      "business_id": "2f005d51-46a7-4bcd-93db-ddb048d143cd",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "33cb9756-ce3e-4f0f-a980-099b3f2cb106",
+      "business_id": "56b6cf16-28f4-4ccb-85a9-ff2cd1f7b77a",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c2b3c95a-7e03-42c3-bdd8-4c8395d35035",
+      "business_id": "dd990af9-b869-42c0-8458-8501f5883760",
+      "title": "Mobile auto detailing in Lewes",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

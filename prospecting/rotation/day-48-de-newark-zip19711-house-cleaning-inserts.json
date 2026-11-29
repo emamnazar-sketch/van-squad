@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "933e62f8-2235-440f-8305-50ca0a3f57e8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "G & G Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(302) 203-9157",
+      "website": "https://www.gandgcleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6170bd7e-295a-41ba-a1ae-a14088e06032",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pink Hands Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(302) 747-9007",
+      "website": "https://pinkhandscleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b89bc7ae-d3a5-4b4a-8428-fafed2e82a7e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TC Clean",
+      "category": "House cleaning",
+      "phone": "(302) 547-2966",
+      "website": "https://tcclean.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "84ee71cc-3d95-436f-b069-ff2cf9fcdad5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ACS Cleaning Service, Inc.",
+      "category": "House cleaning",
+      "phone": "(302) 998-7844",
+      "website": "http://www.acscleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3c575a65-6567-4c78-b5b1-ebfad82bd847",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Casa De Zen Cleaning, LLC",
+      "category": "House cleaning",
+      "phone": "(302) 287-4081",
+      "website": "https://casadezencleaningllc.jobbersites.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b9793d18-3db8-4d63-b361-7ac923f9759a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Yessica's House Cleaning",
+      "category": "House cleaning",
+      "phone": "(484) 838-3618",
+      "website": "https://www.yessicashousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "40dbea64-e375-48ee-b0ca-44a57373b4c0",
+      "business_id": "933e62f8-2235-440f-8305-50ca0a3f57e8",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "67eff5d5-c245-48b8-acd2-dd5a621c3e9d",
+      "business_id": "6170bd7e-295a-41ba-a1ae-a14088e06032",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "366f29ea-3233-4cc4-9359-5486a32f99fe",
+      "business_id": "b89bc7ae-d3a5-4b4a-8428-fafed2e82a7e",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "82bf3c52-3061-4274-a63a-fde91ecbcae5",
+      "business_id": "84ee71cc-3d95-436f-b069-ff2cf9fcdad5",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d4d9a89b-7a12-4790-b636-05ec2a085965",
+      "business_id": "3c575a65-6567-4c78-b5b1-ebfad82bd847",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "21b7b513-f9bd-4718-bfc5-632f1f3ed3c6",
+      "business_id": "b9793d18-3db8-4d63-b361-7ac923f9759a",
+      "title": "House cleaning in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

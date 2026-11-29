@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "38088eb3-4c80-461c-8725-0e7e4f2fc185",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Swift Services Pro",
+      "category": "Handyman",
+      "phone": "(302) 216-9793",
+      "website": "https://swiftservicespro.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "59083289-0ae5-4a9f-a427-b3e69f0e55e1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Testa's Handyman & Construction",
+      "category": "Handyman",
+      "phone": "(302) 267-3738",
+      "website": "https://testasconstruction.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9e86b560-743a-4d4c-8b5f-196ea11ebf59",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Mark",
+      "category": "Handyman",
+      "phone": "(302) 454-1170",
+      "website": "http://www.handymanmarks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1aaff581-806e-46a5-83fc-86e8b5991ffe",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "T & I Handyman Plus",
+      "category": "Handyman",
+      "phone": "(302) 690-1930",
+      "website": "https://www.tihandymanplus.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "19713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5cf0095d-ae95-428a-9fbe-e864e5019581",
+      "business_id": "38088eb3-4c80-461c-8725-0e7e4f2fc185",
+      "title": "Handyman in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "96e1c7a9-6f76-4685-960f-cbd16a43b306",
+      "business_id": "59083289-0ae5-4a9f-a427-b3e69f0e55e1",
+      "title": "Handyman in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0a3adc6a-261d-4c11-95d0-32bab980dce2",
+      "business_id": "9e86b560-743a-4d4c-8b5f-196ea11ebf59",
+      "title": "Handyman in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a2ff306e-cb64-4687-a043-f8715620e532",
+      "business_id": "1aaff581-806e-46a5-83fc-86e8b5991ffe",
+      "title": "Handyman in Newark",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
