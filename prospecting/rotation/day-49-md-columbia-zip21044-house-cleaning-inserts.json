@@ -1,0 +1,205 @@
+{
+  "businesses": [
+    {
+      "id": "f1aa46a5-652d-4a36-8b5b-67747aa2763d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pioneer Custom Cleaning",
+      "category": "House cleaning",
+      "phone": "(410) 997-0936",
+      "website": "https://pioneercustomcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044",
+        "21046"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0be7927a-daf7-4c9b-ae19-b97e42af6515",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Good Life Custom Cleaning",
+      "category": "House cleaning",
+      "phone": "(410) 730-1079",
+      "website": "http://www.goodlifecustomcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e51ad58c-b22c-45c2-9017-ed465c0d44b9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Green Leaf Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(443) 785-3694",
+      "website": "https://www.greenleaforganics.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044",
+        "21045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cd27be49-637b-4642-b937-8ecec921bfda",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Just Right Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(240) 938-6558",
+      "website": "http://www.cleanjustright.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044",
+        "21045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b2e0310f-103a-479b-a4db-6eb5881e4e92",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tidwell Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(740) 815-6254",
+      "website": "https://tidwellcleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cf205053-97b0-42e8-b5b1-f97c356fc27e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Quick Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(240) 226-2919",
+      "website": "https://quickcleaningservicesllc.com/areas-we-serve/columbia-md/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "311025ac-af47-4f71-9135-3568e5b947f0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Dream Home",
+      "category": "House cleaning",
+      "phone": "(443) 741-2010",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a769f1cb-264a-4533-bbbe-dcc37abf88cc",
+      "business_id": "f1aa46a5-652d-4a36-8b5b-67747aa2763d",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3857eee0-9226-4312-8a82-d62c1fa1e6cd",
+      "business_id": "0be7927a-daf7-4c9b-ae19-b97e42af6515",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "09d2298a-99b4-4d2d-939b-bd7b975f3c45",
+      "business_id": "e51ad58c-b22c-45c2-9017-ed465c0d44b9",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "49c3b25a-bcb7-4412-845e-623d367c46b8",
+      "business_id": "cd27be49-637b-4642-b937-8ecec921bfda",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "06981b4f-195f-40f6-8bca-0ef7dfd0d160",
+      "business_id": "b2e0310f-103a-479b-a4db-6eb5881e4e92",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4e87272e-c685-434a-897c-0b4e329bb07d",
+      "business_id": "cf205053-97b0-42e8-b5b1-f97c356fc27e",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ebd98250-04b9-45cb-b600-d6b899fabd45",
+      "business_id": "311025ac-af47-4f71-9135-3568e5b947f0",
+      "title": "House cleaning in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

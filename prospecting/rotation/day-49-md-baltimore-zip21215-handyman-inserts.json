@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "59c4e2e8-90b4-4520-9715-3bcc6230d391",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All Things New LLC",
+      "category": "Handyman",
+      "phone": "(443) 708-5778",
+      "website": "https://www.allthingsnewllc.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "74634f37-c7fa-4e6f-8821-0d3283c2e7ec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MD Home Service & Repair",
+      "category": "Handyman",
+      "phone": "(410) 424-6472",
+      "website": "http://mdhomeservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b9d28a94-ed2f-4310-a3a1-c80bafc7f712",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "We Can Fix That",
+      "category": "Handyman",
+      "phone": "(410) 402-4645",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4ce7187a-7eb8-4a91-a8ce-6de34eef36e9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bmore homeimprovement and landscaping llc",
+      "category": "Handyman",
+      "phone": "(667) 406-8083",
+      "website": "https://bmorehomeimprovement.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d8169a26-8910-425e-8581-06b1cf612735",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "River Cleaning & Handyman Services Llc",
+      "category": "Handyman",
+      "phone": "(443) 496-2136",
+      "website": "https://www.facebook.com/River-Handyman-Cleaning-Services-LLC-105810012073668/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68037cc0-3b53-4bb2-9d87-9d7ca5fe9a5f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Guy Handyman Services",
+      "category": "Handyman",
+      "phone": "(240) 462-1219",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c048d3ef-4b34-4dbb-8c49-833b4feb7582",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "KSD Construction",
+      "category": "Handyman",
+      "phone": "(410) 501-0472",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9f593938-6bba-4740-8061-eec37f7619f4",
+      "business_id": "59c4e2e8-90b4-4520-9715-3bcc6230d391",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1284f1d2-df21-4c42-a06b-f96c23765197",
+      "business_id": "74634f37-c7fa-4e6f-8821-0d3283c2e7ec",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5c531ccc-45fd-4e91-9ecd-49acd6c0efe6",
+      "business_id": "b9d28a94-ed2f-4310-a3a1-c80bafc7f712",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c58c9194-5db2-4abb-8131-5d87e0d7b0e5",
+      "business_id": "4ce7187a-7eb8-4a91-a8ce-6de34eef36e9",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "30c70bfc-b5b0-4d99-bb12-a2db79708790",
+      "business_id": "d8169a26-8910-425e-8581-06b1cf612735",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d6960804-fc9a-4363-9c34-0d9601f1ecd5",
+      "business_id": "68037cc0-3b53-4bb2-9d87-9d7ca5fe9a5f",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ceff255f-5678-41b7-b993-093acb76ac5e",
+      "business_id": "c048d3ef-4b34-4dbb-8c49-833b4feb7582",
+      "title": "Handyman in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

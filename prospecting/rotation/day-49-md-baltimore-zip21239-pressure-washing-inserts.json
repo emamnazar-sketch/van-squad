@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "05c65a91-66a6-4ad7-a641-e6a7ea174d1a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pristine Inc",
+      "category": "Pressure washing",
+      "phone": "800-858-6208",
+      "website": "https://www.keepitpristine.com/maryland/towson/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dc04ce7b-3d42-4665-91d1-67e63e788135",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maryland Window Wizards",
+      "category": "Pressure washing",
+      "phone": "443-541-7009",
+      "website": "https://marylandwindowwizards.com/power-washing-towson-md/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c822ac37-afec-4314-bb86-ec94a4d9d2ba",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Baltimore Pressure Washers",
+      "category": "Pressure washing",
+      "phone": "(443) 531-6660",
+      "website": "http://baltimorepressurewashers.com/areas-served/power-washing-finksburg-md/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8496b741-aba0-4c77-b7c4-f8ae7ac8a190",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maryland Pro Wash",
+      "category": "Pressure washing",
+      "phone": "(443) 752-1754",
+      "website": "https://www.marylandprowash.com/house-pressure-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a39ba87c-4dfe-4269-82de-563c79fea4e5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sparkle Cleaning",
+      "category": "Pressure washing",
+      "phone": "443-991-8323",
+      "website": "https://www.teamsparklemd.com/about",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4ae32252-7d8a-4a82-bc23-a3c757e7714e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "PressureSons Elite Exterior Cleaning LLC",
+      "category": "Pressure washing",
+      "phone": "(443) 766-6643",
+      "website": "https://www.pressuresons.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a055effc-37bd-46c0-b21c-984e1e1e8b58",
+      "business_id": "05c65a91-66a6-4ad7-a641-e6a7ea174d1a",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e520431e-ca2a-4f4c-9982-18ffad906067",
+      "business_id": "dc04ce7b-3d42-4665-91d1-67e63e788135",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4ccbc158-b6ea-4292-95a1-b3c31ca6a662",
+      "business_id": "c822ac37-afec-4314-bb86-ec94a4d9d2ba",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b9851b52-407e-455c-9ff1-24bfcda944c0",
+      "business_id": "8496b741-aba0-4c77-b7c4-f8ae7ac8a190",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7580c57d-88fc-4c7e-bf8f-4baf48ceba5e",
+      "business_id": "a39ba87c-4dfe-4269-82de-563c79fea4e5",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "45641b95-c513-4533-b340-b7847faa4ec6",
+      "business_id": "4ae32252-7d8a-4a82-bc23-a3c757e7714e",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

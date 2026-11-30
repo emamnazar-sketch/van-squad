@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "629cae50-140f-4628-9a0f-763c15de7d51",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maryland Maids",
+      "category": "House cleaning",
+      "phone": "(443) 325-5537",
+      "website": "https://www.marylandmaidservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6b6f5562-4ba9-4747-bb58-99a6cc421736",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spotless 4U Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(443) 802-8683",
+      "website": "http://www.spotless4ucleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c82a0a63-afcc-4811-9056-98090543f506",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spic n Spotless",
+      "category": "House cleaning",
+      "phone": "(410) 900-4204",
+      "website": "https://www.spicnspotless.com/residentialandommercialcleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6637aa6d-8256-4296-a19c-d995b8c117a2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lulu's Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(240) 203-4322",
+      "website": "https://luluscleaningserviceinc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "43647f80-15ed-4e75-b767-65e1fecbdbda",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tidewell Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(410) 301-0711",
+      "website": "https://tidewellclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "033e2d26-8c58-4687-8edc-dace5de41b65",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Naturesway Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(443) 961-5527",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ac8be72d-a71d-47cf-8d94-73a508c333e6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AMB House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(443) 473-3399",
+      "website": "https://sites.google.com/view/ambhousecleaningservices/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "12ed6846-7ee7-4585-a65f-7fe413064714",
+      "business_id": "629cae50-140f-4628-9a0f-763c15de7d51",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72fd66e1-1182-4b84-b13d-0e9528464158",
+      "business_id": "6b6f5562-4ba9-4747-bb58-99a6cc421736",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8da9731d-009a-4102-9665-18843512eb11",
+      "business_id": "c82a0a63-afcc-4811-9056-98090543f506",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5e0c30d5-6feb-4b69-abe2-606c1ff61433",
+      "business_id": "6637aa6d-8256-4296-a19c-d995b8c117a2",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0abd79b4-9a2c-4048-aaba-d6fb8e1b99e9",
+      "business_id": "43647f80-15ed-4e75-b767-65e1fecbdbda",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cf6b1257-8e37-4c65-9e46-d4a23f3d413c",
+      "business_id": "033e2d26-8c58-4687-8edc-dace5de41b65",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "53f2d97f-9816-406e-ba87-0903f5d00836",
+      "business_id": "ac8be72d-a71d-47cf-8d94-73a508c333e6",
+      "title": "House cleaning in Towson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

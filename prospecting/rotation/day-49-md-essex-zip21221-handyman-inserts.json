@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "ce27bf5b-456a-45c5-a5d3-d61ba765b8c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "G. Reyes Contractor LLC",
+      "category": "Handyman",
+      "phone": "(443) 278-4631",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e13c032e-a26e-4899-9ba5-1cfed2a1cd8f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Old Glory Solutions",
+      "category": "Handyman",
+      "phone": "(443) 619-8699",
+      "website": "http://oldglorysolutionsllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b2343b7a-19d4-4d39-932d-368e8bb4f6e9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman From Heaven",
+      "category": "Handyman",
+      "phone": "(443) 772-1788",
+      "website": "https://handymanfromheaven.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cd523fed-197e-4034-a3dd-71ed04a0de00",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Joe's Attic Insulation and Handyman Service",
+      "category": "Handyman",
+      "phone": "(443) 800-5637",
+      "website": "http://www.jaiandhs.pro/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f1434795-ed20-4e03-b6ae-440f448d7162",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lucas Special Services",
+      "category": "Handyman",
+      "phone": "(443) 904-6487",
+      "website": "http://www.lucasspecialservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c73c8f9a-7b5b-441b-bc26-c0ddf8394775",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Tool Belt Crew",
+      "category": "Handyman",
+      "phone": "(443) 813-1224",
+      "website": "https://thetoolbeltcrew.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a393f94f-54b1-4238-935a-2fd117b53a3e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Theo Can Fix It",
+      "category": "Handyman",
+      "phone": "(443) 865-0452",
+      "website": "https://www.facebook.com/TheoCanFixIt/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21221"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3f24a285-375d-45d0-b4cc-7ca7d0c4da51",
+      "business_id": "ce27bf5b-456a-45c5-a5d3-d61ba765b8c5",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "39f58d23-0cc0-474c-ad76-6260e26a8fd5",
+      "business_id": "e13c032e-a26e-4899-9ba5-1cfed2a1cd8f",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8adf33b3-b0f2-4000-b05b-24f88773f83b",
+      "business_id": "b2343b7a-19d4-4d39-932d-368e8bb4f6e9",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "89f6a546-d51d-4cda-a85f-bf770a9cb0df",
+      "business_id": "cd523fed-197e-4034-a3dd-71ed04a0de00",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8ad413ec-e1d4-44bd-b013-46e242274019",
+      "business_id": "f1434795-ed20-4e03-b6ae-440f448d7162",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e390fa81-3e25-4dda-8f0c-bd3192bce62d",
+      "business_id": "c73c8f9a-7b5b-441b-bc26-c0ddf8394775",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c48bb173-0cce-49e1-96b2-1282392396ca",
+      "business_id": "a393f94f-54b1-4238-935a-2fd117b53a3e",
+      "title": "Handyman in Essex",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

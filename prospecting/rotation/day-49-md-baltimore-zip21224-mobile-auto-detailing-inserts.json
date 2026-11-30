@@ -1,0 +1,230 @@
+{
+  "businesses": [
+    {
+      "id": "deb5ae83-0b80-4e8b-9c1e-a4a826ca8bd5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "True Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(667) 328-0230",
+      "website": "https://truedetail.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8e388255-47cd-4ab1-86b9-a60887c05b01",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DB Detail LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 886-4102",
+      "website": "https://dbdetailllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "16e9406f-53eb-436f-8e3e-f0c22d9e0cdb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Meticulous Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 310-9274",
+      "website": "http://meticulousdetailing.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0474325c-7abf-42e7-af60-264d36ea1f49",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "CM Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 870-1426",
+      "website": "https://cmmobiledetail.setmore.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2f0b42d5-3681-4b4f-9d1c-5aaf5fca99ac",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "World Class Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 957-4789",
+      "website": "http://worldclassautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "74faa721-0153-4ed9-b2c3-501aa823a518",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dave's Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 805-6735",
+      "website": "https://davidharrell88.wixsite.com/davesdetailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "da077b8b-e23e-47bd-bad0-95f4271e64b1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Premium Details",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 905-0672",
+      "website": "https://premiumdetailsbaltimore.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "28dc885e-eafa-4c43-9423-c57bc91062a0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "XDealer Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 696-8473",
+      "website": "https://xdealerdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4a7d25e7-0029-4824-acc2-f336541d16de",
+      "business_id": "deb5ae83-0b80-4e8b-9c1e-a4a826ca8bd5",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c7954f60-9d58-4d81-b9a1-48a61d420850",
+      "business_id": "8e388255-47cd-4ab1-86b9-a60887c05b01",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c9250e81-29aa-4b31-8fae-6193186d1c92",
+      "business_id": "16e9406f-53eb-436f-8e3e-f0c22d9e0cdb",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "983faa7d-d2ef-4598-b695-633816bba79b",
+      "business_id": "0474325c-7abf-42e7-af60-264d36ea1f49",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c1088331-db5c-48fb-885f-2afc6696604f",
+      "business_id": "2f0b42d5-3681-4b4f-9d1c-5aaf5fca99ac",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "88158581-95f4-4a3e-b999-85a1dc7ad276",
+      "business_id": "74faa721-0153-4ed9-b2c3-501aa823a518",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a74b87fd-06a3-4e66-ac88-15e3d3d1a3e0",
+      "business_id": "da077b8b-e23e-47bd-bad0-95f4271e64b1",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dfa92da3-1c60-475b-abae-06cd19e93d41",
+      "business_id": "28dc885e-eafa-4c43-9423-c57bc91062a0",
+      "title": "Mobile auto detailing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "af907d7d-c28f-4497-9d3f-4387ae0f628b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bill's Handyman and Home Improvement",
+      "category": "Handyman",
+      "phone": "(410) 530-1032",
+      "website": "http://www.billshandymanllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cb1d10c4-5473-4ed2-8aed-e79fafb234c3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Anderson Home Improvements",
+      "category": "Handyman",
+      "phone": "(443) 974-6173",
+      "website": "http://www.andersonimprovements.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2bc69338-3c4b-4841-a0ca-3bf299b66f28",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Assemblee",
+      "category": "Handyman",
+      "phone": "(443) 824-2950",
+      "website": "https://www.assemblee.us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a264d33c-ff4c-405d-a9e5-33a1386f4c47",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Services of Maryland",
+      "category": "Handyman",
+      "phone": "(443) 537-8055",
+      "website": "https://handymanofmd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d82e8a9f-47a2-474c-84d6-2a361a6f240d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maryland Home Improvement Company",
+      "category": "Handyman",
+      "phone": "(410) 719-9600",
+      "website": "https://mhic.biz/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "82cce3e4-dc20-48ce-90dc-8cd862dc744f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman on Demand, LLC",
+      "category": "Handyman",
+      "phone": "(410) 949-0063",
+      "website": "https://www.handymanondemandmd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "678a65ae-9cdb-4bd5-a75a-eb005f92e933",
+      "business_id": "af907d7d-c28f-4497-9d3f-4387ae0f628b",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e2fd8920-e926-4f04-879c-9c2018cb7eb5",
+      "business_id": "cb1d10c4-5473-4ed2-8aed-e79fafb234c3",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "82aa6810-0271-49a0-874b-92645f30f193",
+      "business_id": "2bc69338-3c4b-4841-a0ca-3bf299b66f28",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b95f3284-0381-4142-b98a-681914481064",
+      "business_id": "a264d33c-ff4c-405d-a9e5-33a1386f4c47",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b1129b92-4a31-4078-b33b-7897f9cdfc14",
+      "business_id": "d82e8a9f-47a2-474c-84d6-2a361a6f240d",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "59f37a65-a638-42e0-9006-1cd520d5617e",
+      "business_id": "82cce3e4-dc20-48ce-90dc-8cd862dc744f",
+      "title": "Handyman in Ellicott City",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

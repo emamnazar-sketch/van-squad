@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "07d22473-71d9-47b7-a1cd-4b1c3f723764",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hotshots Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(410) 216-5491",
+      "website": "https://hotshots-pressurewashing.com/near-me/pressure-washing-baltimore-md/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dc3806f4-bc75-4741-8e88-a95d4b73e24a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr. Clean Power Washing, LLC",
+      "category": "Pressure washing",
+      "phone": "(443) 619-3133",
+      "website": "https://mrcleanpowerwashingllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "69727068-0d1f-4cf0-a114-2211a2d71b87",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Back In Time Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "443-467-4900",
+      "website": "https://backintimepressurewashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ca219f96-f78f-47ba-9c3b-c2bf6f50a9b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Baltimore Power Wash",
+      "category": "Pressure washing",
+      "phone": "(443) 528-3152",
+      "website": "https://baltimorepowerwash.com/roof-cleaning-baltimore/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73b3fff8-0a7c-4d19-aa32-bfb81c55cf1b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Wizard of Home Services",
+      "category": "Pressure washing",
+      "phone": "(443) 342-2802",
+      "website": "https://www.thehomeservicewizard.com/pressure-washing/house-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6e99b11a-163e-478e-af8e-ba8d866be1cf",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ecotek Soft Wash Baltimore",
+      "category": "Pressure washing",
+      "phone": "(410) 656-6336",
+      "website": "https://www.ecotekpowerwash.com/soft-washing-baltimore-md-near-american-visionary-art-museum/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21230"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a039b831-7184-4c1d-8ff4-230002e67fcb",
+      "business_id": "07d22473-71d9-47b7-a1cd-4b1c3f723764",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ade9abf5-b677-44fd-b53b-55f8fc06ce3c",
+      "business_id": "dc3806f4-bc75-4741-8e88-a95d4b73e24a",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "48a5749b-679c-400b-bca7-112991bc91af",
+      "business_id": "69727068-0d1f-4cf0-a114-2211a2d71b87",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c440590-5492-4c3c-be04-07773b9dcfce",
+      "business_id": "ca219f96-f78f-47ba-9c3b-c2bf6f50a9b6",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0301dc06-7000-41db-9e70-f1e73a46b70e",
+      "business_id": "73b3fff8-0a7c-4d19-aa32-bfb81c55cf1b",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5843026c-bf56-447b-866a-c46562af421f",
+      "business_id": "6e99b11a-163e-478e-af8e-ba8d866be1cf",
+      "title": "Pressure washing in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Rotation Day 49 — Maryland: Ellicott City × Handyman × ZIP 21042
+
+- Researched: 2026-11-30 (nightly rotation, Day 49)
+- Cell: Ellicott City, MD 21042 × "Handyman" (exact category label).
+- Sources: each business's own website first, then public listings (Google Business). Public information only. Phones/emails never invented.
+- Status: PREPARED — batch files only, NOT inserted (coordinator inserts centrally). No js/data.js edits, no git.
+- Expansion note: 3 businesses are in Ellicott City itself (Bill's gives a 21042 address on its own site; Anderson and Assemblee have Ellicott City addresses on their Google listings). The other 3 are nearby Maryland operators whose OWN websites explicitly name Ellicott City as a service area / dedicate a page to Ellicott City work — included to reach the 5–8 target, following prior-batch pattern. All service_zips are ["21042"] only; no other ZIP was stated as a service ZIP by these businesses (mailing/base ZIPs in other towns were not added).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Bill's Handyman and Home Improvement | (410) 530-1032 | Handyman | Ellicott City | http://www.billshandymanllc.com/ | — none published (site invites email contact but shows no address) | High — own site (Bill's Handyman & Home Improvement LLC, MHIC# 118224) gives address "9880 State Route 99, Ellicott City, MD 21042" and phone 410-530-1032 on the site; locally owned one-man operation doing repairs/installs in customers' homes | http://www.billshandymanllc.com/ | No match in day-49 dedupe baseline (names/phones) or any prospecting file |
+| Anderson Home Improvements | (443) 974-6173 | Handyman | Ellicott City | http://www.andersonimprovements.net/ | — none found | High — own site is titled "Kitchens and Baths, Handyman Services," says its team does "handyman services in Ellicott city Md," licensed and insured, founded 1995, and shows phone (443) 974-6173; Google listing gives Ellicott City address (Sunset Farm Rd) with same phone | http://www.andersonimprovements.net/ | No baseline/prospecting match |
+| Assemblee | (443) 824-2950 | Handyman | Ellicott City | https://www.assemblee.us/ | — none found | Medium — Google listing at 3351 N Chatham Rd, Ellicott City (in/near 21042) lists category Handyman, phone (443) 824-2950 and its own website assemblee.us (furniture assembly/installation performed in customers' homes); own site could not be fetched during this run, so own-material confirmation is thinner than the others | https://www.assemblee.us/ | No baseline/prospecting match |
+| Handyman Services of Maryland | (443) 537-8055 | Handyman | Ellicott City | https://handymanofmd.com/ | support@handymanofmd.com — own website https://handymanofmd.com/ | High — own site (Handyman Services Of Maryland Inc) lists Ellicott City in its Service Areas, shows phone (443) 537-8055 and the email on the site, and describes small-job handyman/home-repair work in homeowners' homes | https://handymanofmd.com/ | No baseline/prospecting match |
+| Maryland Home Improvement Company | (410) 719-9600 | Handyman | Ellicott City | https://mhic.biz/ | info@maryland-home-improvement.com — own website https://mhic.biz/ | High — own site is a licensed (MHIC #77900), insured, veteran-owned handyman/home-repair contractor; its Areas We Serve says "Howard County including Ellicott City and Columbia"; phone (410) 719-9600 and email both on the site; work is done in homeowners' homes | https://mhic.biz/ | No baseline/prospecting match |
+| Handyman on Demand, LLC | (410) 949-0063 | Handyman | Ellicott City | https://www.handymanondemandmd.com/ | handymanondemandllc1@gmail.com — own website https://www.handymanondemandmd.com/kitchen-remodeling-ellicott-city-md | Medium — licensed/insured (MHIC #117279) Reisterstown-based contractor with a dedicated Ellicott City page on its own site, one in-house crew, free in-home estimates for Ellicott City homes, and phone (410) 949-0063 + email published on that page; base is ~13 miles away per its own site | https://www.handymanondemandmd.com/kitchen-remodeling-ellicott-city-md | Not a duplicate: it appears in day-49-md-baltimore-zip21215-handyman.md only as an EXCLUDED note for that cell (never inserted, not in any -inserts.json or baseline) |
+
+## Dedupe
+- Checked against ~/workspace/van-squad/prospecting/rotation/day-49-dedupe-baseline.json (4,308 names / 4,308 phones): no name or phone match for any business above.
+- Grepped all of ~/workspace/van-squad/prospecting/ for every name and phone above: no matches in any batch, inserts, or leads file (the Handyman on Demand exclusion note above is the only mention, and it was never inserted).
+- No dedupe skips in this cell.
+
+## Excluded (checked, did not pass the gates)
+- Mr. Handyman of Greater Columbia and Eldersburg (3470 Ellicott Center Dr, Ellicott City; (410) 593-1920) — EXCLUDED: national franchise / Neighborly dispatch operation, per the franchise-dispatch exclusion.
+- CBS Home Repairs (8213 Weston Dr, Ellicott City; (443) 522-0201) — EXCLUDED: listing shows "Possibly Temporarily Closed" and no own website could be verified.
+- American DMV Home Services (Columbia, MD; (443) 636-7797) — EXCLUDED for this cell: its own website names Laurel, Hanover, Columbia & Russett as its areas and does not confirm service to Ellicott City homes.
+- Mr Mo Handyman Contractor (Columbia, MD) — EXCLUDED: its own site shows two different phones — (240) 374-8938 in its intro copy and (301) 357-4045 in its footer — and does not confirm Ellicott City service; conflicting phone fails verification.
+- Handyman Connection, Ace Handyman Services, Angi/Thumbtack/InstaService marketplace profiles — EXCLUDED: franchise dispatch / lead-gen marketplaces with no independent local operator site.
+
+## Email leads
+- 3 published emails collected, all from the businesses' own websites (see matching -leads.json): Handyman Services of Maryland — support@handymanofmd.com; Maryland Home Improvement Company — info@maryland-home-improvement.com; Handyman on Demand, LLC — handymanondemandllc1@gmail.com. No other business in this cell publishes a readable email.

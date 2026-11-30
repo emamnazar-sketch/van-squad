@@ -1,0 +1,178 @@
+{
+  "businesses": [
+    {
+      "id": "4d9ca3db-f495-43b7-bb22-ca06ca797866",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aquatic Services of Maryland LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 949-4300",
+      "website": "http://aquaticservicesofmaryland.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c1ed6717-7ba1-4913-9d6c-3d89430639a5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mid Atlantic Pool Service Inc",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 598-9740",
+      "website": "https://www.midatlanticpoolsvc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234",
+        "21128"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "754eba1b-0535-4098-963a-f6990e9cf96b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clearwater Pool & Spa",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 291-7665",
+      "website": "https://www.myclearwaterpoolandspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234",
+        "21236"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d46dc324-a313-4bba-b27d-3d39da4458de",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "LSI Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 246-4540",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234",
+        "21236"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f00aaf8e-a5d0-42d2-b76e-9089410a9f3e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lothorian LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 667-7665",
+      "website": "https://www.lothorianpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234",
+        "21131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5c516cb0-8fec-4b24-bf25-f691195699e3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pura Forge Pools and Spa",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(410) 800-7404",
+      "website": "https://www.puraforgepools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21234"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cd70261b-7b63-41aa-9079-be94b814f3f2",
+      "business_id": "4d9ca3db-f495-43b7-bb22-ca06ca797866",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "18ccc607-0300-4247-b296-b948f87d81bc",
+      "business_id": "c1ed6717-7ba1-4913-9d6c-3d89430639a5",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "af917b2d-454b-47d8-8d8d-98fc91ab700e",
+      "business_id": "754eba1b-0535-4098-963a-f6990e9cf96b",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f773e538-d6fe-45f7-86c4-a96dfd0c99ca",
+      "business_id": "d46dc324-a313-4bba-b27d-3d39da4458de",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3b634d88-281d-4eba-a74e-f8d75ba3394d",
+      "business_id": "f00aaf8e-a5d0-42d2-b76e-9089410a9f3e",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "52a2e370-e4a6-4197-90c1-8ce9c65f9710",
+      "business_id": "5c516cb0-8fec-4b24-bf25-f691195699e3",
+      "title": "Pool cleaning & maintenance in Parkville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

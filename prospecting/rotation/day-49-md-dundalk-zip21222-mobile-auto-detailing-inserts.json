@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "48a539f0-3505-474a-b286-5f6f072bca14",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vex Auto Maryland",
+      "category": "Mobile auto detailing",
+      "phone": "(667) 345-4637",
+      "website": "https://vexautomd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9e00b338-dfc7-4742-8bd5-dd6d32029620",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Advance Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 630-3323",
+      "website": "https://www.advancedetailingmaryland.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "325ac633-6637-4bf5-82a8-a01f7922c60a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "FM Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(516) 479-7535",
+      "website": "https://fmcardetailing.lovable.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "12adaab2-5474-4001-8f28-196270aea567",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Prestige Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 847-5711",
+      "website": "https://prestigemobile-detailing.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0a4b6254-8e16-4687-8525-d27ad2f8bb4a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Buff Brothers Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 343-9371",
+      "website": "https://www.buffbrothersmdautodetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1acd3351-6bbf-4219-9d39-375f0902a102",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Immaculate Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 780-9300",
+      "website": "http://www.immaculatedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8d8e9f54-e633-4f6c-b9f0-248c08a86660",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Encore Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 785-0800",
+      "website": "http://www.encoredetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ba0131a4-a88b-4422-9ae2-289547a454f6",
+      "business_id": "48a539f0-3505-474a-b286-5f6f072bca14",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fb2874cd-e590-4899-a4b1-7d5deabc3f07",
+      "business_id": "9e00b338-dfc7-4742-8bd5-dd6d32029620",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "69c664d0-ef3c-48db-bf87-142cae1ac59c",
+      "business_id": "325ac633-6637-4bf5-82a8-a01f7922c60a",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "322ff5ae-fc4c-45c8-9a5d-320addecf7e2",
+      "business_id": "12adaab2-5474-4001-8f28-196270aea567",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8a2bf1cb-59c4-4160-9edd-0d9a1013b702",
+      "business_id": "0a4b6254-8e16-4687-8525-d27ad2f8bb4a",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "583d311f-872a-4d31-b835-90b803d3bdf9",
+      "business_id": "1acd3351-6bbf-4219-9d39-375f0902a102",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4580ba47-2c7d-478d-91e0-03a069ea018c",
+      "business_id": "8d8e9f54-e633-4f6c-b9f0-248c08a86660",
+      "title": "Mobile auto detailing in Dundalk",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

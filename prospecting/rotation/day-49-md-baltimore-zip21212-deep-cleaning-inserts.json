@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "eb5bb0d9-e685-468e-abd0-c71ea37c0632",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Landers Cleaning Co.",
+      "category": "Deep cleaning",
+      "phone": "(410) 835-9911",
+      "website": "http://landerscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b4db6a0d-24bc-46bf-b5b0-dbf15dcf2cd6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Deep Cleaning Solutions LLC",
+      "category": "Deep cleaning",
+      "phone": "(410) 262-7016",
+      "website": "https://deepcleaningsolutions-md.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d9eb59d6-01eb-43ce-a1e6-8b67e9a8ceb3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "SunnySpark Cleaning Services LLC",
+      "category": "Deep cleaning",
+      "phone": "(410) 699-6446",
+      "website": "https://www.sunnysparkcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5999d4ff-91e5-4eb6-98be-4493cae88a80",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nevermore Cleaning & Junk Removal",
+      "category": "Deep cleaning",
+      "phone": "(443) 883-8595",
+      "website": "https://www.letstalknevermore.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5fd0ff58-90bd-44ea-b507-fc7c5473a491",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "EcoFresh Cleaning Professionals, LLC",
+      "category": "Deep cleaning",
+      "phone": "(443) 402-5248",
+      "website": "https://www.ecofreshcleaningpros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f03bf45a-887d-42aa-8b3c-966cac4fa957",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Canton Cleaning Company",
+      "category": "Deep cleaning",
+      "phone": "(410) 618-1370",
+      "website": "https://www.cantoncleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "31d1cbe8-5099-45e6-b2fa-05236e719cc5",
+      "business_id": "eb5bb0d9-e685-468e-abd0-c71ea37c0632",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8fe24a6e-0f53-477e-bc55-0eedd504d998",
+      "business_id": "b4db6a0d-24bc-46bf-b5b0-dbf15dcf2cd6",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c82ec73b-d901-4d15-9da1-ab5db0c0f208",
+      "business_id": "d9eb59d6-01eb-43ce-a1e6-8b67e9a8ceb3",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "282ee1b9-dfc0-42e9-a24b-8c67fc076ccd",
+      "business_id": "5999d4ff-91e5-4eb6-98be-4493cae88a80",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e85ad952-24ec-45d3-92f7-ba8860ff76af",
+      "business_id": "5fd0ff58-90bd-44ea-b507-fc7c5473a491",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c5c02f71-65a9-4714-bfd6-f5130fc7e182",
+      "business_id": "f03bf45a-887d-42aa-8b3c-966cac4fa957",
+      "title": "Deep cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

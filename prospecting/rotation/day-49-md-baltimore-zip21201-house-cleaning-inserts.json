@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "79af15e4-59c6-41f2-bb96-29146fb6b9f7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Baltimore HCS Home Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(443) 759-5009",
+      "website": "https://baltimorehcs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "107ab4c4-9ab7-4bf0-94e1-2320e9af4ed0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maids 2 Mop DMV",
+      "category": "House cleaning",
+      "phone": "(301) 615-2590",
+      "website": "https://www.maids2mopdmv.com/md/house-cleaning-baltimore/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "149b4494-7fc3-4202-93a8-a0a7baa6fe2a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Majestic Maids",
+      "category": "House cleaning",
+      "phone": "(443) 453-8283",
+      "website": "http://www.majesticmaidsmd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "367aae28-e556-4bc0-8f9f-97b6f4244d6d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "CMGLux Services, LLC",
+      "category": "House cleaning",
+      "phone": "(410) 571-4810",
+      "website": "https://cmgluxservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "291016ba-7f38-43ea-acd4-b4b935eaaf56",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Glow cleaning DMV",
+      "category": "House cleaning",
+      "phone": "(443) 388-7754",
+      "website": "http://www.glowcleaningdmv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5b535617-15c2-48e7-93d9-ee026cee9398",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "House Cleaning Baltimore MD",
+      "category": "House cleaning",
+      "phone": "(410) 216-0182",
+      "website": "https://housecleaningbaltimoremd.com/maid-service/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fa617de3-ab36-4ee9-9015-6dea5eda236e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Worry Gone Cleaning",
+      "category": "House cleaning",
+      "phone": "(410) 397-7790",
+      "website": "https://www.worrygonecleaning.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "34257b85-300c-414c-83d9-efbce3b85d25",
+      "business_id": "79af15e4-59c6-41f2-bb96-29146fb6b9f7",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7cc796ce-f56d-4694-b83f-b0c7ebf1be1b",
+      "business_id": "107ab4c4-9ab7-4bf0-94e1-2320e9af4ed0",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "80fac77d-8ca4-4a4b-98dd-265ac212c27b",
+      "business_id": "149b4494-7fc3-4202-93a8-a0a7baa6fe2a",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "12b9bd4b-e657-4692-8a99-9dd2faf21efe",
+      "business_id": "367aae28-e556-4bc0-8f9f-97b6f4244d6d",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5581b0ca-ec0a-406f-aa21-57da8bdedfe2",
+      "business_id": "291016ba-7f38-43ea-acd4-b4b935eaaf56",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5cad982c-7807-47bf-9e3c-aac91166f253",
+      "business_id": "5b535617-15c2-48e7-93d9-ee026cee9398",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f67093c6-690c-406c-a3a5-fd165dc77337",
+      "business_id": "fa617de3-ab36-4ee9-9015-6dea5eda236e",
+      "title": "House cleaning in Baltimore",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

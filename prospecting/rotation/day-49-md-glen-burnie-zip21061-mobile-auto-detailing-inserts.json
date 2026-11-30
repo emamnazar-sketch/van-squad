@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "341ad762-6d80-4c0d-9718-40adb08800a3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Medicar Auto Detailing L.L.C.",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 678-5472",
+      "website": "https://www.medicarautodetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21061"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "20f4839c-7766-4076-af41-180429570505",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Auto Spa Detailing DMV",
+      "category": "Mobile auto detailing",
+      "phone": "(844) 405-6492",
+      "website": "https://autospadetailingdmv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21061"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6c97d97f-5e53-4932-9970-28ed588271e4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spankin' Clean Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(240) 649-7870",
+      "website": "https://spankincleandetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21061"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "050dd7a1-d444-4f49-8fed-80e746ee73c3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Total Recon Automotive Reconditioning",
+      "category": "Mobile auto detailing",
+      "phone": "(301) 518-0617",
+      "website": "https://totalrecondetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21061"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1c87d94f-1506-44fd-99d1-cb4389e4cc0b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Premier Auto Shine",
+      "category": "Mobile auto detailing",
+      "phone": "(410) 972-1499",
+      "website": "https://premierautoshine.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21061"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "39f6645b-26a3-4cd7-8a83-36733d6a0752",
+      "business_id": "341ad762-6d80-4c0d-9718-40adb08800a3",
+      "title": "Mobile auto detailing in Glen Burnie",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b73918da-4849-4d19-b328-e4f3fda00619",
+      "business_id": "20f4839c-7766-4076-af41-180429570505",
+      "title": "Mobile auto detailing in Glen Burnie",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e02a4e0b-8198-4188-b8cb-e105bc992cd0",
+      "business_id": "6c97d97f-5e53-4932-9970-28ed588271e4",
+      "title": "Mobile auto detailing in Glen Burnie",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f4955fb7-51d6-4619-87f9-6c61da1be932",
+      "business_id": "050dd7a1-d444-4f49-8fed-80e746ee73c3",
+      "title": "Mobile auto detailing in Glen Burnie",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d2180ef2-742d-4912-8c99-286943250606",
+      "business_id": "1c87d94f-1506-44fd-99d1-cb4389e4cc0b",
+      "title": "Mobile auto detailing in Glen Burnie",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

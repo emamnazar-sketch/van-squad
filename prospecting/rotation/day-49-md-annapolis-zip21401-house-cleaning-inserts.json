@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "be7325f8-be5b-440f-9acc-3ccfcbe535be",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sagittarius Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(443) 994-1491",
+      "website": "http://www.sagittariuscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8ce940cd-a6d5-4057-95a8-47103d4c9b07",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Twinkle Time Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(443) 822-8609",
+      "website": "https://twinkletimecleaningllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fa2af065-95b6-4917-825a-57140a6dcb15",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Eden Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(410) 507-1432",
+      "website": "http://www.edencleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a63779d8-d555-4abb-aaba-ed93d8dc128f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MONTE Cleaning",
+      "category": "House cleaning",
+      "phone": "(410) 421-9555",
+      "website": "https://montecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6abb13b0-0f0e-4687-be4b-e8ad98301699",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ivania's Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(443) 852-8392",
+      "website": "https://ivaniascleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b4149449-d345-447c-b498-c0fee7de9f47",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spouses Cleaning Houses",
+      "category": "House cleaning",
+      "phone": "(410) 571-9428",
+      "website": "https://spousescleaninghouses.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "577d17c9-6327-4742-b1e9-12fb87a24856",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Always Sparkle Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(443) 951-3298",
+      "website": "https://alwayssparklecleaningservice.com/blog/house-cleaning-checklist-anne-arundel-county",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "b9ddbd7d-2b33-4ff5-b157-4d50d37a8a02",
+      "business_id": "be7325f8-be5b-440f-9acc-3ccfcbe535be",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f4e56a6a-e937-405a-a208-b0956560afc4",
+      "business_id": "8ce940cd-a6d5-4057-95a8-47103d4c9b07",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d3211928-5973-4392-b5f8-ea863801dc01",
+      "business_id": "fa2af065-95b6-4917-825a-57140a6dcb15",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "437cadf9-d2c4-47b4-a9fd-9900dc31db95",
+      "business_id": "a63779d8-d555-4abb-aaba-ed93d8dc128f",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ef1875f-4ddf-40bd-8ad2-b78f3bb607f1",
+      "business_id": "6abb13b0-0f0e-4687-be4b-e8ad98301699",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f17bc233-2fee-4377-80cf-f486e92fe42f",
+      "business_id": "b4149449-d345-447c-b498-c0fee7de9f47",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1c1b4404-62e8-4b27-a5f9-2195b7da5784",
+      "business_id": "577d17c9-6327-4742-b1e9-12fb87a24856",
+      "title": "House cleaning in Annapolis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

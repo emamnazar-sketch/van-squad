@@ -20,6 +20,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/birmingham/",
   "metro": "Birmingham",
   "metroSlug": "birmingham",
@@ -427,6 +437,16 @@
   "categorySlug": "handyman",
   "count": 16,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 25,
+  "zips": 4,
   "blog": null
  },
  {
@@ -1307,7 +1327,7 @@
   "categorySlug": "handyman",
   "count": 6,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-provo"
  },
  {
   "url": "https://vansquads.com/handyman/rapid-city/",
@@ -1540,6 +1560,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/annapolis/",
+  "metro": "Annapolis",
+  "metroSlug": "annapolis",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/atlanta/",
   "metro": "Atlanta",
   "metroSlug": "atlanta",
@@ -1567,6 +1597,16 @@
   "categorySlug": "house-cleaning",
   "count": 17,
   "zips": 34,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 21,
+  "zips": 5,
   "blog": null
  },
  {
@@ -3030,6 +3070,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 25,
+  "zips": 6,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/baton-rouge/",
   "metro": "Baton Rouge",
   "metroSlug": "baton-rouge",
@@ -3950,6 +4000,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-pet-grooming/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 9,
+  "zips": 34,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-pet-grooming/bismarck/",
   "metro": "Bismarck",
   "metroSlug": "bismarck",
@@ -4430,6 +4490,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 6,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/pool-cleaning-maintenance/birmingham/",
   "metro": "Birmingham",
   "metroSlug": "birmingham",
@@ -4773,6 +4843,16 @@
   "url": "https://vansquads.com/pressure-washing/austin/",
   "metro": "Austin",
   "metroSlug": "austin",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 12,
+  "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
   "count": 12,

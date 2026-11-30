@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "8e60b4c2-ee74-47ec-84fe-d18fcd65d4a7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Butler's Services, LLC",
+      "category": "Handyman",
+      "phone": "(443) 615-8035",
+      "website": "https://butlersservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21228"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c7cce2d9-c1db-42d3-8bba-c92fb5b109e9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Morales Handyman LLC",
+      "category": "Handyman",
+      "phone": "(240) 355-4739",
+      "website": "http://moraleshandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21228"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "58a541c2-c5d1-4a88-b0a4-5ed6ef37932e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Boyce Renovations",
+      "category": "Handyman",
+      "phone": "(443) 631-8794",
+      "website": "https://boycerenovation.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21228"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "42131201-8f64-47be-a162-6a2143a46794",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Exquisite Services",
+      "category": "Handyman",
+      "phone": "(443) 850-9977",
+      "website": "https://exquisiteserviceshandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21228"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6e984237-41fb-403a-bcd4-6d981242fa41",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DJ & Company LLC",
+      "category": "Handyman",
+      "phone": "(410) 690-6027",
+      "website": "http://djandcompanyllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21228"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "48e59530-8148-4f93-a7c2-4c24136f8ac6",
+      "business_id": "8e60b4c2-ee74-47ec-84fe-d18fcd65d4a7",
+      "title": "Handyman in Catonsville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dddb28e9-b83f-45ce-80cb-087873c36ec8",
+      "business_id": "c7cce2d9-c1db-42d3-8bba-c92fb5b109e9",
+      "title": "Handyman in Catonsville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "97faff6b-a074-4a01-9762-487ac70f92b9",
+      "business_id": "58a541c2-c5d1-4a88-b0a4-5ed6ef37932e",
+      "title": "Handyman in Catonsville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "728bf419-d4c1-4580-832b-965d461129d5",
+      "business_id": "42131201-8f64-47be-a162-6a2143a46794",
+      "title": "Handyman in Catonsville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e31b8423-f7be-4c2d-a992-d4a95b5a6dba",
+      "business_id": "6e984237-41fb-403a-bcd4-6d981242fa41",
+      "title": "Handyman in Catonsville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

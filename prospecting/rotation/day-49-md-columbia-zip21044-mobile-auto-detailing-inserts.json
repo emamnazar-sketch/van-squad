@@ -1,0 +1,148 @@
+{
+  "businesses": [
+    {
+      "id": "6c99a966-5c85-4ae5-91ee-4f9b7da72025",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A Perfect Shine Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(667) 213-1177",
+      "website": "https://aperfectshinedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e6896eb5-87ab-46cd-9eda-0a1154a195ff",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lucas Mobile Detailing Service",
+      "category": "Mobile auto detailing",
+      "phone": "(202) 802-3144",
+      "website": "https://www.lucasmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "742bb6ea-b64c-4a54-870c-6781b18692cd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Honeys Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 653-9027",
+      "website": "https://honeysmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044",
+        "21046"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ff9747fd-290f-4bc6-845b-d0421daa83a4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Automotive Aspects, LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 812-6976",
+      "website": "http://www.automotiveaspectsmobile.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c8a16dfc-1b64-418d-880e-f4281460dffb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pro Wash Auto Spa",
+      "category": "Mobile auto detailing",
+      "phone": "(443) 542-9439",
+      "website": "https://www.prowashautospallc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21044",
+        "21045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "20cdb32b-3e96-4d41-b7ed-1bbe521dfd5e",
+      "business_id": "6c99a966-5c85-4ae5-91ee-4f9b7da72025",
+      "title": "Mobile auto detailing in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "446dbe4c-1835-403b-a90b-a5e2ca642697",
+      "business_id": "e6896eb5-87ab-46cd-9eda-0a1154a195ff",
+      "title": "Mobile auto detailing in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8b2c6d61-f535-47d6-8681-417c27463cf5",
+      "business_id": "742bb6ea-b64c-4a54-870c-6781b18692cd",
+      "title": "Mobile auto detailing in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1099a361-1161-488b-b56e-1335e26821dc",
+      "business_id": "ff9747fd-290f-4bc6-845b-d0421daa83a4",
+      "title": "Mobile auto detailing in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b65a3b15-0965-4afb-ace2-ea0b968459da",
+      "business_id": "c8a16dfc-1b64-418d-880e-f4281460dffb",
+      "title": "Mobile auto detailing in Columbia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

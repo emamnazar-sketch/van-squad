@@ -1,0 +1,96 @@
+{
+  "businesses": [
+    {
+      "id": "d9235a14-31b1-42c5-9c86-d04e19d76e17",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Woofie's of North Baltimore-Owings Mills",
+      "category": "Mobile pet grooming",
+      "phone": "(410) 541-1781",
+      "website": "https://www.woofies.com/north-baltimore-owings-mills/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21117",
+        "21208",
+        "21282",
+        "21133",
+        "21136",
+        "21071",
+        "21153"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "be5cd1a6-98a3-48ef-9bc2-a79b5d9abcfd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Emily's Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(443) 251-4110",
+      "website": "https://www.emilysmobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21117"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "eafa4000-5e80-4f85-a2ee-4321ccd50bc5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sudzy Pets",
+      "category": "Mobile pet grooming",
+      "phone": "(855) 783-9738",
+      "website": "https://www.sudzypets.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "21117"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "0d2df50b-7151-41aa-8f9e-4e412176afcf",
+      "business_id": "d9235a14-31b1-42c5-9c86-d04e19d76e17",
+      "title": "Mobile pet grooming in Owings Mills",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7b1ab171-d836-4aef-86f4-08bd1cac8247",
+      "business_id": "be5cd1a6-98a3-48ef-9bc2-a79b5d9abcfd",
+      "title": "Mobile pet grooming in Owings Mills",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "122ca8bd-6e3a-4287-b787-9086055492e7",
+      "business_id": "eafa4000-5e80-4f85-a2ee-4321ccd50bc5",
+      "title": "Mobile pet grooming in Owings Mills",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
