@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "6ba89f1d-d7d7-452a-8049-86586117e636",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Xpert Cleaning, LLC",
+      "category": "House cleaning",
+      "phone": "(907) 903-9281",
+      "website": "http://www.expertcleaningak.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9f05f231-b2ee-4be9-a1fc-e207eadb2bca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Arctic Star Cleaning, LLC",
+      "category": "House cleaning",
+      "phone": "(907) 385-8260",
+      "website": "https://www.arcticstarcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "791a5fc7-426b-4f5c-af77-064d5b5f7bdb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Alaska",
+      "category": "House cleaning",
+      "phone": "(907) 888-8080",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "db0bb42a-6620-47e0-9cd8-bb1ab6fa3387",
+      "business_id": "6ba89f1d-d7d7-452a-8049-86586117e636",
+      "title": "House cleaning in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6349cce3-a240-46be-8a4d-a1eec51909a2",
+      "business_id": "9f05f231-b2ee-4be9-a1fc-e207eadb2bca",
+      "title": "House cleaning in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4fc0b792-68e5-48fd-8d24-086e361ff407",
+      "business_id": "791a5fc7-426b-4f5c-af77-064d5b5f7bdb",
+      "title": "House cleaning in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

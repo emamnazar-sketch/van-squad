@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "6d08c457-6fe2-4b75-a0b4-24e869cd25eb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Simply Clean Alaska",
+      "category": "House cleaning",
+      "phone": "(907) 231-4468",
+      "website": "https://www.simplycleanalaska.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99501"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5009e88c-957a-4363-bbef-763f118f1b06",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chore Buddies",
+      "category": "House cleaning",
+      "phone": "(907) 313-0095",
+      "website": "https://www.chorebuddiesinfo.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99501"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "70470ffb-055c-44b9-bdbc-e948c7cf5aab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Final Touch Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(907) 351-4655",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99501"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "af2bc0a7-9ce3-43eb-8718-6ce125e8b52a",
+      "business_id": "6d08c457-6fe2-4b75-a0b4-24e869cd25eb",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c265517c-c45f-42af-97cc-6dc2dac6a763",
+      "business_id": "5009e88c-957a-4363-bbef-763f118f1b06",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e38530a1-90ff-4f96-bf49-bad2deb3d3e7",
+      "business_id": "70470ffb-055c-44b9-bdbc-e948c7cf5aab",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

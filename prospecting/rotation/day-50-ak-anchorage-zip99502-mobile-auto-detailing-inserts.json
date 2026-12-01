@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "21f51b6d-a647-45de-858c-a3ad0ca21434",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Arctic Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(907) 759-8138",
+      "website": "https://arcticcardetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99502"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a51d1451-18d2-4635-b574-8fe13d86bd2f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "New Gen Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(907) 302-0970",
+      "website": "https://www.instagram.com/newgen_autodetailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99502"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d61e75b8-e2be-4531-a685-84ca73b5f98c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Butler Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(907) 331-9790",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99502"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0993193d-af34-45bc-9327-f77d713d9420",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mobile Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(907) 841-9555",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99502",
+        "99518"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "73e584f6-11d9-428e-8f2a-133be2c705d3",
+      "business_id": "21f51b6d-a647-45de-858c-a3ad0ca21434",
+      "title": "Mobile auto detailing in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "49a332d5-2687-458b-b19d-5ef63652a18d",
+      "business_id": "a51d1451-18d2-4635-b574-8fe13d86bd2f",
+      "title": "Mobile auto detailing in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "62f2bc9b-0d08-4a8b-9760-4138218cc41d",
+      "business_id": "d61e75b8-e2be-4531-a685-84ca73b5f98c",
+      "title": "Mobile auto detailing in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e89d3724-6a26-4c39-9e6b-dc7f220217f6",
+      "business_id": "0993193d-af34-45bc-9327-f77d713d9420",
+      "title": "Mobile auto detailing in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

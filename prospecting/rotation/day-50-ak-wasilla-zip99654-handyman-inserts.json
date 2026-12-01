@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "4ebe110e-8c37-4fa1-b583-df61269c8b95",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MVR Property Services",
+      "category": "Handyman",
+      "phone": "(907) 215-2782",
+      "website": "http://mvralaska.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bb49bfed-4882-4ef4-a06c-6af3b854c47a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "U-B-Fixed Contractor Services",
+      "category": "Handyman",
+      "phone": "(907) 521-0290",
+      "website": "https://www.ubfixed.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "590727f3-3f3b-477d-89a6-7ec4136791c1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chuckles Property Services",
+      "category": "Handyman",
+      "phone": "(907) 931-2662",
+      "website": "https://chucklesproperty.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "122267a7-40eb-489e-9d52-2cee705092c3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr.Handyman",
+      "category": "Handyman",
+      "phone": "(907) 203-3422",
+      "website": "https://hireahandyman.carrd.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6d6d57fb-61a2-493f-873f-a94024191c4f",
+      "business_id": "4ebe110e-8c37-4fa1-b583-df61269c8b95",
+      "title": "Handyman in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7a835e0c-919b-4b9e-a51c-c822ec5bad3d",
+      "business_id": "bb49bfed-4882-4ef4-a06c-6af3b854c47a",
+      "title": "Handyman in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8e985f6a-cafe-494b-850a-b21e69dc015f",
+      "business_id": "590727f3-3f3b-477d-89a6-7ec4136791c1",
+      "title": "Handyman in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d264f0d4-3e50-42b6-a817-891440e0365f",
+      "business_id": "122267a7-40eb-489e-9d52-2cee705092c3",
+      "title": "Handyman in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

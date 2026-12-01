@@ -2344,7 +2344,21 @@ var ZIP_NAMES = {
     '21252': 'Towson',
     '21282': 'Pikesville',
     '21286': 'Towson',
-    '21401': 'Annapolis'
+    '21401': 'Annapolis',
+    '99501': 'Anchorage',
+    '99502': 'Anchorage',
+    '99503': 'Anchorage',
+    '99507': 'Anchorage',
+    '99508': 'Anchorage',
+    '99518': 'Anchorage',
+    '99567': 'Chugiak',
+    '99577': 'Eagle River',
+    '99611': 'Kenai',
+    '99654': 'Wasilla',
+    '99669': 'Soldotna',
+    '99701': 'Fairbanks',
+    '99709': 'Fairbanks',
+    '99801': 'Juneau'
   };
 /* --- Visibility build (2026-10-31): metros, primary city, blog cross-links.
    PREFIX_METRO mirrors tools/metro-map.mjs — keep the two in sync.
@@ -2359,6 +2373,7 @@ var PREFIX_METRO = {
   '075': 'Paterson', '086': 'Trenton', '088': 'Edison', '089': 'New Brunswick',
   '197': 'Wilmington', '198': 'Wilmington', '199': 'Dover',
   '210': 'Baltimore', '211': 'Baltimore', '212': 'Baltimore', '214': 'Annapolis',
+  '995': 'Anchorage', '996': 'Wasilla', '997': 'Fairbanks', '998': 'Juneau',
   '030': 'Nashua', '031': 'Manchester',
   '032': 'Laconia', '033': 'Concord', '034': 'Keene', '037': 'Lebanon',
   '038': 'Portsmouth', '039': 'Boston', '040': 'Portland, Maine', '041': 'Portland, Maine',
@@ -2969,7 +2984,9 @@ var ZIP_COORDS = {
   '98104':[47.6036,-122.3256],'98105':[47.6633,-122.3022],'98107':[47.6701,-122.3763],'98109':[47.6339,-122.3476],'98112':[47.6301,-122.2972],'98115':[47.6849,-122.2968],
   '98117':[47.6873,-122.3772],'98118':[47.5412,-122.275],'98119':[47.6379,-122.3643],'98121':[47.6151,-122.3447],'98122':[47.6116,-122.3056],'98125':[47.717,-122.3015],
   '98133':[47.7377,-122.3431],'98155':[47.7559,-122.3003],'98177':[47.7467,-122.3686],'98199':[47.6488,-122.3964],'98402':[47.2545,-122.4405],'98404':[47.2113,-122.4126],
-  '98405':[47.2484,-122.4643],'98409':[47.2038,-122.4825],'98465':[47.2491,-122.5273],
+  '98405':[47.2484,-122.4643],'98409':[47.2038,-122.4825],'98465':[47.2491,-122.5273],'99501':[61.2116,-149.8761],'99502':[61.1661,-149.96],'99503':[61.19,-149.8938],
+  '99507':[61.1535,-149.8289],'99508':[61.206,-149.8101],'99518':[61.1549,-149.8866],'99567':[61.4098,-149.4537],'99577':[61.3114,-149.5085],'99611':[60.6145,-151.2546],
+  '99654':[61.5923,-149.3959],'99669':[60.4818,-151.1358],'99701':[64.8378,-147.7164],'99709':[64.8544,-147.8469],'99801':[58.3628,-134.5294],
 };
 var STATE_BY_PREFIX = {
   '015':'Massachusetts','017':'Massachusetts','018':'Massachusetts','021':'Massachusetts','022':'Massachusetts','024':'Massachusetts',
@@ -3026,7 +3043,7 @@ var STATE_BY_PREFIX = {
   '871':'New Mexico','874':'New Mexico','875':'New Mexico','880':'New Mexico','881':'New Mexico','882':'New Mexico',
   '883':'New Mexico','890':'Nevada','891':'Nevada','945':'California','948':'California','956':'California',
   '957':'California','958':'California','970':'Oregon','971':'Oregon','972':'Oregon','980':'Washington',
-  '981':'Washington','984':'Washington',
+  '981':'Washington','984':'Washington','995':'Alaska','996':'Alaska','997':'Alaska','998':'Alaska',
 };
 
 
@@ -3179,7 +3196,7 @@ function pageShell(title, metaDesc, canonical, body, jsonLd, ogImage, headExtra)
     '<meta property="og:type" content="website">\n' +
     '<meta property="og:image" content="' + esc(ogImage || 'https://vansquads.com/img/logo.png') + '">\n' +
     '<link rel="icon" type="image/png" href="/img/favicon-512.png">\n' +
-    '<link rel="stylesheet" href="/css/styles.css?v=20261130a">\n' +
+    '<link rel="stylesheet" href="/css/styles.css?v=20261201a">\n' +
     (headExtra || '') +
     (jsonLd ? '<script type="application/ld+json">' + jsonLd + '</script>\n' : '') +
     '<style>' +
@@ -3416,7 +3433,7 @@ export async function onRequest({ request, env, params }) {
     '<script>(function(){' +
     'var box=document.getElementById("pv-email");if(!box)return;' +
     'var bid=box.getAttribute("data-business-id");if(!bid)return;' +
-    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261130a";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
+    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261201a";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
     'function loadLib(){return new Promise(function(res,rej){var s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";s.onload=res;s.onerror=rej;document.head.appendChild(s);});}' +
     'loadCfg().then(loadLib).then(function(){' +
     'if(!window.supabase||!window.VS_CONFIG)return null;' +

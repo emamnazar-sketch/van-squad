@@ -1,0 +1,32 @@
+# Day 50 — AK Eagle River ZIP 99577 — House cleaning
+
+Cell: State AK | City Eagle River | ZIP 99577 | Category "House cleaning" (exact label)
+Date: 2026-12-01 (night of Nov 30–Dec 1)
+Research: public information only — business's own website first, then its Google Business listing, then Yelp/Birdeye.
+Dedupe: checked against day-50-dedupe-baseline.json (4,378 live businesses — no matches for these names/phones, no Alaska house-cleaning entries) and grepped ALL of ~/workspace/van-squad/prospecting/rotation/day-50-*.md and *-inserts.json plus the wider prospecting tree — no matches for the four included businesses. Wave-1 claimed Anchorage cleaners (Simply Clean Alaska, Chore Buddies, Final Touch Cleaning Services, HD Clean, Spruce Cleaning Service, A Affordable Cleaning By Diane's Service) were skipped by name/phone — see Exclusions.
+Expansion note: 4 businesses qualified inside 99577 / with an explicit Eagle River tie in their own materials, so no expansion to Chugiak ZIP 99567 was needed as a research cell (Chugiak 99567 appears only in Eagle River Best's service_zips because its own site names Chugiak in its service area).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe/exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Eagle River Best Cleaning Service | (907) 707-7516 | House cleaning | Eagle River | http://www.eagleriverbestcleaningservice.com/ | None published found | High — own website's title carries its phone (907-707-7516) and its text confirms residential home cleaning ("sprucing up homes", deep cleans "throughout the house") serving Eagle River and Chugiak; based in Eagle River (11423 Fireball St per its Google listing) | http://www.eagleriverbestcleaningservice.com/ | Not in baseline or any prospecting file by name or phone. NOTE: its Google listing shows a different number, (907) 519-6346 — the own-site number (907) 707-7516 was used per own-site-first rule |
+| Alaska Eco Clean L.L.C. | (907) 306-9710 | House cleaning | Eagle River | http://www.alaskaecoclean.com/ | None published found | High — own website is titled "House Cleaning Services in Eagle River, AK" with a Residential Services section ("let our Alaska cleaning company assist you… treat your home with the same care"); phone (907) 306-9710 and Eagle River address (12110 Business Blvd) from its Google Business listing, whose own description confirms home cleaning ("a new person in your home", weekly/biweekly/monthly cleans) | http://www.alaskaecoclean.com/ | Not in baseline or any prospecting file by name or phone; full Google name is "Alaska Eco Clean L.L.C. Residential & Commercial Cleaning Service" |
+| Excellence cleaning | (907) 521-8671 | House cleaning | Eagle River | https://shayleedorsten.glossgenius.com/services | None published found | High — the business's own booking page (GlossGenius) lists detailed in-home residential cleans (biweekly upkeep, monthly, deep, move-out — kitchens, bathrooms, bedrooms, floors throughout the home), its Eagle River address 17527 Silverwood Way, Eagle River, AK 99577, and its phone +1 907-521-8671 on the same page | https://shayleedorsten.glossgenius.com/services | Not in baseline or any prospecting file by name or phone; solo local operator based in 99577 itself |
+| AshBre Taylored Services LLC | (907) 891-8354 | House cleaning | Eagle River | https://www.ashbretayloredservices.com/ | None recorded — email on own site is obscured ([email protected]) in fetched text, so not collected | High — own website is titled "House Cleaning in Anchorage & Eagle River, AK" and states "Based in Anchorage, AshBre provides residential and small-business cleaning in Anchorage and Eagle River"; phone (907) 891-8354 printed on its own site | https://www.ashbretayloredservices.com/ | Not in baseline or any prospecting file by name or phone; Anchorage-based but qualifies under this cell's rule because its own materials explicitly name Eagle River |
+
+## Exclusions
+
+- Simply Clean Alaska — (907) 231-4468 — DEDUPE SKIP: already claimed by wave 1 tonight (Anchorage cells), same name/phone.
+- Chore Buddies — (907) 313-0095 — DEDUPE SKIP: already claimed by wave 1 tonight.
+- Final Touch Cleaning Services — (907) 351-4655 — DEDUPE SKIP: already claimed by wave 1 tonight.
+- HD Clean — (907) 917-3777 — DEDUPE SKIP: already claimed by wave 1 tonight; its own site also frames service as Fairbanks & Anchorage only, with no Eagle River tie.
+- Spruce Cleaning Service — (907) 344-8315 — DEDUPE SKIP: already claimed by wave 1 tonight.
+- A Affordable Cleaning By Diane's Service — (907) 301-3329 — DEDUPE SKIP: already claimed by wave 1 tonight.
+- Cleaning 907 — (907) 917-4159 — EXCLUDED: no own website found; house cleaning and an Eagle River service area appear only on a third-party Houzz profile, so in-home Eagle River service could not be confirmed from the business's own materials; also flagged in the sibling 99507 cell file as a suspected 99501-cell business (cross-cell duplicate risk).
+- White Lilac Cleaning — (907) 290-0550 — EXCLUDED: lead-gen/matching platform, not a direct local operator — its own Eagle River page says "we connect you only with the most experienced… cleaners" and "the professionals we team up with."
+- Anchorage Best Cleaning Service — (907) 891-7442 — EXCLUDED: found only on a reputablecleaners.com network page; no verifiable own website, Google, Yelp, or Birdeye source confirming it as a direct local operator.
+- 907 Janitorial Services — (907) 317-8897, Eagle River — EXCLUDED: janitorial/commercial positioning only; no residential house cleaning confirmed from its own materials, and no own website found.
+- Taylored Restoration — EXCLUDED: restoration company (water/fire/mold) whose cleaning line is move-out/blind cleaning, reached only via a toll-free (866) number; not a house-cleaning operator for this cell.
+- Air Duct Cleaning & Services — (907) 350-3050, Eagle River — EXCLUDED: air-duct/chimney cleaning only, not house cleaning; listing also flagged possibly temporarily closed.
+- The CoBuilders / Local Service Group — EXCLUDED: national lead-gen platforms (non-Alaska 214 number / 1-800 number), no local operator.
+
+Count: 4 qualifying businesses. Leads: 0 (no business in this cell publishes an unobscured email on its own site or Google listing; AshBre's own-site email is obscured and was not collected).

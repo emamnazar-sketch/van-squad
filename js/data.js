@@ -2339,7 +2339,21 @@
     '21252': 'Towson',
     '21282': 'Pikesville',
     '21286': 'Towson',
-    '21401': 'Annapolis'
+    '21401': 'Annapolis',
+    '99501': 'Anchorage',
+    '99502': 'Anchorage',
+    '99503': 'Anchorage',
+    '99507': 'Anchorage',
+    '99508': 'Anchorage',
+    '99518': 'Anchorage',
+    '99567': 'Chugiak',
+    '99577': 'Eagle River',
+    '99611': 'Kenai',
+    '99654': 'Wasilla',
+    '99669': 'Soldotna',
+    '99701': 'Fairbanks',
+    '99709': 'Fairbanks',
+    '99801': 'Juneau'
   };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

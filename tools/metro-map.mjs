@@ -15,6 +15,7 @@ export const PREFIX_METRO = {
   '075': 'Paterson', '086': 'Trenton', '088': 'Edison', '089': 'New Brunswick',
   '197': 'Wilmington', '198': 'Wilmington', '199': 'Dover',
   '210': 'Baltimore', '211': 'Baltimore', '212': 'Baltimore', '214': 'Annapolis',
+  '995': 'Anchorage', '996': 'Wasilla', '997': 'Fairbanks', '998': 'Juneau',
   '030': 'Nashua', '031': 'Manchester',
   '032': 'Laconia', '033': 'Concord', '034': 'Keene', '037': 'Lebanon',
   '038': 'Portsmouth', '039': 'Boston', '040': 'Portland, Maine', '041': 'Portland, Maine',

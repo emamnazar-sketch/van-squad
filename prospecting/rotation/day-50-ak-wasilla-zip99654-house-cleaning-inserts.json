@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "39eaf6e4-fe9f-4a23-a35b-1ff807435cb7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning's A Breeze",
+      "category": "House cleaning",
+      "phone": "(907) 373-5100",
+      "website": "https://www.cleaningsabreezeak.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "49e0af00-97fd-4299-b370-c80f44463cb7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Amber Dawn's Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(907) 982-2007",
+      "website": "http://amberdawnsclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d8c8e545-38f8-4c7f-a606-024340099f00",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "White Lilac Cleaning",
+      "category": "House cleaning",
+      "phone": "(907) 631-3019",
+      "website": "https://whitelilaccleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b67890ec-105c-4cd1-8c31-3ab7db44a2cb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Suzye's Spotless Specialties",
+      "category": "House cleaning",
+      "phone": "(907) 414-6718",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "04b4015c-655d-4802-b2c7-b7c506b45a23",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Happy Home House Cleaning",
+      "category": "House cleaning",
+      "phone": "(907) 232-9841",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "8dbf080e-a640-4a64-ae68-596e25dd4220",
+      "business_id": "39eaf6e4-fe9f-4a23-a35b-1ff807435cb7",
+      "title": "House cleaning in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e81a9f55-ad4f-418f-982f-f03a0fd1c8d1",
+      "business_id": "49e0af00-97fd-4299-b370-c80f44463cb7",
+      "title": "House cleaning in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "667ea4ab-8069-4d01-94f6-c019edd24ecf",
+      "business_id": "d8c8e545-38f8-4c7f-a606-024340099f00",
+      "title": "House cleaning in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b3776d16-061b-428d-9c97-25872d61dc65",
+      "business_id": "b67890ec-105c-4cd1-8c31-3ab7db44a2cb",
+      "title": "House cleaning in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "40dcb761-f92c-44c3-bfbe-d6499e9364ab",
+      "business_id": "04b4015c-655d-4802-b2c7-b7c506b45a23",
+      "title": "House cleaning in Wasilla",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

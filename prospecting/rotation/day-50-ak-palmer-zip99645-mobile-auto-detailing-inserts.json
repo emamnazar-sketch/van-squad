@@ -1,0 +1,34 @@
+{
+  "businesses": [
+    {
+      "id": "698cc25b-418a-4a53-8b25-a5b29fb4071e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Road Warrior Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(907) 947-7030",
+      "website": "https://www.facebook.com/people/Road-Warrior-Mobile-Detail/61590676592897/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "80bcc051-65fe-4e0f-b94a-bcc64fc3ec3d",
+      "business_id": "698cc25b-418a-4a53-8b25-a5b29fb4071e",
+      "title": "Mobile auto detailing in Palmer",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

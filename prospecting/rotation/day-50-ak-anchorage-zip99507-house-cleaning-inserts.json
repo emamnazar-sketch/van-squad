@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "00b87efd-7bab-4153-b070-7a278398d612",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HD Clean",
+      "category": "House cleaning",
+      "phone": "(907) 917-3777",
+      "website": "https://hdcleanteam.com/service-areas/anchorage/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99507"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0ea3ad7f-dea9-40c3-a598-1469cd189def",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spruce Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(907) 344-8315",
+      "website": "http://www.sprucecleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99507"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "37b7c27f-0140-4508-9d24-74e66a34510f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A Affordable Cleaning By Diane's Service",
+      "category": "House cleaning",
+      "phone": "(907) 301-3329",
+      "website": "http://www.aaffordablecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99507"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a1951536-a437-472f-b378-58f08a757733",
+      "business_id": "00b87efd-7bab-4153-b070-7a278398d612",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "29e27cc0-476d-4a74-9eb2-9a9e4993b242",
+      "business_id": "0ea3ad7f-dea9-40c3-a598-1469cd189def",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "45cbd99c-5151-44e5-8600-0c9cf5e08b1d",
+      "business_id": "37b7c27f-0140-4508-9d24-74e66a34510f",
+      "title": "House cleaning in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

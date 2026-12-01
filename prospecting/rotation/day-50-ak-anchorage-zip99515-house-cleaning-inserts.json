@@ -1,0 +1,34 @@
+{
+  "businesses": [
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "8484e106-0edc-4257-aa0b-311fbb8d3bab",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Dna Prestigious Cleaning Company",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(907) 444-8648",
+      "phone_verified": false,
+      "service_zips": [
+        "99507"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://dnapcc.com/"
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "8484e106-0edc-4257-aa0b-311fbb8d3bab",
+      "id": "f780648a-82d7-4a35-bdf7-4b44fe7dd307",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning in Anchorage"
+    }
+  ]
+}

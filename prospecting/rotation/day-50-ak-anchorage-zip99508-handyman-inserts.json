@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "fb90a25b-38a4-4bf4-b0c6-2f50199e6469",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hoffman Handyman & Repair",
+      "category": "Handyman",
+      "phone": "(907) 310-8467",
+      "website": "https://hoffman-handyman-repair.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d4053870-2a63-4738-924e-2add5b43c6e3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Marek Handyman",
+      "category": "Handyman",
+      "phone": "(907) 382-0658",
+      "website": "http://marek-handyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "1e8536cd-51d9-4a2a-8292-c96efca08b1a",
+      "business_id": "fb90a25b-38a4-4bf4-b0c6-2f50199e6469",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "aed63860-c181-405e-96b0-5f5e3c600710",
+      "business_id": "d4053870-2a63-4738-924e-2add5b43c6e3",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

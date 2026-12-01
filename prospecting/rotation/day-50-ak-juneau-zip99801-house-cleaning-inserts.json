@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "008d9e89-2bba-422f-87e5-6b2b64e13c6d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Peachy Clean Housekeeping Services",
+      "category": "House cleaning",
+      "phone": "(907) 723-1270",
+      "website": "https://peachycleanhomesak.wixsite.com/mysite",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99801"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e123fe14-bb83-4aa0-860c-222a85f0a215",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Quick Clean Up",
+      "category": "House cleaning",
+      "phone": "(907) 723-3440",
+      "website": "http://cleaningservicejuneau.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99801"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "311f76d4-e23f-4ce1-b0e8-df355cef32b0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Squeaky Clean Alaska's House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(907) 957-2626",
+      "website": "https://www.facebook.com/pg/Alaskacleaningservices/services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99801"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2e5d00f4-b802-4405-9acc-1fe984c2e2e7",
+      "business_id": "008d9e89-2bba-422f-87e5-6b2b64e13c6d",
+      "title": "House cleaning in Juneau",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "314029cb-8ba7-4337-aede-ad326fe375ec",
+      "business_id": "e123fe14-bb83-4aa0-860c-222a85f0a215",
+      "title": "House cleaning in Juneau",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "66ee7f53-7b04-4de0-9a61-323627519668",
+      "business_id": "311f76d4-e23f-4ce1-b0e8-df355cef32b0",
+      "title": "House cleaning in Juneau",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

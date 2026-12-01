@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "0ef5c78d-4372-4e92-a22b-7f753cd59e8d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chena North Handyman",
+      "category": "Handyman",
+      "phone": "(907) 502-0003",
+      "website": "https://chenanorth.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99709"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "08bf3bc8-812a-481d-ba7e-626f7fcb828d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Husband For An Hour",
+      "category": "Handyman",
+      "phone": "(907) 759-8080",
+      "website": "https://husbandforhour.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99709"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8a7f429e-1db1-469c-bf5f-085e5c0141c1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "C Home Services",
+      "category": "Handyman",
+      "phone": "(907) 460-4064",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99709"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "96d68bd3-bd99-4f2d-a0b0-76d06c2992a0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Fairbanks Handyman Services",
+      "category": "Handyman",
+      "phone": "(907) 750-5455",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99709",
+        "99701"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3a769f05-1244-43ae-aab5-0a172a35a2ac",
+      "business_id": "0ef5c78d-4372-4e92-a22b-7f753cd59e8d",
+      "title": "Handyman in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "61d9ec33-d8a5-4322-b143-061c29143cbe",
+      "business_id": "08bf3bc8-812a-481d-ba7e-626f7fcb828d",
+      "title": "Handyman in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "02a37527-c83d-4bee-8d38-00fe6e05ae90",
+      "business_id": "8a7f429e-1db1-469c-bf5f-085e5c0141c1",
+      "title": "Handyman in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "925f425b-195b-41a7-a9e6-7575278aeef1",
+      "business_id": "96d68bd3-bd99-4f2d-a0b0-76d06c2992a0",
+      "title": "Handyman in Fairbanks",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

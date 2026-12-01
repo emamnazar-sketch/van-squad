@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "7bbea453-82f8-43e8-ac4b-bf09ced5f57b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Alaska Fast Fix Handyman Service",
+      "category": "Handyman",
+      "phone": "(907) 802-7259",
+      "website": "https://alaskafastfixhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c507c06c-7426-49ca-9d2d-428a8a52b2a5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Johnny On-The-Spot Home Services",
+      "category": "Handyman",
+      "phone": "(907) 952-8183",
+      "website": "http://www.jotshomeservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "12ca0707-23af-4bec-a478-2b479822747b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TC Home Services",
+      "category": "Handyman",
+      "phone": "(907) 280-7906",
+      "website": "https://tchomeservices49.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "158ef67e-23fe-4d7d-bacc-8f8baaa0a77a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Be Happy Property Services",
+      "category": "Handyman",
+      "phone": "(907) 336-7434",
+      "website": "https://behappyps.com/handyman/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3007c8ae-84b7-4774-9af5-b0a421925de2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "RGC Handyman & Building Maintenance",
+      "category": "Handyman",
+      "phone": "(907) 830-1133",
+      "website": "https://rgcrepairs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9c65ab93-8bac-48ac-a03a-1481efba6c68",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wright's Handyman Services",
+      "category": "Handyman",
+      "phone": "(907) 232-2787",
+      "website": "http://wrightshandymanservicesak.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "70c20731-064c-4823-982c-52b6bb206af8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Anchorage Handyman",
+      "category": "Handyman",
+      "phone": "(907) 240-7822",
+      "website": "https://anchoragehandyman.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a1959a7e-2d01-4439-a93e-30a1fb242c2f",
+      "business_id": "7bbea453-82f8-43e8-ac4b-bf09ced5f57b",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dfe12c92-9427-42a6-9021-8b7edee1960b",
+      "business_id": "c507c06c-7426-49ca-9d2d-428a8a52b2a5",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "62763003-85c7-4192-b657-0d2fbc86197c",
+      "business_id": "12ca0707-23af-4bec-a478-2b479822747b",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4975def8-0c1e-4123-ab3e-ebc1df8b28d7",
+      "business_id": "158ef67e-23fe-4d7d-bacc-8f8baaa0a77a",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "acbbda91-3c6f-444c-9fab-3c0bee301775",
+      "business_id": "3007c8ae-84b7-4774-9af5-b0a421925de2",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "19a2556b-9f5a-4a22-aa68-7c7459fb2fed",
+      "business_id": "9c65ab93-8bac-48ac-a03a-1481efba6c68",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "64e8dc7a-cf3c-49b2-9a95-172bf7491690",
+      "business_id": "70c20731-064c-4823-982c-52b6bb206af8",
+      "title": "Handyman in Anchorage",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

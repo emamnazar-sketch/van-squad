@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "0c5ceb36-4350-44c8-8d2f-8f86ddbcad71",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Eagle River Best Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(907) 707-7516",
+      "website": "http://www.eagleriverbestcleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99577",
+        "99567"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "88113248-92b2-496e-8900-c7029f3aebf0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Alaska Eco Clean L.L.C.",
+      "category": "House cleaning",
+      "phone": "(907) 306-9710",
+      "website": "http://www.alaskaecoclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99577"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ca1e3911-a419-4dc7-a382-bc8b68002268",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Excellence cleaning",
+      "category": "House cleaning",
+      "phone": "(907) 521-8671",
+      "website": "https://shayleedorsten.glossgenius.com/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99577"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6df59789-3e55-48e6-b349-c9da8b599bb8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AshBre Taylored Services LLC",
+      "category": "House cleaning",
+      "phone": "(907) 891-8354",
+      "website": "https://www.ashbretayloredservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "99577"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "df73ac83-9e47-4ec0-a60f-f3532709dd20",
+      "business_id": "0c5ceb36-4350-44c8-8d2f-8f86ddbcad71",
+      "title": "House cleaning in Eagle River",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a7816985-d0f7-4bee-b181-ec5359fa72f2",
+      "business_id": "88113248-92b2-496e-8900-c7029f3aebf0",
+      "title": "House cleaning in Eagle River",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8736bdd4-1436-47c2-954b-51e8f69a4af4",
+      "business_id": "ca1e3911-a419-4dc7-a382-bc8b68002268",
+      "title": "House cleaning in Eagle River",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "266f63e6-695b-490b-a44a-b535ea3e9e92",
+      "business_id": "6df59789-3e55-48e6-b349-c9da8b599bb8",
+      "title": "House cleaning in Eagle River",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

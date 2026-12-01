@@ -380,6 +380,16 @@
   "blog": "how-much-does-a-handyman-cost-in-albuquerque"
  },
  {
+  "url": "https://vansquads.com/handyman/anchorage/",
+  "metro": "Anchorage",
+  "metroSlug": "anchorage",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 9,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/ann-arbor/",
   "metro": "Ann Arbor",
   "metroSlug": "ann-arbor",
@@ -757,6 +767,16 @@
   "categorySlug": "handyman",
   "count": 5,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/fairbanks/",
+  "metro": "Fairbanks",
+  "metroSlug": "fairbanks",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1490,6 +1510,16 @@
   "blog": "how-much-does-a-handyman-cost-in-tulsa"
  },
  {
+  "url": "https://vansquads.com/handyman/wasilla/",
+  "metro": "Wasilla",
+  "metroSlug": "wasilla",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 7,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/west-palm-beach/",
   "metro": "West Palm Beach",
   "metroSlug": "west-palm-beach",
@@ -1547,6 +1577,16 @@
   "categorySlug": "house-cleaning",
   "count": 7,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/anchorage/",
+  "metro": "Anchorage",
+  "metroSlug": "anchorage",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 12,
+  "zips": 5,
   "blog": null
  },
  {
@@ -2030,6 +2070,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/fairbanks/",
+  "metro": "Fairbanks",
+  "metroSlug": "fairbanks",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/fargo/",
   "metro": "Fargo",
   "metroSlug": "fargo",
@@ -2286,6 +2336,16 @@
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/juneau/",
+  "metro": "Juneau",
+  "metroSlug": "juneau",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 3,
   "zips": 1,
   "blog": null
  },
@@ -2960,6 +3020,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/wasilla/",
+  "metro": "Wasilla",
+  "metroSlug": "wasilla",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/waterloo/",
   "metro": "Waterloo",
   "metroSlug": "waterloo",
@@ -3037,6 +3107,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 6,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/anchorage/",
+  "metro": "Anchorage",
+  "metroSlug": "anchorage",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 4,
+  "zips": 2,
   "blog": null
  },
  {
