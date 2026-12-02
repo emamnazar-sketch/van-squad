@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "1db352b8-28bf-4a7d-92aa-d76e78c4fced",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aloha Maiden Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(808) 933-1745",
+      "website": "https://www.alohamaidencleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96720"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f1ea2721-a6c6-4f15-ac3d-55041389820d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hilo House Cleaning",
+      "category": "House cleaning",
+      "phone": "(808) 746-7900",
+      "website": "https://hilohousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96720"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "70f0bad7-5885-4b65-88c5-38e02dc76367",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ed's Cleaning",
+      "category": "House cleaning",
+      "phone": "(808) 938-5915",
+      "website": "https://edscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96720"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "23251f78-5d73-456b-aee6-2e3d3f2e0d7a",
+      "business_id": "1db352b8-28bf-4a7d-92aa-d76e78c4fced",
+      "title": "House cleaning in Hilo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7e020ec4-0b92-4d2e-9660-9327108ac68b",
+      "business_id": "f1ea2721-a6c6-4f15-ac3d-55041389820d",
+      "title": "House cleaning in Hilo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "67583f5d-a288-49c0-938c-e31bb8973d27",
+      "business_id": "70f0bad7-5885-4b65-88c5-38e02dc76367",
+      "title": "House cleaning in Hilo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

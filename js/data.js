@@ -2353,7 +2353,29 @@
     '99669': 'Soldotna',
     '99701': 'Fairbanks',
     '99709': 'Fairbanks',
-    '99801': 'Juneau'
+    '99801': 'Juneau',
+    '96701': 'Aiea',
+    '96706': 'Ewa Beach',
+    '96707': 'Kapolei',
+    '96720': 'Hilo',
+    '96732': 'Kahului',
+    '96734': 'Kailua',
+    '96740': 'Kailua Kona',
+    '96744': 'Kaneohe',
+    '96746': 'Kapaa',
+    '96766': 'Lihue',
+    '96782': 'Pearl City',
+    '96789': 'Mililani',
+    '96793': 'Wailuku',
+    '96797': 'Waipahu',
+    '96814': 'Honolulu',
+    '96815': 'Honolulu',
+    '96816': 'Honolulu',
+    '96817': 'Honolulu',
+    '96819': 'Honolulu',
+    '96821': 'Honolulu',
+    '96822': 'Honolulu',
+    '96826': 'Honolulu'
   };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

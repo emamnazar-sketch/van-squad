@@ -1,0 +1,231 @@
+{
+  "businesses": [
+    {
+      "id": "a213d660-8261-4599-a082-3099e2d4e054",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Oahu Mobile Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 561-7248",
+      "website": "https://oahumobilecardetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "65cd90cf-1918-4a73-a3d9-24c7a55c5fe9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Net Automotive Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 777-8964",
+      "website": "https://www.netautomotivedetailing.com/about",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "785ab453-8b49-496e-812d-5b23a18fafc5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean AF Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 427-3961",
+      "website": "https://cleanafhi.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b26578fe-121e-410c-9d3d-c56556520c32",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "iDetail Pro 808",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 620-5490",
+      "website": "https://idetailpro8o8.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "661602d9-d60e-4c2f-98e1-b5dd654be3b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Apex Mobile Shine",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 562-4098",
+      "website": "https://www.apexmobileshine.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b13f2265-81d1-4752-9102-12b5bc34d001",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Luxe Detailing Hawaii",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 650-5142",
+      "website": "https://808gloss.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d3b407cf-e1a9-461a-8f08-3cc224bd0b62",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Eastside Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 330-0078",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822",
+        "96821"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e7d10529-7b1b-498c-82e8-73a65981d069",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A.K. Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 800-9007",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96822"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4c136830-c3c8-4948-b6a5-df475057ed56",
+      "business_id": "a213d660-8261-4599-a082-3099e2d4e054",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "65c20d6b-357d-406a-86f4-e206449a27fa",
+      "business_id": "65cd90cf-1918-4a73-a3d9-24c7a55c5fe9",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f931cd8f-250c-412e-9ce6-a6858d5807df",
+      "business_id": "785ab453-8b49-496e-812d-5b23a18fafc5",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dc5f4dd2-ce9e-4323-a0a7-819a2cafb57f",
+      "business_id": "b26578fe-121e-410c-9d3d-c56556520c32",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "df9ad4ae-2339-4d92-94e3-3e6e2c44be39",
+      "business_id": "661602d9-d60e-4c2f-98e1-b5dd654be3b6",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f675537c-89fc-4384-9790-657fbcec9d00",
+      "business_id": "b13f2265-81d1-4752-9102-12b5bc34d001",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6cf2c7fb-1611-4a37-b328-d72744e4961f",
+      "business_id": "d3b407cf-e1a9-461a-8f08-3cc224bd0b62",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6c33a2be-e5a7-4e01-97af-10aaeeba59aa",
+      "business_id": "e7d10529-7b1b-498c-82e8-73a65981d069",
+      "title": "Mobile auto detailing in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

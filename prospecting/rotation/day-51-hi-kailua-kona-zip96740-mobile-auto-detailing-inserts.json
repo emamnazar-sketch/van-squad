@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "a6646735-ab43-481a-b382-b366c9665e43",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Zippy Klean",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 201-6005",
+      "website": "https://zippyklean.com/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96740"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "32c26e4c-0782-4181-bc8e-5ba95c5df8fd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All Around Mobile Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 206-9937",
+      "website": "http://www.808autodetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96740"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b055de3a-409c-44d3-a0a3-12eaaf631761",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Signature Auto Detail Hawaii, LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 557-5282",
+      "website": "https://signatureautodetailhi.com/about/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96740"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ef27d475-12de-46a7-afea-316126869046",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aguas Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(808) 747-4280",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96740"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "bab37e91-78e1-42a1-9854-3bf68d8e5560",
+      "business_id": "a6646735-ab43-481a-b382-b366c9665e43",
+      "title": "Mobile auto detailing in Kailua-Kona",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "80bc45e7-501c-4254-9b46-3466b1bb0f36",
+      "business_id": "32c26e4c-0782-4181-bc8e-5ba95c5df8fd",
+      "title": "Mobile auto detailing in Kailua-Kona",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f2c0c681-cbb5-44a4-b832-06b442e46f7e",
+      "business_id": "b055de3a-409c-44d3-a0a3-12eaaf631761",
+      "title": "Mobile auto detailing in Kailua-Kona",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8f7b72cd-5c9b-483c-879c-f42e86f6c599",
+      "business_id": "ef27d475-12de-46a7-afea-316126869046",
+      "title": "Mobile auto detailing in Kailua-Kona",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

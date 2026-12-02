@@ -1,0 +1,178 @@
+{
+ "businesses": [
+  {
+   "id": "c2f5fd54-c58c-44a2-a825-8d1fcf0d89f0",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "DA ONE Handyman",
+   "category": "Handyman",
+   "phone": "(808) 457-9780",
+   "website": "https://da1handymanservice.wixsite.com/daonehandyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "138971f4-4d39-4b61-b982-f5efbeffc4df",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Handy Andy Hawaii",
+   "category": "Handyman",
+   "phone": "(808) 285-3443",
+   "website": "https://handyandyhawaii.us/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "7b95c2b0-17f3-4f30-b04d-6efef1749d45",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Kailua Family Handyman",
+   "category": "Handyman",
+   "phone": "(808) 367-4031",
+   "website": "https://kailuafamilyhandyman.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744",
+    "96734"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "9270cfe1-1a38-4bc3-98fa-73fa0ab19c89",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "RGL Handyman Service, LLC",
+   "category": "Handyman",
+   "phone": "(808) 772-9327",
+   "website": "http://www.rglhandymansvc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744",
+    "96734"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "eeaee612-76a5-421b-ad65-93a99a0caaf7",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Kainoitall LLC",
+   "category": "Handyman",
+   "phone": "(808) 426-0112",
+   "website": "https://kainoitall.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744",
+    "96734"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "72252101-9995-4dee-9f00-deff13c13981",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Handy Oahu LLC",
+   "category": "Handyman",
+   "phone": "(808) 542-9890",
+   "website": "http://handyoahu.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "96744",
+    "96734"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "18cc579b-f4b3-49c5-8413-69d77ee0face",
+   "business_id": "c2f5fd54-c58c-44a2-a825-8d1fcf0d89f0",
+   "title": "Handyman in Kaneohe",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9fa13374-cf74-489e-b7a0-1ef0de923333",
+   "business_id": "138971f4-4d39-4b61-b982-f5efbeffc4df",
+   "title": "Handyman in Kaneohe",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "df542813-b23c-4922-8ebe-968f966e58f0",
+   "business_id": "7b95c2b0-17f3-4f30-b04d-6efef1749d45",
+   "title": "Handyman in Kailua",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "398c8d6b-9fbd-4639-85e2-6b7e284fd334",
+   "business_id": "9270cfe1-1a38-4bc3-98fa-73fa0ab19c89",
+   "title": "Handyman in Kailua",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "685218db-5d22-4286-8086-fa2b58c52bc7",
+   "business_id": "eeaee612-76a5-421b-ad65-93a99a0caaf7",
+   "title": "Handyman in Kailua",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7d24ec22-17c6-4933-9743-bef1f5b69129",
+   "business_id": "72252101-9995-4dee-9f00-deff13c13981",
+   "title": "Handyman in Kailua",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

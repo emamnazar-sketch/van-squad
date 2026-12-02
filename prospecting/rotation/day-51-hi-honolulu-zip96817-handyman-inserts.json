@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "e6c4e502-cfcd-47fe-b944-7ac2cc067a26",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kamaaina Handyman",
+      "category": "Handyman",
+      "phone": "(808) 393-1163",
+      "website": "https://www.kamaainahandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "287f497d-bbbf-46ad-9050-316ee875f488",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All Trade Services",
+      "category": "Handyman",
+      "phone": "(808) 955-6627",
+      "website": "https://alltradeservices.us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "df32f600-faf2-46be-bdcc-af0f220366e6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Optimus Handyman",
+      "category": "Handyman",
+      "phone": "(808) 223-5063",
+      "website": "https://optimus-handyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8b9b38ad-0b50-4a30-9d97-052d1848c538",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "SFC Handyman Services LLC",
+      "category": "Handyman",
+      "phone": "(808) 490-8674",
+      "website": "https://www.needahandyman.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "76e33b5a-582a-4415-9df8-d18389ea3ddb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ABC Handyman Hawaii",
+      "category": "Handyman",
+      "phone": "(808) 722-1120",
+      "website": "http://www.abchandymanhawaii.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73072706-f5a7-4079-8718-ad9fa620d963",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Just-In-Time Handyman LLC",
+      "category": "Handyman",
+      "phone": "(808) 824-8748",
+      "website": "https://jithandymanhawaii.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96817"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "165785c3-5759-426d-aac0-19930acc5d34",
+      "business_id": "e6c4e502-cfcd-47fe-b944-7ac2cc067a26",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "513ca48b-fea3-47a6-904f-9b786a92c98d",
+      "business_id": "287f497d-bbbf-46ad-9050-316ee875f488",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ddf64755-ea4f-43e1-8410-a323a3113257",
+      "business_id": "df32f600-faf2-46be-bdcc-af0f220366e6",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "81b9e222-f9a5-4378-8ff6-75394088d643",
+      "business_id": "8b9b38ad-0b50-4a30-9d97-052d1848c538",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fd9dbfe1-ee99-4b58-b4ac-83e3a9f91f34",
+      "business_id": "76e33b5a-582a-4415-9df8-d18389ea3ddb",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "465523de-3f26-4467-8717-29c9b1b59d12",
+      "business_id": "73072706-f5a7-4079-8718-ad9fa620d963",
+      "title": "Handyman in Honolulu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

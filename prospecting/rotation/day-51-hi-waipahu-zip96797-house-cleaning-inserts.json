@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "34983a35-a27b-4282-9d8e-39139ed05683",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Flor Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(808) 677-9639",
+      "website": "https://www.florcleaningservice.net/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96797"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "585e88b9-8a69-4ded-9fe7-69131b95b2ba",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kokua House Cleaners of Oahu",
+      "category": "House cleaning",
+      "phone": "(808) 425-9334",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96797"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cef3e907-a3cb-4af9-bf4d-4a2aaedfc7dc",
+      "business_id": "34983a35-a27b-4282-9d8e-39139ed05683",
+      "title": "House cleaning in Waipahu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "390dfcc3-fa54-4b3f-a363-7da282712bf8",
+      "business_id": "585e88b9-8a69-4ded-9fe7-69131b95b2ba",
+      "title": "House cleaning in Waipahu",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

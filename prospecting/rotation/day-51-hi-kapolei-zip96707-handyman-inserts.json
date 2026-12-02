@@ -1,0 +1,148 @@
+{
+  "businesses": [
+    {
+      "id": "ca8ca107-190b-48c2-a078-0f0d17b3cb13",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Leeward Handyman",
+      "category": "Handyman",
+      "phone": "(808) 321-1172",
+      "website": "https://leewardhandyman.com/professional-handyman-services-in-kapolei-hi/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96707"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5bee7ecf-746e-4a0b-8c08-ec2b223f3c59",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Oahu Man",
+      "category": "Handyman",
+      "phone": "(808) 400-5695",
+      "website": "https://theoahu-man.com/handyman-mililani",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96707"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1102f432-9628-4f46-b85f-2f78bc44b3bd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lum Enterprises",
+      "category": "Handyman",
+      "phone": "(808) 223-7019",
+      "website": "http://www.lumenterprises.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96707"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68a33510-d53b-41d3-be27-bc3149b50171",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mattgyver's Handyman Service",
+      "category": "Handyman",
+      "phone": "(808) 490-8038",
+      "website": "https://www.mattgyvershandymanservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96707",
+        "96706"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b7bceb1f-04b0-4110-9a01-dc31210af197",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hawaii's Affordable Handyman",
+      "category": "Handyman",
+      "phone": "(808) 594-7122",
+      "website": "https://hawaiisaffordablehandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96707",
+        "96706"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a70826e1-34a2-46d2-aebb-c2e82c10aa6f",
+      "business_id": "ca8ca107-190b-48c2-a078-0f0d17b3cb13",
+      "title": "Handyman in Kapolei",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b997ee1c-8f75-45cb-b85f-83cf5b989ba4",
+      "business_id": "5bee7ecf-746e-4a0b-8c08-ec2b223f3c59",
+      "title": "Handyman in Kapolei",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7b7f54b5-cc74-45ea-8793-bc728a7b741d",
+      "business_id": "1102f432-9628-4f46-b85f-2f78bc44b3bd",
+      "title": "Handyman in Kapolei",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bee2bfdb-97f9-4364-88ca-c1a36c5dde5c",
+      "business_id": "68a33510-d53b-41d3-be27-bc3149b50171",
+      "title": "Handyman in Ewa Beach",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3246514b-3c90-4665-9e78-7a48c5adedbf",
+      "business_id": "b7bceb1f-04b0-4110-9a01-dc31210af197",
+      "title": "Handyman in Ewa Beach",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -150,6 +150,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 4,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/houston/",
   "metro": "Houston",
   "metroSlug": "houston",
@@ -886,6 +896,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
   "zips": 1,
   "blog": null
  },
@@ -2250,6 +2270,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 9,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/houston/",
   "metro": "Houston",
   "metroSlug": "houston",
@@ -3490,6 +3520,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 8,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/houston/",
   "metro": "Houston",
   "metroSlug": "houston",
@@ -4680,6 +4720,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/pool-cleaning-maintenance/houston/",
   "metro": "Houston",
   "metroSlug": "houston",
@@ -5167,6 +5217,16 @@
   "categorySlug": "pressure-washing",
   "count": 9,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 5,
+  "zips": 1,
   "blog": null
  },
  {

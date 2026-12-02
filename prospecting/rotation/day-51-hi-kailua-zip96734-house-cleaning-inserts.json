@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "63a25dc1-1897-47ae-96de-cc7bc4346f01",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning Paradise Hawaii",
+      "category": "House cleaning",
+      "phone": "(808) 515-4839",
+      "website": "https://cleaningparadisehawaii.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96734"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bd23ce63-a4dd-440c-bb7f-f0f35d3fa5e8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "808 Dust Bunnies",
+      "category": "House cleaning",
+      "phone": "(808) 339-2640",
+      "website": "https://808dustbunniesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96734"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fb0089b8-87bd-4458-8fe6-159da054f577",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "StarPro Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(808) 900-4497",
+      "website": "https://www.starprocleaning.com/location/kailua",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96734"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ef2f58f2-b2cb-4aa9-8249-df8b7b2894bd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clarity Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(808) 388-2508",
+      "website": "https://clarityhomeservices.com/areas",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "96734"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "bb01162e-f38f-49c7-9383-44add3c39df0",
+      "business_id": "63a25dc1-1897-47ae-96de-cc7bc4346f01",
+      "title": "House cleaning in Kailua",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "50978b0a-d4e2-40fc-98c1-fde4ddab90e3",
+      "business_id": "bd23ce63-a4dd-440c-bb7f-f0f35d3fa5e8",
+      "title": "House cleaning in Kailua",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "89919a49-6536-486e-b2c9-740cfe40cc5f",
+      "business_id": "fb0089b8-87bd-4458-8fe6-159da054f577",
+      "title": "House cleaning in Kailua",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d97ebb7b-30d8-4921-97a6-d386df2febf8",
+      "business_id": "ef2f58f2-b2cb-4aa9-8249-df8b7b2894bd",
+      "title": "House cleaning in Kailua",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
