@@ -2375,7 +2375,23 @@
     '96819': 'Honolulu',
     '96821': 'Honolulu',
     '96822': 'Honolulu',
-    '96826': 'Honolulu'
+    '96826': 'Honolulu',
+    '95815': 'Sacramento',
+    '95819': 'Sacramento',
+    '95820': 'Sacramento',
+    '95822': 'Sacramento',
+    '95823': 'Sacramento',
+    '95826': 'Sacramento',
+    '95828': 'Sacramento',
+    '95831': 'Sacramento',
+    '95833': 'Sacramento',
+    '95834': 'Sacramento',
+    '95835': 'Sacramento',
+    '95838': 'Sacramento',
+    '95841': 'Sacramento',
+    '95842': 'Sacramento',
+    '95864': 'Sacramento'
+
   };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

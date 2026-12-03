@@ -1,0 +1,92 @@
+{
+ "businesses": [
+  {
+   "id": "796c3a02-8f64-4566-885a-42b3ee56db14",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Clean Pro Of Elk Grove",
+   "category": "House cleaning",
+   "phone": "(916) 475-3034",
+   "website": "https://cleanproofelkgrove.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95757",
+    "95624",
+    "95758"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "613a3cfb-862b-40e3-863d-c7e30b281ecc",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Capital City Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(916) 823-9610",
+   "website": "https://capitalcitycleaningservices.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95757"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "db16f9ec-14d6-4c74-8e7c-ed776cec6f8b",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Not Your Average Cleaners",
+   "category": "House cleaning",
+   "phone": "(916) 829-8441",
+   "website": "https://www.nyacleaners.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95757"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "f4545dd7-9f48-49ee-a585-9b0fa73d7983",
+   "business_id": "796c3a02-8f64-4566-885a-42b3ee56db14",
+   "title": "House cleaning in Elk Grove",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9a522af9-5692-49dc-9d63-8e0992dfda4c",
+   "business_id": "613a3cfb-862b-40e3-863d-c7e30b281ecc",
+   "title": "House cleaning in Elk Grove",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7963acb4-5a64-4fda-a224-7e7ff65ad353",
+   "business_id": "db16f9ec-14d6-4c74-8e7c-ed776cec6f8b",
+   "title": "House cleaning in Elk Grove",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

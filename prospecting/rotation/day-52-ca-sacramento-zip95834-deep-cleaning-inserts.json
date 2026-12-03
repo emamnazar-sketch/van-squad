@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "4531b2bb-a71e-4b17-986f-afce0acbbf78",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Claudia's Pro Cleaning",
+   "category": "Deep cleaning",
+   "phone": "(916) 621-6220",
+   "website": "https://claudiasprocleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95834"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "4ad38706-966c-4689-90ef-8870cf03a151",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Pristine Team Housekeeping",
+   "category": "Deep cleaning",
+   "phone": "(279) 263-8561",
+   "website": "https://pristineteamhousekeeping.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95834"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "fb447913-a4a6-4de6-a944-9916e7f3139a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Sparkle Professional Cleaning",
+   "category": "Deep cleaning",
+   "phone": "(916) 520-0699",
+   "website": "https://sparkleproclean.net/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95834"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "6622011e-ba50-478a-8ee7-7e4021c84378",
+   "business_id": "4531b2bb-a71e-4b17-986f-afce0acbbf78",
+   "title": "Deep cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "d1ffa9ba-fbf9-44af-99e4-6e5507eb242a",
+   "business_id": "4ad38706-966c-4689-90ef-8870cf03a151",
+   "title": "Deep cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9201343f-8985-465f-8202-47aa2ce425a2",
+   "business_id": "fb447913-a4a6-4de6-a944-9916e7f3139a",
+   "title": "Deep cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

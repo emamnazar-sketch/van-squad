@@ -1,0 +1,31 @@
+# Day 52 — CA | Sacramento | ZIP 95835 | House cleaning
+
+- Date: 2026-12-03
+- Cell: CA / Sacramento / 95835 (North Natomas) / "House cleaning"
+- Expansion note: No expansion to an adjacent ZIP was needed — 5 businesses qualify serving 95835 itself. Service-area evidence is Natomas/95835-specific for Bright and Fragrant, Allora Cleaning, and Apex Home Point; Albertti Cleaning explicitly names Natomas; Claudia's Pro Cleaning serves Sacramento broadly (Medium confidence, noted below).
+- Dedupe note: Every candidate's name AND phone were checked against day-52-dedupe-baseline.json (4,505 existing businesses), grepped across ~/workspace/van-squad/prospecting/, and checked against the wave-1 file day-52-ca-sacramento-zip95815-house-cleaning-inserts.json (Neat Freak Clean, Coronado's Cleaning Services, DG Cleaning Solutions, Clean -N- Shiny, Opora Services — none repeated here). Two candidates were excluded as dedupe matches (see Exclusions).
+- Result count: 5 qualified businesses.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe/exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Bright and Fragrant | (916) 602-3520 | House cleaning | Sacramento | https://www.brightandfragrant.com/ | None published found | High — own site footer gives its address as "Bright and Fragrant, wapello circle, Sacramento, CA 95835-1861. +19166023520" and describes a family-owned Sacramento home-cleaning service performed at customers' homes/offices | https://www.brightandfragrant.com/ | No name/phone match in baseline or prospecting grep |
+| Allora Cleaning | (916) 238-8204 | House cleaning | Sacramento | https://www.alloracleaning.com/residential-cleaning/ | None recorded — own site shows an obfuscated email link that could not be read as an address, so none was guessed | High — own site says "Based in Sacramento, we've cleaned hundreds of homes across Natomas," lists its Sacramento address at 4212 N Freeway Blvd Suite 4 #B, Sacramento, CA 95834, and prints "Call +1 (916) 238-8204" for in-home residential cleaning | https://www.alloracleaning.com/residential-cleaning/ | No name/phone match in baseline or prospecting grep |
+| Apex Home Point | (916) 465-1850 | House cleaning | Sacramento | https://apexhomepoint.com/natomas | Info@apexhomepoint.com — https://apexhomepoint.com/natomas | High — own Natomas page explicitly states "especially in ZIP codes 95834 and 95835," lists ZIP codes 95833, 95834, 95835, offers house cleaning at customers' homes, and prints (916) 465-1850 | https://apexhomepoint.com/natomas | No name/phone match in baseline or prospecting grep (baseline "Apex Home Repair," (713) 679-3666, Houston area, is a different business) |
+| Albertti Cleaning | (916) 413-3948 | House cleaning | Sacramento | https://albertticleaning.com/ | None published found | Medium — family-owned, women-led, licensed/insured house cleaning based in Roseville; own site says "We also come to … Natomas" and invites calling (916) 413-3948 to check a ZIP, so 95835 coverage is named by area (Natomas) but not by ZIP | https://albertticleaning.com/ | No name/phone match in baseline or prospecting grep |
+| Claudia's Pro Cleaning | (916) 621-6220 | House cleaning | Sacramento | https://claudiasprocleaning.com/ | info@claudiasprocleaning.com — https://claudiasprocleaning.com/ | Medium — own site offers house/recurring/deep/move-out cleaning at Sacramento homes, "proudly serving Sacramento … and surrounding areas," and prints +1 (916) 621-6220; 95835/Natomas is not named by ZIP on the site | https://claudiasprocleaning.com/ | No exact name/phone match: baseline "Claudia's Cleaning Service," (402) 617-0581, ZIP 68501 (Lincoln, NE) is a different name, phone, and state; no prospecting grep match for this name/phone |
+
+## Notable exclusions
+
+- **Cleanerly — (916) 245-0499 — EXCLUDED, dedupe:** exact name AND phone match in day-52-dedupe-baseline.json (existing business id fc5b81a1-2e3f-4a4b-9c5d-1e2f3a4b5cf2, service_zips 95814/95816/95818).
+- **Belleza's Home Services & Management / Belleza's Home Services — (916) 469-1075 — EXCLUDED, dedupe by name:** otherwise strong (own site serves Natomas, email contact@bellezashomeservices.com), but baseline already contains a business named "Belleza's Home Services" (id 20d821f3-d7ab-4748-9e4d-fd352dc39f47, phone (860) 790-9545, ZIP 06095, Connecticut — a different operator with the same name). Per the same-name = skip rule, it was not included.
+- **Wave-1 businesses — EXCLUDED, already taken in 95815 cell:** Neat Freak Clean (916) 223-4479, Coronado's Cleaning Services, DG Cleaning Solutions (916) 889-9652, Clean -N- Shiny, Opora Services — not repeated.
+- **Better Professional Cleaning — EXCLUDED, wrong trade:** own site specializes only in exterior solar-panel, window, and gutter cleaning — no house cleaning; also phone discrepancy between listing (916) 249-5673 and own site (916) 399-3267.
+- **Maggy Maid — EXCLUDED, referral/lead-gen model:** own Natomas Park page describes a referral agency connecting clients with cleaners and lists a toll-free (888) 624-4962 contact alongside (916) 277-9047.
+- **MCH Cleaning Services — (916) 730-2763 — EXCLUDED, unverified:** Google listing flagged "Possibly Temporarily Closed" and its own website could not be fetched/verified, so mobile house-cleaning service could not be confirmed from its own materials.
+- **Natural Green Cleaning — EXCLUDED, unverified/non-local:** based in East Bay/Marin/San Francisco per its own site, with inconsistent phones (listing (510) 478-6089 vs. own site (415) 413-3943 for the Bay Area); Sacramento-local operation not confirmed.
+- **EcoSanitation, 360 Commercial Cleaners LLC, Contract Services Group of Sacramento — EXCLUDED:** commercial/janitorial/disinfection focus, not residential house cleaning confirmed from own materials.
+- **The CoBuilders — EXCLUDED:** describes itself as a nationwide network — national platform, not a local operator for this cell.
+
+## Leads
+
+2 published emails collected (see matching -leads.json): Apex Home Point — Info@apexhomepoint.com (own Natomas page); Claudia's Pro Cleaning — info@claudiasprocleaning.com (own website). Emails are leads only — never written to business profiles.

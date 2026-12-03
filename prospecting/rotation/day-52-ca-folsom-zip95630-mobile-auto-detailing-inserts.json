@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "c7169189-75b6-4023-8633-bf104e4e3fca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Northward Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 884-5205",
+      "website": "https://northwarddetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "702aeee2-b62e-4899-ab65-41cd43307e2b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hunter's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 913-7850",
+      "website": "https://www.huntersdetailing.com/folsom",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7018e655-653b-474f-a206-1c73302a11fd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Davis's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 398-6500",
+      "website": "https://www.davismobiledetailing916.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a6e3c937-3b2f-4c14-b992-d2e37047b671",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Palace Details",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 538-2205",
+      "website": "https://www.palacedetails.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "34946778-167e-44c2-b95d-0f0b0cb1c65f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Veritas Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 914-3540",
+      "website": "https://www.veritasdetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0d0d6297-2a98-4663-83d8-de8104d484c1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Freedle Cleans",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 899-2146",
+      "website": "https://freedlecleans.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2b6d20f6-7872-4fa7-8582-6abbde0f0a39",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Detail X Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(279) 268-5790",
+      "website": "https://www.getdetailx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95630"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "08dd3a0c-790d-4246-bebc-79fa52ee570f",
+      "business_id": "c7169189-75b6-4023-8633-bf104e4e3fca",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c9075f50-eb3c-4557-81b1-3d484bfade70",
+      "business_id": "702aeee2-b62e-4899-ab65-41cd43307e2b",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e60fd4c8-b7a8-4666-8174-fabd752626d5",
+      "business_id": "7018e655-653b-474f-a206-1c73302a11fd",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7041cd07-92b3-4e34-88f8-fec36601cddb",
+      "business_id": "a6e3c937-3b2f-4c14-b992-d2e37047b671",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e98f08e9-9913-4738-8242-d9d098d5c290",
+      "business_id": "34946778-167e-44c2-b95d-0f0b0cb1c65f",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5dc2a83f-080d-47ff-b58a-e1b309988136",
+      "business_id": "0d0d6297-2a98-4663-83d8-de8104d484c1",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "66e65b62-d227-4697-8610-33c2ddee3440",
+      "business_id": "2b6d20f6-7872-4fa7-8582-6abbde0f0a39",
+      "title": "Mobile auto detailing in Folsom",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

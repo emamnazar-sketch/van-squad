@@ -1,0 +1,29 @@
+# Day 52 — CA | Sacramento | ZIP 95815 | House cleaning
+
+- **Cell:** CA / Sacramento / 95815 / "House cleaning" (exact category label)
+- **Date:** 2026-12-03
+- **Result count:** 5 qualified businesses
+- **Expansion note:** 95815 (North Sacramento) itself yielded few Sacramento-proper residential house cleaners with a verifiable own website + phone. The cell was therefore filled with Sacramento / Sacramento County operators whose own materials confirm they travel to customers' homes in Sacramento (including adjacent West Sacramento for DG Cleaning Solutions, which states it serves "West Sacramento and beyond"). All businesses are assigned service_zips ["95815"] as the target ZIP; no other service-area ZIPs were added because none of these businesses publishes a specific ZIP list on its own site (Service Joy Maids does publish 95815, but it was excluded as a duplicate — see below).
+- **Dedupe note:** Every candidate was checked by exact name AND phone against day-52-dedupe-baseline.json (4,505 existing businesses) and grepped against ~/workspace/van-squad/prospecting/. All 5 included businesses are clear on both name and phone in the baseline. Neat Freak Clean appears only in an old outreach prospect list (sacramento-prospects-2026-09-30.md), not in the live DB baseline — noted, not a duplicate insertion. No duplicates within this cell.
+- **Phone note (Coronado's):** Its Google listing shows (916) 856-2148, but its own website labels that number "Only SMS" and lists (916) 585-0678 as its voice/phone number. The own-site voice number is used, per the prefer-their-own-site rule.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe/exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Neat Freak Clean | (916) 223-4479 | House cleaning | Sacramento | https://neatfreakclean.com/ | None published on own site | High — own site offers residential housekeeping/deep cleaning in Sacramento and lists this phone; Google listing matches | https://neatfreakclean.com/ | Clear in baseline (name+phone); only a mention in the 2026-09-30 outreach prospect list, not in DB |
+| Coronado's Cleaning Services | (916) 585-0678 | House cleaning | Sacramento | https://coronadoscleaning.com/ | info@coronadoscleaning.com — https://coronadoscleaning.com/ (contact section, Cloudflare-obfuscated link decoded) | Medium — own site offers home cleaning (kitchen/bathroom/floor) and lists this as its voice phone; Google listing is at a Sacramento address, though the site also describes an Elk Grove base and a second SMS-only number | https://coronadoscleaning.com/ | Clear in baseline for both the voice phone used and the SMS number (916) 856-2148 |
+| DG Cleaning Solutions | (916) 889-9652 | House cleaning | Sacramento | https://www.dg-cleaning-solutions.com/ | dgcleaningsolutionsllc1@gmail.com — https://www.dg-cleaning-solutions.com/ (Contact section) | Medium — own site offers regular/deep/move-in-out home cleaning and lists phone + email; based in adjacent West Sacramento and states it serves "West Sacramento and beyond" rather than naming Sacramento ZIPs | https://www.dg-cleaning-solutions.com/ | Clear in baseline (name+phone); Google listing name is "DG Cleaning solutions LLC", own-site name "DG Cleaning Solutions" used |
+| Clean -N- Shiny | (916) 508-9289 | House cleaning | Sacramento | https://www.clean-n-shiny.com/ | None published on own site | High — own site is titled "House Cleaning in Sacramento County", family-run, offers recurring/one-time home cleaning with visits to the customer's home, and lists this phone | https://www.clean-n-shiny.com/ | Clear in baseline (name+phone) and no prospecting-file match |
+| Opora Services | (916) 249-3013 | House cleaning | Sacramento | https://oporaservices.com/ | None published on own site (quote form only) | High — own home-cleaning page is titled "Home cleaning in Sacramento and Northern California", describes recurring visits to homes, lists Sacramento in its service area, and lists this phone | https://oporaservices.com/services/home-cleaning | Clear in baseline (name+phone) and no prospecting-file match |
+
+## Notable exclusions
+
+- **Cleanerly — (916) 245-0499** — DUPLICATE: already in the dedupe baseline (existing directory business, service_zips 95814/95816/95818).
+- **Service Joy Maids — (916) 476-2327** — DUPLICATE: already in the dedupe baseline.
+- **Buzy B's Residential & Commercial Cleaning — (916) 362-5753** and **America Maid Clean — (916) 207-0773** — DUPLICATES: already in the dedupe baseline with Sacramento ZIPs.
+- **Better Professional Cleaning — Google (916) 249-5673 / own site (916) 399-3267** — EXCLUDED, category mismatch: its own website specialises only in exterior cleaning (solar panels, windows, gutters), not house cleaning; phone also differs between sources.
+- **Sisters Janitors — (916) 308-6330** — EXCLUDED: Google listing shows "Permanently Closed".
+- **Real Time Maids — (916) 472-0032** — EXCLUDED: own website (realtimemaidsllc.com) could not be fetched/verified during this run, so mobile house-cleaning service could not be confirmed from the business's own materials.
+- **Vanguard Cleaning Systems of Sacramento, City Wide Maintenance** — EXCLUDED: commercial/janitorial facility services and franchise/national-network operators, not local residential house cleaning.
+- **Load It Biohazard Cleanup / Toss It Hoarding Cleanup** — EXCLUDED: biohazard/hoarding/junk-removal specialities, not general house cleaning; Toss It also routes through an out-of-area junk-removal site.
+- **Lopez House Cleaning — (916) 346-9056** — EXCLUDED: Google listing only, no verifiable own website/materials to confirm on-site house cleaning.
+- **The Maids / Merry Maids / You've Got Maids** — EXCLUDED: national franchise / toll-free or corporate booking routes, not local independent operators for this cell.

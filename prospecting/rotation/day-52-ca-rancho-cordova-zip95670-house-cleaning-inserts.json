@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "560f6aa8-aec4-42a5-95d1-a47b8d71f15f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Absolute Shine LLC",
+      "category": "House cleaning",
+      "phone": "(916) 995-6404",
+      "website": "http://theabsoluteshine.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95670"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d944e29a-2b09-4088-b337-97a1779ad4d9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ultra Sterling Cleaning",
+      "category": "House cleaning",
+      "phone": "(916) 514-2917",
+      "website": "https://www.ultrasterlingcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95670"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6e74f93b-06ac-48a0-8305-d06729aeff9c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Reliable Housekeeping",
+      "category": "House cleaning",
+      "phone": "(916) 404-2466",
+      "website": "https://reliablehousekeeping.com/ca/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95670"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0deb18eb-50ca-4d60-a291-7bb7fbe0b061",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ludlow Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(916) 279-0224",
+      "website": "https://www.cleanwithludlow.com/residential-cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95670",
+        "95742"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5ffdf28e-b890-4869-a35e-f629b1497ad6",
+      "business_id": "560f6aa8-aec4-42a5-95d1-a47b8d71f15f",
+      "title": "House cleaning in Rancho Cordova",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c071aec8-e63d-45ab-af90-25d38f5d2825",
+      "business_id": "d944e29a-2b09-4088-b337-97a1779ad4d9",
+      "title": "House cleaning in Rancho Cordova",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4fce3e78-c8f8-4a08-8055-62475de96c06",
+      "business_id": "6e74f93b-06ac-48a0-8305-d06729aeff9c",
+      "title": "House cleaning in Rancho Cordova",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f719fd11-4ce7-42cd-85ad-ece63f56f8d4",
+      "business_id": "0deb18eb-50ca-4d60-a291-7bb7fbe0b061",
+      "title": "House cleaning in Rancho Cordova",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

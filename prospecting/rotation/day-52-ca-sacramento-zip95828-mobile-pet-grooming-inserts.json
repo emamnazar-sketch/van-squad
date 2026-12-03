@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "300a1c23-0247-414c-8a52-ed26d8edffe1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lavish Lapdog",
+      "category": "Mobile pet grooming",
+      "phone": "(916) 692-0352",
+      "website": "https://www.lavishlapdog.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95828"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fc67dbb2-8d68-4d2f-87f5-dae87bb3a837",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wow My Dog Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(408) 520-4800",
+      "website": "https://wowmydog.us/location/sacramento/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95828"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2410e655-db0b-4531-bb9d-52b63d9fb006",
+      "business_id": "300a1c23-0247-414c-8a52-ed26d8edffe1",
+      "title": "Mobile pet grooming in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "604156c8-82a8-4f7b-8a31-50a404f69e0b",
+      "business_id": "fc67dbb2-8d68-4d2f-87f5-dae87bb3a837",
+      "title": "Mobile pet grooming in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

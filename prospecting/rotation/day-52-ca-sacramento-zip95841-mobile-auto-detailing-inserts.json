@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "b7d88633-0e56-40e4-b6f3-60c3c6ec17e3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "NextGen Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 477-5470",
+      "website": "https://nextgen-detailing.designdetail.io/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95841"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b9d606af-4f89-4cac-99f4-1d004dba6f84",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Biv Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(279) 286-6103",
+      "website": "https://bivmobiledetailing.com/book",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95841"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cd2f013a-c6d4-44db-b452-1be15f09c483",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mobile Detailing Sacramento",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 848-7714",
+      "website": "https://mobiledetailingsacramento.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95841"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2814a29a-fd9c-48aa-972a-a20c738e9492",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Art of Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 776-8778",
+      "website": "https://getdetailnow.com/sacramento",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95841"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "aea16d55-b3f8-41b1-9209-e92378d733ee",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "On The Spot Auto",
+      "category": "Mobile auto detailing",
+      "phone": "(916) 352-3464",
+      "website": "https://www.onthespotauto.us/appointment",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95841"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4260720d-7ca0-4834-bb48-0c83e4bddac3",
+      "business_id": "b7d88633-0e56-40e4-b6f3-60c3c6ec17e3",
+      "title": "Mobile auto detailing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1f742db-1b54-44d5-b3fd-aa280703ea01",
+      "business_id": "b9d606af-4f89-4cac-99f4-1d004dba6f84",
+      "title": "Mobile auto detailing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9b35a16d-cff6-49b1-a06a-0858dc372cf1",
+      "business_id": "cd2f013a-c6d4-44db-b452-1be15f09c483",
+      "title": "Mobile auto detailing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1342b015-e957-4f81-a7e3-8866a00607a0",
+      "business_id": "2814a29a-fd9c-48aa-972a-a20c738e9492",
+      "title": "Mobile auto detailing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1849656-0852-45e5-a7d0-17d09dc48050",
+      "business_id": "aea16d55-b3f8-41b1-9209-e92378d733ee",
+      "title": "Mobile auto detailing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

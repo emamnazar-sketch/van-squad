@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "d8ad2caa-75a0-46e0-a977-750ab1a9e0c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Neat Freak Clean",
+      "category": "House cleaning",
+      "phone": "(916) 223-4479",
+      "website": "https://neatfreakclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95815"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b8df0877-4a58-4fc0-9fbb-0d3cc1298c75",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Coronado's Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(916) 585-0678",
+      "website": "https://coronadoscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95815"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cf8b217d-4a2a-4247-8695-19270d575bb8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DG Cleaning Solutions",
+      "category": "House cleaning",
+      "phone": "(916) 889-9652",
+      "website": "https://www.dg-cleaning-solutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95815"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4ce9cf8d-de93-4bf5-834e-9dc3102c0e1b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean -N- Shiny",
+      "category": "House cleaning",
+      "phone": "(916) 508-9289",
+      "website": "https://www.clean-n-shiny.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95815"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a7a87678-5852-4a16-bfa7-beaa275fd0ec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Opora Services",
+      "category": "House cleaning",
+      "phone": "(916) 249-3013",
+      "website": "https://oporaservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95815"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ceaae685-73eb-4b56-b60d-cb21d7cc9835",
+      "business_id": "d8ad2caa-75a0-46e0-a977-750ab1a9e0c5",
+      "title": "House cleaning in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "31a411bf-6a2f-4f50-8b0c-1b4390cbd8c9",
+      "business_id": "b8df0877-4a58-4fc0-9fbb-0d3cc1298c75",
+      "title": "House cleaning in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f3676238-dc18-407b-aa57-0f87bc7d9eee",
+      "business_id": "cf8b217d-4a2a-4247-8695-19270d575bb8",
+      "title": "House cleaning in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7b6e3f5b-64fa-42ba-91ae-4e4e74daab22",
+      "business_id": "4ce9cf8d-de93-4bf5-834e-9dc3102c0e1b",
+      "title": "House cleaning in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dce019f8-a378-4db6-b1b4-50b6df422513",
+      "business_id": "a7a87678-5852-4a16-bfa7-beaa275fd0ec",
+      "title": "House cleaning in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

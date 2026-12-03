@@ -1,0 +1,30 @@
+# Van Squads — Day 52 Cell Research
+
+- Cell: CA | Elk Grove | ZIP 95758 | Category: Handyman
+- Date: 2026-12-03
+- Count found: 3
+- Published emails collected: 1
+- Expansion note: No expansion to 95757 was needed — 3 businesses qualified for 95758. Two are Sacramento-area operators whose own websites explicitly name Elk Grove in their service areas; one (MAT) is itself based in Elk Grove. All rows use city Elk Grove and service_zips ["95758"] only, because no business below publishes a ZIP-code service list on its own site (area names only — no ZIPs were invented).
+- Dedupe: checked day-52-dedupe-baseline.json (4,505 existing businesses) and grepped ~/workspace/van-squad/prospecting/ for every name and phone below — no same-name or same-phone matches for the 3 included businesses. Also checked tonight's earlier handyman cells day-52-ca-sacramento-zip95823-handyman-inserts.json (Sacramento Handyman, XPro Handyman Service, Jun Handyman Service, Handy Man Hands, Handy Human Services, Carpenter Joe's Handyman Service, JL Services, HandyJulio) and day-52-ca-sacramento-zip95838-handyman-inserts.json (Shamrock Home Services, Handy Steady, Murch's Handyman Services, Gavin Does It All, Handyman MaX Home Services LLC) — none of the 3 included businesses appears there. Known baseline matches were skipped (see Exclusions).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe/exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| MAT Handyman Services | (916) 776-3758 | Handyman | Elk Grove | https://mathandyman.com/ | info@MATHandyman.com — https://mathandyman.com/ | High — phone and email on own site; site says "MAT Handyman Services provides professional home repair and improvement services in Elk Grove & Sacramento," with drywall, painting, door/hardware, furniture assembly and fixture work done in customers' homes, and its Google listing address is in Elk Grove (8870 Tethys Ln). Note: its Google listing shows a different number, (279) 800-0600 — the own-site number (916) 776-3758 is used per the prefer-own-site rule | https://mathandyman.com/ | No dedupe match on name or either phone |
+| Trusty Rusty | (279) 207-1078 | Handyman | Elk Grove | https://rustyhandyman.com/ | None published found | High — phone on own site; site FAQ states "I serve Sacramento and surrounding areas including Elk Grove, Rancho Cordova, Citrus Heights, Folsom, Rocklin, Fair Oaks, Roseville, Wilton, and Carmichael," with assembly, mounting, general repairs and painting done in customers' homes by the owner-operator | https://rustyhandyman.com/ | No dedupe match |
+| Handyman & Beyond | (916) 743-0282 | Handyman | Elk Grove |  | None published found | Medium — phone on its own Google Business profile; the profile lists Elk Grove, CA among its service locations and offers drywall installation/repair and home-improvement work in customers' homes ("Give your home some Love, book with us today"); held at Medium because it publishes no own website, so verification rests on its Google Business profile alone | https://business.google.com/v/handyman-beyond/06851051284003907549/e4b8/_ | No dedupe match |
+
+## Exclusions
+
+- AFG Handyman Service ((916) 944-9618) — skipped per task instruction: already in the directory (also a baseline name+phone match).
+- JL Services ((916) 719-3458, Elk Grove-based) — skipped: already taken tonight in the day-52 Sacramento 95823 handyman cell.
+- Extreme Handyman Services ((916) 800-0203) — skipped: already in the directory (baseline name+phone match), even though its listings say it covers Elk Grove.
+- The Right Way Home Services ((916) 330-7258) — skipped: already in the directory (baseline name+phone match).
+- Kaminskiy Care + Repair ((916) 507-2190) — skipped: name match in the dedupe baseline (same-name rule); its own site does name Elk Grove as served, from its Roseville office.
+- M & M Handyman / M&M Handyman Services ((916) 846-5649 on its Elk Grove listing) — excluded: its own website (mmhandyservice.com) is a Georgia business (770-286-4664, areas covered Cumming/Dawsonville/Atlanta, GA) and does not confirm a Sacramento-area operator — phone/identity conflict.
+- Lenco's Handyman and Home Repair Services ((916) 668-9272, Elk Grove listing) — excluded: its own website crawl shows no phone and no service details, so the phone and on-site service could not be verified from the business's own materials.
+- ZZ The Handyman ((916) 866-3121 on its Sacramento page) — excluded: phone conflict on its own site — the Sacramento page is headed (916) 866-3121 but the same site's contact blocks and business record show (808) 378-5570, so no single verifiable phone could be taken from its own materials.
+- Honest Lee Handyman Services ((916) 542-1006) — excluded for this cell: Roseville-based; its own site describes serving "most of the Roseville and Sacramento region" and does not name Elk Grove, and its site also carries a second number (+1-916-823-8833) in its structured data.
+- VDO Remodeling - Handyman Services ((916) 232-5571), Ruslan Handyman ((916) 201-7955) — excluded for this cell: own sites limit their stated areas to Rancho Cordova/Folsom/eastern Sacramento County and Sacramento respectively, with no Elk Grove coverage claimed.
+- Fix It Today - Handyman Services ((916) 803-3008, Elk Grove 95757), Regal Handyman & Remodel ((916) 793-0840), Callahan Handyman LLC ((916) 249-1320, Elk Grove 95757), J's Handyman Services ((916) 230-5568), Elk Grove Handyman ((916) 792-6414), 1-Up Handyman ((916) 385-2941), RD Home Repair Service ((916) 598-5414), Handyman Elk Grove Sacramento and Home Repair ((916) 956-4397), MS ((916) 890-7682) — excluded: Google/aggregator listings only, with no verifiable own website/materials confirming on-site handyman service and phone together.
+- Nick Handyman ((470) 914-4224) — excluded: out-of-area (470) phone for an Elk Grove listing, as in the earlier Sacramento cells.
+- Angi, Thumbtack, HomeAdvisor and similar Elk Grove handyman profiles — excluded per rules (national lead-gen listings with no local operator's own materials).

@@ -1,0 +1,233 @@
+{
+  "businesses": [
+    {
+      "id": "d773d7b7-5c42-4ac7-b662-80880a8338b7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rubio's Cleaning",
+      "category": "House cleaning",
+      "phone": "(530) 415-2505",
+      "website": "http://rubioscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661",
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "439626e1-0d10-42f9-8f1e-1e045d6a4a40",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Stephanie's Housekeeping Service",
+      "category": "House cleaning",
+      "phone": "(916) 872-3467",
+      "website": "https://stephnorcalcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b7bbf74a-b473-4474-891b-75da665e220e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Om Sweet Om Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(916) 771-0873",
+      "website": "https://omsweetomcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661",
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "da3cf356-46fe-462d-aee8-48076efec0c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spark Vibe Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(916) 229-8822",
+      "website": "https://sparkvibecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661",
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0ecdf525-09ca-4a54-8378-d248159a303d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Res-Com Pro Clean",
+      "category": "House cleaning",
+      "phone": "(916) 580-6868",
+      "website": "https://rescompro.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "edc0e37e-753e-4daf-ab00-63f5834f3818",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Scrubberr Eco Clean LLC",
+      "category": "House cleaning",
+      "phone": "(916) 335-8784",
+      "website": "https://www.scrubberr.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4b5669bb-d511-4b0d-93da-5c820d50e466",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Best Home Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(916) 741-0983",
+      "website": "https://www.besthomecleaningca.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "62d116b2-cfd9-4a21-b99e-6c50b3814632",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Crystal Clear Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(279) 977-1019",
+      "website": "https://www.crystalclearcleaning-ca.com/service-areas/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95661"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "c0ba31e5-be4a-46ab-bbc7-c015e519fb0a",
+      "business_id": "d773d7b7-5c42-4ac7-b662-80880a8338b7",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "79260d71-2476-424c-953d-1bf054ee2f9a",
+      "business_id": "439626e1-0d10-42f9-8f1e-1e045d6a4a40",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c175dc04-0a65-4007-817c-73bd4eda61e0",
+      "business_id": "b7bbf74a-b473-4474-891b-75da665e220e",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "399d8341-3617-4a04-801c-00c993c2deb9",
+      "business_id": "da3cf356-46fe-462d-aee8-48076efec0c5",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8ff5efd8-b913-42db-b7d9-748643ef7f5b",
+      "business_id": "0ecdf525-09ca-4a54-8378-d248159a303d",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cebac0cb-21cd-4c9e-9559-3b354f8d9032",
+      "business_id": "edc0e37e-753e-4daf-ab00-63f5834f3818",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b62981c0-2fea-4270-97da-72a795354dbc",
+      "business_id": "4b5669bb-d511-4b0d-93da-5c820d50e466",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d5e3c562-f346-4106-b6ae-92d2d727385f",
+      "business_id": "62d116b2-cfd9-4a21-b99e-6c50b3814632",
+      "title": "House cleaning in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Day 52 — CA | Folsom | ZIP 95630 | Mobile auto detailing
+
+- Date: 2026-12-03
+- Cell: CA / Folsom / 95630 / "Mobile auto detailing"
+- Expansion note: No expansion needed — 7 qualifying businesses found serving Folsom / based in Folsom. All service_zips are ["95630"] only: the businesses publish service-area city names, not ZIP lists, so no ZIPs were invented.
+- Dedupe note: Every candidate checked by name AND phone against day-52-dedupe-baseline.json (4,505 businesses), grep of ~/workspace/van-squad/prospecting/, AND tonight's earlier detailing files day-52-ca-sacramento-zip95820-mobile-auto-detailing-inserts.json and day-52-ca-sacramento-zip95841-mobile-auto-detailing-inserts.json. Two candidates were duplicates (see exclusions). No duplicates within this cell.
+- Result count: 7 qualified
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe/exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Northward Detailing | (916) 884-5205 | Mobile auto detailing | Folsom | https://northwarddetailing.com/ | lucas@northwarddetailing.com — https://northwarddetailing.com/ | High — own site: "Mobile Car Detailing in Folsom, CA", "brought directly to your home or workplace", phone and email on site | https://northwarddetailing.com/ | No match in baseline, prospecting files, or tonight's earlier detailing cells |
+| Hunter's Mobile Detailing | (916) 913-7850 | Mobile auto detailing | Folsom | https://www.huntersdetailing.com/folsom | None published | High — own Folsom page: "Mobile Detailing. We Come to You", "Professional care at your home or office", phone in own site footer | https://www.huntersdetailing.com/folsom | No match in baseline or prospecting files. Note: a Google listing for the Folsom location showed (916) 915-0392; the business's own site number (916) 913-7850 was used per rules |
+| Davis's Mobile Detailing | (916) 398-6500 | Mobile auto detailing | Folsom | https://www.davismobiledetailing916.com/ | None published | High — own site: phone on site; business's own Google description: "Showroom shine without the drop-off. We come to you"; Folsom address (50 Iron Point Cir) on listing | https://www.davismobiledetailing916.com/ | No match in baseline or prospecting files |
+| Palace Details | (916) 538-2205 | Mobile auto detailing | Folsom | https://www.palacedetails.com/ | None published | High — own site: "Mobile Detailing Service in Folsom", "WE ARE MOBILE. WE BRING OUR OWN WATER & POWER", "WE COME TO YOU", Folsom service area listed; phone from its Google listing | https://www.palacedetails.com/ | No match in baseline or prospecting files |
+| Veritas Detail | (916) 914-3540 | Mobile auto detailing | Folsom | https://www.veritasdetail.com/ | veritasdetaildirect@gmail.com — https://www.veritasdetail.com/ | Medium — own site contact section labels the business "Mobile Detailing, Folsom, CA" with phone and email on site and Folsom listed first among service areas; less explicit "come to you" wording than the High entries | https://www.veritasdetail.com/ | No match in baseline or prospecting files |
+| Freedle Cleans | (916) 899-2146 | Mobile auto detailing | Folsom | https://freedlecleans.com/ | None published | Medium — own site is titled "Freedle Cleans \| Folsom Mobile Detailing" and its Google description calls it a "mobile auto Detailer" in Folsom; phone from its Google listing (own site homepage does not display a phone) | https://freedlecleans.com/ | No match in baseline or prospecting files |
+| Detail X Mobile Detailing LLC | (279) 268-5790 | Mobile auto detailing | Folsom | https://www.getdetailx.com/ | Detailx90@outlook.com — https://www.getdetailx.com/ | High — own site: "Mobile Car Detailing Sacramento, Roseville, Rocklin & Folsom", "We Come to You", detailing "directly to your home or office", phone and email on site | https://www.getdetailx.com/ | No match in baseline or prospecting files (similar-name hits in OR/IL files are different businesses — Premier Detail Xperience / Premier Detail — different names and phones) |
+
+## Notable exclusions
+
+- Premier Mobile Detailing — (916) 507-3159 — DUPLICATE NAME: a business with the exact same name is already in the day-52 dedupe baseline (Seattle, WA, phone (206) 385-6225, ZIP 98118). Same name = skip per the dedupe rule, even though the phone and city differ. Its own site otherwise confirms mobile service to Folsom — coordinator may wish to revisit if the same-name rule is ever relaxed for clearly distinct businesses.
+- The Art of Detailing — (916) 776-8778 — DUPLICATE TONIGHT: already taken in tonight's day-52-ca-sacramento-zip95841-mobile-auto-detailing cell, so not repeated here, even though its own site confirms a Folsom base (1180 Iron Point Rd, Folsom, CA 95630) and mobile service.
+- Issiah Mobile Auto Detailing — (916) 707-7455 — DUPLICATE: same name and phone already in day-52 dedupe baseline.
+- Mobile Detailing Company — (888) 892-9274 — EXCLUDED: toll-free-only number.
+- Exclusive Detailing — EXCLUDED: own site (exlusivedetailing.com) confirms mobile detailing to Folsom driveways, but no verifiable public phone was found on its own site or in public listings.
+- Diamond Club Detail — (209) 204-1961 — EXCLUDED: own Wix site does not confirm mobile/on-site service (template-style site, Folsom address, no mobile claim).
+- Folsom Wrap & Detail — (916) 999-5940 — EXCLUDED: storefront automotive styling studio (wraps/PPF/tint); mobile detailing not confirmed from its own materials.
+- Paragon Automotive Detail — (916) 412-7840 — EXCLUDED for this cell: Sacramento shop-based business; its own site describes a mobile unit but the materials reviewed did not confirm Folsom service.
+- Corps Detailing — (831) 801-0138 — EXCLUDED: own materials describe drop-offs, listing shows possibly temporarily closed, mobile service not confirmed.
+- Folsom Glenn Car Wash & Auto Lube / Red's Car Wash / Ducky's Express @ Chevron Folsom — EXCLUDED: storefront car washes, not mobile detailing.

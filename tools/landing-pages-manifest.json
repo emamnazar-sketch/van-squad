@@ -330,6 +330,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/sacramento/",
+  "metro": "Sacramento",
+  "metroSlug": "sacramento",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/seattle/",
   "metro": "Seattle",
   "metroSlug": "seattle",
@@ -1405,8 +1415,8 @@
   "metroSlug": "sacramento",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 11,
-  "zips": 14,
+  "count": 31,
+  "zips": 18,
   "blog": "how-much-does-a-handyman-cost-in-sacramento"
  },
  {
@@ -2855,8 +2865,8 @@
   "metroSlug": "sacramento",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 7,
+  "count": 32,
+  "zips": 16,
   "blog": "how-much-does-house-cleaning-cost-in-sacramento"
  },
  {
@@ -3925,8 +3935,8 @@
   "metroSlug": "sacramento",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 7,
-  "zips": 9,
+  "count": 24,
+  "zips": 11,
   "blog": "how-much-does-mobile-car-detailing-cost-in-sacramento"
  },
  {
@@ -4535,8 +4545,8 @@
   "metroSlug": "sacramento",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 8,
-  "zips": 6,
+  "count": 14,
+  "zips": 8,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-sacramento"
  },
  {
@@ -4917,6 +4927,16 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 3,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/sacramento/",
+  "metro": "Sacramento",
+  "metroSlug": "sacramento",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 5,
+  "zips": 7,
   "blog": null
  },
  {
@@ -5478,6 +5498,16 @@
   "count": 4,
   "zips": 4,
   "blog": "how-much-does-pressure-washing-cost-in-rapid-city"
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/sacramento/",
+  "metro": "Sacramento",
+  "metroSlug": "sacramento",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 12,
+  "zips": 4,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/pressure-washing/salt-lake-city/",

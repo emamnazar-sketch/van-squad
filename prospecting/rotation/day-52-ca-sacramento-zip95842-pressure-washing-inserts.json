@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "a49c644b-b096-466f-8d3f-6dc5d79a7242",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Resplendent Mobile",
+      "category": "Pressure washing",
+      "phone": "(916) 283-7939",
+      "website": "https://resplendentmobile.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8ffe59a6-b96d-439f-b9a5-05d04a2ddc7c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pinnacle Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(916) 209-0259",
+      "website": "https://pinnaclepressurewashing.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ebdc8c17-75ac-4903-a21e-4adffdc0a177",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Buddy Bright Pressure Washing & Roof Cleaning",
+      "category": "Pressure washing",
+      "phone": "(916) 305-8913",
+      "website": "https://callbuddybright.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "51f66ede-e7a6-4114-8e29-a9429b6ae59d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pressure Wash Bros",
+      "category": "Pressure washing",
+      "phone": "(916) 619-3371",
+      "website": "https://pressurewashbros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7a235a2a-d6b1-46ee-8ad2-877988671578",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "J & A Steam Cleaning",
+      "category": "Pressure washing",
+      "phone": "(916) 722-9949",
+      "website": "http://www.jasteam.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8c4d4e01-5ac1-4270-87b1-ab5923fe3d57",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HomeSmiles Sacramento",
+      "category": "Pressure washing",
+      "phone": "(916) 500-0490",
+      "website": "https://homesmiles.com/location/homesmiles-sacramento/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95842"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "150fd407-4ce6-48c5-9be9-b449ac80ee8b",
+      "business_id": "a49c644b-b096-466f-8d3f-6dc5d79a7242",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6790a77f-95ca-40f3-ba55-b93f2c38bd39",
+      "business_id": "8ffe59a6-b96d-439f-b9a5-05d04a2ddc7c",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0c82059c-6c18-4dac-ab53-5c561a93fdc5",
+      "business_id": "ebdc8c17-75ac-4903-a21e-4adffdc0a177",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c3a62a4e-0628-4aef-86a5-b24847ec94c7",
+      "business_id": "51f66ede-e7a6-4114-8e29-a9429b6ae59d",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e9e33877-0c51-4213-b15f-54854832a4d4",
+      "business_id": "7a235a2a-d6b1-46ee-8ad2-877988671578",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bbf925b2-1778-4178-91ad-39c4a32a5a38",
+      "business_id": "8c4d4e01-5ac1-4270-87b1-ab5923fe3d57",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

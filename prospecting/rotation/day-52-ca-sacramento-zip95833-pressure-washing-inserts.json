@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "e5cb2c6b-6dde-4b65-ae16-bf76da002035",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bailey Boys Services",
+      "category": "Pressure washing",
+      "phone": "(916) 863-1939",
+      "website": "https://www.baileyboysinc.com/service-areas/natomas/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833",
+        "95834",
+        "95835"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "778e436c-59c2-41dc-bbe5-c4a88dc9f700",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AAA Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(916) 475-7188",
+      "website": "https://aaapressure-washing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ee7d1dd8-eb88-457a-bd26-e251f327f70b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wash Works",
+      "category": "Pressure washing",
+      "phone": "(916) 404-0288",
+      "website": "https://www.wash-works.com/locations/sacramento/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "53fede24-e4be-4958-a332-49610c5666d6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rang Services",
+      "category": "Pressure washing",
+      "phone": "(916) 891-1596",
+      "website": "https://www.rangservices.com/pressure-washing-service/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b08ca5be-c9e3-4d82-8d22-3053f1c00088",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pressure Wash Sacramento",
+      "category": "Pressure washing",
+      "phone": "(916) 250-2996",
+      "website": "http://www.pressurewashsacramento.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3822bf4b-67ad-4d64-9769-bb1b340a721f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sierra Vista Maintenance",
+      "category": "Pressure washing",
+      "phone": "(916) 844-2353",
+      "website": "https://www.sierravistawindowandguttercleaning.com/exterior-cleaning-services-sacramento/pressure-washing-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95833"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "01d2b3de-b19d-4d8a-9c06-a3d9f6835c24",
+      "business_id": "e5cb2c6b-6dde-4b65-ae16-bf76da002035",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "119194dc-08c9-473d-9647-fb8fa327dae5",
+      "business_id": "778e436c-59c2-41dc-bbe5-c4a88dc9f700",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e6b32195-0009-4408-8555-ba7bba532bbe",
+      "business_id": "ee7d1dd8-eb88-457a-bd26-e251f327f70b",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "82220657-c1c4-439c-8c36-d2cdd0304f0b",
+      "business_id": "53fede24-e4be-4958-a332-49610c5666d6",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d7303cd4-7843-45f0-9382-42908421732b",
+      "business_id": "b08ca5be-c9e3-4d82-8d22-3053f1c00088",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1fb820bf-fe34-421a-b43a-f834ed18f8f0",
+      "business_id": "3822bf4b-67ad-4d64-9769-bb1b340a721f",
+      "title": "Pressure washing in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

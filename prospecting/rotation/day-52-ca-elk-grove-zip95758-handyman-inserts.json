@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "f79e1a59-68d9-428e-bcaa-52245667c477",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MAT Handyman Services",
+      "category": "Handyman",
+      "phone": "(916) 776-3758",
+      "website": "https://mathandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95758"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4fe18553-a012-43ff-910c-fc7af460176f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Trusty Rusty",
+      "category": "Handyman",
+      "phone": "(279) 207-1078",
+      "website": "https://rustyhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95758"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "de51bc39-31a4-4640-8295-d78ead4e708f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman & Beyond",
+      "category": "Handyman",
+      "phone": "(916) 743-0282",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95758"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "caaa2273-ac87-472d-9ce9-1e85a9d0f6f4",
+      "business_id": "f79e1a59-68d9-428e-bcaa-52245667c477",
+      "title": "Handyman in Elk Grove",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "41610793-96e4-45e3-b98e-fde0597f6b6f",
+      "business_id": "4fe18553-a012-43ff-910c-fc7af460176f",
+      "title": "Handyman in Elk Grove",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ac58185-7683-42f3-8223-9c9a1dff4033",
+      "business_id": "de51bc39-31a4-4640-8295-d78ead4e708f",
+      "title": "Handyman in Elk Grove",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

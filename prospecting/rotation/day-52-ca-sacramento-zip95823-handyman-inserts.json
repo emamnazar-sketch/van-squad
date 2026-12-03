@@ -1,0 +1,230 @@
+{
+  "businesses": [
+    {
+      "id": "bd3453cc-faa2-4457-8ab9-ef27d23db5b5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sacramento Handyman",
+      "category": "Handyman",
+      "phone": "(916) 472-0507",
+      "website": "http://www.sacramentohandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "186401e5-5e96-48f3-9628-01107126d49a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "XPro Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 639-7032",
+      "website": "https://www.xpro-handymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f8f87921-a396-4355-bd15-f6f2e8f77598",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Jun Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 420-8352",
+      "website": "https://www.junhandymanservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bd86a23c-3d49-4158-a613-3c994fb6279f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Man Hands",
+      "category": "Handyman",
+      "phone": "(916) 918-6886",
+      "website": "https://handymanhands.com/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2f85c512-cc65-434b-ab5e-54c7d07b5bf9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Human Services",
+      "category": "Handyman",
+      "phone": "(916) 281-9368",
+      "website": "https://ljhandyhuman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8d615005-b23b-4977-b699-7c968075b517",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Carpenter Joe's Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 272-3857",
+      "website": "https://www.carpenterjoe.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a4ce5c90-93a3-43e1-b285-cd42cf7705f2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "JL Services",
+      "category": "Handyman",
+      "phone": "(916) 719-3458",
+      "website": "http://www.jlhandyservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5a09c82e-e6db-4bc1-ac86-26f1a6cbb334",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HandyJulio",
+      "category": "Handyman",
+      "phone": "(916) 719-4321",
+      "website": "https://handyjulio.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95823"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "06452a96-1b1b-4747-bb42-8c94e7eb8960",
+      "business_id": "bd3453cc-faa2-4457-8ab9-ef27d23db5b5",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1b0265ae-3781-476c-b645-359e12d945d6",
+      "business_id": "186401e5-5e96-48f3-9628-01107126d49a",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3fbcd95c-9a37-4cf4-935a-a59734d1f294",
+      "business_id": "f8f87921-a396-4355-bd15-f6f2e8f77598",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1b06fd7c-e5fa-49b9-a795-e6104f81a018",
+      "business_id": "bd86a23c-3d49-4158-a613-3c994fb6279f",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "003d0253-abdd-49af-b323-3aedd64e2ae6",
+      "business_id": "2f85c512-cc65-434b-ab5e-54c7d07b5bf9",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d0f9ec5e-38d5-49a4-9d85-c011bb7581c7",
+      "business_id": "8d615005-b23b-4977-b699-7c968075b517",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "078c5df1-4728-473e-978f-79b673b042da",
+      "business_id": "a4ce5c90-93a3-43e1-b285-cd42cf7705f2",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d450c8f7-b771-4e33-96e2-6db29c86ddb3",
+      "business_id": "5a09c82e-e6db-4bc1-ac86-26f1a6cbb334",
+      "title": "Handyman in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

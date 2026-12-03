@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "a3e97a0a-c53f-4cf4-978b-0d618774fc24",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MJ's Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 223-4948",
+      "website": "http://mjhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95610"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "474c3e96-1543-43a9-9864-e963e0186bca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Denis Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 719-5295",
+      "website": "https://premierconstructions.us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95610"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "810cff38-7b3f-4b02-9bc7-4262937b46ad",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tenorio's Construction and Handyman Service",
+      "category": "Handyman",
+      "phone": "(916) 300-5525",
+      "website": "http://tenoriohomeimprovement.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95610"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "44f7262a-300e-45d0-9777-59d174e960a6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "RT's Handyman Services",
+      "category": "Handyman",
+      "phone": "(916) 368-6587",
+      "website": "https://rt-s-handyman-services.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95610"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "e44e3ed8-4674-4bd4-ba41-c49ef5797f7e",
+      "business_id": "a3e97a0a-c53f-4cf4-978b-0d618774fc24",
+      "title": "Handyman in Citrus Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "85b045c9-a9da-493a-8bc6-2e166a308944",
+      "business_id": "474c3e96-1543-43a9-9864-e963e0186bca",
+      "title": "Handyman in Citrus Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cfc598e6-1228-4d7a-93de-d15067976ad3",
+      "business_id": "810cff38-7b3f-4b02-9bc7-4262937b46ad",
+      "title": "Handyman in Citrus Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6f170d4a-b76a-4483-9eea-657a62e5ed72",
+      "business_id": "44f7262a-300e-45d0-9777-59d174e960a6",
+      "title": "Handyman in Citrus Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

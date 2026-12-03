@@ -1,0 +1,120 @@
+{
+ "businesses": [
+  {
+   "id": "e3be9c43-823e-47e5-849f-8f09f40f390d",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Bright and Fragrant",
+   "category": "House cleaning",
+   "phone": "(916) 602-3520",
+   "website": "https://www.brightandfragrant.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95835"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "926cbb0d-884e-4913-947f-4da774e78d35",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Allora Cleaning",
+   "category": "House cleaning",
+   "phone": "(916) 238-8204",
+   "website": "https://www.alloracleaning.com/residential-cleaning/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95835"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "08c642b1-8e0c-44e0-a1d2-b2692304594e",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Apex Home Point",
+   "category": "House cleaning",
+   "phone": "(916) 465-1850",
+   "website": "https://apexhomepoint.com/natomas",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95835",
+    "95833",
+    "95834"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "302b6d21-e603-488f-a0df-3510a1e3f464",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Albertti Cleaning",
+   "category": "House cleaning",
+   "phone": "(916) 413-3948",
+   "website": "https://albertticleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "95835"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "08e377fd-5d66-492b-a9ae-ea964c7b0ba5",
+   "business_id": "e3be9c43-823e-47e5-849f-8f09f40f390d",
+   "title": "House cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "82b8f817-07de-4fdf-834f-8f9e1ae0ba78",
+   "business_id": "926cbb0d-884e-4913-947f-4da774e78d35",
+   "title": "House cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "92dc5376-322f-4099-b5ef-b8e2644f029a",
+   "business_id": "08c642b1-8e0c-44e0-a1d2-b2692304594e",
+   "title": "House cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7aef6ff1-62f9-4277-bf3a-7631e4a53e66",
+   "business_id": "302b6d21-e603-488f-a0df-3510a1e3f464",
+   "title": "House cleaning in Sacramento",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

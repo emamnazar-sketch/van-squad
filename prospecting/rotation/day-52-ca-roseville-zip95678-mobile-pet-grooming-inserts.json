@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "47e48696-3b77-47a0-a37a-69cb120a271f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bark & Mane of West Placer",
+      "category": "Mobile pet grooming",
+      "phone": "(916) 755-6760",
+      "website": "https://www.barkandmane.com/pet-groomers/west-placer-ca/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9173cf67-13b3-43ba-9a24-7658461f6804",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Creative Paw Spa",
+      "category": "Mobile pet grooming",
+      "phone": "(916) 749-9443",
+      "website": "http://www.creativepawspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3379b57f-0f15-424e-8ed8-405186610a54",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Good Dog Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(530) 558-0642",
+      "website": "https://gooddogmobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6724a4b3-9b6f-41ba-a2bc-e1ac4e678130",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Roman's Empire Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(818) 836-8796",
+      "website": "https://www.romansempiregrooming.com/service-area",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95678"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cf20512d-6397-45ad-b4b9-65b79dda15d6",
+      "business_id": "47e48696-3b77-47a0-a37a-69cb120a271f",
+      "title": "Mobile pet grooming in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "207ba892-e77d-40b5-8bb3-dc7773d3b0c8",
+      "business_id": "9173cf67-13b3-43ba-9a24-7658461f6804",
+      "title": "Mobile pet grooming in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "65d8b6c4-e0e9-454b-8896-c817163946da",
+      "business_id": "3379b57f-0f15-424e-8ed8-405186610a54",
+      "title": "Mobile pet grooming in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ca635350-65f8-48d5-8f9e-c11a296bd2d0",
+      "business_id": "6724a4b3-9b6f-41ba-a2bc-e1ac4e678130",
+      "title": "Mobile pet grooming in Roseville",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

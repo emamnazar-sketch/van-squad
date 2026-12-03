@@ -1,0 +1,153 @@
+{
+  "businesses": [
+    {
+      "id": "027657bc-c437-460d-90a8-c90c4502b47d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Provident Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(916) 954-1909",
+      "website": "https://www.providentpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95831",
+        "95819",
+        "95822",
+        "95825",
+        "95826",
+        "95821",
+        "95864"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c733c7fd-74a6-44bd-856a-40e9c163a4dd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunfish Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(916) 313-8754",
+      "website": "https://www.sunfishswim.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95831",
+        "95819"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cebe4ea2-b3f6-40a2-98e9-83c75f0a01fa",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Simply Clean Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(916) 243-5734",
+      "website": "https://www.simplycleanpools.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95831"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b67adf76-d6e1-4610-abca-a39f761f3c5c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "California Clean Pools And More",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(916) 713-3262",
+      "website": "https://www.californiacleanpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95831"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4962aefd-5685-40a4-9e43-f58cf930656a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hi-Tech Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(916) 205-7665",
+      "website": "https://www.hi-techpoolservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "95831"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "7c7419f7-f53e-4db6-b078-1c9bddb9e13f",
+      "business_id": "027657bc-c437-460d-90a8-c90c4502b47d",
+      "title": "Pool cleaning & maintenance in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5eff3f3b-50d0-446a-9239-9d1783b583d7",
+      "business_id": "c733c7fd-74a6-44bd-856a-40e9c163a4dd",
+      "title": "Pool cleaning & maintenance in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0930015e-f2d2-404e-9004-650821940a52",
+      "business_id": "cebe4ea2-b3f6-40a2-98e9-83c75f0a01fa",
+      "title": "Pool cleaning & maintenance in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5c85f5ea-fc4e-4ce1-ab9b-9b090b71453e",
+      "business_id": "b67adf76-d6e1-4610-abca-a39f761f3c5c",
+      "title": "Pool cleaning & maintenance in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "310d0d90-1215-47aa-8f06-8e6064ea1a06",
+      "business_id": "4962aefd-5685-40a4-9e43-f58cf930656a",
+      "title": "Pool cleaning & maintenance in Sacramento",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
