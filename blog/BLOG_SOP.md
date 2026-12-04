@@ -2,14 +2,19 @@
 
 Customer-question posts that rank on Google/AI search and convert both sides of the marketplace.
 
+> **Change log — 2026-12-04:** the old per-draft Amam approval step contradicted Amam's 2026-11-17
+> hard rule (all blogs auto-publish). Amam approved option (A) on 2026-12-04: the Nov 17 rule
+> governs. The approval step is removed everywhere in this SOP; the standing gates (voice filter,
+> SEO checklist, image rule, QC Gate 4) are the only checkpoint before publish.
+
 ## Topic selection
 - Every post answers a REAL customer question — from 2026 Reddit threads, "people also ask," or actual customer messages. Never invent a topic.
 - Record per post: source thread link + confidence level (High/Medium/Low + one-line reason).
 - One question per post. If a second question appears, it becomes its own post.
 
-## Draft (Amam reviews before build)
-- Write the draft as markdown in `blog/drafts/<slug>.md` with frontmatter: title, slug, date, category, audience (`customers`), status (`draft` → `built-pending-review`).
-- Amam reviews the draft. Nothing is built into `js/blog.js` until he approves the words.
+## Draft → build → publish (AUTO-PUBLISH — Nov 17 hard rule governs)
+- Write the draft as markdown in `blog/drafts/<slug>.md` with frontmatter: title, slug, date, category, audience (`customers`), status (`draft` → `published`).
+- **No per-draft Amam approval.** Per Amam's 2026-11-17 hard rule (all blogs auto-publish) — confirmed for Van Squads by Amam on 2026-12-04 (Board Lane 6 option A) — a finished draft is built into `js/blog.js` and published in the same flow, gated ONLY by the standing gates: humanized voice filter + mechanical banned-word scan, the SEO checklist, the image hard rule with every image personally viewed, and QC Gate 4 (head check, local render, deploy check run + live body check). A post that fails a gate is held and reported — never published, never sent to Amam for a per-post decision.
 - STANDING RULES: every post is **max 5 minutes read** (≤1,000 words at 200 wpm — trim, don't pad) and has **at least 2–3 visual images** (see Images below).
 
 ## Writing voice — HUMANIZED LANGUAGE (standing rule, Amam 2026-10-24)
@@ -54,7 +59,7 @@ Customer-question posts that rank on Google/AI search and convert both sides of 
 - Optimize every image before commit: max 1600px wide, quality ~78, progressive JPEG (target ≤300KB each).
 
 ## Images in the draft
-- Note the planned images in the draft markdown (filenames + captions) so Amam reviews them with the words.
+- Note the planned images in the draft markdown (filenames + captions). At build time the images are generated from those briefs and each one is personally viewed against the logic checklist before use (QC Gate 4) — a failed image is regenerated simpler/wider, never shipped unseen.
 
 ## Build & publish
 - New post = one object in `POSTS` in `js/blog.js` (slug, title, date, category, excerpt, metaDescription, readTime, updated, tldr, faq[5], body HTML). Keep body markup to the shared classes: `.tldr`, `.price-table`, `.check-list`, `.num-list`, `.disclosure`.
@@ -66,8 +71,10 @@ Customer-question posts that rank on Google/AI search and convert both sides of 
 
 The blog's main engine from Oct 24, 2026: **3 drafts a day (morning / noon / evening)**, each one a
 city-targeted visibility post. This series exists to get vansquads.com FOUND — the Apex Locals model:
-keyword-first, written for the exact search a customer types. Amam approves every draft in chat;
-nothing builds or publishes without his approval.
+keyword-first, written for the exact search a customer types. **Drafts auto-publish after the
+standing gates pass — no per-draft Amam approval** (Nov 17 hard rule; Van Squads confirmation
+2026-12-04). The morning/noon/evening draft jobs still deliver each draft to chat as a report,
+but delivery is a report, not an approval request, and publishing does not wait for a reply.
 
 - **One metro × one category per post**, picked in priority order from the coverage grid
   (~/workspace/goals/van-squad-directory-website/hidden_files/blog-city-coverage.md). Shared ledger:
