@@ -1,0 +1,208 @@
+{
+  "businesses": [
+    {
+      "id": "81120caa-8038-4e19-b26c-4aa4c145f104",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pressure Power Pros",
+      "category": "Pressure washing",
+      "phone": "(480) 818-9660",
+      "website": "https://pressurepowerpros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296",
+        "85233",
+        "85234",
+        "85295",
+        "85297",
+        "85298",
+        "85299"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "76745189-5dac-4a80-9ead-15d42044f365",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Citrus Bright",
+      "category": "Pressure washing",
+      "phone": "(480) 689-3509",
+      "website": "https://citrusbright.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f8ffe442-c4e8-432a-afe7-ffb3544f8c8b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Beehive Cleaning & Restoration",
+      "category": "Pressure washing",
+      "phone": "(480) 430-8822",
+      "website": "https://www.beehivecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b26d4a8e-2b08-46ca-83a4-b14af54a8ec8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shine of East Valley",
+      "category": "Pressure washing",
+      "phone": "(480) 952-7958",
+      "website": "https://shine-windowcleaning.com/location/east-valley/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ea1d9961-5665-4ca9-86a5-567dd6bc1ced",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Saguaro Sweep & Shine",
+      "category": "Pressure washing",
+      "phone": "(623) 244-5340",
+      "website": "https://saguarosweeps.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2db394f0-91ea-4b35-9bc2-37b33cebed57",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bin Blasters East Valley",
+      "category": "Pressure washing",
+      "phone": "(480) 716-5577",
+      "website": "https://binblasters.com/trash-can-cleaning-in-east-valley-az/pressure-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "afb59928-379a-4847-a4e0-a7bc4b72d9e3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Diamond Shine Pressure Wash LLC",
+      "category": "Pressure washing",
+      "phone": "(602) 516-2073",
+      "website": "https://diamondshineaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85296"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ed7b754e-3069-4f0a-bc17-2bdb6752aeb9",
+      "business_id": "81120caa-8038-4e19-b26c-4aa4c145f104",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6a31787d-2450-47bb-bcbd-e4c736169665",
+      "business_id": "76745189-5dac-4a80-9ead-15d42044f365",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1509bf7-4c06-40aa-b389-5c21b5141b4a",
+      "business_id": "f8ffe442-c4e8-432a-afe7-ffb3544f8c8b",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "98b1f936-9616-4ff6-bae2-ff583bd710c4",
+      "business_id": "b26d4a8e-2b08-46ca-83a4-b14af54a8ec8",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cc75146e-5cf1-4771-a338-58129071409e",
+      "business_id": "ea1d9961-5665-4ca9-86a5-567dd6bc1ced",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1f983877-da9b-4e8f-b37e-c73c098b8586",
+      "business_id": "2db394f0-91ea-4b35-9bc2-37b33cebed57",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "264e37d6-f657-48e0-826f-a000105cf0fe",
+      "business_id": "afb59928-379a-4847-a4e0-a7bc4b72d9e3",
+      "title": "Pressure washing in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

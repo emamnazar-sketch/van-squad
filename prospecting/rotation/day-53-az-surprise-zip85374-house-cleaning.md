@@ -1,0 +1,41 @@
+# Rotation Day 53 — Arizona: Surprise × House cleaning × ZIP 85374
+
+- Researched: 2026-12-04 (nightly rotation, Day 53, wave 2)
+- Cell note: Surprise is a new Arizona city for the rotation. ZIP 85374 is central Surprise (Bell Road corridor). House cleaning is done inside the customer's home by definition, so on-site service is the business model itself; each business below specifically confirms residential home cleaning in its own materials or a claimed public listing.
+- Sources: each business's own website first, then public listings (Google Business, Yelp, Birdeye-style directories). Public information only.
+- All entries are UNVERIFIED / UNCLAIMED seed data. Phone numbers were taken from public sources; never invented.
+- Status: PREPARED 2026-12-04 — batch files only, NOT inserted (coordinator inserts centrally).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Sixth Sense Cleaning | (623) 526-7520 | House cleaning | Surprise | https://www.sixthsensecleaning.com/surprise-az | support@sixthsensecleaning.com — https://www.sixthsensecleaning.com/surprise-az (business's own website, contact block) | High — local company with its own dedicated Surprise house-cleaning page; its site gives this phone, its Surprise address 15331 W Bell Rd Ste 212 #102, Surprise, AZ 85374, and standard/deep/move-in-out/maid cleaning in Surprise homes | Business's own website + Google Business listing |
+| Spotless House Cleaning | (623) 321-4966 | House cleaning | Surprise | https://spotlesshousecleaningaz.com/ | support@spotlesshousecleaningaz.com — https://spotlesshousecleaningaz.com/ (business's own website, contact block) | High — family-owned, insured & bonded; own site is a dedicated Surprise house-cleaning site (residential, deep, move-in/out, recurring), gives this phone and its Surprise address 25389 N 172nd Ln, Surprise, AZ 85387, and lists Surprise first in its service areas | Business's own website |
+| Cactus House Cleaning Services Surprise | (602) 313-1462 | House cleaning | Surprise | http://cactushousecleaning.com/ | — none published that could be verified | Medium — Google listing gives its Surprise address 18795 N Reems Rd Ste 661, Surprise, this phone and its own website, and customer reviews describe standard/deep cleans performed inside homes; its own site requires JavaScript and could not be read directly, so Medium | Google Business listing + business's own website (linked) + Google reviews |
+| Clean 4 Less | (602) 680-9990 | House cleaning | Surprise | http://www.clean4less.org/ | — none published that could be verified | High — own site says Clean 4 Less, LLC delivers meticulous cleaning across Surprise, AZ for homes and businesses; Google listing gives its Surprise address 15411 W Waddell Rd, Surprise and this phone, describing it as licensed, insured & local | Business's own website + Google Business listing |
+| Cris's Cleaning Services, LLC | (602) 574-3916 | House cleaning | Surprise | https://crisscleaningservicesllc.com/ | info@crisscleaningservicesllc.com — https://crisscleaningservicesllc.com/recurring-cleaning-services-phoenix-az/ (business's own website, contact block) | High — small, locally owned since 2012; own site says it is based in Surprise, lists its office at 15411 W Waddell Rd, Surprise, AZ 85379, gives this phone and email, and offers recurring/deep/move-in-out house cleaning including Surprise | Business's own website |
+
+## Dedupe
+- Checked every candidate name and phone against ~/workspace/van-squad/prospecting/rotation/day-53-dedupe-baseline.json (4,592 businesses), grep-searched every file under ~/workspace/van-squad/prospecting/, and checked all of tonight's wave-1 day-53 inserts (Chandler, Gilbert, Glendale, Mesa, Peoria, Phoenix cells): no name or phone matches for the 5 businesses above.
+- Dedupe skips (4, all already used in tonight's wave-1 Glendale 85301 house-cleaning cell):
+  - Dirt Busters House Cleaning — (623) 977-6725, already in the Glendale cell; it does serve Surprise (own Surprise maid-services page) but is the same business/phone.
+  - Legion of Clean AZ — (602) 892-4752, already in the Glendale cell; it also serves Surprise.
+  - The Cleaning Authority - Northwest Valley — (623) 552-4840, already in the Glendale cell; its own site has a dedicated Surprise page for the same location.
+  - Tip Top Cleaning Services — name already in the Glendale cell (listed there at (602) 640-0421 from a directory profile; its own current site shows (602) 367-2451 — a phone discrepancy noted here, but the name match alone is a skip). It is Surprise-based (Surprise, AZ 85374 on directory profiles) and would otherwise have qualified for this cell.
+- Note: Clean 4 Less and Cris's Cleaning Services, LLC both list 15411 W Waddell Rd, Surprise as an address, but they are distinct businesses with different names, phones, and websites, each verified from its own materials; both were kept, consistent with how distinct operators sharing a commercial address are handled.
+- Note: AZ House Cleaner ((928) 928-6243) explicitly lists Surprise 85374 among its service ZIPs, but it was already used in tonight's wave-1 Mesa house-cleaning cell, so it is also a wave-1 dedupe skip for this cell (and the Glendale cell had independently flagged the AZ House Cleaner model for caution).
+
+## Excluded (checked, did not pass the gates)
+- The Cleaning Monkey ((623) 986-0170, Surprise) — EXCLUDED on category: its own site is carpet, tile, rug and upholstery cleaning only, not general house cleaning.
+- Sonoran Gleam Cleaning Co. ((520) 336-2797) — EXCLUDED: its own site describes it as an online cleaning marketplace connecting homeowners with independent cleaners (the same exclusion the Glendale cell applied).
+- Molly Maid of West Glendale/Avondale — serves Surprise via the franchisor's Surprise page, but the local operator was already used in tonight's Glendale cell; no distinct Surprise operator/phone could be verified.
+- Sparkle and Shine House Cleaning ((602) 571-3008) and Mommas Touch and Co ((602) 653-9869) — EXCLUDED: only a single Google listing each, no own website or second source confirming residential at-home cleaning from the business's own materials.
+- Maria's Cleaning Service (Surprise license record, (623) 606-0102) — EXCLUDED: the only Surprise source is a 2024 City of Surprise license list; a similarly named website found in search carries a different owner name and a California (909) phone, so the operator's own materials could not be verified.
+- Category exclusions (not house cleaning): Sunsational Floor Care and West Valley Carpet & Cleaning Services (floor/carpet care), B and B Window Cleaning / Dutch Touch / SJ Professional (window cleaning), Galaxy Cleaners / Green Cleaners (storefront dry cleaners), Shine Solutions and Surprise Recurring Cleaning (commercial-only contracts, the latter toll-free (866) only).
+
+## ZIP note
+- Target ZIP 85374 is in every business's service_zips. Sixth Sense Cleaning is addressed in 85374 itself (15331 W Bell Rd Ste 212 #102, Surprise, AZ 85374, on its own site).
+- Adjacent-ZIP note (expansion within Surprise, same city): Spotless House Cleaning is addressed in adjacent Surprise ZIP 85387 and Cris's Cleaning Services, LLC lists its Surprise office in adjacent ZIP 85379 — those two business-stated ZIPs are the only additions. No other business publishes a ZIP list (they publish city-level service areas), so no other ZIPs were added and none were invented.
+- No expansion beyond Surprise was needed: 5 qualifying businesses found, at the low end of the 5–8 target and above the 3-business minimum. Surprise's remaining house-cleaning supply is largely the same West Valley operators already seeded in tonight's Glendale cell, plus single-listing and marketplace operators that fail the gates.
+
+## Leads
+- 3 published emails collected (Sixth Sense Cleaning — support@sixthsensecleaning.com; Spotless House Cleaning — support@spotlesshousecleaningaz.com; Cris's Cleaning Services, LLC — info@crisscleaningservicesllc.com, all from the businesses' own websites). See the matching -leads.json. No email was written into any business profile.

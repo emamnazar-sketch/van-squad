@@ -1,0 +1,24 @@
+# Day 53 — Arizona: Phoenix × Pressure washing × ZIP 85016
+
+Cell: State=Arizona, City=Phoenix, ZIP=85016 (Biltmore area), Category="Pressure washing" (exact label).
+No expansion needed — 7 qualifying businesses found for this cell. All serve Phoenix at customer homes/properties; SunsUp explicitly lists 85016 in its own Phoenix ZIP list and names Biltmore as a served neighborhood.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe notes |
+|---|---|---|---|---|---|---|---|---|
+| Valley Pro Power Wash | (480) 269-0652 | Pressure washing | Phoenix | https://www.valleypropowerwash.com/ | None published found | High — own site: owner-operated, headquartered in Phoenix and "serves the whole city," residential driveways/patios/pool decks at Phoenix properties, phone on site | https://www.valleypropowerwash.com/pressure-washing-phoenix-az | No name/phone match in day-53 baseline or prospecting files |
+| SunsUp Cleaning Services | (480) 278-1219 | Pressure washing | Phoenix | https://sunsupcleaning.com/ | sales@sunsupcleaning.com — https://sunsupcleaning.com/pressure-washing-phoenix/ | High — own Phoenix page explicitly lists ZIP 85016 in its served ZIPs and Biltmore among neighborhoods served; pressure washing at Valley homes, phone + email on page | https://sunsupcleaning.com/pressure-washing-phoenix/ | No name/phone match in day-53 baseline or prospecting files |
+| AZ Power Wash Pros | (602) 475-8777 | Pressure washing | Phoenix | https://azpowerwashpros.com/ | info@am-pros.com — https://azpowerwashpros.com/cave-creek-az/ | High — own site: Phoenix office (2435 S. 11th Ave, Phoenix, AZ 85007), "services the entire Phoenix metro area," residential house/driveway/patio washing, phone + email on site | https://azpowerwashpros.com/cave-creek-az/ | No name/phone match in day-53 baseline or prospecting files |
+| A&R Pressure Washing | (623) 218-3530 | Pressure washing | Phoenix | https://arpressurewashing.com/ | None published found | High — own site: family-owned, locally operated, residential pressure washing throughout Phoenix (house, driveway, patio, pool deck), phone in site business data | https://arpressurewashing.com/ | No name/phone match in day-53 baseline or prospecting files |
+| AZ Pressure Wash | (480) 658-3605 | Pressure washing | Phoenix | https://azpressurewashandwindows.com/ | None published found | Medium — own site (branded AZ Pressure Wash and Windows, Scottsdale base): residential pressure washing of driveways/patios/pool decks "across the Phoenix metro area," phone on site; no explicit 85016 ZIP list | https://azpressurewashandwindows.com/residential-pressure-cleaning/ | No name/phone match in day-53 baseline or prospecting files |
+| AZ Power Clean | (623) 206-3940 | Pressure washing | Phoenix | http://azpowerclean.org/ | None published found | Medium — own site: family-owned residential & commercial pressure washing (driveway, house, patio, pool deck), Phoenix address 100 W Washington St, Phoenix, AZ 85003 and phone on site; also listed as AZ Elite Pressure Washing with the same phone; site copy is older | http://azpowerclean.org/ | No name/phone match in day-53 baseline or prospecting files (checked both AZ Power Clean and AZ Elite Pressure Washing) |
+| Clean Surface Pressure Washing | (480) 298-3416 | Pressure washing | Phoenix | https://cleansurfacepressurewashing.com/ | infocleansurfacepw@gmail.com — https://cleansurfacepressurewashing.com/contact | High — own contact page: serves residential customers throughout the Phoenix metro, Phoenix address 4108 W Windrose Dr, Phoenix, AZ 85029, phone + email on page | https://cleansurfacepressurewashing.com/contact | No name/phone match in day-53 baseline or prospecting files |
+
+## Skips / exclusions
+- Savage Mobile Washing — SKIPPED, dedupe: name + phone (602) 888-7141 already in the day-53 baseline / Day 2x Scottsdale ZIP 85251 cell.
+- Pressurewash AZ / Pressure Wash Arizona, (602) 730-1648 — EXCLUDED: own site is restaurant/food-truck commercial kitchen hood & exhaust cleaning only; residential home pressure washing not offered in its own materials.
+- Pressure Systems Inc, (602) 253-9579 — EXCLUDED: pressure-washer equipment supplier/sales storefront, not an on-site washing service.
+- Pressure Power Pros, (480) 818-9660 — not included: Phoenix-metro service plausible but its own materials located it in Mesa/Phoenix 85028 with no 85016 confirmation, and the cell already reached 7 verified businesses without it.
+
+## Notes
+- service_zips: only the target ZIP 85016 except SunsUp Cleaning Services, whose own Phoenix page publishes a full Phoenix ZIP list including 85016 — all of those stated ZIPs are carried in its inserts record.
+- Emails are leads only, in the separate -leads.json; no email was written into any business record.

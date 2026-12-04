@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "f34df165-e75e-4bc9-a1c0-bec745f4aef1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tidy Casa",
+      "category": "Deep cleaning",
+      "phone": "(602) 753-5630",
+      "website": "https://tidycasa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68ac7075-6384-4bd7-9423-fc65cc151eeb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Eco Mama Green Clean",
+      "category": "Deep cleaning",
+      "phone": "(480) 527-0522",
+      "website": "https://ecomamagreenclean.com/services/deep-cleaning.html",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "43fa645e-78c0-4041-888d-95e73a3b5b04",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Easy",
+      "category": "Deep cleaning",
+      "phone": "(480) 719-6991",
+      "website": "https://maideasyaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dd7ab2ba-602b-4712-9678-b57ed1bc2da2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "La Senora Cleaning",
+      "category": "Deep cleaning",
+      "phone": "(480) 269-1131",
+      "website": "https://lasenoracleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fbb6a414-5b97-48be-bbc2-383826fc8e9c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "OneSource Total Care Solutions LLC",
+      "category": "Deep cleaning",
+      "phone": "(602) 916-1481",
+      "website": "https://onesourcetotalcaresolutions.com/service-areas/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "838fabea-bd90-4187-9c67-fc118e2c9cad",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Bright Cleaning Phoenix AZ",
+      "category": "Deep cleaning",
+      "phone": "(602) 844-1466",
+      "website": "https://maidbrightcleaningphoenixaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5ed255ae-8a23-42c7-82ad-9c186023dca5",
+      "business_id": "f34df165-e75e-4bc9-a1c0-bec745f4aef1",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c827bf59-0351-4519-a4ea-05963141b826",
+      "business_id": "68ac7075-6384-4bd7-9423-fc65cc151eeb",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b3967902-267e-4aa2-8a70-f502e557e475",
+      "business_id": "43fa645e-78c0-4041-888d-95e73a3b5b04",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94d3856b-ed13-49e5-be1d-329aa9a175c4",
+      "business_id": "dd7ab2ba-602b-4712-9678-b57ed1bc2da2",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8f9061f8-2105-49fa-8d6d-2fcdd7f6d8a5",
+      "business_id": "fbb6a414-5b97-48be-bbc2-383826fc8e9c",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7f1a8f06-7a0f-4b44-9b28-b20d4054fc1b",
+      "business_id": "838fabea-bd90-4187-9c67-fc118e2c9cad",
+      "title": "Deep cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

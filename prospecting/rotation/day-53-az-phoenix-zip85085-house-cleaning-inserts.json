@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "6c3ffa1c-d68a-44b0-871b-148872c8b1e0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Right of North Phoenix",
+      "category": "House cleaning",
+      "phone": "(480) 418-2512",
+      "website": "https://www.maidright.com/north-phoenix/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "99bc2e18-59fd-40d6-9d40-f8f86dfbeddb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maids of Honor",
+      "category": "House cleaning",
+      "phone": "(602) 504-1047",
+      "website": "http://azmaidsofhonor.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9b140b91-70ff-4bc7-951e-63d6366b4683",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All Things New Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(480) 886-7107",
+      "website": "http://www.allthingsnewcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ad5b1d5b-82b8-457f-999f-65fd550a18c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "De La Rosa House Cleaning",
+      "category": "House cleaning",
+      "phone": "(602) 568-4948",
+      "website": "https://delarosahousecleaning.com/services/house-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "88c239dc-fbd6-441d-b053-d708eef12a94",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MaidPro Phoenix",
+      "category": "House cleaning",
+      "phone": "(602) 279-7900",
+      "website": "https://www.maidpro.com/phoenix",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1a1a7500-e3b7-4e7a-bd00-ee118fdc7470",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Brigade of Phoenix",
+      "category": "House cleaning",
+      "phone": "(602) 493-1333",
+      "website": "https://phoenix.maidbrigade.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "7c34b6eb-f79d-430c-994f-9af00d71a763",
+      "business_id": "6c3ffa1c-d68a-44b0-871b-148872c8b1e0",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d0d14f81-6157-4d78-b2db-f79719f6d408",
+      "business_id": "99bc2e18-59fd-40d6-9d40-f8f86dfbeddb",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c87439f6-3f7b-4554-a70b-743b8ad8c1ce",
+      "business_id": "9b140b91-70ff-4bc7-951e-63d6366b4683",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ef46ef63-1ae9-400c-a4d2-8b45b31ff487",
+      "business_id": "ad5b1d5b-82b8-457f-999f-65fd550a18c5",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8caeb66e-b4ba-4f17-a945-5c15e91de508",
+      "business_id": "88c239dc-fbd6-441d-b053-d708eef12a94",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f7b5142d-3423-4e79-95e3-6cb44d37ae6d",
+      "business_id": "1a1a7500-e3b7-4e7a-bd00-ee118fdc7470",
+      "title": "House cleaning in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

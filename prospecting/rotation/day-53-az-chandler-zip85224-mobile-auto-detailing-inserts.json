@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "76816061-6a2c-4913-a40a-4b66d562ce6f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Art of Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 847-8594",
+      "website": "https://artofautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0d97bb61-bf85-4774-adb8-28500c41c884",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Shine Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 799-7248",
+      "website": "https://cleanshinedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "509d4f84-a950-4d45-ac49-a12770647b66",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shining Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 890-7045",
+      "website": "https://www.shiningdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "34867612-66aa-42f2-874a-9a72ceafd69e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Elite Mobile Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 259-1895",
+      "website": "http://www.eliteautodetailaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ed1f4f9e-7309-4e5d-a098-5dfdb3f1a78b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Phenomenal Auto Care",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 819-3956",
+      "website": "https://www.phenomenalautocare.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d2ae6df3-c3e3-4a59-b85e-4064a3f98395",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Bearded Detailers",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 773-2695",
+      "website": "https://the-bearded-detailers.square.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85224"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9350676a-2477-4b24-ba59-bdfaa7088ad9",
+      "business_id": "76816061-6a2c-4913-a40a-4b66d562ce6f",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5532659c-d610-41be-a33f-528227f87d3b",
+      "business_id": "0d97bb61-bf85-4774-adb8-28500c41c884",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9e881ae6-b51c-49f1-b39f-d97f38de859a",
+      "business_id": "509d4f84-a950-4d45-ac49-a12770647b66",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7ac8416f-63c1-4675-9f42-3d7cd98de994",
+      "business_id": "34867612-66aa-42f2-874a-9a72ceafd69e",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "95f2ca9c-ef19-433b-9ab8-97fc866008a0",
+      "business_id": "ed1f4f9e-7309-4e5d-a098-5dfdb3f1a78b",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b950267f-405c-4f85-af9c-616f108019cd",
+      "business_id": "d2ae6df3-c3e3-4a59-b85e-4064a3f98395",
+      "title": "Mobile auto detailing in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

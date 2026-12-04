@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "96b5d22e-8f74-4cc0-b972-2c6a07885c37",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sudz Up Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(602) 760-6130",
+      "website": "https://www.sudzupgrooming.com/about",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fa3bc0ff-97cc-417e-931b-e17e2f3844df",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mobile Pet Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(602) 622-0510",
+      "website": "https://www.mobilepetgroomingaz.com/about",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c607b54c-fa1e-48e8-b648-8fffd8532a84",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dirty Paws LLC",
+      "category": "Mobile pet grooming",
+      "phone": "(480) 544-7457",
+      "website": "https://www.dirtypawsllc.org/contact.html",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4f088d63-553f-49a5-918e-7f5cfb0e78b5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cookies N Clean",
+      "category": "Mobile pet grooming",
+      "phone": "(602) 883-2130",
+      "website": "https://www.cookiesnclean.com/mobile-grooming/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4b7a620d-9f7c-4bc2-a3ad-35269020ebc0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cuddly Creations Pet Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(623) 979-3371",
+      "website": "https://cuddlycreationsllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d14c23a7-6f05-4825-98ac-2404754d7cb4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AZ Mobile Spaws",
+      "category": "Mobile pet grooming",
+      "phone": "(480) 399-3789",
+      "website": "https://www.azspaws.com/dog-grooming-phoenix",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6febd206-9ef2-4522-8502-d71ad6dc1adc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Zoomin Groomin West Valley Phoenix",
+      "category": "Mobile pet grooming",
+      "phone": "(623) 404-0998",
+      "website": "https://www.zoomingroomin.com/locations/arizona/west-valley-phoenix/areas-served/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85383"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2dbcdafb-9873-4178-a765-6cf2d00a4e46",
+      "business_id": "96b5d22e-8f74-4cc0-b972-2c6a07885c37",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "11cf5e81-0138-4d76-b8d3-e9f22b9fad09",
+      "business_id": "fa3bc0ff-97cc-417e-931b-e17e2f3844df",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "815c70e3-ff7f-4510-ba68-2688ee2a2da4",
+      "business_id": "c607b54c-fa1e-48e8-b648-8fffd8532a84",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "52db9331-3b3d-480a-b414-0e55d6d35311",
+      "business_id": "4f088d63-553f-49a5-918e-7f5cfb0e78b5",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6c5cba1a-1b0d-44c4-9fc5-727814348b3b",
+      "business_id": "4b7a620d-9f7c-4bc2-a3ad-35269020ebc0",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bdd37bc3-52dd-450d-9f2f-0243316963ff",
+      "business_id": "d14c23a7-6f05-4825-98ac-2404754d7cb4",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "024256d4-1a44-4ca4-866f-132e26e3c107",
+      "business_id": "6febd206-9ef2-4522-8502-d71ad6dc1adc",
+      "title": "Mobile pet grooming in Peoria",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

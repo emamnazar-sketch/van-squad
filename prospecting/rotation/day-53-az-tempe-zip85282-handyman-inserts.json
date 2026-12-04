@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "7dae302d-9f17-441a-8cd9-5b1a65e1a835",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tempe Handyman Pro",
+      "category": "Handyman",
+      "phone": "(480) 265-7565",
+      "website": "https://tempehandymanpro.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f295f554-8268-4376-adec-a477f6794107",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bleuwave Handyman",
+      "category": "Handyman",
+      "phone": "(480) 863-5975",
+      "website": "https://phoenixhandyman.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "eb955e24-7b5d-4ee8-8d00-472733e17f5f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Phoenix Handyman Services",
+      "category": "Handyman",
+      "phone": "(602) 833-2336",
+      "website": "https://www.handymanservicesphx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4c94c71c-29fb-4902-a1e7-e7d55a537383",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cowboys Handyman Service AZ LLC",
+      "category": "Handyman",
+      "phone": "(928) 940-5618",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dc36de88-1a26-41f3-9ac8-b44749327d0d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Right Hand Handyman",
+      "category": "Handyman",
+      "phone": "(623) 275-9886",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6face55d-6299-446e-b956-f0e9464c5497",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The HandyManBulance",
+      "category": "Handyman",
+      "phone": "(480) 528-4453",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1bc3f8e7-314f-4a46-9bf9-5117bc6feda7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Granny's Little Helper, LLC Handyman",
+      "category": "Handyman",
+      "phone": "(480) 516-2569",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85282"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f699d027-2d92-4d7b-b2ce-1a97dd3dda58",
+      "business_id": "7dae302d-9f17-441a-8cd9-5b1a65e1a835",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2a824d56-f395-4b79-80c8-64e36a26679a",
+      "business_id": "f295f554-8268-4376-adec-a477f6794107",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8665cd29-a5e2-47ea-a925-863cf4fceb45",
+      "business_id": "eb955e24-7b5d-4ee8-8d00-472733e17f5f",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "42743df5-2e60-46ef-9737-ff3fce6905ae",
+      "business_id": "4c94c71c-29fb-4902-a1e7-e7d55a537383",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0d6b7992-cbba-42b8-8c78-7559ff6d3504",
+      "business_id": "dc36de88-1a26-41f3-9ac8-b44749327d0d",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "db877e97-3bea-45e8-a1d6-18b845b0012a",
+      "business_id": "6face55d-6299-446e-b956-f0e9464c5497",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d9c45794-e573-458f-857a-9717109b7554",
+      "business_id": "1bc3f8e7-314f-4a46-9bf9-5117bc6feda7",
+      "title": "Handyman in Tempe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

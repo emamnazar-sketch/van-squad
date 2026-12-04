@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "8f5cde1b-531f-48b9-8fca-c59d0a5f6aec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Camelback Mobile Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 858-0892",
+      "website": "https://camelbackmobilecardetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0fb636b0-8292-4be6-8424-9b916ec3b614",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "D.I. Auto Care",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 233-1529",
+      "website": "https://www.cardetailingphoenix.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f5da8403-3292-4b13-9d45-2195d72db1f4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cactus Care Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 838-7206",
+      "website": "http://cactuscarecardetailingaz.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0d0b15f5-d0a0-44bc-9f38-f59065d6c557",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shine Design Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 378-9916",
+      "website": "https://shinedesignauto.com/phoenix/auto-detailing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e65df863-563c-4587-a328-8644e9d96761",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lusso Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 882-7485",
+      "website": "https://azlussodetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bbb5688b-a350-4194-8e15-496c792d8e55",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Splash Mobile Wash & Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 900-7157",
+      "website": "http://splashmobilewash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85044"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3c7ae8d0-3181-42f1-bfc2-7a17a022a373",
+      "business_id": "8f5cde1b-531f-48b9-8fca-c59d0a5f6aec",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "698d1b50-7e3a-4b7d-b1e4-b9889fde9112",
+      "business_id": "0fb636b0-8292-4be6-8424-9b916ec3b614",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "aaaa0a08-ed7f-4496-bb44-bcf827086ec0",
+      "business_id": "f5da8403-3292-4b13-9d45-2195d72db1f4",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fd5593b0-2b4f-4ca5-acd6-5ff819f6ce5f",
+      "business_id": "0d0b15f5-d0a0-44bc-9f38-f59065d6c557",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8bb7d1fa-5327-4b92-942c-d18454266478",
+      "business_id": "e65df863-563c-4587-a328-8644e9d96761",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7936db56-2c98-4237-aca3-3b983ae8ecf1",
+      "business_id": "bbb5688b-a350-4194-8e15-496c792d8e55",
+      "title": "Mobile auto detailing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

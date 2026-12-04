@@ -1,0 +1,148 @@
+{
+  "businesses": [
+    {
+      "id": "81db86b1-6655-4f9b-88cd-da411eca7701",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sixth Sense Cleaning",
+      "category": "House cleaning",
+      "phone": "(623) 526-7520",
+      "website": "https://www.sixthsensecleaning.com/surprise-az",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85374"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d665006d-bf08-42e4-8353-58d90f7104b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spotless House Cleaning",
+      "category": "House cleaning",
+      "phone": "(623) 321-4966",
+      "website": "https://spotlesshousecleaningaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85374",
+        "85387"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fca8c20f-92fa-4b21-8a9e-5907f6fff9bf",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cactus House Cleaning Services Surprise",
+      "category": "House cleaning",
+      "phone": "(602) 313-1462",
+      "website": "http://cactushousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85374"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "11f157ef-b9e8-4394-bfe6-f180435f649c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean 4 Less",
+      "category": "House cleaning",
+      "phone": "(602) 680-9990",
+      "website": "http://www.clean4less.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85374"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "74cdde3a-cc16-4dd0-bed9-1252f39cfc34",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cris's Cleaning Services, LLC",
+      "category": "House cleaning",
+      "phone": "(602) 574-3916",
+      "website": "https://crisscleaningservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85374",
+        "85379"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "e51538f4-7a56-4fd8-97d6-eb04a39e0a56",
+      "business_id": "81db86b1-6655-4f9b-88cd-da411eca7701",
+      "title": "House cleaning in Surprise",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94494e22-64f2-43f1-9be8-6d809bde0337",
+      "business_id": "d665006d-bf08-42e4-8353-58d90f7104b6",
+      "title": "House cleaning in Surprise",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2dbe7463-777c-4a22-a078-17f615ac4006",
+      "business_id": "fca8c20f-92fa-4b21-8a9e-5907f6fff9bf",
+      "title": "House cleaning in Surprise",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4322160a-3b4e-4912-98a3-818ef2f04abf",
+      "business_id": "11f157ef-b9e8-4394-bfe6-f180435f649c",
+      "title": "House cleaning in Surprise",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bd35ca30-e0dd-4af6-9eff-c908e70c2559",
+      "business_id": "74cdde3a-cc16-4dd0-bed9-1252f39cfc34",
+      "title": "House cleaning in Surprise",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

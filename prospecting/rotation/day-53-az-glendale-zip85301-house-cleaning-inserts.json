@@ -1,0 +1,203 @@
+{
+  "businesses": [
+    {
+      "id": "084af704-a6f4-4e8f-bfb9-4469fccc24d2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rita's House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(623) 463-0869",
+      "website": "https://www.ritas-cleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0c13012e-7d44-4243-b075-fd8ef983ec9e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of West Glendale/Avondale",
+      "category": "House cleaning",
+      "phone": "(623) 748-5075",
+      "website": "https://www.mollymaid.com/locations/west-glendale-avondale/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73c01cee-00a5-4927-937e-7997d43b646d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dirt Busters House Cleaning",
+      "category": "House cleaning",
+      "phone": "(623) 977-6725",
+      "website": "https://www.bookdirtbusters.com/glendale-az-house-cleaning-and-maid-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0178ea7d-c308-4bce-9085-9af5548487cb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Legion of Clean AZ",
+      "category": "House cleaning",
+      "phone": "(602) 892-4752",
+      "website": "https://legionofcleanaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1fb6338f-06d6-40a6-9e48-99d756e42335",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaning Authority - Northwest Valley",
+      "category": "House cleaning",
+      "phone": "(623) 552-4840",
+      "website": "https://www.thecleaningauthority.com/glendale/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301",
+        "85308"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "258b7775-1631-4a6f-bfcf-99829cf49828",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tiffany's Clean Sweep",
+      "category": "House cleaning",
+      "phone": "(402) 992-2453",
+      "website": "http://tiffanyscleansweep.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "75feceb7-efcf-4846-bd05-28790588ea2c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tip Top Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(602) 640-0421",
+      "website": "https://tiptopcleaningservicesllcaz.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "1083dafd-56e2-4187-ba38-755a7fb0ce0d",
+      "business_id": "084af704-a6f4-4e8f-bfb9-4469fccc24d2",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "aaf77560-ca1a-4a72-bff8-349ef8ef895b",
+      "business_id": "0c13012e-7d44-4243-b075-fd8ef983ec9e",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6f285d94-0cc0-4c6f-825f-2ae1a5fd9ac5",
+      "business_id": "73c01cee-00a5-4927-937e-7997d43b646d",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f19cacf6-238e-4f25-9e77-86683d02cf5e",
+      "business_id": "0178ea7d-c308-4bce-9085-9af5548487cb",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "990903e2-31db-40e0-9bcf-c868bb28a261",
+      "business_id": "1fb6338f-06d6-40a6-9e48-99d756e42335",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "11c02545-f66a-4fe9-babb-7ff0526f1489",
+      "business_id": "258b7775-1631-4a6f-bfcf-99829cf49828",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ff5c0682-9834-438b-b79f-6010f0c08267",
+      "business_id": "75feceb7-efcf-4846-bd05-28790588ea2c",
+      "title": "House cleaning in Glendale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "0dd018c3-d109-4b47-86c4-4b74bcb95005",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "McCombs Handyman Service",
+      "category": "Handyman",
+      "phone": "(928) 679-0392",
+      "website": "https://mccombshomereno.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c5426af6-4452-4db0-81db-510d46fa1959",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "PebbleCreek Home Services",
+      "category": "Handyman",
+      "phone": "(602) 613-5442",
+      "website": "https://pebblecreekhomeservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7257ac5a-91bf-415c-89a9-19980e00c0bf",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Acevedo Installs LLC",
+      "category": "Handyman",
+      "phone": "(480) 229-4791",
+      "website": "https://www.acevedoinstalls.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8b47789b-c16b-448d-9904-a9daf9f85573",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aloha Handyman Service",
+      "category": "Handyman",
+      "phone": "(602) 330-8837",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "064fe245-9546-4c4b-81e6-69c7b4240bdd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HandyFix Handyman Service",
+      "category": "Handyman",
+      "phone": "(623) 738-4590",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2e3ed58a-d478-4b38-a3bc-2842a4181b0e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Skinner and Son",
+      "category": "Handyman",
+      "phone": "(602) 510-5252",
+      "website": "https://skinnerandson.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f94e0d2c-ce92-496a-9d29-fe8c1c4017da",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bennett Bros. Handyman Services",
+      "category": "Handyman",
+      "phone": "(623) 518-1051",
+      "website": "https://bennettbroshandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85395"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "69cc1fbf-1cd9-47e7-b2a7-3652ba7f1c17",
+      "business_id": "0dd018c3-d109-4b47-86c4-4b74bcb95005",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6390d4f6-584e-44dd-b4b1-11f11ecf708d",
+      "business_id": "c5426af6-4452-4db0-81db-510d46fa1959",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "544dda9a-8df6-4f90-8358-2fcd164659ce",
+      "business_id": "7257ac5a-91bf-415c-89a9-19980e00c0bf",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4d4d3c5a-cf48-4389-9e7f-2a252971c828",
+      "business_id": "8b47789b-c16b-448d-9904-a9daf9f85573",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e52ae897-910e-4c21-9567-09a8e613b267",
+      "business_id": "064fe245-9546-4c4b-81e6-69c7b4240bdd",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c058b6d9-594f-4d55-be89-0d85a862c087",
+      "business_id": "2e3ed58a-d478-4b38-a3bc-2842a4181b0e",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "04627e2f-89df-4297-82d8-b47343bf46ea",
+      "business_id": "f94e0d2c-ce92-496a-9d29-fe8c1c4017da",
+      "title": "Handyman in Goodyear",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "businesses": [
+    {
+      "id": "15dd8b3f-b5da-4636-b6f4-16a87baa716d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "East Valley Maids",
+      "category": "House cleaning",
+      "phone": "(623) 777-6465",
+      "website": "https://eastvalleymaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257",
+        "85251"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1fd45b4f-8f80-4cac-8f5d-29d1ca9bbe1b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sun Valley Cleaners",
+      "category": "House cleaning",
+      "phone": "(623) 295-0506",
+      "website": "https://www.sunvalleycleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9418a3a1-f2da-4154-a5bb-0965ddfe5a10",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Bee Cleaning",
+      "category": "House cleaning",
+      "phone": "(480) 210-7070",
+      "website": "https://cleanbeehomecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c2f7a26a-0d55-43ba-a331-8ce0fc2b9294",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Neat N Tidy House Cleaning of Scottsdale",
+      "category": "House cleaning",
+      "phone": "(623) 400-6123",
+      "website": "https://phxhousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257",
+        "85251"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "591d307c-1604-4555-af54-a7f42e68570b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Palm Cleaning",
+      "category": "House cleaning",
+      "phone": "(480) 457-0848",
+      "website": "https://palm-cleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257",
+        "85251"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4115596a-a976-4f2a-b2b1-5afec23f1819",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pure Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(480) 238-2701",
+      "website": "http://purecleaningpros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257",
+        "85251"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "455b58c9-c65c-4db6-85de-2e970c8133b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Beat The Dust Cleaning",
+      "category": "House cleaning",
+      "phone": "(602) 668-6327",
+      "website": "https://www.beatthedustcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85257",
+        "85251"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9beb838f-34e0-45f8-bac8-5a172b53a9a1",
+      "business_id": "15dd8b3f-b5da-4636-b6f4-16a87baa716d",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ca8806b9-c52a-4fcc-a030-46739215922b",
+      "business_id": "1fd45b4f-8f80-4cac-8f5d-29d1ca9bbe1b",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ba8fd623-9507-4cf3-ab16-487c957ae9ec",
+      "business_id": "9418a3a1-f2da-4154-a5bb-0965ddfe5a10",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6b4c765a-0ccf-4766-9bca-460c3aed4c91",
+      "business_id": "c2f7a26a-0d55-43ba-a331-8ce0fc2b9294",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8dda4893-f60a-4ceb-957e-943b70590732",
+      "business_id": "591d307c-1604-4555-af54-a7f42e68570b",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "80bd6a03-61cf-4479-820c-aa9882f796f3",
+      "business_id": "4115596a-a976-4f2a-b2b1-5afec23f1819",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d294e32c-3b69-46ff-a638-4a4d7d2c97e2",
+      "business_id": "455b58c9-c65c-4db6-85de-2e970c8133b6",
+      "title": "House cleaning in Scottsdale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

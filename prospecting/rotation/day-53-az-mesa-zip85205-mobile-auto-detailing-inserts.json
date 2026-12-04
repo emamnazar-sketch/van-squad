@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "682ed196-7dfb-4499-ac6a-47719349e23a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Patriot Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 530-7637",
+      "website": "https://www.patriotautodetailing.org/locations/mesa-az/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bc2aca0c-9e97-4e73-b5a4-3653bf59c1a9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ShineCo Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 448-2888",
+      "website": "https://shinecoaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68666f4f-99d9-4f64-968f-a5bd3e533f54",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Biff's Automotive Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(480) 861-7150",
+      "website": "https://www.biffsautodetail.com/detailing-services-mesa-az",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "db6a524b-ad85-4ef7-bffc-dde4a5f01577",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Daniels Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 613-4971",
+      "website": "https://danieldetailingaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e4e6c64a-a0a5-4d8b-b18c-d1a83d814a3e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Beastman Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 550-1949",
+      "website": "https://beastmanautodetail.com/mesa-auto-detailing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c2a67570-5f8a-4cc9-b65a-75e50d67dd38",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunshine Detailing AZ",
+      "category": "Mobile auto detailing",
+      "phone": "(602) 618-7631",
+      "website": "https://sunshinedetailingaz.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "b9744290-31c9-4871-a9ac-d064081bacfa",
+      "business_id": "682ed196-7dfb-4499-ac6a-47719349e23a",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8568b14b-2aa1-4136-bb26-1fafb9a9776a",
+      "business_id": "bc2aca0c-9e97-4e73-b5a4-3653bf59c1a9",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1add6219-a53d-4e61-8337-cdb179b1cfe6",
+      "business_id": "68666f4f-99d9-4f64-968f-a5bd3e533f54",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "053e43ce-f838-48f3-ac04-15ea79adc623",
+      "business_id": "db6a524b-ad85-4ef7-bffc-dde4a5f01577",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "65fce00c-fff3-4058-b003-7201af1d279c",
+      "business_id": "e4e6c64a-a0a5-4d8b-b18c-d1a83d814a3e",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4ca9472d-eb69-4604-88a6-aa982c3a351b",
+      "business_id": "c2a67570-5f8a-4cc9-b65a-75e50d67dd38",
+      "title": "Mobile auto detailing in Mesa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "businesses": [
+    {
+      "id": "fd139140-9a59-4aac-9963-28d0da8c624e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Valley Pro Power Wash",
+      "category": "Pressure washing",
+      "phone": "(480) 269-0652",
+      "website": "https://www.valleypropowerwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8c0305b1-3d04-4b34-be3a-9f5e68e3629e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "SunsUp Cleaning Services",
+      "category": "Pressure washing",
+      "phone": "(480) 278-1219",
+      "website": "https://sunsupcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85003",
+        "85004",
+        "85006",
+        "85007",
+        "85008",
+        "85009",
+        "85012",
+        "85013",
+        "85014",
+        "85015",
+        "85016",
+        "85017",
+        "85018",
+        "85019",
+        "85020",
+        "85021",
+        "85022",
+        "85023",
+        "85024",
+        "85027",
+        "85028",
+        "85029",
+        "85031",
+        "85032",
+        "85033",
+        "85034",
+        "85035",
+        "85037",
+        "85040",
+        "85041",
+        "85042",
+        "85043",
+        "85044",
+        "85045",
+        "85048",
+        "85050",
+        "85051",
+        "85053",
+        "85054",
+        "85083",
+        "85085",
+        "85086"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9c337512-8394-4d22-b2d7-4794039aeba5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AZ Power Wash Pros",
+      "category": "Pressure washing",
+      "phone": "(602) 475-8777",
+      "website": "https://azpowerwashpros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9b752629-752e-4ed7-8c69-c9fad3f21d54",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A&R Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(623) 218-3530",
+      "website": "https://arpressurewashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f6e57609-f478-4505-844f-e44703dcbca7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AZ Pressure Wash",
+      "category": "Pressure washing",
+      "phone": "(480) 658-3605",
+      "website": "https://azpressurewashandwindows.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ab5d7322-c743-4cea-b16a-f9efa29ab9a4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AZ Power Clean",
+      "category": "Pressure washing",
+      "phone": "(623) 206-3940",
+      "website": "http://azpowerclean.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5831ac1e-17d8-4857-b964-f8da49cbaa1f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Surface Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(480) 298-3416",
+      "website": "https://cleansurfacepressurewashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5c0d5148-efd4-4d0a-b435-679a589d480a",
+      "business_id": "fd139140-9a59-4aac-9963-28d0da8c624e",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5da8be67-17b9-4626-b35f-7adbbdbb94b9",
+      "business_id": "8c0305b1-3d04-4b34-be3a-9f5e68e3629e",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f6694dd9-b9cd-4aa1-a75e-d6229df9a561",
+      "business_id": "9c337512-8394-4d22-b2d7-4794039aeba5",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2d6a1a01-d9dc-4fea-a652-015506023a93",
+      "business_id": "9b752629-752e-4ed7-8c69-c9fad3f21d54",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "967b8157-39e4-460a-8d19-8793fe98c2ca",
+      "business_id": "f6e57609-f478-4505-844f-e44703dcbca7",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c4851c4c-dc2b-40f8-8d25-95a67f7b590f",
+      "business_id": "ab5d7322-c743-4cea-b16a-f9efa29ab9a4",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e23c9e63-2421-4866-b522-0726f05570f4",
+      "business_id": "5831ac1e-17d8-4857-b964-f8da49cbaa1f",
+      "title": "Pressure washing in Phoenix",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

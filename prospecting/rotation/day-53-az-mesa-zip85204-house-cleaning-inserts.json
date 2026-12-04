@@ -1,0 +1,189 @@
+{
+ "businesses": [
+  {
+   "id": "ba04be98-9057-42d9-8474-5503be37ab24",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "LeBlanc Cleaning",
+   "category": "House cleaning",
+   "phone": "(833) 425-3261",
+   "website": "https://leblanccleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85204"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "62b807ff-7d12-417a-8828-0bfb143aace3",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Sun Life Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(480) 571-7707",
+   "website": "https://sunlifecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85204",
+    "85212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "a5a69a66-1f94-43e0-ae6e-e38b40c3a9c0",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Estela Cleaning Services LLC",
+   "category": "House cleaning",
+   "phone": "(480) 465-3282",
+   "website": "https://estelacleaningservices.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85204"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "abcd63f8-6348-4a99-ad99-fa04e6d52a43",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "AZ House Cleaner",
+   "category": "House cleaning",
+   "phone": "(928) 928-6243",
+   "website": "https://azhousecleaner.com/house-cleaning-services-mesa-az/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85201",
+    "85202",
+    "85203",
+    "85204",
+    "85205",
+    "85206",
+    "85207",
+    "85208",
+    "85209",
+    "85210",
+    "85212",
+    "85213",
+    "85215"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "3b12cbe1-a5f2-471b-ad0d-9e1830d8b16d",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Distinguished Manor House Cleaning",
+   "category": "House cleaning",
+   "phone": "(480) 253-9299",
+   "website": "https://www.dm-az.com/mesa",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85204",
+    "85213"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "8977e0e7-1afb-4f8f-b756-ea5eefac5e06",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Carnation Home Cleaning",
+   "category": "House cleaning",
+   "phone": "(480) 924-2096",
+   "website": "https://carnationhomecleaninginc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "85204",
+    "85205"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "f2ccb7d6-af93-4f72-a401-fe394badddbc",
+   "business_id": "ba04be98-9057-42d9-8474-5503be37ab24",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "396d8b91-8f70-4cb1-ab05-e84b7e37f8ad",
+   "business_id": "62b807ff-7d12-417a-8828-0bfb143aace3",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "14da1782-0a34-4927-b3f0-f1c4b6a0bc84",
+   "business_id": "a5a69a66-1f94-43e0-ae6e-e38b40c3a9c0",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "2fad1642-bbf2-406e-a3f4-3f603f5ad678",
+   "business_id": "abcd63f8-6348-4a99-ad99-fa04e6d52a43",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "778715e2-b146-4c84-99fe-1f6776448206",
+   "business_id": "3b12cbe1-a5f2-471b-ad0d-9e1830d8b16d",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "40314cb8-5b47-4580-af3d-6dba7e7f60de",
+   "business_id": "8977e0e7-1afb-4f8f-b756-ea5eefac5e06",
+   "title": "House cleaning in Mesa",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "b96f52ee-eb74-4aaa-9646-1b958fe04bd8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Valley Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(602) 888-2209",
+      "website": "https://www.thevalleymobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85323"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "82f78507-a11d-4308-bd96-b6422d208d13",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Puptunias Mobile Grooming LC",
+      "category": "Mobile pet grooming",
+      "phone": "(623) 272-5553",
+      "website": "https://sites.google.com/view/puptuniasgrooming/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85323"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a8e941a3-a78e-4279-b84b-d803d2115a52",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Woof Wagon Mobile Pet Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(602) 397-8493",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85323"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5d0582b9-1ea4-47a2-bc26-24927559d2cb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nails and Tails",
+      "category": "Mobile pet grooming",
+      "phone": "(623) 252-2519",
+      "website": "https://sites.google.com/view/nailsandtails/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85323"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9ab14797-c8c4-4a4c-a222-127ba1b47748",
+      "business_id": "b96f52ee-eb74-4aaa-9646-1b958fe04bd8",
+      "title": "Mobile pet grooming in Avondale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f083a7c5-b2c0-4353-a9b1-04df575222b6",
+      "business_id": "82f78507-a11d-4308-bd96-b6422d208d13",
+      "title": "Mobile pet grooming in Avondale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "68a089bc-ad10-4972-a776-4c4c37af5897",
+      "business_id": "a8e941a3-a78e-4279-b84b-d803d2115a52",
+      "title": "Mobile pet grooming in Avondale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5106bd9c-953c-491e-88bc-5b0e2218a8e6",
+      "business_id": "5d0582b9-1ea4-47a2-bc26-24927559d2cb",
+      "title": "Mobile pet grooming in Avondale",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

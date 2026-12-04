@@ -1,0 +1,230 @@
+{
+  "businesses": [
+    {
+      "id": "50673129-408b-4e74-a970-57161283fc2a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mammoth Services",
+      "category": "Handyman",
+      "phone": "(480) 788-6615",
+      "website": "https://www.mammothservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0d2e8b2f-fcbd-41d8-97be-add03554a10f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "NNS Maintenance LLC",
+      "category": "Handyman",
+      "phone": "(480) 699-0195",
+      "website": "http://www.nnsmaintenance.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "edf364c5-b25f-4d69-bdab-4b7ada0d4371",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ramage Repairs",
+      "category": "Handyman",
+      "phone": "(480) 864-3929",
+      "website": "https://www.ramagerepairs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "766e0c7a-bdbc-4c2e-8f48-14c2d6c76eba",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Roger That! Handyman Services Inc.",
+      "category": "Handyman",
+      "phone": "(480) 747-7444",
+      "website": "https://rogerthat-handyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "84fe6520-44ac-49bd-b1a6-3bd3cffbb407",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Craftsman Consulting LLC",
+      "category": "Handyman",
+      "phone": "(480) 227-8897",
+      "website": "http://www.craftsmanconsulting.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "54b83fda-7e61-482d-a1d7-dc1b09b136a9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Professional Home Repair",
+      "category": "Handyman",
+      "phone": "(480) 246-6011",
+      "website": "https://professionalhomerepairservice.com/gilbert/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "797077f8-58f1-465c-b72a-3015e1cf255d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Grayhawk Handyman",
+      "category": "Handyman",
+      "phone": "(480) 491-6000",
+      "website": "https://grayhawkhandyman.com/service-areas/gilbert",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "135ed29a-7737-45a3-9d89-f80dfa60f089",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Your Get It Done Guys",
+      "category": "Handyman",
+      "phone": "(480) 581-7565",
+      "website": "https://yourgetitdoneguys.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85295"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "a8cbc569-6a4a-4adc-a35f-86f9b4ff4bf3",
+      "business_id": "50673129-408b-4e74-a970-57161283fc2a",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9ade2deb-ee51-4cdf-8990-17734bf4724e",
+      "business_id": "0d2e8b2f-fcbd-41d8-97be-add03554a10f",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3a97f826-247d-4d3d-81d7-7be9011edabe",
+      "business_id": "edf364c5-b25f-4d69-bdab-4b7ada0d4371",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "49d7c1d4-b9b7-45aa-baf7-8300363aecbd",
+      "business_id": "766e0c7a-bdbc-4c2e-8f48-14c2d6c76eba",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8d147618-d04a-4cc6-8e7e-6d0bc43e37b6",
+      "business_id": "84fe6520-44ac-49bd-b1a6-3bd3cffbb407",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "92f89f52-9418-4761-a9ce-d3b860daae33",
+      "business_id": "54b83fda-7e61-482d-a1d7-dc1b09b136a9",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e2f4e944-997c-40c5-b11c-afe7603b26fc",
+      "business_id": "797077f8-58f1-465c-b72a-3015e1cf255d",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0b1e6752-c470-4252-9754-7868e5447bfb",
+      "business_id": "135ed29a-7737-45a3-9d89-f80dfa60f089",
+      "title": "Handyman in Gilbert",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

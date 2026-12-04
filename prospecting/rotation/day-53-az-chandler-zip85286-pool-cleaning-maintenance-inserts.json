@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "1b494ba2-1341-4ddd-bb8d-1b53ee829c0a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunset Pool Care",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 682-7986",
+      "website": "https://www.sunsetpoolcare.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "380cd11a-d99d-4659-882e-ad6843730810",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chandler Pool Service Pro",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 780-1403",
+      "website": "https://www.chandlerpoolservicepro.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b59211ff-0c57-4e33-8681-2bbd9e527535",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Larimar Pool Services",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 459-1825",
+      "website": "http://larimarpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a586f2f0-6de7-4c05-9c56-e228ae504f78",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aqua Cop Pool Service LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 586-8281",
+      "website": "https://www.aquacoppoolsaz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "91af0d09-7441-493c-8d94-a6cd27173c3b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lifestyle Pools LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 599-0269",
+      "website": "https://lifestyle-pools-llc.com/index.html",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "56c2739e-584e-427b-a307-4ccd2e137d18",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sonoran Breeze Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(480) 800-9175",
+      "website": "https://sonoranbreezepools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d3078562-bc32-412b-ba56-70dd033669c5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunflower Pools Service and Repair",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(623) 523-4636",
+      "website": "https://sunflowerpool.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "85286"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "8e19552c-6b5d-4e41-9829-a5b08badd3ae",
+      "business_id": "1b494ba2-1341-4ddd-bb8d-1b53ee829c0a",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "57cd9ed3-3d44-469c-b652-2d10d8b445bc",
+      "business_id": "380cd11a-d99d-4659-882e-ad6843730810",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "67b9882f-d95d-4392-9018-ba36cda4b4cf",
+      "business_id": "b59211ff-0c57-4e33-8681-2bbd9e527535",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e50c4d30-9f95-43ef-8fcf-e05aa18ec388",
+      "business_id": "a586f2f0-6de7-4c05-9c56-e228ae504f78",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "23608108-3f89-4507-8617-0a43530cbe3e",
+      "business_id": "91af0d09-7441-493c-8d94-a6cd27173c3b",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0fb1ae7b-fc4d-41b1-a6bf-57703131aae0",
+      "business_id": "56c2739e-584e-427b-a307-4ccd2e137d18",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b0a8f18b-281d-4e5a-9597-b432ac2af4f0",
+      "business_id": "d3078562-bc32-412b-ba56-70dd033669c5",
+      "title": "Pool cleaning & maintenance in Chandler",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
