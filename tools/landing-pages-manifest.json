@@ -320,6 +320,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/phoenix/",
+  "metro": "Phoenix",
+  "metroSlug": "phoenix",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/pittsburgh/",
   "metro": "Pittsburgh",
   "metroSlug": "pittsburgh",
@@ -1315,8 +1325,8 @@
   "metroSlug": "phoenix",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 2,
+  "count": 28,
+  "zips": 5,
   "blog": null
  },
  {
@@ -2755,8 +2765,8 @@
   "metroSlug": "phoenix",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 9,
-  "zips": 22,
+  "count": 40,
+  "zips": 43,
   "blog": "how-much-does-house-cleaning-cost-in-phoenix"
  },
  {
@@ -3855,8 +3865,8 @@
   "metroSlug": "phoenix",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 9,
-  "zips": 4,
+  "count": 27,
+  "zips": 7,
   "blog": "how-much-does-mobile-car-detailing-cost-in-phoenix"
  },
  {
@@ -4490,6 +4500,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-pet-grooming/phoenix/",
+  "metro": "Phoenix",
+  "metroSlug": "phoenix",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 11,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-pet-grooming/pittsburgh/",
   "metro": "Pittsburgh",
   "metroSlug": "pittsburgh",
@@ -4895,8 +4915,8 @@
   "metroSlug": "phoenix",
   "category": "Pool cleaning & maintenance",
   "categorySlug": "pool-cleaning-maintenance",
-  "count": 8,
-  "zips": 5,
+  "count": 22,
+  "zips": 66,
   "blog": "how-much-does-pool-cleaning-cost-in-phoenix"
  },
  {
@@ -5437,6 +5457,16 @@
   "categorySlug": "pressure-washing",
   "count": 14,
   "zips": 5,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/phoenix/",
+  "metro": "Phoenix",
+  "metroSlug": "phoenix",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 14,
+  "zips": 49,
   "blog": null
  },
  {
