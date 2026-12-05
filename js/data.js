@@ -2458,8 +2458,13 @@
     '85383': 'Peoria',
     '85387': 'Surprise',
     '85395': 'Goodyear',
-
-  };
+  '97201': 'Downtown Portland',
+  '97203': 'St. Johns, Portland',
+  '97205': 'Goose Hollow, Portland',
+  '97209': 'Pearl District, Portland',
+  '97210': 'Nob Hill, Portland',
+  '97239': 'South Waterfront, Portland',
+};
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
   var SERVICE_GROUPS = [

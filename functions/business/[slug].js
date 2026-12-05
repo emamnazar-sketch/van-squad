@@ -2463,8 +2463,13 @@ var ZIP_NAMES = {
     '85383': 'Peoria',
     '85387': 'Surprise',
     '85395': 'Goodyear',
-
-  };
+  '97201': 'Downtown Portland',
+  '97203': 'St. Johns, Portland',
+  '97205': 'Goose Hollow, Portland',
+  '97209': 'Pearl District, Portland',
+  '97210': 'Nob Hill, Portland',
+  '97239': 'South Waterfront, Portland',
+};
 /* --- Visibility build (2026-10-31): metros, primary city, blog cross-links.
    PREFIX_METRO mirrors tools/metro-map.mjs — keep the two in sync.
    A metro is keyed by the 3-digit ZIP prefix of a business's service ZIPs;
@@ -3099,10 +3104,11 @@ var ZIP_COORDS = {
   '96793':[20.8966,-156.5036],'96797':[21.3982,-158.0124],'96814':[21.2998,-157.8439],'96815':[21.2811,-157.8266],'96816':[21.2887,-157.8006],'96817':[21.3295,-157.8615],
   '96819':[21.3488,-157.8759],'96821':[21.2928,-157.7552],'96822':[21.3117,-157.8298],'96826':[21.2941,-157.8284],'97005':[45.4963,-122.8001],'97006':[45.5201,-122.8604],
   '97008':[45.456,-122.7996],'97015':[45.415,-122.52],'97027':[45.3899,-122.5902],'97030':[45.5154,-122.4203],'97078':[45.452,-122.7893],'97080':[45.4817,-122.4156],
-  '97086':[45.4446,-122.5372],'97123':[45.4984,-122.957],'97202':[45.484,-122.6365],'97204':[45.5181,-122.6745],'97206':[45.484,-122.5973],'97211':[45.5653,-122.6448],
-  '97212':[45.5441,-122.6423],'97213':[45.5373,-122.5987],'97214':[45.5142,-122.6364],'97215':[45.5143,-122.599],'97216':[45.5137,-122.5569],'97218':[45.56,-122.6001],
-  '97219':[45.458,-122.7074],'97220':[45.5411,-122.5566],'97222':[45.4373,-122.6147],'97223':[45.4403,-122.7793],'97224':[45.4094,-122.8014],'97229':[45.5483,-122.8276],
-  '97230':[45.5472,-122.5001],'97232':[45.5287,-122.6363],'97233':[45.5142,-122.4985],'97236':[45.4887,-122.5091],'97266':[45.4762,-122.5596],'97267':[45.4021,-122.6144],
+  '97086':[45.4446,-122.5372],'97123':[45.4984,-122.957],'97201':[45.5078,-122.6897],'97202':[45.484,-122.6365],'97203':[45.5889,-122.7347],'97204':[45.5181,-122.6745],
+  '97205':[45.5207,-122.6888],'97206':[45.484,-122.5973],'97209':[45.527,-122.6854],'97210':[45.5303,-122.7033],'97211':[45.5653,-122.6448],'97212':[45.5441,-122.6423],
+  '97213':[45.5373,-122.5987],'97214':[45.5142,-122.6364],'97215':[45.5143,-122.599],'97216':[45.5137,-122.5569],'97218':[45.56,-122.6001],'97219':[45.458,-122.7074],
+  '97220':[45.5411,-122.5566],'97222':[45.4373,-122.6147],'97223':[45.4403,-122.7793],'97224':[45.4094,-122.8014],'97229':[45.5483,-122.8276],'97230':[45.5472,-122.5001],
+  '97232':[45.5287,-122.6363],'97233':[45.5142,-122.4985],'97236':[45.4887,-122.5091],'97239':[45.4983,-122.6913],'97266':[45.4762,-122.5596],'97267':[45.4021,-122.6144],
   '98004':[47.6155,-122.2072],'98005':[47.615,-122.1663],'98006':[47.5614,-122.1552],'98007':[47.6174,-122.1426],'98008':[47.6115,-122.1162],'98101':[47.6114,-122.3305],
   '98102':[47.6302,-122.321],'98103':[47.6733,-122.3426],'98104':[47.6036,-122.3256],'98105':[47.6633,-122.3022],'98107':[47.6701,-122.3763],'98109':[47.6339,-122.3476],
   '98112':[47.6301,-122.2972],'98115':[47.6849,-122.2968],'98117':[47.6873,-122.3772],'98118':[47.5412,-122.275],'98119':[47.6379,-122.3643],'98121':[47.6151,-122.3447],
@@ -3321,7 +3327,7 @@ function pageShell(title, metaDesc, canonical, body, jsonLd, ogImage, headExtra)
     '<meta property="og:type" content="website">\n' +
     '<meta property="og:image" content="' + esc(ogImage || 'https://vansquads.com/img/logo.png') + '">\n' +
     '<link rel="icon" type="image/png" href="/img/favicon-512.png">\n' +
-    '<link rel="stylesheet" href="/css/styles.css?v=20261204e">\n' +
+    '<link rel="stylesheet" href="/css/styles.css?v=20261204f">\n' +
     (headExtra || '') +
     (jsonLd ? '<script type="application/ld+json">' + jsonLd + '</script>\n' : '') +
     '<style>' +
@@ -3558,7 +3564,7 @@ export async function onRequest({ request, env, params }) {
     '<script>(function(){' +
     'var box=document.getElementById("pv-email");if(!box)return;' +
     'var bid=box.getAttribute("data-business-id");if(!bid)return;' +
-    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261204e";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
+    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261204f";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
     'function loadLib(){return new Promise(function(res,rej){var s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";s.onload=res;s.onerror=rej;document.head.appendChild(s);});}' +
     'loadCfg().then(loadLib).then(function(){' +
     'if(!window.supabase||!window.VS_CONFIG)return null;' +

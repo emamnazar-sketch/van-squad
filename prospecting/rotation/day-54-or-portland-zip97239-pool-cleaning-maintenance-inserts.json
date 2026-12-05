@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "8e6be0ee-09f1-40e4-b964-e09207983177",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wet Kat Pool LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(503) 449-8881",
+      "website": "http://www.wetkatpool.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c9bac875-e9d6-4484-8196-825246d96a52",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Superb Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(971) 500-1876",
+      "website": "http://superbpoolservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1f11f7f0-7da0-4c44-867a-fd9eec8c7e23",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Neptune Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(503) 218-3305",
+      "website": "https://neptuneswimmingpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cadaeb27-4861-40a1-8f39-3bcfb2360eee",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Classic Pool Spa & Hearth",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(503) 656-0021",
+      "website": "https://www.classicpoolandspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e8b2b768-ee75-4aef-bbc8-ba54419daad8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Apollo Pools & Spas LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(503) 644-0556",
+      "website": "http://apollopools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "86323be6-b415-4cf5-905c-566fa832ee3e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Elevated Pool and Spa LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(503) 858-8732",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97239"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ea39d3bd-0993-4808-ad49-4f3ea13397f7",
+      "business_id": "8e6be0ee-09f1-40e4-b964-e09207983177",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0fab980d-080a-4c78-9405-9dd8e7ee0876",
+      "business_id": "c9bac875-e9d6-4484-8196-825246d96a52",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "08e9df32-e83b-48ec-9d1a-78522e8ca420",
+      "business_id": "1f11f7f0-7da0-4c44-867a-fd9eec8c7e23",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7e4737b3-648e-4f12-a5a4-65ee470e58d6",
+      "business_id": "cadaeb27-4861-40a1-8f39-3bcfb2360eee",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "420cc99a-3e03-4675-838b-2a5ea81e31e5",
+      "business_id": "e8b2b768-ee75-4aef-bbc8-ba54419daad8",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e21a2b86-5a21-4c4e-910a-b9811f533177",
+      "business_id": "86323be6-b415-4cf5-905c-566fa832ee3e",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "businesses": [
+    {
+      "id": "c79ce00a-9c89-4ca5-b83b-fcc3856e66b3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid In Oregon State",
+      "category": "House cleaning",
+      "phone": "(503) 403-9566",
+      "website": "https://maidinoregonstate.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1f64c14d-3834-4611-a88b-74e846b56f5a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dust Avengers",
+      "category": "House cleaning",
+      "phone": "(503) 479-8376",
+      "website": "https://www.dustavengers.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "895bcccb-f142-4f05-a01f-d71ad50b7a26",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Affinity",
+      "category": "House cleaning",
+      "phone": "(503) 852-9064",
+      "website": "https://cleanaffinity.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205",
+        "97214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d3def719-e878-4b95-8772-61ccaa8294f4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Neat Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(503) 702-0104",
+      "website": "https://neatcleaningpdx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205",
+        "97203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "af78ad79-6350-4c9c-be0c-5aa5a80ed961",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sparkling Palaces",
+      "category": "House cleaning",
+      "phone": "(503) 505-9130",
+      "website": "https://sparklingpalaces.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205",
+        "97214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4c4cfdb0-31b1-49dd-b65d-9f64cd4e2f45",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rise And Shine Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(503) 303-6990",
+      "website": "https://shine-this.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205",
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b1acab71-8a30-4a74-a5be-8bebf52f375c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Expert Cleaning Group LLC",
+      "category": "House cleaning",
+      "phone": "(971) 895-2816",
+      "website": "https://expertcleaninggroup.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "02efc803-f458-4f9d-a81e-766c6e96d6d0",
+      "business_id": "c79ce00a-9c89-4ca5-b83b-fcc3856e66b3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1655b760-a629-4bcc-9cb4-7602fefeaded",
+      "business_id": "1f64c14d-3834-4611-a88b-74e846b56f5a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8ca26983-1bc5-4832-995b-ed9305c344c8",
+      "business_id": "895bcccb-f142-4f05-a01f-d71ad50b7a26",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ccf1688f-4637-4264-b68b-b7c650719d29",
+      "business_id": "d3def719-e878-4b95-8772-61ccaa8294f4",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "66988222-267e-4823-9415-726629006e4b",
+      "business_id": "af78ad79-6350-4c9c-be0c-5aa5a80ed961",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "47422365-177b-4167-87f1-448805794d85",
+      "business_id": "4c4cfdb0-31b1-49dd-b65d-9f64cd4e2f45",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7c9b2479-945e-464e-9724-f6b2be87e7a2",
+      "business_id": "b1acab71-8a30-4a74-a5be-8bebf52f375c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

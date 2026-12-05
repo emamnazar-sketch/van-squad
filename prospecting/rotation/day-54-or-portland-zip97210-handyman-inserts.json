@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "f86e2efc-1fb7-480f-a82a-70508b2d73ee",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "EVN Handyman & Co",
+      "category": "Handyman",
+      "phone": "(503) 422-0863",
+      "website": "https://www.evnhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d7fec70d-bf90-4e9f-b7c3-361726f5f134",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "RiverCityDude",
+      "category": "Handyman",
+      "phone": "(503) 888-4597",
+      "website": "http://www.rivercitydude.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6fb0054e-0813-4942-bcca-e5c67f0050c4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Woodland Home Services",
+      "category": "Handyman",
+      "phone": "(503) 515-5610",
+      "website": "http://www.woodlandpdx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4c4dfde7-66e8-40f5-9a50-3420631f1068",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Portlandia Restoration and Home Maintenance",
+      "category": "Handyman",
+      "phone": "(971) 400-1509",
+      "website": "https://www.portlandiahm.com/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3ee116c5-341e-4c57-9ec3-95bf731e0098",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Happy Home Maintenance",
+      "category": "Handyman",
+      "phone": "(503) 673-2034",
+      "website": "https://www.happyhomemaintenance.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cdb59b39-b27b-437b-9368-49597580add1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ace Handyman Services Portland",
+      "category": "Handyman",
+      "phone": "(503) 468-6805",
+      "website": "https://www.acehandymanservices.com/offices/portland/city/portland_services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "92fa0d54-7501-40ce-bc4f-f57f0151746f",
+      "business_id": "f86e2efc-1fb7-480f-a82a-70508b2d73ee",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "889ff6e9-110e-4edf-a2b6-399a3520e9ba",
+      "business_id": "d7fec70d-bf90-4e9f-b7c3-361726f5f134",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "892815d6-12bc-4633-8b68-38db62925e45",
+      "business_id": "6fb0054e-0813-4942-bcca-e5c67f0050c4",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d2cd20e1-468d-4a37-9d6a-a1f84d7940da",
+      "business_id": "4c4dfde7-66e8-40f5-9a50-3420631f1068",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0dc0569b-217c-4720-af90-aae2a8f7399d",
+      "business_id": "3ee116c5-341e-4c57-9ec3-95bf731e0098",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b5cc102a-11c0-4b2f-b93c-87cc0d84d1ed",
+      "business_id": "cdb59b39-b27b-437b-9368-49597580add1",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

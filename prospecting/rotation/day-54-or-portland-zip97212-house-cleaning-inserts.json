@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "ef38210d-ae4a-4e64-8998-50ff0456e3d4",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Clean Sweep Services",
+   "category": "House cleaning",
+   "phone": "(503) 850-0753",
+   "website": "https://cleansweepservicesllc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "7c4744f8-ba6c-4df7-8998-daac2d674d56",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Domestica",
+   "category": "House cleaning",
+   "phone": "(503) 222-2334",
+   "website": "https://domesticaclean.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "a83c92fa-9381-470e-b342-d5e3528c0a3f",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Melissa Maid It",
+   "category": "House cleaning",
+   "phone": "(503) 893-4340",
+   "website": "https://melissamaidit.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "b9ab380a-cc5b-45b3-8e72-074fb68e20e8",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Condor Cleaning Service",
+   "category": "House cleaning",
+   "phone": "(503) 686-8414",
+   "website": "http://www.condorcleaningservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "c5e67707-fa5f-4060-a93c-cbb1a23fd03d",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Green Genie Magic Cleaning",
+   "category": "House cleaning",
+   "phone": "(971) 379-7956",
+   "website": "http://greengeniemc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "7e468d8f-6066-4abf-ba66-a2a44e0e68af",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Green Gloss Cleaners",
+   "category": "House cleaning",
+   "phone": "(503) 969-0419",
+   "website": "http://www.greenglosscleaners.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "97212"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "527c72ac-e196-4c61-b80b-aab3727ba1ac",
+   "business_id": "ef38210d-ae4a-4e64-8998-50ff0456e3d4",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f0e474ca-75c8-4b01-bccc-903a1444276f",
+   "business_id": "7c4744f8-ba6c-4df7-8998-daac2d674d56",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "745b5f37-e234-4da6-ab32-7b9b025ca507",
+   "business_id": "a83c92fa-9381-470e-b342-d5e3528c0a3f",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "836d7fd2-26dc-4cbd-b7d0-1d653e94292b",
+   "business_id": "b9ab380a-cc5b-45b3-8e72-074fb68e20e8",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "054a6d2a-059f-4815-8f80-404ddaa02934",
+   "business_id": "c5e67707-fa5f-4060-a93c-cbb1a23fd03d",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "ee9c4386-6073-48d0-b74b-dad7d6cfe7e1",
+   "business_id": "7e468d8f-6066-4abf-ba66-a2a44e0e68af",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "b1b91dac-a0a6-4b89-8057-05f4a74cc116",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Woofie's of SW Portland",
+      "category": "Mobile pet grooming",
+      "phone": "(503) 908-6826",
+      "website": "https://www.woofies.com/sw-portland/services/mobile-pet-grooming/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3ef0758d-19d0-4640-a86b-499a5748b07e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Serenity Mobile Grooming Spa LLC",
+      "category": "Mobile pet grooming",
+      "phone": "(971) 777-3537",
+      "website": "https://serenitymobilegroomingspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b0d5f3ea-69d1-4a67-901f-c630e2481e65",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Supple Paws Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(971) 427-9931",
+      "website": "https://supplepawsgrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f9a11bf8-9c8a-49c8-9230-6854a9b98760",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tail Swagger",
+      "category": "Mobile pet grooming",
+      "phone": "(503) 803-1053",
+      "website": "https://www.tailswaggerpdx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "98b7da62-58e0-47df-ad88-da3ca124be07",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Zen Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(503) 744-9650",
+      "website": "https://www.zenmobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2557e4d0-41c8-498a-b53e-7d68358f09a0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sweetpea Mobile Pet Spa",
+      "category": "Mobile pet grooming",
+      "phone": "(503) 719-1901",
+      "website": "https://sweetpeaspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "97201"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6eb99a1b-7ccd-452d-815a-7c3601653f4e",
+      "business_id": "b1b91dac-a0a6-4b89-8057-05f4a74cc116",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "84660799-ea3e-42c0-a0ab-58e32bce3d5c",
+      "business_id": "3ef0758d-19d0-4640-a86b-499a5748b07e",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f2cf1d2c-3578-4de7-b897-7e55f485b7c1",
+      "business_id": "b0d5f3ea-69d1-4a67-901f-c630e2481e65",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2f4e74e8-c74c-408c-b076-b3e794f878dd",
+      "business_id": "f9a11bf8-9c8a-49c8-9230-6854a9b98760",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a6ffa7dd-4eab-459b-8a73-c64a57767b54",
+      "business_id": "98b7da62-58e0-47df-ad88-da3ca124be07",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "331976f1-4917-426e-b904-2f927d1c6715",
+      "business_id": "2557e4d0-41c8-498a-b53e-7d68358f09a0",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
