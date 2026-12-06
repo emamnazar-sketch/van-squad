@@ -167,7 +167,7 @@
   "categorySlug": "deep-cleaning",
   "count": 13,
   "zips": 49,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/indianapolis/",
@@ -337,7 +337,7 @@
   "categorySlug": "deep-cleaning",
   "count": 5,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/sacramento/",
@@ -937,7 +937,7 @@
   "categorySlug": "handyman",
   "count": 23,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/handyman/huntington/",
@@ -1147,7 +1147,7 @@
   "categorySlug": "handyman",
   "count": 15,
   "zips": 9,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/handyman/milwaukee/",
@@ -1337,7 +1337,7 @@
   "categorySlug": "handyman",
   "count": 19,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/handyman/portland-maine/",
@@ -1355,8 +1355,8 @@
   "metroSlug": "portland",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 8,
-  "zips": 3,
+  "count": 26,
+  "zips": 11,
   "blog": "how-much-does-a-handyman-cost-in-portland"
  },
  {
@@ -2307,7 +2307,7 @@
   "categorySlug": "house-cleaning",
   "count": 19,
   "zips": 9,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/house-cleaning/huntington/",
@@ -2577,7 +2577,7 @@
   "categorySlug": "house-cleaning",
   "count": 23,
   "zips": 10,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/house-cleaning/milwaukee/",
@@ -2777,7 +2777,7 @@
   "categorySlug": "house-cleaning",
   "count": 20,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/house-cleaning/portland-maine/",
@@ -2795,8 +2795,8 @@
   "metroSlug": "portland",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 17,
-  "zips": 7,
+  "count": 54,
+  "zips": 18,
   "blog": "how-much-does-house-cleaning-cost-in-portland"
  },
  {
@@ -3557,7 +3557,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 20,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/huntington/",
@@ -3727,7 +3727,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 27,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/milwaukee/",
@@ -3877,7 +3877,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 17,
   "zips": 4,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/portland-maine/",
@@ -3895,8 +3895,8 @@
   "metroSlug": "portland",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 6,
-  "zips": 2,
+  "count": 36,
+  "zips": 7,
   "blog": "how-much-does-mobile-car-detailing-cost-in-portland"
  },
  {
@@ -4307,7 +4307,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 14,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/indianapolis/",
@@ -4387,7 +4387,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 12,
   "zips": 7,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/minneapolis/",
@@ -4517,7 +4517,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 5,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/portland-maine/",
@@ -4535,8 +4535,8 @@
   "metroSlug": "portland",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 6,
-  "zips": 22,
+  "count": 16,
+  "zips": 23,
   "blog": null
  },
  {
@@ -4767,7 +4767,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 15,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/indianapolis/",
@@ -4927,7 +4927,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 3,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/portland-maine/",
@@ -4937,6 +4937,16 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 5,
   "zips": 5,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/portland/",
+  "metro": "Portland",
+  "metroSlug": "portland",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 12,
+  "zips": 2,
   "blog": null
  },
  {
@@ -5277,7 +5287,7 @@
   "categorySlug": "pressure-washing",
   "count": 15,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-houston"
  },
  {
   "url": "https://vansquads.com/pressure-washing/indianapolis/",
@@ -5477,7 +5487,7 @@
   "categorySlug": "pressure-washing",
   "count": 10,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-pittsburgh"
  },
  {
   "url": "https://vansquads.com/pressure-washing/portland-maine/",
@@ -5495,8 +5505,8 @@
   "metroSlug": "portland",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 8,
-  "zips": 6,
+  "count": 20,
+  "zips": 8,
   "blog": "how-much-does-pressure-washing-cost-in-portland"
  },
  {
