@@ -1,0 +1,234 @@
+{
+  "businesses": [
+    {
+      "id": "7e87ee14-44a3-40b9-8de2-01dfa7bd33ea",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "On The Go Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 890-8258",
+      "website": "https://otgmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "31c8ff05-47ac-4040-8ff0-8148dbbad39f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Manas Shine Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 766-1389",
+      "website": "https://manasshinedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "65278b3f-9170-44d2-af38-aef642cc1dea",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Love's Auto Salon",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 444-5989",
+      "website": "http://lovesautosalon.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ed5e67e1-43d7-437f-933d-5cc4c7641bbd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sasquatch Mobile Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 486-0661",
+      "website": "https://sasquatchautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006",
+        "98004",
+        "98005",
+        "98007",
+        "98008"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "743b1248-e05c-41e4-acb1-023c8e9a3cf8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "North Star Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 257-7089",
+      "website": "https://northstarmobiledetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7e4a84ce-84b0-4083-a107-bf3533b6e7b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Starlight Auto Detailing & Ceramic Coating",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 249-1985",
+      "website": "https://www.starlightautodetailingwa.com/bellevue-auto-detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f6397da4-7543-4ae7-9838-47b299dcf6a5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Life Happens Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 465-4503",
+      "website": "https://www.lifehappensautodetailing.com/process",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0f9bb4c8-7798-4792-8f2a-85d9df0e986e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "L&M Pro Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 272-5358",
+      "website": "https://www.lmcardetailing.com/washington/bellevue/mobile-detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98006"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "7b7f15c6-8602-4174-b73c-e585a39e540e",
+      "business_id": "7e87ee14-44a3-40b9-8de2-01dfa7bd33ea",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "da8e9eae-5392-4583-8d28-e8d4d192ca0f",
+      "business_id": "31c8ff05-47ac-4040-8ff0-8148dbbad39f",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3a893b62-7ac6-4eea-8d59-b4fb603f5d6e",
+      "business_id": "65278b3f-9170-44d2-af38-aef642cc1dea",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "70c231f9-a373-4a19-905a-9436c544a295",
+      "business_id": "ed5e67e1-43d7-437f-933d-5cc4c7641bbd",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "625fb7a4-fef0-4ce6-b0bc-4d565197af63",
+      "business_id": "743b1248-e05c-41e4-acb1-023c8e9a3cf8",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4632dc0c-5270-44af-a479-6e1d272cd37d",
+      "business_id": "7e4a84ce-84b0-4083-a107-bf3533b6e7b6",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bd6671f2-75bd-41c3-8d0f-7da3c22d687d",
+      "business_id": "f6397da4-7543-4ae7-9838-47b299dcf6a5",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b3744570-10a6-460d-85f4-6cf10d5a353d",
+      "business_id": "0f9bb4c8-7798-4792-8f2a-85d9df0e986e",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

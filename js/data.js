@@ -2467,7 +2467,30 @@
   '97209': 'Pearl District, Portland',
   '97210': 'Nob Hill, Portland',
   '97239': 'South Waterfront, Portland',
-};
+    '98032': 'Kent',
+    '98033': 'Kirkland',
+    '98034': 'Kirkland',
+    '98039': 'Medina',
+    '98040': 'Mercer Island',
+    '98052': 'Redmond',
+    '98053': 'Redmond',
+    '98074': 'Sammamish',
+    '98075': 'Sammamish',
+    '98106': 'Seattle',
+    '98116': 'Seattle',
+    '98126': 'Seattle',
+    '98201': 'Everett',
+    '98204': 'Everett',
+    '98406': 'Tacoma',
+    '98407': 'Tacoma',
+    '98408': 'Tacoma',
+    '98444': 'Tacoma',
+    '98661': 'Vancouver',
+    '98662': 'Vancouver',
+    '98665': 'Vancouver',
+    '98682': 'Vancouver',
+    '98684': 'Vancouver'
+  };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
   var SERVICE_GROUPS = [

@@ -1,0 +1,175 @@
+{
+  "businesses": [
+    {
+      "id": "2688de3a-6fd2-4d22-acaf-d4d84e23d846",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Seattle Home & Boat",
+      "category": "Handyman",
+      "phone": "(206) 806-5636",
+      "website": "http://www.seattlehb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6f5b727b-c520-484b-a7d2-0d8c89f79c41",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "iGottaGuy",
+      "category": "Handyman",
+      "phone": "(206) 672-1001",
+      "website": "https://www.igottaguyseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d57817dc-066a-4c06-887d-c6567170390d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Services Seattle",
+      "category": "Handyman",
+      "phone": "(206) 491-3962",
+      "website": "https://handymanservicesseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bb41ce6a-8671-4a11-8757-43e97edd28e0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Skyline Handyman",
+      "category": "Handyman",
+      "phone": "(206) 606-3515",
+      "website": "https://skylinehandymanseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e7b3b98e-5f81-48e5-9b75-368a18458b43",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wally Home Helper",
+      "category": "Handyman",
+      "phone": "(206) 313-1560",
+      "website": "https://wallyhomehelper.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fdb43e2b-c03e-4c02-aecf-ccd0002f2c06",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Queen Anne Handyman",
+      "category": "Handyman",
+      "phone": "(206) 285-4356",
+      "website": "http://www.queenannehandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98107",
+        "98109"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "dbc219b7-81ca-4298-97f2-3c342b9b46f3",
+      "business_id": "2688de3a-6fd2-4d22-acaf-d4d84e23d846",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ae191497-a7d2-4a0a-a7b3-1bd3fb10151e",
+      "business_id": "6f5b727b-c520-484b-a7d2-0d8c89f79c41",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4ba5da0f-dfea-4933-96f3-6db06c331f03",
+      "business_id": "d57817dc-066a-4c06-887d-c6567170390d",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "421bd6b5-6e6a-4f22-90a4-2d7a6ad5dd12",
+      "business_id": "bb41ce6a-8671-4a11-8757-43e97edd28e0",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e9c69d80-692b-4aa9-afef-5dce5aef33a5",
+      "business_id": "e7b3b98e-5f81-48e5-9b75-368a18458b43",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8378beff-70a1-442a-9a9f-8b125226d0d9",
+      "business_id": "fdb43e2b-c03e-4c02-aecf-ccd0002f2c06",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

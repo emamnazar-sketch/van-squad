@@ -1,0 +1,206 @@
+{
+  "businesses": [
+    {
+      "id": "e4dc0a3f-1b85-4591-ab32-eaf425b0f7d3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Smart Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(253) 433-2355",
+      "website": "https://smartcleaningwa.com/kirkland-home/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033",
+        "98034"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ae2ee7b1-62a1-489c-b014-eff56faffdee",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Powerful Sponge",
+      "category": "House cleaning",
+      "phone": "(425) 830-5768",
+      "website": "http://www.powerfulsponge.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fb4acce7-a0ea-425c-bfef-0653ee5e6140",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Fresh Breeze LLC",
+      "category": "House cleaning",
+      "phone": "(206) 669-9594",
+      "website": "http://www.freshbreezemaid.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033",
+        "98034"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b5faad9d-7fb5-4120-b7d0-d15cb8430711",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Casa Limpa Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(425) 200-9015",
+      "website": "https://www.casalimpacleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033",
+        "98034"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73cc0750-566a-4012-b0e0-bb7f073dbc1c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "InsideOut Cleaning",
+      "category": "House cleaning",
+      "phone": "(425) 505-1611",
+      "website": "https://insideoutcleaning.us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033",
+        "98034"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c231bb18-5eb3-4956-9562-f4273a7a6c43",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "BEYOND25",
+      "category": "House cleaning",
+      "phone": "(425) 346-8323",
+      "website": "https://beyond25cleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "66cb12ac-b878-4a3f-8c82-7e48a2156c26",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ultimate Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(425) 445-0077",
+      "website": "https://ultimate-cleaningservice.com/kirkland-cleaning-service.html",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98033"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3e7722bf-fded-49a6-a078-178276e0360e",
+      "business_id": "e4dc0a3f-1b85-4591-ab32-eaf425b0f7d3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a90db2b1-7803-4c07-93d6-204b9b466401",
+      "business_id": "ae2ee7b1-62a1-489c-b014-eff56faffdee",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3ec50441-648f-4076-84f6-2ec48617a96d",
+      "business_id": "fb4acce7-a0ea-425c-bfef-0653ee5e6140",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "68a523e0-4253-48c7-a9e2-56cb602a952c",
+      "business_id": "b5faad9d-7fb5-4120-b7d0-d15cb8430711",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "33252236-862c-4621-bb3b-f0e9502e0a09",
+      "business_id": "73cc0750-566a-4012-b0e0-bb7f073dbc1c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e69a5f01-330c-475a-81e3-8014b916e248",
+      "business_id": "c231bb18-5eb3-4956-9562-f4273a7a6c43",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9d761883-901c-4e61-9fa3-6532d5fde221",
+      "business_id": "66cb12ac-b878-4a3f-8c82-7e48a2156c26",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

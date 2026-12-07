@@ -207,7 +207,7 @@
   "categorySlug": "deep-cleaning",
   "count": 4,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/milwaukee/",
@@ -355,8 +355,8 @@
   "metroSlug": "seattle",
   "category": "Deep cleaning",
   "categorySlug": "deep-cleaning",
-  "count": 6,
-  "zips": 5,
+  "count": 11,
+  "zips": 6,
   "blog": null
  },
  {
@@ -797,6 +797,16 @@
   "categorySlug": "handyman",
   "count": 5,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/everett/",
+  "metro": "Everett",
+  "metroSlug": "everett",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1470,6 +1480,16 @@
   "blog": "how-much-does-a-handyman-cost-in-santa-fe"
  },
  {
+  "url": "https://vansquads.com/handyman/seattle/",
+  "metro": "Seattle",
+  "metroSlug": "seattle",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 12,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/sioux-falls/",
   "metro": "Sioux Falls",
   "metroSlug": "sioux-falls",
@@ -1548,6 +1568,16 @@
   "count": 6,
   "zips": 1,
   "blog": "how-much-does-a-handyman-cost-in-tulsa"
+ },
+ {
+  "url": "https://vansquads.com/handyman/vancouver/",
+  "metro": "Vancouver",
+  "metroSlug": "vancouver",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 7,
+  "zips": 2,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/handyman/wasilla/",
@@ -2935,8 +2965,8 @@
   "metroSlug": "seattle",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 7,
-  "zips": 18,
+  "count": 32,
+  "zips": 25,
   "blog": null
  },
  {
@@ -3000,6 +3030,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/tacoma/",
+  "metro": "Tacoma",
+  "metroSlug": "tacoma",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 5,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/tampa/",
   "metro": "Tampa",
   "metroSlug": "tampa",
@@ -3056,6 +3096,16 @@
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 8,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/vancouver/",
+  "metro": "Vancouver",
+  "metroSlug": "vancouver",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
   "zips": 1,
   "blog": null
  },
@@ -4005,8 +4055,8 @@
   "metroSlug": "seattle",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 8,
-  "zips": 1,
+  "count": 25,
+  "zips": 7,
   "blog": "how-much-does-mobile-car-detailing-cost-in-seattle"
  },
  {
@@ -4040,6 +4090,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/tacoma/",
+  "metro": "Tacoma",
+  "metroSlug": "tacoma",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/tampa/",
   "metro": "Tampa",
   "metroSlug": "tampa",
@@ -4058,6 +4118,16 @@
   "count": 6,
   "zips": 1,
   "blog": "how-much-does-mobile-car-detailing-cost-in-tulsa"
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/vancouver/",
+  "metro": "Vancouver",
+  "metroSlug": "vancouver",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 6,
+  "zips": 1,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/virginia-beach/",
@@ -4595,8 +4665,8 @@
   "metroSlug": "seattle",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 5,
-  "zips": 1,
+  "count": 7,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4608,6 +4678,16 @@
   "count": 3,
   "zips": 1,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-tulsa"
+ },
+ {
+  "url": "https://vansquads.com/mobile-pet-grooming/vancouver/",
+  "metro": "Vancouver",
+  "metroSlug": "vancouver",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 6,
+  "zips": 1,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/albuquerque/",
@@ -4837,7 +4917,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 7,
   "zips": 20,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/milwaukee/",
@@ -5367,7 +5447,7 @@
   "categorySlug": "pressure-washing",
   "count": 8,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-miami"
  },
  {
   "url": "https://vansquads.com/pressure-washing/milwaukee/",
@@ -5575,8 +5655,8 @@
   "metroSlug": "seattle",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 7,
-  "zips": 5,
+  "count": 12,
+  "zips": 22,
   "blog": null
  },
  {

@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "48ac7739-4eac-4ee2-9f30-b30c7f348289",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Bark & Mane of Puget Sound",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(206) 295-2734",
+      "phone_verified": false,
+      "service_zips": [
+        "98126"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.barkandmane.com/pet-groomers/puget-sound-wa/"
+    },
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "947efdb4-59e2-4327-bab4-7e2d492fffd1",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "PNWGROOMS",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(206) 551-0275",
+      "phone_verified": false,
+      "service_zips": [
+        "98126"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://pnwgrooms.com/"
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "48ac7739-4eac-4ee2-9f30-b30c7f348289",
+      "id": "3935caaa-dd48-4527-bd80-c0a9062bcc99",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "business_id": "947efdb4-59e2-4327-bab4-7e2d492fffd1",
+      "id": "04bd6197-78c0-41f7-bd89-7f5decaa62f0",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    }
+  ]
+}

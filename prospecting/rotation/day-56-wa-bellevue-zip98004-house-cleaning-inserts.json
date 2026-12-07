@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "adab0f49-60d0-4c09-abde-8c51f8a01613",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "JenyClean Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(425) 800-6496",
+      "website": "https://jenyclean.com/cities/bellevue/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "576c8465-000f-4069-ab60-0907a3aa1b04",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bellevue Clean",
+      "category": "House cleaning",
+      "phone": "(425) 230-5343",
+      "website": "https://bellevueclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68fff8f5-04d0-4320-8ea8-11579254be64",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bellevue Cleaning Experts",
+      "category": "House cleaning",
+      "phone": "(425) 625-9950",
+      "website": "https://www.bellevuecleaningexperts.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "baee5ea3-fd01-417b-a95e-16ebec41f545",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Purple Maids",
+      "category": "House cleaning",
+      "phone": "(206) 913-2555",
+      "website": "https://thepurplemaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004",
+        "98005"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cdfc639c-6da2-407a-88b1-08f2127f158c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaners Kingdom",
+      "category": "House cleaning",
+      "phone": "(425) 675-1426",
+      "website": "https://cleanerskingdom.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cf5f39b8-5b80-48de-8365-bba718bfbc97",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Your Green Clean Crew",
+      "category": "House cleaning",
+      "phone": "(425) 310-4012",
+      "website": "https://www.yourgreencleancrew.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98004",
+        "98005"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3508c164-7783-47ae-a87f-57bcb9e2dddf",
+      "business_id": "adab0f49-60d0-4c09-abde-8c51f8a01613",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e1cb099e-bfcf-40dc-91c2-c2499fd182b5",
+      "business_id": "576c8465-000f-4069-ab60-0907a3aa1b04",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "394009e3-5ee1-4318-becb-e5ffa1c00652",
+      "business_id": "68fff8f5-04d0-4320-8ea8-11579254be64",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4c4931de-f6de-41b0-89d1-ad34daccfc56",
+      "business_id": "baee5ea3-fd01-417b-a95e-16ebec41f545",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0e518612-0f31-4a6f-80fa-c9d65d317685",
+      "business_id": "cdfc639c-6da2-407a-88b1-08f2127f158c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5b36d77c-d99f-421a-849f-2353f493ae96",
+      "business_id": "cf5f39b8-5b80-48de-8365-bba718bfbc97",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "businesses": [
+    {
+      "id": "4a81a871-95d7-482e-83b5-779e0b9da3bb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TJ Handyman Services, LLC",
+      "category": "Handyman",
+      "phone": "(360) 524-3508",
+      "website": "http://www.tjhandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "77c89cf3-2370-4662-b827-b81326d6f8d2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Pioneers",
+      "category": "Handyman",
+      "phone": "(360) 838-6731",
+      "website": "https://handypioneers.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "43378311-e27d-441a-8c57-c82cf8344fe7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Your Trusted Handyman LLC",
+      "category": "Handyman",
+      "phone": "(360) 773-4118",
+      "website": "http://yourtrustedhandyman.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73d17920-e387-4d19-bad0-b1038496ce68",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vadmahands LLC",
+      "category": "Handyman",
+      "phone": "(360) 583-2160",
+      "website": "http://vadmahands.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5e2efa09-ef40-4992-a51b-ab65b86be707",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Happy Family Handyman LLC",
+      "category": "Handyman",
+      "phone": "(564) 203-6691",
+      "website": "https://www.happyfamilyhandymanllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7bdc3fa9-0a6d-4051-a021-1d13017abd71",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Home Works Repair Service",
+      "category": "Handyman",
+      "phone": "(360) 397-0348",
+      "website": "https://homeworks.repair/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665",
+        "98662"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ef38b848-9be2-4950-b178-60b7b7937ea0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TTP Handymen",
+      "category": "Handyman",
+      "phone": "(360) 723-1556",
+      "website": "https://www.ttphandymen.com/home-repair-services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98665"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "fd6a86f8-6bd8-4f99-ae5e-8b88c6981bba",
+      "business_id": "4a81a871-95d7-482e-83b5-779e0b9da3bb",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6e919d09-a4d0-4c8d-86a3-f3974753236d",
+      "business_id": "77c89cf3-2370-4662-b827-b81326d6f8d2",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94995b47-39d7-4c49-9c34-bbe8bf1db8ee",
+      "business_id": "43378311-e27d-441a-8c57-c82cf8344fe7",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ebf6a993-6240-49bc-bf39-ecaa238d6a27",
+      "business_id": "73d17920-e387-4d19-bad0-b1038496ce68",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5da0c6c1-0012-405e-be79-c5d5856e21d5",
+      "business_id": "5e2efa09-ef40-4992-a51b-ab65b86be707",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a48e2ebf-ddc5-46e7-90bf-5bced06e5285",
+      "business_id": "7bdc3fa9-0a6d-4051-a021-1d13017abd71",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "653f901e-562f-4370-a0cc-20712286b273",
+      "business_id": "ef38b848-9be2-4950-b178-60b7b7937ea0",
+      "title": "Handyman service visit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

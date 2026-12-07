@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "f9ad67bb-5e52-42bb-baf9-db335db6f47b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr. Clean Shop & Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(360) 980-9086",
+      "website": "https://mrcleanmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f6d6cf89-82f9-455d-8bc4-5432d3af3d8f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AutoGliss Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(360) 688-6384",
+      "website": "http://autogliss.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "78858849-8f53-4937-8693-91ea59e83c28",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A.C Details",
+      "category": "Mobile auto detailing",
+      "phone": "(971) 292-8210",
+      "website": "https://acdetails.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3621459f-7e53-47b2-bfe3-01649eca6e41",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vancouver AMD",
+      "category": "Mobile auto detailing",
+      "phone": "(360) 702-1538",
+      "website": "https://vancouveramd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "24c63581-1571-4acb-866b-ad655e4e752c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DaytonDetails",
+      "category": "Mobile auto detailing",
+      "phone": "(360) 852-6024",
+      "website": "https://sites.google.com/view/daytondetails/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ea2d0382-0ae8-4716-a9cc-b5a40742c424",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Detailing Done Right LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(360) 200-7385",
+      "website": "http://autodetailingdoneright.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98682"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "86678777-92d0-4892-aa55-2d69e1a230db",
+      "business_id": "f9ad67bb-5e52-42bb-baf9-db335db6f47b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "eb43943c-828d-4272-91a7-fb9d4f766198",
+      "business_id": "f6d6cf89-82f9-455d-8bc4-5432d3af3d8f",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6f7dd672-705c-4371-9d36-312d0efa8043",
+      "business_id": "78858849-8f53-4937-8693-91ea59e83c28",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2c129e4b-87e1-4757-a9ec-175832cc884f",
+      "business_id": "3621459f-7e53-47b2-bfe3-01649eca6e41",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "10c5dacd-a360-4c63-8782-8ac222c05720",
+      "business_id": "24c63581-1571-4acb-866b-ad655e4e752c",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e4cc50cb-1500-492b-ad1e-378840dbff83",
+      "business_id": "ea2d0382-0ae8-4716-a9cc-b5a40742c424",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

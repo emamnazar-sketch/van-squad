@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "b4c6b9d4-e270-410c-b35d-723519198adc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rain City Maids",
+      "category": "House cleaning",
+      "phone": "(206) 678-1684",
+      "website": "https://www.raincitymaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ad6f43da-ba58-44ff-b8a8-76163f0057ae",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "April Lane's Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(206) 527-4290",
+      "website": "http://www.aprillanescleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bfa6f06b-f6ba-4eb3-9527-45f50660d26a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning Paradise LLC",
+      "category": "House cleaning",
+      "phone": "(425) 610-0241",
+      "website": "https://cleaningparadisellc.com/locations/seattle",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "128cdfca-728a-4a48-870e-6365a1f757f2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Seattle Green Cleaning Fairy",
+      "category": "House cleaning",
+      "phone": "(425) 943-9025",
+      "website": "https://www.seattlegreencleaningfairy.com/services/residential-cleaning-service",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101",
+        "98121"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6114cf15-f974-4334-b779-a898019ab3f7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Susan's Green Cleaning",
+      "category": "House cleaning",
+      "phone": "(206) 348-1971",
+      "website": "https://www.susansgreencleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b309f2ba-84f8-4fa5-9d6e-fe0843cfafb9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mop Mafia",
+      "category": "House cleaning",
+      "phone": "(206) 594-4477",
+      "website": "http://mopmafia.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98101",
+        "98121"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2a4bb896-776c-4b9b-a04b-65ebaf071b41",
+      "business_id": "b4c6b9d4-e270-410c-b35d-723519198adc",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b097a4fd-31be-47ba-aa92-10380a383225",
+      "business_id": "ad6f43da-ba58-44ff-b8a8-76163f0057ae",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d0f6fffc-5edf-400a-883c-a1ce576baa82",
+      "business_id": "bfa6f06b-f6ba-4eb3-9527-45f50660d26a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b4a3a567-f9f7-4aef-be2c-792fd8291a7c",
+      "business_id": "128cdfca-728a-4a48-870e-6365a1f757f2",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "16390ff5-4ceb-445b-ab3f-81bc2ead5072",
+      "business_id": "6114cf15-f974-4334-b779-a898019ab3f7",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0d8cb714-677a-4242-bbae-3e663226f6b9",
+      "business_id": "b309f2ba-84f8-4fa5-9d6e-fe0843cfafb9",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

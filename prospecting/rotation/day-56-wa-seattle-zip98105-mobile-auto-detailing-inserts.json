@@ -1,0 +1,258 @@
+{
+  "businesses": [
+    {
+      "id": "5d22c675-cb94-4454-a240-50e76305aedc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Steam Seattle Mobile Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 600-9858",
+      "website": "http://steamseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "879062a4-a101-47c1-badb-adbf8504af43",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cesar's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 329-5345",
+      "website": "https://cesarsdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fe694b62-2eb2-44c0-914e-e07eb05fbfc3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Eco Car Cafe",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 222-2710",
+      "website": "https://ecocarcafe.com/services/mobile-detail/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e74fe338-b2a6-4901-af3f-63d5776bae1c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pariona Luxury Mobile Car Wash",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 650-9718",
+      "website": "https://parionamobiledetailing.com/detailing/category/full-interior-exterior",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bf377f9b-742c-47e6-8144-124b9c07233a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Big's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 243-9155",
+      "website": "https://bigsmobile.com/services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d7109bd1-3283-450f-94c0-3280d51251fa",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wayra Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 350-6740",
+      "website": "http://www.wayraplace.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "de6b513e-1008-4a4a-bc06-02b4b15602c8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "5 Star Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 690-0346",
+      "website": "https://5starmobiledetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "690dfd8a-0be8-4e99-8207-b6f06346b955",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Seattle Super Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(206) 844-2577",
+      "website": "https://seattlesuperdetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a5693de9-69c2-40e5-98a6-222da3d02bd6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pro Detail Car Wash",
+      "category": "Mobile auto detailing",
+      "phone": "(425) 309-1120",
+      "website": "https://prodetailwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98105"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f1e73141-5da2-4acd-b1c6-027923e2626a",
+      "business_id": "5d22c675-cb94-4454-a240-50e76305aedc",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1f564152-25ef-4d22-91ad-f1a38b62b8e2",
+      "business_id": "879062a4-a101-47c1-badb-adbf8504af43",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "acb9970e-f7a1-428a-8e66-bdc927d7538e",
+      "business_id": "fe694b62-2eb2-44c0-914e-e07eb05fbfc3",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a9651721-f8cf-454c-9016-749224f146bf",
+      "business_id": "e74fe338-b2a6-4901-af3f-63d5776bae1c",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0ccd4b61-b2e8-4424-8725-8ede09c2808d",
+      "business_id": "bf377f9b-742c-47e6-8144-124b9c07233a",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b8ad14f4-9642-45f9-b6bf-35fd1c497f86",
+      "business_id": "d7109bd1-3283-450f-94c0-3280d51251fa",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5d45a11d-827e-4b65-845f-f5bfe41c969b",
+      "business_id": "de6b513e-1008-4a4a-bc06-02b4b15602c8",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "35774005-af3b-4eb1-b8ab-d39fe5053313",
+      "business_id": "690dfd8a-0be8-4e99-8207-b6f06346b955",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ef403904-f0af-487b-bbff-1da91e0c91a3",
+      "business_id": "a5693de9-69c2-40e5-98a6-222da3d02bd6",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

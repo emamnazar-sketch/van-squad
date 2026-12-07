@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "4c4b4f8a-a0db-4765-99a9-aab087617237",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "BBK Cleaners",
+      "category": "House cleaning",
+      "phone": "(425) 686-9903",
+      "website": "https://bbkcleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116",
+        "98126"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cad9a8ec-743d-4de1-ac70-9ad3c93592be",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ClearCoast Cleaning",
+      "category": "House cleaning",
+      "phone": "(206) 672-8403",
+      "website": "http://clearcoastcleaningwa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116",
+        "98106"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4d57684e-cc1a-4da3-97d3-29c2f516470a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning Services Seattle",
+      "category": "House cleaning",
+      "phone": "(206) 208-6962",
+      "website": "https://cleaningservicesseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ef62c07e-3e6e-46eb-9071-561f52530340",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Perfect Touch Cleaning",
+      "category": "House cleaning",
+      "phone": "(206) 391-0560",
+      "website": "http://www.perfecttouchcleaningseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c9482cbb-599e-41d8-8a74-1c622ee7abca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sparkling Clean Seattle",
+      "category": "House cleaning",
+      "phone": "(206) 279-3470",
+      "website": "https://www.sparklingcleanseattle.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f580ee3e-19f9-4a42-9cdb-de5dc305b91b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Four Seasons Cleaning",
+      "category": "House cleaning",
+      "phone": "(425) 821-4503",
+      "website": "https://fourspc.com/house-cleaning-seattle/west-seattle/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98116"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ae8b685e-c74e-4cbe-bb25-1049d338f457",
+      "business_id": "4c4b4f8a-a0db-4765-99a9-aab087617237",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c125581-5a73-42f8-ae38-90fde73c1337",
+      "business_id": "cad9a8ec-743d-4de1-ac70-9ad3c93592be",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "45dd38e7-ac1a-42e4-acbd-7fefbc6263ad",
+      "business_id": "4d57684e-cc1a-4da3-97d3-29c2f516470a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1aef5a45-2090-4566-9be8-e7d0d36dc95b",
+      "business_id": "ef62c07e-3e6e-46eb-9071-561f52530340",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1adcba49-610e-4aed-83c7-cd4cd71d5ea1",
+      "business_id": "c9482cbb-599e-41d8-8a74-1c622ee7abca",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bd53f10f-6b77-4649-a48b-849bffa0b5e4",
+      "business_id": "f580ee3e-19f9-4a42-9cdb-de5dc305b91b",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

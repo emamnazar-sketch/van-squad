@@ -100,7 +100,7 @@ var PREFIX_METRO = {
   '945': 'Oakland', '948': 'Oakland',
   '956': 'Sacramento', '957': 'Sacramento', '958': 'Sacramento',
   '970': 'Portland', '971': 'Portland', '972': 'Portland',
-  '980': 'Seattle', '981': 'Seattle', '984': 'Tacoma'
+  '980': 'Seattle', '981': 'Seattle', '984': 'Tacoma', '982': 'Everett', '986': 'Vancouver'
 };
 function xmlEsc(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

@@ -1,0 +1,162 @@
+{
+  "businesses": [
+    {
+      "id": "34b76901-fc99-4054-b077-ce4cbf3b9649",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Deep Water Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(206) 414-8499",
+      "website": "https://wapressurewashing.com/pressure-washing-seattle-wa/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98109",
+        "98101",
+        "98102",
+        "98103",
+        "98104",
+        "98107",
+        "98112",
+        "98117",
+        "98119",
+        "98121",
+        "98122",
+        "98039",
+        "98040",
+        "98052",
+        "98053",
+        "98074",
+        "98075"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "54dcddc0-1b6d-4309-a4a9-0436a5b18f8f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Seattle Surface Cleaners",
+      "category": "Pressure washing",
+      "phone": "(206) 503-3712",
+      "website": "https://www.seattlesurfacecleaners.com/pressure-washing-seattle/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98109"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cd837a4d-f6e8-41ec-a6c9-dc195168c444",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Seatown Pro Wash",
+      "category": "Pressure washing",
+      "phone": "(206) 900-8050",
+      "website": "https://seatownprowash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98109"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1136d4a6-f2be-454c-b40a-7f6007dc19b6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Number One Exteriors",
+      "category": "Pressure washing",
+      "phone": "(425) 448-6095",
+      "website": "https://numberoneexteriors.com/seattlepressurewashing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98109"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "91d3898d-1ab8-430a-a7d8-837c1ce0072a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rojo Moss Removal and Power Washing, LLC",
+      "category": "Pressure washing",
+      "phone": "(206) 228-7591",
+      "website": "https://www.rojomossremoval.com/pressure-washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "98109"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "213bfe8b-7dc8-4487-b57b-b3e099da118a",
+      "business_id": "34b76901-fc99-4054-b077-ce4cbf3b9649",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "714c2a10-03c2-4304-90bd-d45d5ab44586",
+      "business_id": "54dcddc0-1b6d-4309-a4a9-0436a5b18f8f",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ba5612bf-2f04-4303-9589-434ad99514f0",
+      "business_id": "cd837a4d-f6e8-41ec-a6c9-dc195168c444",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cc6a0950-269a-4167-8d1e-73ebb736e570",
+      "business_id": "1136d4a6-f2be-454c-b40a-7f6007dc19b6",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1a9c3385-faf9-446a-af87-bb15d752798d",
+      "business_id": "91d3898d-1ab8-430a-a7d8-837c1ce0072a",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
