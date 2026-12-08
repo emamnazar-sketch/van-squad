@@ -1,0 +1,330 @@
+[
+ {
+  "url": "https://vansquads.com/just-moved-in/atlanta/",
+  "metro": "Atlanta",
+  "metroSlug": "atlanta",
+  "companies": 51,
+  "zips": 36,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/austin/",
+  "metro": "Austin",
+  "metroSlug": "austin",
+  "companies": 56,
+  "zips": 29,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/baltimore/",
+  "metro": "Baltimore",
+  "metroSlug": "baltimore",
+  "companies": 58,
+  "zips": 42,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/birmingham/",
+  "metro": "Birmingham",
+  "metroSlug": "birmingham",
+  "companies": 19,
+  "zips": 6,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/boise/",
+  "metro": "Boise",
+  "metroSlug": "boise",
+  "companies": 27,
+  "zips": 4,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/boston/",
+  "metro": "Boston",
+  "metroSlug": "boston",
+  "companies": 44,
+  "zips": 22,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/charleston/",
+  "metro": "Charleston",
+  "metroSlug": "charleston",
+  "companies": 23,
+  "zips": 7,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/charlotte/",
+  "metro": "Charlotte",
+  "metroSlug": "charlotte",
+  "companies": 42,
+  "zips": 14,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/chicago/",
+  "metro": "Chicago",
+  "metroSlug": "chicago",
+  "companies": 43,
+  "zips": 25,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/columbus/",
+  "metro": "Columbus",
+  "metroSlug": "columbus",
+  "companies": 28,
+  "zips": 6,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/dallas-fort-worth/",
+  "metro": "Dallas–Fort Worth",
+  "metroSlug": "dallas-fort-worth",
+  "companies": 56,
+  "zips": 19,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/denver/",
+  "metro": "Denver",
+  "metroSlug": "denver",
+  "companies": 35,
+  "zips": 8,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/des-moines/",
+  "metro": "Des Moines",
+  "metroSlug": "des-moines",
+  "companies": 40,
+  "zips": 25,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/harrisburg/",
+  "metro": "Harrisburg",
+  "metroSlug": "harrisburg",
+  "companies": 21,
+  "zips": 12,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/hartford/",
+  "metro": "Hartford",
+  "metroSlug": "hartford",
+  "companies": 34,
+  "zips": 40,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/honolulu/",
+  "metro": "Honolulu",
+  "metroSlug": "honolulu",
+  "companies": 23,
+  "zips": 6,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/houston/",
+  "metro": "Houston",
+  "metroSlug": "houston",
+  "companies": 80,
+  "zips": 59,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/indianapolis/",
+  "metro": "Indianapolis",
+  "metroSlug": "indianapolis",
+  "companies": 34,
+  "zips": 38,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/kansas-city/",
+  "metro": "Kansas City",
+  "metroSlug": "kansas-city",
+  "companies": 36,
+  "zips": 14,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/las-vegas/",
+  "metro": "Las Vegas",
+  "metroSlug": "las-vegas",
+  "companies": 70,
+  "zips": 37,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/louisville/",
+  "metro": "Louisville",
+  "metroSlug": "louisville",
+  "companies": 20,
+  "zips": 7,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/miami/",
+  "metro": "Miami",
+  "metroSlug": "miami",
+  "companies": 46,
+  "zips": 33,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/milwaukee/",
+  "metro": "Milwaukee",
+  "metroSlug": "milwaukee",
+  "companies": 28,
+  "zips": 6,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/minneapolis/",
+  "metro": "Minneapolis",
+  "metroSlug": "minneapolis",
+  "companies": 25,
+  "zips": 6,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/nashville/",
+  "metro": "Nashville",
+  "metroSlug": "nashville",
+  "companies": 40,
+  "zips": 27,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/new-orleans/",
+  "metro": "New Orleans",
+  "metroSlug": "new-orleans",
+  "companies": 25,
+  "zips": 6,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/new-york/",
+  "metro": "New York",
+  "metroSlug": "new-york",
+  "companies": 62,
+  "zips": 50,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/newark/",
+  "metro": "Newark",
+  "metroSlug": "newark",
+  "companies": 14,
+  "zips": 6,
+  "steps": 3
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/northern-virginia/",
+  "metro": "Northern Virginia",
+  "metroSlug": "northern-virginia",
+  "companies": 37,
+  "zips": 30,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/oklahoma-city/",
+  "metro": "Oklahoma City",
+  "metroSlug": "oklahoma-city",
+  "companies": 40,
+  "zips": 15,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/omaha/",
+  "metro": "Omaha",
+  "metroSlug": "omaha",
+  "companies": 28,
+  "zips": 12,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/orlando/",
+  "metro": "Orlando",
+  "metroSlug": "orlando",
+  "companies": 36,
+  "zips": 43,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/philadelphia/",
+  "metro": "Philadelphia",
+  "metroSlug": "philadelphia",
+  "companies": 53,
+  "zips": 17,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/phoenix/",
+  "metro": "Phoenix",
+  "metroSlug": "phoenix",
+  "companies": 81,
+  "zips": 88,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/pittsburgh/",
+  "metro": "Pittsburgh",
+  "metroSlug": "pittsburgh",
+  "companies": 42,
+  "zips": 12,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/sacramento/",
+  "metro": "Sacramento",
+  "metroSlug": "sacramento",
+  "companies": 65,
+  "zips": 30,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/seattle/",
+  "metro": "Seattle",
+  "metroSlug": "seattle",
+  "companies": 42,
+  "zips": 24,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/st-louis/",
+  "metro": "St. Louis",
+  "metroSlug": "st-louis",
+  "companies": 18,
+  "zips": 10,
+  "steps": 5
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/tulsa/",
+  "metro": "Tulsa",
+  "metroSlug": "tulsa",
+  "companies": 19,
+  "zips": 6,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/wichita/",
+  "metro": "Wichita",
+  "metroSlug": "wichita",
+  "companies": 15,
+  "zips": 28,
+  "steps": 4
+ },
+ {
+  "url": "https://vansquads.com/just-moved-in/wilmington/",
+  "metro": "Wilmington",
+  "metroSlug": "wilmington",
+  "companies": 23,
+  "zips": 8,
+  "steps": 5
+ }
+]

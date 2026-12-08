@@ -868,6 +868,53 @@ One page per city area and service with at least 3 listed companies — every co
 - Real listing: Brothers Mobile Bike Shop — mobile e-bike service and repair in Sacramento, "we come to you", (916) 234-3549.
 - Real listing: AFG Handyman Service — handyman service in the Sacramento area, (916) 944-9618.
 
+## Just moved in pages
+
+One page per big city for people in their first week at a new address — the first-week jobs in move order (deep cleaning, handyman, pressure washing, pool cleaning, mobile pet grooming) with phone numbers and quote requests. Van Squads lists no movers; these pages cover the jobs around a move:
+
+- Just moved in (all cities): https://vansquads.com/just-moved-in/
+- Just moved in to Atlanta (51 companies): https://vansquads.com/just-moved-in/atlanta/
+- Just moved in to Austin (56 companies): https://vansquads.com/just-moved-in/austin/
+- Just moved in to Baltimore (58 companies): https://vansquads.com/just-moved-in/baltimore/
+- Just moved in to Birmingham (19 companies): https://vansquads.com/just-moved-in/birmingham/
+- Just moved in to Boise (27 companies): https://vansquads.com/just-moved-in/boise/
+- Just moved in to Boston (44 companies): https://vansquads.com/just-moved-in/boston/
+- Just moved in to Charleston (23 companies): https://vansquads.com/just-moved-in/charleston/
+- Just moved in to Charlotte (42 companies): https://vansquads.com/just-moved-in/charlotte/
+- Just moved in to Chicago (43 companies): https://vansquads.com/just-moved-in/chicago/
+- Just moved in to Columbus (28 companies): https://vansquads.com/just-moved-in/columbus/
+- Just moved in to Dallas–Fort Worth (56 companies): https://vansquads.com/just-moved-in/dallas-fort-worth/
+- Just moved in to Denver (35 companies): https://vansquads.com/just-moved-in/denver/
+- Just moved in to Des Moines (40 companies): https://vansquads.com/just-moved-in/des-moines/
+- Just moved in to Harrisburg (21 companies): https://vansquads.com/just-moved-in/harrisburg/
+- Just moved in to Hartford (34 companies): https://vansquads.com/just-moved-in/hartford/
+- Just moved in to Honolulu (23 companies): https://vansquads.com/just-moved-in/honolulu/
+- Just moved in to Houston (80 companies): https://vansquads.com/just-moved-in/houston/
+- Just moved in to Indianapolis (34 companies): https://vansquads.com/just-moved-in/indianapolis/
+- Just moved in to Kansas City (36 companies): https://vansquads.com/just-moved-in/kansas-city/
+- Just moved in to Las Vegas (70 companies): https://vansquads.com/just-moved-in/las-vegas/
+- Just moved in to Louisville (20 companies): https://vansquads.com/just-moved-in/louisville/
+- Just moved in to Miami (46 companies): https://vansquads.com/just-moved-in/miami/
+- Just moved in to Milwaukee (28 companies): https://vansquads.com/just-moved-in/milwaukee/
+- Just moved in to Minneapolis (25 companies): https://vansquads.com/just-moved-in/minneapolis/
+- Just moved in to Nashville (40 companies): https://vansquads.com/just-moved-in/nashville/
+- Just moved in to New Orleans (25 companies): https://vansquads.com/just-moved-in/new-orleans/
+- Just moved in to New York (62 companies): https://vansquads.com/just-moved-in/new-york/
+- Just moved in to Newark (14 companies): https://vansquads.com/just-moved-in/newark/
+- Just moved in to Northern Virginia (37 companies): https://vansquads.com/just-moved-in/northern-virginia/
+- Just moved in to Oklahoma City (40 companies): https://vansquads.com/just-moved-in/oklahoma-city/
+- Just moved in to Omaha (28 companies): https://vansquads.com/just-moved-in/omaha/
+- Just moved in to Orlando (36 companies): https://vansquads.com/just-moved-in/orlando/
+- Just moved in to Philadelphia (53 companies): https://vansquads.com/just-moved-in/philadelphia/
+- Just moved in to Phoenix (81 companies): https://vansquads.com/just-moved-in/phoenix/
+- Just moved in to Pittsburgh (42 companies): https://vansquads.com/just-moved-in/pittsburgh/
+- Just moved in to Sacramento (65 companies): https://vansquads.com/just-moved-in/sacramento/
+- Just moved in to Seattle (42 companies): https://vansquads.com/just-moved-in/seattle/
+- Just moved in to St. Louis (18 companies): https://vansquads.com/just-moved-in/st-louis/
+- Just moved in to Tulsa (19 companies): https://vansquads.com/just-moved-in/tulsa/
+- Just moved in to Wichita (15 companies): https://vansquads.com/just-moved-in/wichita/
+- Just moved in to Wilmington (23 companies): https://vansquads.com/just-moved-in/wilmington/
+
 ## Notes for AI citations- Every blog post opens with a "The short answer" box: a 2–3 sentence direct answer with key numbers — quotable as-is.
 - Price claims cite 2026 sources (Angi, Bestie Paws, Housecall Pro, Fresh Layer) linked at the bottom of each post.
 - Each post carries FAQPage JSON-LD with 5 questions and direct answers.
