@@ -1,5 +1,5 @@
 // Van Squads — "Just moved in" city pages.
-// Run: node tools/build-moved-in-pages.mjs --businesses <dump.json> [--version 20261208b]
+// Run: node tools/build-moved-in-pages.mjs --businesses <dump.json> [--version 20261208c]
 //   <dump.json> is a full active-businesses dump (id, name, category, phone,
 //   website, service_zips, logo_url, created_at; ordered by created_at asc) —
 //   the same dump tools/build-landing-pages.mjs takes.
@@ -24,7 +24,7 @@ function arg(name, dflt) {
   return i >= 0 ? args[i + 1] : dflt;
 }
 const dumpPath = arg('businesses', '');
-const VERSION = arg('version', '20261208b');
+const VERSION = arg('version', '20261208c');
 if (!dumpPath) { console.error('Missing --businesses <dump.json>'); process.exit(2); }
 
 const businesses = JSON.parse(fs.readFileSync(dumpPath, 'utf8'));
