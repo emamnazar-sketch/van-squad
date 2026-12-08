@@ -4,7 +4,7 @@ slug: how-much-does-pressure-washing-cost-in-seattle
 date: 2026-12-08
 category: Pressure washing
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Seattle, WA
 primary_keyword: "how much does pressure washing cost in Seattle"
