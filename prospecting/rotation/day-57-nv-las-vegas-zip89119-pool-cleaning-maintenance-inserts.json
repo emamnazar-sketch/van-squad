@@ -1,0 +1,264 @@
+{
+  "businesses": [
+    {
+      "id": "40b238d5-018b-4652-87be-715a185d0c53",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Alchemist Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 247-9522",
+      "website": "http://www.alchemistpool.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89102"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6f5cc3e5-6a2e-452e-b2a8-350ea8ef14a6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Big Blue Pool and Spa",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 846-9379",
+      "website": "http://www.bigbluepoolspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89121"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b202487f-748a-4143-a891-1721db10dc6f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Big George's Pool Care",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 596-5312",
+      "website": "https://www.biggeorgespoolcare.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "710edebd-2e8d-437d-ad7f-f9530a0135fa",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All In Pool Solutions",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 381-1966",
+      "website": "https://www.allinpools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5904ab45-d838-4469-a958-2042b25a3b50",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Complete Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(725) 305-5511",
+      "website": "https://www.completepoolserviceandrepairlasvegas.com/pool-maintenance-las-vegas",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dcc54161-1664-4361-acec-596edddb12a0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Las Vegas Pool Cleaning Services",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 436-7946",
+      "website": "http://www.thelasvegaspoolservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89117"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "207b8652-01ac-4d63-8d79-81042ca7eeec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Las Vegas Pool Bros",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 289-0142",
+      "website": "https://lasvegaspoolbros.com/pool-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7ef8f9bc-066e-48b2-9056-6750876903e5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pool Services Las Vegas",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 304-5000",
+      "website": "https://www.poolserviceslasvegas.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e7aad0e3-73fd-45d1-8a1d-a545637c9555",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kyzer Pool Service & Repair",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 803-4990",
+      "website": "https://kyzerpools.com/pool-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89119",
+        "89149"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "bb3c697e-c8db-439b-baae-f27899d7abdf",
+      "business_id": "40b238d5-018b-4652-87be-715a185d0c53",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3657e07c-3806-4a22-a958-7606a903208e",
+      "business_id": "6f5cc3e5-6a2e-452e-b2a8-350ea8ef14a6",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fd9083ca-82fa-447b-99ff-a332ade71686",
+      "business_id": "b202487f-748a-4143-a891-1721db10dc6f",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3b05d181-bdbd-40a8-adc9-618f1997649c",
+      "business_id": "710edebd-2e8d-437d-ad7f-f9530a0135fa",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4e5d73a2-0921-4f8a-9a97-db5e4d9081c5",
+      "business_id": "5904ab45-d838-4469-a958-2042b25a3b50",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4a95429a-f21a-48c2-bb4a-542269eef8ec",
+      "business_id": "dcc54161-1664-4361-acec-596edddb12a0",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1a02cf22-b272-42dd-b351-43e94c638184",
+      "business_id": "207b8652-01ac-4d63-8d79-81042ca7eeec",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ff3f4885-9aa6-441f-87aa-1bde81ba0768",
+      "business_id": "7ef8f9bc-066e-48b2-9056-6750876903e5",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c6742e7d-7aec-4f33-8fce-f67ede8692c7",
+      "business_id": "e7aad0e3-73fd-45d1-8a1d-a545637c9555",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

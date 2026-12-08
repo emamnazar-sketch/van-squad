@@ -1,0 +1,207 @@
+{
+  "businesses": [
+    {
+      "id": "17ea7f71-96bf-46ca-a297-e68055f6a938",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Avanti Green Eco Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 527-2111",
+      "website": "https://www.avantigreen.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101",
+        "89102"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5fa0727e-f278-4ce9-ad53-e43ab2bf3a5f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Immaculate Cleaning Experts",
+      "category": "House cleaning",
+      "phone": "(725) 577-2779",
+      "website": "https://immaculatecleaning702.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101",
+        "89148"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "27413968-e09a-41d9-9435-d8fe412f962e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaners 702",
+      "category": "House cleaning",
+      "phone": "(702) 444-2647",
+      "website": "https://www.cleanersoflasvegas.com/recurring-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "868d4d76-d12f-4d94-ac2d-943fe8989cab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean N' Go Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(702) 882-0058",
+      "website": "https://housecleanerslv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101",
+        "89031"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7ee0a1af-30a8-411f-8071-2896f3eb73b1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Merry Maids of West Las Vegas",
+      "category": "House cleaning",
+      "phone": "(702) 330-9776",
+      "website": "https://merrymaids.com/home-cleaners-west-las-vegas-nv",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101",
+        "89102"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "38fd1bb6-6988-4e59-8893-e63d3fa708b7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of Central Las Vegas",
+      "category": "House cleaning",
+      "phone": "(702) 904-8475",
+      "website": "https://www.mollymaid.com/locations/central-las-vegas/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101",
+        "89104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "defee741-ff69-431f-90a3-41dc17cbdac5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Essential Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 622-8383",
+      "website": "https://essentialcleaning702.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "178f78fe-70c0-446f-952b-de33dc97a2eb",
+      "business_id": "17ea7f71-96bf-46ca-a297-e68055f6a938",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ec40a513-dc76-463d-9950-6ff76dab20bc",
+      "business_id": "5fa0727e-f278-4ce9-ad53-e43ab2bf3a5f",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ec0564bd-8880-4a97-8af1-ed893ab2f0fd",
+      "business_id": "27413968-e09a-41d9-9435-d8fe412f962e",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "709b9847-bf54-404e-9b7f-df353421da15",
+      "business_id": "868d4d76-d12f-4d94-ac2d-943fe8989cab",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "116b7241-0db3-4ad0-b701-7d3d0df3d126",
+      "business_id": "7ee0a1af-30a8-411f-8071-2896f3eb73b1",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "476389c9-acdf-47c7-b681-09e42d3315b6",
+      "business_id": "38fd1bb6-6988-4e59-8893-e63d3fa708b7",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "63e23c4b-5738-410a-a9f9-f0da8ec69068",
+      "business_id": "defee741-ff69-431f-90a3-41dc17cbdac5",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

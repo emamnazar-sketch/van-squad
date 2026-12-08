@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "2a1cb441-93cf-4a43-bb6a-48d0f9d19e95",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Resilient Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 423-5870",
+      "website": "https://resilientautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ba3b8f90-5e1a-4f4e-a512-39803e613f9d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Alpha Pro Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 886-0401",
+      "website": "http://alphaprodetailinglv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "67de0c26-47cc-4f03-990e-3cac4d718256",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Brothers Car Wash Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(725) 228-7490",
+      "website": "https://cardetailingnv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "154b8989-8d2e-4224-b3be-ae228df6411c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Flawless Finish Detailing LV",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 902-0359",
+      "website": "https://flawlessfinishdetailinglv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7b0fe441-2812-4e7b-abd6-d83796c76df4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Immaculate Auto Detailing & Ceramic Coating",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 580-6168",
+      "website": "https://www.immaculateautodetailing.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4f7e76a5-d83a-4839-9b59-f8db32574364",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Attention Driven Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 613-8216",
+      "website": "https://attndrivendetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bfcb13d4-b515-46c1-b1d4-cc1916529cd4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Triple Platinum Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(702) 551-3460",
+      "website": "https://www.tripleplatinumdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89131"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f936e75e-4441-43b8-b928-ba471ebc7e35",
+      "business_id": "2a1cb441-93cf-4a43-bb6a-48d0f9d19e95",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cbbafb07-dc51-4e40-83eb-26ee8202d9cf",
+      "business_id": "ba3b8f90-5e1a-4f4e-a512-39803e613f9d",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "38aba054-4720-4a5b-853f-b69f562269e1",
+      "business_id": "67de0c26-47cc-4f03-990e-3cac4d718256",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7c1238cd-e9fd-40eb-b27a-2d9ab90c3932",
+      "business_id": "154b8989-8d2e-4224-b3be-ae228df6411c",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d0c9219c-7ad9-41dd-8279-dab80bdb9b7d",
+      "business_id": "7b0fe441-2812-4e7b-abd6-d83796c76df4",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "03c46dfa-a313-4cf7-a7d2-e591063d6f48",
+      "business_id": "4f7e76a5-d83a-4839-9b59-f8db32574364",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "66fbf57f-be3a-43d2-9a53-f3982698e4d9",
+      "business_id": "bfcb13d4-b515-46c1-b1d4-cc1916529cd4",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

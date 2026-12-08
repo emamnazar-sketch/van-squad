@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "c58550da-7c11-454b-8823-a33cd92af49f",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "At Your Door Mobile Pet Grooming",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(702) 831-2858",
+      "phone_verified": false,
+      "service_zips": [
+        "89110"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://atyourdoorlv.com/"
+    },
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "5a652a28-e6d0-4bc0-b75d-299b4cdc0045",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Whitney's Paw-Lished Pets Mobile Grooming",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(702) 501-5102",
+      "phone_verified": false,
+      "service_zips": [
+        "89110"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://pawlishedpetslv.com/"
+    },
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "10cb5aa5-9146-4be7-8381-bf86ff85f4b5",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Furry Land of Las Vegas",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(702) 227-0154",
+      "phone_verified": false,
+      "service_zips": [
+        "89110"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://furryland.us/locations/Las-Vegas-mobile-pet-groomers/"
+    },
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "eaf13cc1-e1b4-4f52-a45c-f02a4e6c9ed8",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Bark Of The Town Mobile Grooming",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(702) 481-2214",
+      "phone_verified": false,
+      "service_zips": [
+        "89110"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": ""
+    },
+    {
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "d0893986-ed89-4fee-8fc5-0bb9dfde8144",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "You Dirty Dog Mobile Pet Spa",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(702) 417-4777",
+      "phone_verified": false,
+      "service_zips": [
+        "89110"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": ""
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "c58550da-7c11-454b-8823-a33cd92af49f",
+      "id": "bc622283-7b0d-4e24-a8a5-8e261b5d54a2",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "business_id": "5a652a28-e6d0-4bc0-b75d-299b4cdc0045",
+      "id": "40b45d16-a472-46b7-8a9f-53840b12bdcb",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "business_id": "10cb5aa5-9146-4be7-8381-bf86ff85f4b5",
+      "id": "ce7e5568-4ccb-4319-aa50-82a1652228d5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "business_id": "eaf13cc1-e1b4-4f52-a45c-f02a4e6c9ed8",
+      "id": "31bf7146-9c0b-4ffc-a6c3-b9271c594be0",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "business_id": "d0893986-ed89-4fee-8fc5-0bb9dfde8144",
+      "id": "b7d8396e-4e14-4138-9a22-67e007e3429e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    }
+  ]
+}

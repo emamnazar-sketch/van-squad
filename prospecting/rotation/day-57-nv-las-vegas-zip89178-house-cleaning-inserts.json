@@ -1,0 +1,151 @@
+{
+  "businesses": [
+    {
+      "id": "ec66889f-6d99-49b7-ae13-78d3c38ac4fb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaning Authority - Las Vegas",
+      "category": "House cleaning",
+      "phone": "(702) 727-1650",
+      "website": "https://www.thecleaningauthority.com/lasvegas/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89178",
+        "89141",
+        "89183"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e3cca8e6-fc46-497b-97d3-b23065403886",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AUSSIE GOT IT",
+      "category": "House cleaning",
+      "phone": "(725) 294-1117",
+      "website": "https://aussiegotit.com/las-vegas/house-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89178"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7c75b759-85e1-4b20-99b7-0326712a33fd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "GlennMo Home Services",
+      "category": "House cleaning",
+      "phone": "(725) 726-3565",
+      "website": "https://www.clarkcountyhousecleaning.com//locations/spring-valley",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89178",
+        "89179",
+        "89141"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "be56b667-a258-4e0b-842e-bddc0739efa2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Stride Cleaning",
+      "category": "House cleaning",
+      "phone": "(725) 777-4408",
+      "website": "https://www.stridecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89178"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "29e3ba5c-c71c-4e08-8ea2-c2af2e2083ee",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Osorio's Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(725) 577-5517",
+      "website": "https://osorioscleaningservicellc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89178",
+        "89183"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cd540bd3-d23b-4164-a3d2-faa281a0ada1",
+      "business_id": "ec66889f-6d99-49b7-ae13-78d3c38ac4fb",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f52e1cc7-4ed8-4919-859e-cbe0e36717a3",
+      "business_id": "e3cca8e6-fc46-497b-97d3-b23065403886",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "53743ed3-1123-446d-8122-0d4940a632de",
+      "business_id": "7c75b759-85e1-4b20-99b7-0326712a33fd",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "878f00c5-6df7-47b2-9c60-d1247385a691",
+      "business_id": "be56b667-a258-4e0b-842e-bddc0739efa2",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cb8a0f19-fadd-4fb4-a5d7-c03524d56434",
+      "business_id": "29e3ba5c-c71c-4e08-8ea2-c2af2e2083ee",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

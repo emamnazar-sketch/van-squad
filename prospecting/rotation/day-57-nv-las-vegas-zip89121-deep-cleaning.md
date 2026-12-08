@@ -1,0 +1,42 @@
+# Rotation Day 57 — Nevada: Las Vegas × Deep cleaning × ZIP 89121
+
+- Researched: 2026-12-08 (nightly rotation, Day 57, Rotation 2)
+- Cell note: ZIP 89121 is Las Vegas, NV (Paradise / east Las Vegas, around E Flamingo Rd and E Tropicana Ave). Deep cleaning is performed inside the customer's home — confirmed per business from its own materials below (each own site explicitly lists deep cleaning / deep cleans for homes). Category label "Deep cleaning" verified in ~/workspace/van-squad/js/data.js SERVICE_GROUPS ("Deep cleaning", blurb "Top-to-bottom one-time cleans.").
+- Sources: each business's own website first, then public listings (Google Business). Public information only.
+- All entries are UNVERIFIED / UNCLAIMED seed data for the Van Squads directory. Phone numbers were taken from public sources; never invented.
+- Status: PREPARED, NOT INSERTED — batch files only; the coordinator inserts centrally.
+- Count note: 5 businesses qualified. Five otherwise-qualifying Las Vegas deep-cleaning operators were already in the live DB (including tonight's wave-1 inserts) and were skipped (see Dedupe skips). No weak listings were padded in.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + one-line reason | Source URL | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|---|
+| Task Snob Services LLC | (725) 227-7277 | Deep cleaning | Las Vegas | https://www.tasksnobservices.com/ | info@tasksnobservices.com — https://www.tasksnobservices.com/ | High — own site is addressed at 3838 Raymert Dr, Suite 203, Las Vegas, NV 89121 (the target ZIP itself) and says "Whether you need a deep clean, a recurring weekly or biweekly cleaning, or a move in and move out cleaning we have you covered" for residential customers; phone and email printed on its own homepage | https://www.tasksnobservices.com/ | No exact name/phone match in /tmp/all_active.json (4,976 active, refreshed incl. tonight's wave-1 Las Vegas inserts) or in any prospecting file (checked by name and phone) |
+| Full Cleaning LV | (725) 263-5456 | Deep cleaning | Las Vegas | https://www.fullcleaninglv.com/ | fullcleaninglv@gmail.com — https://www.fullcleaninglv.com/ | High — own site lists "DEEP CLEANING" as a named service with its own full checklist, and prints its address as 3512 Haverford Avenue, Las Vegas, NV 89121-3538 (the target ZIP itself) with phone +17252635456 and its email on the same page | https://www.fullcleaninglv.com/ | No exact name/phone match in /tmp/all_active.json (4,976 active) or in any prospecting file (checked by name and phone) |
+| Cobalt Clean | (702) 518-5312 | Deep cleaning | Las Vegas | https://cobaltcleanlv.com/ | support@cobaltcleanlv.com — https://cobaltcleanlv.com/ | Medium — locally owned Las Vegas operator (own site stresses it answers "to our neighbors, not a franchise handbook"); own site's service menu lists "Deep Cleaning" as a named service and its FAQ describes deep cleans that "reset your whole home"; phone and email printed on its own site; serves the greater Las Vegas Valley | https://cobaltcleanlv.com/ | No exact name/phone match in /tmp/all_active.json (4,976 active) or in any prospecting file (checked by name and phone) |
+| Las Vegas Pro Cleaners LLC | (702) 742-9572 | Deep cleaning | Las Vegas | https://www.lasvegasprocleanersllc.com/deep-clean-services-las-vegas | — none published that could be verified | Medium — own dedicated page is titled "First-Time Deep Cleaning Services in Las Vegas" and repeatedly prints "Call 702-742-9572" on that page; own site says it serves Las Vegas, Henderson, Summerlin, North Las Vegas, and surrounding communities | https://www.lasvegasprocleanersllc.com/deep-clean-services-las-vegas | No exact name/phone match in /tmp/all_active.json (4,976 active) or in any prospecting file (checked by name and phone) |
+| Salt and Slate Cleaning Company | (725) 777-1406 | Deep cleaning | Las Vegas | https://www.saltandslatecleaning.com/locations/nevada/ | — none recorded (email shown only in masked/protected form on the fetched site pages — never guessed) | Medium — own Nevada page offers homeowners "a deep clean for a more detailed visit" alongside recurring house cleaning and says it serves Las Vegas in the Las Vegas Valley; its Las Vegas office (3930 University Center Dr, Suite 807, Las Vegas, NV 89119, adjacent to 89121) and Las Vegas phone (725) 777-1406 are printed on its own site pages; multi-state operator with a local Las Vegas office | https://www.saltandslatecleaning.com/locations/nevada/ | No exact name/phone match in /tmp/all_active.json (4,976 active) or in any prospecting file (checked by name and phone) |
+
+## Dedupe skips (qualifying businesses NOT used — same name or same phone already in the live DB)
+
+- Queen of Maids — (702) 553-3809 — SKIPPED: own deep-cleaning page explicitly lists ZIP 89121 among its Las Vegas ZIPs served, BUT the business is already in the live DB (/tmp/all_active.json, 4,976 rows incl. tonight's wave-1 inserts). Same name + same phone = skip. Lead not re-collected.
+- Avanti Green Eco Cleaning — (702) 527-2111 — SKIPPED: own site offers a deep clean for Las Vegas & Henderson homes, BUT already in the live DB (same name + same phone). Lead (customerservice@avantigreen.com) not re-collected.
+- Superb Maids — (702) 721-8858 — SKIPPED: offers deep cleans in Las Vegas, BUT already in the live DB (same name + same phone).
+- Immaculate Cleaning Experts — (725) 577-2779 — SKIPPED: already in the live DB (same name + same phone).
+- Clean and Mean Services LLC — (702) 867-5490 — SKIPPED: already in the live DB (same name + same phone).
+
+## Excluded (checked, did not pass the gates)
+
+- Charlie's Maid Services — EXCLUDED: conflicting identity — the Google listing gives phone (702) 804-2828, while its own website header gives (702) 628-1068 and a janitorial-services email; no single verifiable phone could be settled, and a residential deep-cleaning offer could not be confirmed from the own-site material that could be fetched.
+- Pro Clean Solutions — EXCLUDED: conflicting phones — the Google listing gives (725) 777-8602, while its own website footer gives (725) 255-3081; no single verifiable phone could be settled.
+- Cleaning Bandits — EXCLUDED: conflicting phones — a public listing gives (725) 254-8230, while its own contact page gives (661) 514-7324; no deep-cleaning service could be confirmed from its own materials either.
+- Vegas Maid Pros — EXCLUDED: books only through an (833) toll-free number and its own site's contact email sits on a different domain (cleanhomesos.com) — multi-area template / matching-style operation, not a single local operator confirmed for this cell.
+- Las Vegas Maid (thelasvegasmaid.com) — EXCLUDED: own site offers a "Restorative Deep Clean" for homes, but publishes no phone at all ("No phone tag", instant-quote only) — no verifiable public phone.
+- The Cleaning Authority, The Maids, MaidPro, Merry Maids, Molly Maid, Two Maids — EXCLUDED: national franchise brands.
+- The House Cleaning Squad — EXCLUDED: own site is built around multifamily/commercial property cleaning; residential deep cleaning in customers' homes could not be confirmed from its own materials.
+- Virignack Facility Solutions — EXCLUDED: own site leads with commercial cleaning for offices/medical/dental; a residential deep-cleaning offer could not be confirmed from its own materials.
+- Tormar Cleaning Services — EXCLUDED: own homepage centres on commercial/hotel cleaning; a residential deep-cleaning offer could not be confirmed from the own-site material that could be fetched.
+- Cecy's Cleaning Company — (702) 859-1793, north Las Vegas — EXCLUDED: its own published price sheet lists a Deep Cleaning package, but its own website could not be fetched in this run to confirm service to the 89121 area, so the cell's own-materials + service-area confirmation could not be completed.
+
+## ZIP note
+
+- Target ZIP 89121 is in every business's service_zips. No expansion to an adjacent ZIP was needed (5 businesses ≥ 3). Task Snob Services LLC and Full Cleaning LV are addressed in 89121 itself on their own sites. No business's own materials were relied on for a specific additional service-area ZIP in a form this batch records (the other three describe valley-wide / Las Vegas service without a ZIP list), so none were invented.
+- Count: 5 businesses, 5 listings, 3 published-email leads (see -leads.json).

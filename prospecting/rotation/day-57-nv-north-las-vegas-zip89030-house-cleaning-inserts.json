@@ -1,0 +1,206 @@
+{
+  "businesses": [
+    {
+      "id": "07803916-85da-47a6-a6bb-57e283a67f98",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Javhé Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(702) 596-1700",
+      "website": "http://javhecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1b0ccf84-58dc-428c-b732-f1dd01f9bb7c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Two Maids Las Vegas",
+      "category": "House cleaning",
+      "phone": "(702) 832-5686",
+      "website": "https://twomaidscleaning.com/las-vegas",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "89afcc99-c320-4aa6-8c91-8bb5c0306e49",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "SolRise Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 276-1990",
+      "website": "http://solrisecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030",
+        "89031"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e79a4353-8662-4714-894f-8d53afa0a07f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tiffany Maid Service",
+      "category": "House cleaning",
+      "phone": "(702) 583-5010",
+      "website": "https://tiffanymaidservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a2e45129-a615-4d28-b724-c82e877d7f4b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ladybug Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(702) 287-7474",
+      "website": "https://www.ladybugcleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030",
+        "89102"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a29c27ca-680e-40c6-a72e-4f13f852dd62",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Las Vegas House Cleaning Choice Services",
+      "category": "House cleaning",
+      "phone": "(725) 373-2301",
+      "website": "https://lasvegascleaningchoice.com/house-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030",
+        "89101"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d0fdbefa-cfba-4c9f-95e1-b31a9a16a9ab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "So Shiny Janitorial",
+      "category": "House cleaning",
+      "phone": "(702) 900-8143",
+      "website": "https://soshinyjanitorial.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89030",
+        "89107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2c30f0e8-4d59-4ca2-9e52-583189e70a78",
+      "business_id": "07803916-85da-47a6-a6bb-57e283a67f98",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4c8726d4-cbc9-4b80-bbbe-8cda38f0972b",
+      "business_id": "1b0ccf84-58dc-428c-b732-f1dd01f9bb7c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "32937bd1-a37b-47d2-83b7-61a372593541",
+      "business_id": "89afcc99-c320-4aa6-8c91-8bb5c0306e49",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d30a3ac2-8f67-4642-becb-c5dd7a544886",
+      "business_id": "e79a4353-8662-4714-894f-8d53afa0a07f",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "85de6fff-562e-455f-a8df-c3260802c7fb",
+      "business_id": "a2e45129-a615-4d28-b724-c82e877d7f4b",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b18f16c0-793c-4c78-9483-46419250f3fe",
+      "business_id": "a29c27ca-680e-40c6-a72e-4f13f852dd62",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bfc5f00d-4bc1-4da7-a5ea-b1f6889c4791",
+      "business_id": "d0fdbefa-cfba-4c9f-95e1-b31a9a16a9ab",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "f406b875-e54f-4d7d-986b-090e578c8411",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Benita's House Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 396-7279",
+      "website": "https://www.benitashousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a8382fb4-ab72-4051-8746-7b8d0fc56822",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Diamond Oasis Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 603-0250",
+      "website": "https://diamondoasiscleaning.com/locations/summerlin",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6f967879-33b9-49db-8985-392265bb34ab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Excelencia Cleaning",
+      "category": "House cleaning",
+      "phone": "(702) 825-1151",
+      "website": "http://excelenciacleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128",
+        "89134"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "755b2aee-7504-4ae9-93f8-1ba0c257bb7e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sunshine Cleaning Company, LLC",
+      "category": "House cleaning",
+      "phone": "(702) 717-1906",
+      "website": "https://sunshinecleaninglv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "264453c9-8e8f-4ba8-ad6f-8601d2dcc7c4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "You Got It Maid",
+      "category": "House cleaning",
+      "phone": "(702) 449-7909",
+      "website": "https://housekeepinglv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6ac35eb0-8db9-46c5-9ce3-209630361642",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of West Clark",
+      "category": "House cleaning",
+      "phone": "(702) 761-3023",
+      "website": "https://www.mollymaid.com/locations/west-clark/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89128",
+        "89108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6a2b9a76-e4be-402e-80c6-cfa59fc818f7",
+      "business_id": "f406b875-e54f-4d7d-986b-090e578c8411",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "124d1538-6a04-411d-b7c3-89165396b06b",
+      "business_id": "a8382fb4-ab72-4051-8746-7b8d0fc56822",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "21571eb0-956a-446a-8240-9c8e365121f3",
+      "business_id": "6f967879-33b9-49db-8985-392265bb34ab",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5dd67beb-d563-4b6c-9609-91a329f96705",
+      "business_id": "755b2aee-7504-4ae9-93f8-1ba0c257bb7e",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "35d76dc9-d7cb-4383-b18a-03ea035669c1",
+      "business_id": "264453c9-8e8f-4ba8-ad6f-8601d2dcc7c4",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ed143589-4115-45be-8ac9-54b51a17b8f2",
+      "business_id": "6ac35eb0-8db9-46c5-9ce3-209630361642",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

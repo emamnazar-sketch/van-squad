@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "09dd8355-d31b-4075-b0f6-035732975023",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Preston Pressure Washing LLC",
+      "category": "Pressure washing",
+      "phone": "(702) 907-2297",
+      "website": "http://prestonpressurewash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "28c96129-1664-4751-b081-32d649457eca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Patriot Power Washing",
+      "category": "Pressure washing",
+      "phone": "(702) 344-9040",
+      "website": "https://patriotpowerwashinglv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bb09e36f-77ae-4578-b786-fc4135470e30",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ASMR Cleaning",
+      "category": "Pressure washing",
+      "phone": "(725) 999-6117",
+      "website": "https://residentialpressurewashinglasvegas.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7c103b10-66fb-4e41-98b2-49e93a719589",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "APO Power Washing Services",
+      "category": "Pressure washing",
+      "phone": "(702) 355-1774",
+      "website": "https://apopowerwashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "19b3731c-b51d-4d7e-bac7-bf9cb68725a0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Silver State Pressure Washing Solutions, LLC",
+      "category": "Pressure washing",
+      "phone": "(702) 577-5985",
+      "website": "https://www.silverstatepressurewashingsolutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "e703531b-8cd2-43d0-9540-545c8e5ce698",
+      "business_id": "09dd8355-d31b-4075-b0f6-035732975023",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "90e1e459-a77d-4fb9-80b7-3f805561a2ff",
+      "business_id": "28c96129-1664-4751-b081-32d649457eca",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ed7770a4-c5be-4668-8856-b5d326a74803",
+      "business_id": "bb09e36f-77ae-4578-b786-fc4135470e30",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "eaaf0802-85b0-42ef-bcac-1dc5d706dc2d",
+      "business_id": "7c103b10-66fb-4e41-98b2-49e93a719589",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f00e2c76-626e-4438-91a0-8e7a24cf80a0",
+      "business_id": "19b3731c-b51d-4d7e-bac7-bf9cb68725a0",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

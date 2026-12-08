@@ -1,0 +1,203 @@
+{
+  "businesses": [
+    {
+      "id": "1a217a5d-941f-40b5-bd6a-3a9cf9ac5ac7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaning Lab",
+      "category": "House cleaning",
+      "phone": "(725) 765-2233",
+      "website": "https://www.thecleaninglab.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "99057f09-93ff-43a3-b166-235cdef645cc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Right of Henderson",
+      "category": "House cleaning",
+      "phone": "(702) 664-8307",
+      "website": "https://www.maidright.com/las-vegas/our-cleaning-services/maid-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002",
+        "89074"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c9fb7ede-f111-46d8-8388-1554a151298c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Maids in Las Vegas",
+      "category": "House cleaning",
+      "phone": "(702) 870-3399",
+      "website": "https://www.maids.com/161/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "313a6a19-0e14-47c7-bbb9-fa8294bba158",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Whyte & Co Lux Cleaning",
+      "category": "House cleaning",
+      "phone": "(213) 477-0583",
+      "website": "https://whyteandcompany.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a797e0b8-8cf4-4fd4-9d82-f5d54519d247",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "You've Got Maids of Henderson",
+      "category": "House cleaning",
+      "phone": "(702) 848-6243",
+      "website": "https://henderson.youvegotmaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7688c37f-ba5d-47e9-8fec-4b805c52d252",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ultimate Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(857) 800-6166",
+      "website": "https://www.ucslv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c73eb265-42ad-41c6-9124-2087e069f063",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "V&D Clean & Fix",
+      "category": "House cleaning",
+      "phone": "(702) 445-1642",
+      "website": "http://www.vanddcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89002"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "025d5201-fb75-48b8-a130-863c9c4df36f",
+      "business_id": "1a217a5d-941f-40b5-bd6a-3a9cf9ac5ac7",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e94be7de-2af8-45f0-a47a-1084cef1b741",
+      "business_id": "99057f09-93ff-43a3-b166-235cdef645cc",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "244bc59c-36ae-4f0c-83e4-6ab47237f9d1",
+      "business_id": "c9fb7ede-f111-46d8-8388-1554a151298c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8702b97b-c837-45b4-831d-55b61349f6ce",
+      "business_id": "313a6a19-0e14-47c7-bbb9-fa8294bba158",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "34c160c1-256d-45be-ac22-0d0a2cbe6f86",
+      "business_id": "a797e0b8-8cf4-4fd4-9d82-f5d54519d247",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "61685fc4-75fd-402d-8f54-e038844f4d5c",
+      "business_id": "7688c37f-ba5d-47e9-8fec-4b805c52d252",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a291a07e-8a9e-43ae-89fa-cabf0580cdcc",
+      "business_id": "c73eb265-42ad-41c6-9124-2087e069f063",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

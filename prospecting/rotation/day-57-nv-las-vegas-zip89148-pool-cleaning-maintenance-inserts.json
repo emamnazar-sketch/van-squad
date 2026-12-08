@@ -1,0 +1,177 @@
+{
+  "businesses": [
+    {
+      "id": "916eecdd-1960-4c14-9036-386c7b7853ab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Right Guy Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 401-1662",
+      "website": "https://therightguypools.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "37d0a682-3ab8-4bd7-8cc0-6788400cfa46",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "PoolStar Pool Service and Maintenance",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 557-6625",
+      "website": "https://poolstar.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148",
+        "89113"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "db4240d3-ac52-4e4c-8f2c-bfab7973869d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vista Pools LLC",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 675-8161",
+      "website": "https://vistapools.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148",
+        "89107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "183d71c9-5537-42f7-95ea-b603204069c9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A-Always Clean Pool",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 870-8606",
+      "website": "http://www.a-alwayscleanpool.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a7858a62-6499-4877-ac2f-b5929a115c2f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Poolside Pros",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 400-0087",
+      "website": "https://thepoolsidepros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ba809707-f24a-4478-8caf-64423af6f94e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Beat The Heat Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(702) 469-4198",
+      "website": "https://www.beattheheatpoolservice.com/contact/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89148",
+        "89139"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6bbbb80a-c6dc-4fca-9c1b-d931a82e38d9",
+      "business_id": "916eecdd-1960-4c14-9036-386c7b7853ab",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b17f89b5-4a43-440c-a08e-f9b4abc8931d",
+      "business_id": "37d0a682-3ab8-4bd7-8cc0-6788400cfa46",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8e1b941d-ced1-4c4e-89ae-7808caa74c74",
+      "business_id": "db4240d3-ac52-4e4c-8f2c-bfab7973869d",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7bb9685b-beb4-459c-9045-66b32202afb1",
+      "business_id": "183d71c9-5537-42f7-95ea-b603204069c9",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "205fb828-f7cf-4b91-a2e6-4a43e6cf21dd",
+      "business_id": "a7858a62-6499-4877-ac2f-b5929a115c2f",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8e53bf2d-f036-479a-8fac-f068ad8299dd",
+      "business_id": "ba809707-f24a-4478-8caf-64423af6f94e",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

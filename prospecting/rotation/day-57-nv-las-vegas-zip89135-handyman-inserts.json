@@ -1,0 +1,148 @@
+{
+  "businesses": [
+    {
+      "id": "ff50defc-fd7e-441b-b1a5-8de2a8f82749",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Diamond Handyman Service LLC",
+      "category": "Handyman",
+      "phone": "(702) 600-8074",
+      "website": "https://diamondhandymannv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89135"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0260a344-5753-4ccc-a3bb-6be5aeef5feb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vegas Valley Home Services",
+      "category": "Handyman",
+      "phone": "(702) 570-2152",
+      "website": "https://servicesvegas.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89135"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "404f845e-1bf3-4661-868b-3edd70a9a86a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Call 4 Handyman",
+      "category": "Handyman",
+      "phone": "(702) 752-0758",
+      "website": "https://call4handymanlasvegas.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89135"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "772be127-7de8-452b-8aed-f6d2807746f5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "GoldenHands",
+      "category": "Handyman",
+      "phone": "(702) 550-0007",
+      "website": "http://www.goldenhands.city/contact/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89135",
+        "89147"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d8cc7ceb-95bf-4d52-b262-dab14b6c6152",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Reliable Handyman LV",
+      "category": "Handyman",
+      "phone": "(702) 969-6007",
+      "website": "https://reliablehandymanlv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89135",
+        "89102"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "8f0ea38c-bdf4-4d55-9fad-e548c856e4f8",
+      "business_id": "ff50defc-fd7e-441b-b1a5-8de2a8f82749",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4425e7f1-ab43-4434-a705-f04e90953bcf",
+      "business_id": "0260a344-5753-4ccc-a3bb-6be5aeef5feb",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3b481648-fbd1-421c-89ec-5327a7ad0216",
+      "business_id": "404f845e-1bf3-4661-868b-3edd70a9a86a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "38c10b45-eff2-4d1c-a42a-cd977b00b7c7",
+      "business_id": "772be127-7de8-452b-8aed-f6d2807746f5",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2117d235-3ec5-4f0d-a8e1-9fb0889dba74",
+      "business_id": "d8cc7ceb-95bf-4d52-b262-dab14b6c6152",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

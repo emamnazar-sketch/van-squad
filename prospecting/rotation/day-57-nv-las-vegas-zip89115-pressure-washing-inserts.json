@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "c36a2084-124c-490f-b235-3af8d5ca78a6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pressure Washing Express",
+      "category": "Pressure washing",
+      "phone": "(702) 848-2222",
+      "website": "https://pressurewashingexpress.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "99a119ba-5440-46a7-86a0-79e0daffd655",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Power Wash America",
+      "category": "Pressure washing",
+      "phone": "(702) 518-0503",
+      "website": "https://www.powerwashamericalv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bb448f66-9c83-49f4-8ed6-4f8fe0e0daba",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Prime Pressure Clean",
+      "category": "Pressure washing",
+      "phone": "(702) 350-2622",
+      "website": "https://primepressureclean.com/sloan-nv",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1d13b36e-da7f-46b6-85ab-132a6fd8bad0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vegas Premiere Pressure Cleaning",
+      "category": "Pressure washing",
+      "phone": "(725) 254-2670",
+      "website": "https://vegaspremierepressurecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "75f657c7-9ce6-4635-834d-8f553d02301e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean and Mean Services LLC",
+      "category": "Pressure washing",
+      "phone": "(702) 867-5490",
+      "website": "https://www.cleanandmeanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "eacbc791-9c5c-474d-9b88-7eb1a2fe4e02",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Vegas Valley Pressure Bros",
+      "category": "Pressure washing",
+      "phone": "(725) 352-1785",
+      "website": "https://www.vegasvalleypressurebros.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "89115"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "b0e046b1-5a9a-4335-a6ad-2e5adf951fe4",
+      "business_id": "c36a2084-124c-490f-b235-3af8d5ca78a6",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "538cc556-0626-4b5e-943b-e2e632f0cf1b",
+      "business_id": "99a119ba-5440-46a7-86a0-79e0daffd655",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ba98ba43-6eec-4721-aa1f-0255a326837b",
+      "business_id": "bb448f66-9c83-49f4-8ed6-4f8fe0e0daba",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c6b3cdd5-e84d-427f-9fca-e5486405990c",
+      "business_id": "1d13b36e-da7f-46b6-85ab-132a6fd8bad0",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72581dab-e6fe-49c5-a754-4f15ca12f83a",
+      "business_id": "75f657c7-9ce6-4635-834d-8f553d02301e",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1855568b-5742-4373-b223-07fd4b4030e3",
+      "business_id": "eacbc791-9c5c-474d-9b88-7eb1a2fe4e02",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

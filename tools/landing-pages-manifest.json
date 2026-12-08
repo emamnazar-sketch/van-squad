@@ -190,6 +190,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/deep-cleaning/las-vegas/",
+  "metro": "Las Vegas",
+  "metroSlug": "las-vegas",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/louisville/",
   "metro": "Louisville",
   "metroSlug": "louisville",
@@ -357,7 +367,7 @@
   "categorySlug": "deep-cleaning",
   "count": 11,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-seattle"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/st-louis/",
@@ -1065,8 +1075,8 @@
   "metroSlug": "las-vegas",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 8,
-  "zips": 5,
+  "count": 27,
+  "zips": 13,
   "blog": "how-much-does-a-handyman-cost-in-las-vegas"
  },
  {
@@ -2495,8 +2505,8 @@
   "metroSlug": "las-vegas",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 7,
-  "zips": 32,
+  "count": 39,
+  "zips": 39,
   "blog": null
  },
  {
@@ -2967,7 +2977,7 @@
   "categorySlug": "house-cleaning",
   "count": 32,
   "zips": 25,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-seattle"
  },
  {
   "url": "https://vansquads.com/house-cleaning/sioux-falls/",
@@ -3705,8 +3715,8 @@
   "metroSlug": "las-vegas",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 8,
-  "zips": 11,
+  "count": 33,
+  "zips": 15,
   "blog": "how-much-does-mobile-car-detailing-cost-in-las-vegas"
  },
  {
@@ -4405,8 +4415,8 @@
   "metroSlug": "las-vegas",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 7,
-  "zips": 20,
+  "count": 12,
+  "zips": 21,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-las-vegas"
  },
  {
@@ -4667,7 +4677,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 7,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-seattle"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/tulsa/",
@@ -4878,6 +4888,16 @@
   "count": 4,
   "zips": 1,
   "blog": "how-much-does-pool-cleaning-cost-in-kansas-city"
+ },
+ {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/las-vegas/",
+  "metro": "Las Vegas",
+  "metroSlug": "las-vegas",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 15,
+  "zips": 10,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/lawrence/",
@@ -5398,6 +5418,16 @@
   "count": 9,
   "zips": 4,
   "blog": "how-much-does-pressure-washing-cost-in-kansas-city"
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/las-vegas/",
+  "metro": "Las Vegas",
+  "metroSlug": "las-vegas",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 11,
+  "zips": 2,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/pressure-washing/lexington/",
