@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "a3b4e771-fbff-4369-8733-24822e730958",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Heaven Scent Housekeeping",
+      "category": "House cleaning",
+      "phone": "(208) 407-8576",
+      "website": "http://www.hscleaningboise.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "764ddb03-a65c-4fdf-8588-267c9580d6f0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ida Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(208) 629-3329",
+      "website": "https://idacleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "82086290-fbfc-43d6-b8de-ccaafdf98d34",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Up Keep Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 519-6292",
+      "website": "https://www.upkeepcleaning.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4fbb7451-9dbc-48e9-8653-43a62afd2a86",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "S&W Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(208) 284-5028",
+      "website": "https://sw-cleaning-services.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83713"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "0918d6e9-b571-4190-ac1c-a706381d5cc5",
+      "business_id": "a3b4e771-fbff-4369-8733-24822e730958",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d6b03972-3c4f-4100-b3ee-6171ff23c9bf",
+      "business_id": "764ddb03-a65c-4fdf-8588-267c9580d6f0",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0b1261f5-7951-46c4-a110-52606e3e0823",
+      "business_id": "82086290-fbfc-43d6-b8de-ccaafdf98d34",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1d1f6f5-fee2-4164-8d2a-ae8ce268497f",
+      "business_id": "4fbb7451-9dbc-48e9-8653-43a62afd2a86",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -91,7 +91,7 @@ var PREFIX_METRO = {
   '780': 'San Antonio', '782': 'San Antonio', '786': 'Austin', '787': 'Austin',
   '800': 'Denver', '802': 'Denver', '803': 'Boulder', '805': 'Fort Collins',
   '809': 'Colorado Springs', '820': 'Cheyenne', '826': 'Casper',
-  '836': 'Boise', '837': 'Boise',
+  '832': 'Pocatello', '833': 'Twin Falls', '834': 'Idaho Falls', '836': 'Boise', '837': 'Boise', '838': "Coeur d'Alene",
   '840': 'Salt Lake City', '841': 'Salt Lake City', '844': 'Ogden', '846': 'Provo',
   '850': 'Phoenix', '852': 'Phoenix', '853': 'Phoenix',
   '871': 'Albuquerque', '874': 'Farmington', '875': 'Santa Fe', '880': 'Las Cruces',

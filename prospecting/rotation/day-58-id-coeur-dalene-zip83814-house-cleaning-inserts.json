@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "626f0bbe-761b-4f63-9d7c-abb378375675",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Live Clean Today",
+      "category": "House cleaning",
+      "phone": "(208) 214-2220",
+      "website": "https://www.livecleantoday.com/coeur-d-alene/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83814
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f0a14479-52e9-42bf-9aaf-40e54d82aaef",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Radiant Home Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(208) 595-7773",
+      "website": "https://radianthomeclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83814
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ed544933-5c54-464d-b211-38ce755898c6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mrs. Clean",
+      "category": "House cleaning",
+      "phone": "(208) 660-0617",
+      "website": "http://www.mrscleancda.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83814
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fb9ed154-6986-4933-a66e-2fde1888cf89",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid 4 Moms",
+      "category": "House cleaning",
+      "phone": "(208) 699-6865",
+      "website": "http://maid4moms.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83814
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d2f288b2-59ec-4507-a9fc-ff1c0e830a63",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Silver Pine Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 423-8933",
+      "website": "https://www.silverpinecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83814
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "538ab387-7df6-4d9a-941f-e403f36e7a11",
+      "business_id": "626f0bbe-761b-4f63-9d7c-abb378375675",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "99aa8f58-c395-4a0e-8401-060fc8eddb20",
+      "business_id": "f0a14479-52e9-42bf-9aaf-40e54d82aaef",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "50bb3215-0ec9-4ff0-b69c-d5b1c57dd0ed",
+      "business_id": "ed544933-5c54-464d-b211-38ce755898c6",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c7d4174d-0137-42d0-8feb-a3748d4ac796",
+      "business_id": "fb9ed154-6986-4933-a66e-2fde1888cf89",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a58bd0aa-6a89-4649-a6ae-656dd1d186b3",
+      "business_id": "d2f288b2-59ec-4507-a9fc-ff1c0e830a63",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

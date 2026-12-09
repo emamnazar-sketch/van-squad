@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "50fa82b9-8088-4a89-ba6c-6fcfbf5500c3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Diaz Detailing & Coatings LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(833) 550-7470",
+      "website": "https://detailingidaho.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6d8de18b-c05b-48fb-8e89-a784836d7ef0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sigler Services Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 729-8058",
+      "website": "https://www.siglerservices.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2cf2b491-4baa-4ff1-9a30-6aa396305633",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Detail 2 U",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 440-1780",
+      "website": "http://detail2u.weebly.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c7c96196-4a8e-4ff1-9bae-27191c74c175",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Indepth Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 514-7077",
+      "website": "https://indepthdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f88a5589-1c81-4140-90e3-dabc4ea90b1d",
+      "business_id": "50fa82b9-8088-4a89-ba6c-6fcfbf5500c3",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dcb438fb-c560-4bfa-823d-f7845d450841",
+      "business_id": "6d8de18b-c05b-48fb-8e89-a784836d7ef0",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a2621f56-cb56-470f-ba9b-2423b404731e",
+      "business_id": "2cf2b491-4baa-4ff1-9a30-6aa396305633",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0e0b01c8-6d25-41be-a8dc-3303a51e9e1f",
+      "business_id": "c7c96196-4a8e-4ff1-9bae-27191c74c175",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "23e15ea9-7acf-4b22-bacd-a3708621fb04",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mint Clean Co.",
+      "category": "House cleaning",
+      "phone": "(208) 607-3584",
+      "website": "https://www.mintcleanco.co/location-page/idaho-falls-house-cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fad25829-9188-4146-9444-d94429e4ff6c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Distinguished Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 552-1310",
+      "website": "https://distinguished-cleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "355291cc-2cb0-41a9-9354-f5932fa9025a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Good Images LLC",
+      "category": "House cleaning",
+      "phone": "(208) 201-5535",
+      "website": "https://www.goodimagesllccleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6d694da2-734c-4042-8e2c-ac67e040d26c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Oak & Linen Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 821-9818",
+      "website": "https://www.oakandlinencleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ee697cf8-7d9a-4a72-8e6b-fad13b544661",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lucy's Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(208) 240-2870",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83401"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "1e0b32b6-ef6e-404a-9e2a-1a875fbaf0bd",
+      "business_id": "23e15ea9-7acf-4b22-bacd-a3708621fb04",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0842967d-44fa-49b8-96b4-ac5ae474bee4",
+      "business_id": "fad25829-9188-4146-9444-d94429e4ff6c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2eaa5a40-e043-475b-963c-e14f939d64d8",
+      "business_id": "355291cc-2cb0-41a9-9354-f5932fa9025a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f6664edc-f6a1-40ae-932f-ac89af08998c",
+      "business_id": "6d694da2-734c-4042-8e2c-ac67e040d26c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6b61c5bb-fced-4b31-947d-46ded0441eb1",
+      "business_id": "ee697cf8-7d9a-4a72-8e6b-fad13b544661",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

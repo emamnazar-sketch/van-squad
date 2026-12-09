@@ -1,0 +1,121 @@
+{
+  "businesses": [
+    {
+      "id": "adc5800d-8823-4b5f-8dcd-d23be7ea09a4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chic Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(208) 681-3583",
+      "website": "http://www.chiccleaningpro.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83616"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9287355d-666c-448c-8e2b-49457c75dfb6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Feather & Steel Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(208) 509-1338",
+      "website": "http://www.feathersteelcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83616",
+        "83669"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cfb3f172-6ca8-4f7a-8cc3-b7f6acd435a8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Touch Of An Angel Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(208) 991-2562",
+      "website": "https://www.touchofanangelcleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83616",
+        "83669"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1b237705-916b-4b9b-ab06-e2b537b4a0ce",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shine Bright Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 581-5387",
+      "website": "http://shinebrightcleaningidaho.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83616",
+        "83669"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2d4a2e8e-1dc3-4931-8e9f-0c16706fa4bb",
+      "business_id": "adc5800d-8823-4b5f-8dcd-d23be7ea09a4",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ef09346-57f1-4bd3-8fee-5f95404707e8",
+      "business_id": "9287355d-666c-448c-8e2b-49457c75dfb6",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "993cd106-f0af-426f-ac5b-8189472c1f72",
+      "business_id": "cfb3f172-6ca8-4f7a-8cc3-b7f6acd435a8",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7b1deaae-adff-4263-89d3-609c7c5f9761",
+      "business_id": "1b237705-916b-4b9b-ab06-e2b537b4a0ce",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

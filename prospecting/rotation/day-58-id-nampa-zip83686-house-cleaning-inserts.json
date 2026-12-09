@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "c81f4801-cca9-4a74-83a9-29b467416008",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Meticulous Man Services",
+      "category": "House cleaning",
+      "phone": "(208) 615-4781",
+      "website": "https://meticulousmanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83686
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "66eb2603-2cf2-496b-9fae-88eb3037edef",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaners Guild Of Idaho",
+      "category": "House cleaning",
+      "phone": "(208) 505-7771",
+      "website": "http://www.thecleanersguild.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83686
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f1a7c28a-01c4-44f5-8ae9-cc10ea794c59",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "JPL Janitorial LLC",
+      "category": "House cleaning",
+      "phone": "(541) 728-7800",
+      "website": "https://www.jpljanitorial.com/about-us",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83686
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4977d875-dc7d-4dc3-90ef-e897709b8c46",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sophisticated Cleaners",
+      "category": "House cleaning",
+      "phone": "(877) 754-5614",
+      "website": "http://sophisticatedcleanersllc.com/service-areas/nampa-id",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83686
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9e862776-d874-48e5-bf92-27bdbcd0e47f",
+      "business_id": "c81f4801-cca9-4a74-83a9-29b467416008",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ee71b9b6-8c20-48cb-a482-48464325ef5d",
+      "business_id": "66eb2603-2cf2-496b-9fae-88eb3037edef",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1c8fe301-6496-4b74-8c2d-83b7e8e841ee",
+      "business_id": "f1a7c28a-01c4-44f5-8ae9-cc10ea794c59",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "145ddf6b-e854-4873-9cd1-9cd5be0b8253",
+      "business_id": "4977d875-dc7d-4dc3-90ef-e897709b8c46",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

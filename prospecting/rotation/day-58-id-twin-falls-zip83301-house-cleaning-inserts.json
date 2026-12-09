@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "103409d1-0b15-4fd9-bebb-b0b3404dc4ef",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The bRIGHT Cleaning Company",
+      "category": "House cleaning",
+      "phone": "(208) 329-1447",
+      "website": "https://www.thebrightcleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a88fc1cc-f64b-4961-b8a2-5a49d89fc41c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "RPCC - Royal Pro Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(208) 320-4754",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f1058060-dd4e-4191-93d5-b21d69935bab",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Accessible House Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 421-1670",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "41f87c02-0e03-4826-96ed-50cca9754972",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Keeping Clean Corp",
+      "category": "House cleaning",
+      "phone": "(888) 639-3023",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "7a45b852-9848-454e-9dac-81a0ba1f2156",
+      "business_id": "103409d1-0b15-4fd9-bebb-b0b3404dc4ef",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c61b791a-e014-4ab3-b712-b58858a3084b",
+      "business_id": "a88fc1cc-f64b-4961-b8a2-5a49d89fc41c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b464a208-df43-4364-be83-042b8eedba1a",
+      "business_id": "f1058060-dd4e-4191-93d5-b21d69935bab",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "07491be9-8111-4193-ab82-5d9ee8ac91a3",
+      "business_id": "41f87c02-0e03-4826-96ed-50cca9754972",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

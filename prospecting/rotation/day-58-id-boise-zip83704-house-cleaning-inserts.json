@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "911a0306-7c35-4be9-a47e-d4b96e4b431e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shine Bright Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 581-5387",
+      "website": "https://shinebrightcleaningidaho.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3d0dbd16-52f9-45ae-903a-05bac1ee62a3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sage Cleaning Company",
+      "category": "House cleaning",
+      "phone": "(208) 703-5007",
+      "website": "https://www.boisesagecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6cbf56c2-0bfa-468d-8d40-e2b93f6c6640",
+      "business_id": "911a0306-7c35-4be9-a47e-d4b96e4b431e",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2498319b-04f5-4abb-be99-084161281138",
+      "business_id": "3d0dbd16-52f9-45ae-903a-05bac1ee62a3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

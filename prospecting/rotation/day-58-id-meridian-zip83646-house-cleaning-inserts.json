@@ -1,0 +1,101 @@
+{
+  "businesses": [
+    {
+      "id": "063191bc-cf76-47ef-887c-213b10df4132",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Aloha House Cleaning",
+      "category": "House cleaning",
+      "phone": "(208) 912-4543",
+      "website": "https://alohahousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83646",
+        "83605",
+        "83606",
+        "83607",
+        "83616",
+        "83617",
+        "83629",
+        "83634",
+        "83636",
+        "83642",
+        "83644",
+        "83651",
+        "83652",
+        "83653",
+        "83669",
+        "83670",
+        "83680",
+        "83686",
+        "83687",
+        "83701",
+        "83702",
+        "83703",
+        "83704",
+        "83705",
+        "83706",
+        "83707",
+        "83708",
+        "83709",
+        "83711",
+        "83712",
+        "83713",
+        "83714",
+        "83715",
+        "83716",
+        "83717",
+        "83719",
+        "83720",
+        "83721",
+        "83722",
+        "83723"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "59837377-6312-4c58-baa4-7a1ffaa6344c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MaidPro Boise",
+      "category": "House cleaning",
+      "phone": "(208) 965-8338",
+      "website": "https://www.maidpro.com/boise",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83646"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "d10d7df1-9800-46b2-9ab6-336a1bf633b7",
+      "business_id": "063191bc-cf76-47ef-887c-213b10df4132",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0668ecc8-86aa-4fe3-a2c3-02a0fde5ed8b",
+      "business_id": "59837377-6312-4c58-baa4-7a1ffaa6344c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

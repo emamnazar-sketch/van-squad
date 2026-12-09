@@ -565,8 +565,8 @@
   "metroSlug": "boise",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 2,
+  "count": 19,
+  "zips": 14,
   "blog": "how-much-does-a-handyman-cost-in-boise"
  },
  {
@@ -1360,6 +1360,16 @@
   "blog": "how-much-does-a-handyman-cost-in-pittsburgh"
  },
  {
+  "url": "https://vansquads.com/handyman/pocatello/",
+  "metro": "Pocatello",
+  "metroSlug": "pocatello",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/portland-maine/",
   "metro": "Portland, Maine",
   "metroSlug": "portland-maine",
@@ -1497,7 +1507,7 @@
   "categorySlug": "handyman",
   "count": 12,
   "zips": 4,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-seattle"
  },
  {
   "url": "https://vansquads.com/handyman/sioux-falls/",
@@ -1805,8 +1815,8 @@
   "metroSlug": "boise",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 21,
-  "zips": 13,
+  "count": 51,
+  "zips": 40,
   "blog": "how-much-does-house-cleaning-cost-in-boise"
  },
  {
@@ -1963,6 +1973,16 @@
   "url": "https://vansquads.com/house-cleaning/clovis/",
   "metro": "Clovis",
   "metroSlug": "clovis",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/coeur-d-alene/",
+  "metro": "Coeur d'Alene",
+  "metroSlug": "coeur-d-alene",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 5,
@@ -2367,6 +2387,16 @@
   "categorySlug": "house-cleaning",
   "count": 3,
   "zips": 24,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/idaho-falls/",
+  "metro": "Idaho Falls",
+  "metroSlug": "idaho-falls",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
   "blog": null
  },
  {
@@ -3110,6 +3140,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/twin-falls/",
+  "metro": "Twin Falls",
+  "metroSlug": "twin-falls",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/vancouver/",
   "metro": "Vancouver",
   "metroSlug": "vancouver",
@@ -3305,8 +3345,8 @@
   "metroSlug": "boise",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 9,
-  "zips": 1,
+  "count": 20,
+  "zips": 3,
   "blog": "how-much-does-mobile-car-detailing-cost-in-boise"
  },
  {
@@ -4245,8 +4285,8 @@
   "metroSlug": "boise",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 6,
-  "zips": 1,
+  "count": 9,
+  "zips": 2,
   "blog": null
  },
  {
@@ -5175,8 +5215,8 @@
   "metroSlug": "boise",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 7,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-boise"
  },
  {
@@ -5687,7 +5727,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 22,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-seattle"
  },
  {
   "url": "https://vansquads.com/pressure-washing/sioux-falls/",

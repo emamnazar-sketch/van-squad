@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "70515502-a5b6-4d47-a538-2d0b9248924b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hustle & Shine Detailing Co.",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 977-1200",
+      "website": "https://hustlenshine.pro/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68d1a52c-33e1-438f-9ced-9d75c34b8954",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "OC Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 600-3132",
+      "website": "https://ocdetailingboise.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f81b4731-745a-4af5-9f15-6ed373a0758d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Boise Bros Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 863-1442",
+      "website": "https://www.boisebrosdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e269983a-5b5e-4164-8946-cd3a0fe5a168",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "RPC Mobile Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 760-3202",
+      "website": "https://autodetailrpc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5005d82e-7931-44e5-b783-8adb336f4f8d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ultimate Mobile Idaho",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 353-1730",
+      "website": "https://ultimatemobileidaho.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "da022219-2b8c-4896-9b59-d1edc06fae31",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nightops Services",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 936-9422",
+      "website": "https://nightops-services.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "46e66eee-8875-488d-9a74-4fac69108637",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rocky Mountain Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(208) 614-1799",
+      "website": "https://www.rockymobiledetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "83705"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2eb9b3ef-56e1-48be-877c-9dee11dcdabe",
+      "business_id": "70515502-a5b6-4d47-a538-2d0b9248924b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3957b790-7c2a-4108-afb6-f13b2f103c5b",
+      "business_id": "68d1a52c-33e1-438f-9ced-9d75c34b8954",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "93b4a536-6105-42f3-8fd4-8aa25ada41e6",
+      "business_id": "f81b4731-745a-4af5-9f15-6ed373a0758d",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "01782c5f-af34-4c2b-b9a5-23be0768852d",
+      "business_id": "e269983a-5b5e-4164-8946-cd3a0fe5a168",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "873f70e9-5751-44f3-b98f-a3a6c6f5c510",
+      "business_id": "5005d82e-7931-44e5-b783-8adb336f4f8d",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8c8bb29e-b375-4acf-b03a-27a9f5e1ba87",
+      "business_id": "da022219-2b8c-4896-9b59-d1edc06fae31",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "81cbead8-2f4f-476b-a16f-5f9e9d42fec7",
+      "business_id": "46e66eee-8875-488d-9a74-4fac69108637",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -30156,5 +30156,491 @@
   "image": "images/business/mobile-clean.jpg",
   "scene": "Man wiping a gray hatchback's rear window with a squeegee in a sunny driveway",
   "created": "2026-12-08"
+ },
+ "bcaec008-6f2f-48cb-94b2-78e41290e88a": {
+  "business": "Oh So Clean Company",
+  "image": "images/business/oh-so-clean-company.jpg",
+  "scene": "Cleaner wiping a white kitchen island in a bright sunlit Boise kitchen",
+  "created": "2026-12-09"
+ },
+ "884d3112-926e-4069-bd09-b93e569b5ecc": {
+  "business": "Lucy's Spotless Cleaning",
+  "image": "images/business/lucy-s-spotless-cleaning.jpg",
+  "scene": "Cleaner vacuuming a living-room rug with an upright vacuum in bright sunlight",
+  "created": "2026-12-09"
+ },
+ "bdcf5849-502e-4208-a627-35bded2add50": {
+  "business": "Helpful Hands Housekeeping",
+  "image": "images/business/helpful-hands-housekeeping.jpg",
+  "scene": "Cleaner wiping a large bathroom mirror with a cloth in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "045a3d24-ca0a-4eb3-bf1f-bb19d6a6ddf7": {
+  "business": "TABLEROCK Cleaning",
+  "image": "images/business/tablerock-cleaning.jpg",
+  "scene": "Cleaner smoothing white bedding while making a bed in a bright bedroom",
+  "created": "2026-12-09"
+ },
+ "883bf78b-9272-405c-8cc9-ae91851752b8": {
+  "business": "Earth Home Eco Cleaning",
+  "image": "images/business/earth-home-eco-cleaning.jpg",
+  "scene": "Cleaner wiping a kitchen counter beside the sink in a bright white kitchen",
+  "created": "2026-12-09"
+ },
+ "2aadfa94-c79f-4404-8903-d18c512c9aff": {
+  "business": "Pup Cutz Mobile Grooming",
+  "image": "images/business/pup-cutz-mobile-grooming.jpg",
+  "scene": "Groomer brushing a small white dog on a grooming table beside a plain white van in a driveway",
+  "created": "2026-12-09"
+ },
+ "70d0fa81-348a-4f15-ab2d-23e83b83410b": {
+  "business": "Groombar Meridian",
+  "image": "images/business/groombar-meridian.jpg",
+  "scene": "Groomer clipping a black curly dog on a driveway mat beside an open grooming van",
+  "created": "2026-12-09"
+ },
+ "bf926889-9e29-43a1-b78d-ee54ed3308a6": {
+  "business": "Wag & Wash Mobile Grooming",
+  "image": "images/business/wag-wash-mobile-grooming.jpg",
+  "scene": "Groomer rinsing a golden retriever in a raised portable tub in a sunny driveway",
+  "created": "2026-12-09"
+ },
+ "3d0dbd16-52f9-45ae-903a-05bac1ee62a3": {
+  "business": "Sage Cleaning Company",
+  "image": "images/business/sage-cleaning-company.jpg",
+  "scene": "Cleaner wiping a white kitchen island countertop in a bright sunlit kitchen",
+  "created": "2026-12-09"
+ },
+ "70515502-a5b6-4d47-a538-2d0b9248924b": {
+  "business": "Hustle & Shine Detailing Co.",
+  "image": "images/business/hustle-shine-detailing-co.jpg",
+  "scene": "Worker running an orbital polisher on the hood of a silver sedan in a driveway",
+  "created": "2026-12-09"
+ },
+ "68d1a52c-33e1-438f-9ced-9d75c34b8954": {
+  "business": "OC Detailing",
+  "image": "images/business/oc-detailing.jpg",
+  "scene": "Worker wiping the side door of a dark blue SUV with a microfiber cloth in a driveway",
+  "created": "2026-12-09"
+ },
+ "f81b4731-745a-4af5-9f15-6ed373a0758d": {
+  "business": "Boise Bros Detailing",
+  "image": "images/business/boise-bros-detailing.jpg",
+  "scene": "Worker washing the door of a white pickup truck with a sponge, foothills behind",
+  "created": "2026-12-09"
+ },
+ "e269983a-5b5e-4164-8946-cd3a0fe5a168": {
+  "business": "RPC Mobile Auto Detail",
+  "image": "images/business/rpc-mobile-auto-detail.jpg",
+  "scene": "Worker foam-cannon washing a silver SUV in a bright driveway, mountains behind",
+  "created": "2026-12-09"
+ },
+ "5005d82e-7931-44e5-b783-8adb336f4f8d": {
+  "business": "Ultimate Mobile Idaho",
+  "image": "images/business/ultimate-mobile-idaho.jpg",
+  "scene": "Worker hand-polishing the hood of a red pickup truck with a cloth in a driveway",
+  "created": "2026-12-09"
+ },
+ "da022219-2b8c-4896-9b59-d1edc06fae31": {
+  "business": "Nightops Services",
+  "image": "images/business/nightops-services.jpg",
+  "scene": "Worker vacuuming the rear seat of a white sedan through its open rear door in daylight",
+  "created": "2026-12-09"
+ },
+ "46e66eee-8875-488d-9a74-4fac69108637": {
+  "business": "Rocky Mountain Mobile Detail",
+  "image": "images/business/rocky-mountain-mobile-detail.jpg",
+  "scene": "Worker crouched brushing the front wheel of a dark blue SUV, mountains behind",
+  "created": "2026-12-09"
+ },
+ "a581a6b9-8ca5-47a3-8b07-48e9ce38af02": {
+  "business": "Jean's Cleaning Services",
+  "image": "images/business/jean-s-cleaning-services.jpg",
+  "scene": "Cleaner wiping a white kitchen counter beside a spray bottle in a sunlit kitchen",
+  "created": "2026-12-09"
+ },
+ "47c4fec7-04ea-4166-a907-0359a4cc8f91": {
+  "business": "Dunn Rite Cleaning",
+  "image": "images/business/dunn-rite-cleaning.jpg",
+  "scene": "Cleaner pushing an upright vacuum across a living-room rug in a bright room",
+  "created": "2026-12-09"
+ },
+ "ce529995-b8cf-49c4-b654-7b39a2c016f7": {
+  "business": "Boise Power Clean, LLC",
+  "image": "images/business/boise-power-clean-llc.jpg",
+  "scene": "Worker spraying a concrete driveway in front of a beige house, washer unit behind",
+  "created": "2026-12-09"
+ },
+ "826e90b5-ad58-4a8a-beef-8cd6886e7ecc": {
+  "business": "Sol Pressure Washing Boise",
+  "image": "images/business/sol-pressure-washing-boise.jpg",
+  "scene": "Worker spraying a stone-tile back patio beside house siding in a fenced yard",
+  "created": "2026-12-09"
+ },
+ "9fda94c1-13c9-4770-9ecc-e7078d084e3f": {
+  "business": "Reflekt Window Cleaning",
+  "image": "images/business/reflekt-window-cleaning.jpg",
+  "scene": "Worker pressure washing a concrete driveway in front of a Boise home",
+  "created": "2026-12-09"
+ },
+ "bd96a8c3-96c8-4e0f-b418-244c046be0b5": {
+  "business": "Advanced Window Cleaning",
+  "image": "images/business/advanced-window-cleaning.jpg",
+  "scene": "Worker pressure washing a backyard stone patio in a fenced yard with trees",
+  "created": "2026-12-09"
+ },
+ "af72361b-9a0c-4c19-8437-aab924fd8bd3": {
+  "business": "Forever Young Handyman Services",
+  "image": "images/business/forever-young-handyman-services.jpg",
+  "scene": "Handyman kneeling at a front door, screwdriver on the lower door hinge",
+  "created": "2026-12-09"
+ },
+ "f925cbf6-270e-4416-bcf7-d693d9f8c55d": {
+  "business": "Yeti Services",
+  "image": "images/business/yeti-services.jpg",
+  "scene": "Handyman kneeling beside a house wall, wrench on an outdoor faucet fitting",
+  "created": "2026-12-09"
+ },
+ "190a2911-d598-49e4-b856-8ba2731e8872": {
+  "business": "Quick Handy",
+  "image": "images/business/quick-handy.jpg",
+  "scene": "Worker on a step ladder mounting a ceiling light fixture in a bright living room",
+  "created": "2026-12-09"
+ },
+ "c9f77d59-062c-4021-81d7-be022dc104dc": {
+  "business": "M Property Services",
+  "image": "images/business/m-property-services.jpg",
+  "scene": "Worker repairing a wooden fence gate in a sunny backyard, drill on the gate",
+  "created": "2026-12-09"
+ },
+ "f30f8257-c61a-48e9-b3c8-669b0f8d1d9b": {
+  "business": "Bear Home Repair",
+  "image": "images/business/bear-home-repair.jpg",
+  "scene": "Worker patching a small drywall section indoors, trowel flat on the wall",
+  "created": "2026-12-09"
+ },
+ "60b14578-1e9c-43a0-ac51-15881b2eb1e2": {
+  "business": "Boise Handyman Co",
+  "image": "images/business/boise-handyman-co.jpg",
+  "scene": "Worker installing a kitchen cabinet door, screwdriver touching the hinge",
+  "created": "2026-12-09"
+ },
+ "134546aa-bf9d-4324-94b3-e1c0975a7ff9": {
+  "business": "Boise Handy",
+  "image": "images/business/boise-handy.jpg",
+  "scene": "Worker kneeling at a bathroom sink replacing the faucet with a wrench",
+  "created": "2026-12-09"
+ },
+ "7ede41d5-08a1-4f9a-9088-115a704a4c9c": {
+  "business": "Monty's Handyman Services \u2013 Boise, ID",
+  "image": "images/business/monty-s-handyman-services-boise-id.jpg",
+  "scene": "Worker painting one bedroom wall with a roller, drop cloth below",
+  "created": "2026-12-09"
+ },
+ "a3b4e771-fbff-4369-8733-24822e730958": {
+  "business": "Heaven Scent Housekeeping",
+  "image": "images/business/heaven-scent-housekeeping.jpg",
+  "scene": "Cleaner dusting a wooden bookshelf with a cloth in a bright living room",
+  "created": "2026-12-09"
+ },
+ "764ddb03-a65c-4fdf-8588-267c9580d6f0": {
+  "business": "Ida Cleaning Co.",
+  "image": "images/business/ida-cleaning-co.jpg",
+  "scene": "Cleaner mopping a light hardwood kitchen floor in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "82086290-fbfc-43d6-b8de-ccaafdf98d34": {
+  "business": "Up Keep Cleaning",
+  "image": "images/business/up-keep-cleaning.jpg",
+  "scene": "Cleaner wiping a glass dining table in a bright dining room",
+  "created": "2026-12-09"
+ },
+ "4fbb7451-9dbc-48e9-8653-43a62afd2a86": {
+  "business": "S&W Cleaning Services",
+  "image": "images/business/s-w-cleaning-services.jpg",
+  "scene": "Cleaner vacuuming carpeted stairs with a handheld vacuum",
+  "created": "2026-12-09"
+ },
+ "9bb8c501-7133-4388-ace4-be5dda47659c": {
+  "business": "Eloisa's Cleaning Solution",
+  "image": "images/business/eloisa-s-cleaning-solution.jpg",
+  "scene": "Cleaner scrubbing a white bathtub with a brush in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "1c05b143-30e4-4a47-8f3f-bec1364fbf44": {
+  "business": "Triple B's Cleaning",
+  "image": "images/business/triple-b-s-cleaning.jpg",
+  "scene": "Cleaner wiping a kitchen stovetop with a cloth in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "cf07a175-88a1-4998-ad2e-b811cf35ef3c": {
+  "business": "Precision Cleaning Solutions",
+  "image": "images/business/precision-cleaning-solutions.jpg",
+  "scene": "Cleaner polishing a stainless kitchen sink with a cloth in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "c625d540-4568-46bf-8731-1ef5cbf81ec5": {
+  "business": "Idaho Cleaning Services",
+  "image": "images/business/idaho-cleaning-services.jpg",
+  "scene": "Cleaner carrying a caddy of supplies into a bright entryway",
+  "created": "2026-12-09"
+ },
+ "2f2d49a2-2f2f-48ef-8eab-74901568a1d4": {
+  "business": "Paula's Full Cleaning Service",
+  "image": "images/business/paula-s-full-cleaning-service.jpg",
+  "scene": "Cleaner fluffing sofa cushions in a bright living room",
+  "created": "2026-12-09"
+ },
+ "075afb3b-bfb9-4540-aa66-f500cde17a1e": {
+  "business": "Lauri's House Cleaning Services",
+  "image": "images/business/lauri-s-house-cleaning-services.jpg",
+  "scene": "Cleaner wiping a bedroom dresser top with a cloth in a bright bedroom",
+  "created": "2026-12-09"
+ },
+ "78b47ec8-9b1c-4062-9974-9db891796bcf": {
+  "business": "Surely Clean LLC",
+  "image": "images/business/surely-clean-llc.jpg",
+  "scene": "Cleaner wiping a large living-room window from inside with a cloth",
+  "created": "2026-12-09"
+ },
+ "abd4ba81-9622-4eb1-8d26-7ea29a61a65e": {
+  "business": "Personalized Maids Cleaning",
+  "image": "images/business/personalized-maids-cleaning.jpg",
+  "scene": "Cleaner smoothing bed linens in a bright guest bedroom",
+  "created": "2026-12-09"
+ },
+ "626f0bbe-761b-4f63-9d7c-abb378375675": {
+  "business": "Live Clean Today",
+  "image": "images/business/live-clean-today.jpg",
+  "scene": "Cleaner vacuuming a large area rug in a bright lake-light living room",
+  "created": "2026-12-09"
+ },
+ "f0a14479-52e9-42bf-9aaf-40e54d82aaef": {
+  "business": "Radiant Home Cleaning Services",
+  "image": "images/business/radiant-home-cleaning-services.jpg",
+  "scene": "Cleaner wiping a marble bathroom vanity counter in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "ed544933-5c54-464d-b211-38ce755898c6": {
+  "business": "Mrs. Clean",
+  "image": "images/business/mrs-clean.jpg",
+  "scene": "Cleaner dusting ceiling-fan blades with a long duster in a bright living room",
+  "created": "2026-12-09"
+ },
+ "fb9ed154-6986-4933-a66e-2fde1888cf89": {
+  "business": "Maid 4 Moms",
+  "image": "images/business/maid-4-moms.jpg",
+  "scene": "Cleaner wiping a white nursery dresser in a bright kids bedroom",
+  "created": "2026-12-09"
+ },
+ "d2f288b2-59ec-4507-a9fc-ff1c0e830a63": {
+  "business": "Silver Pine Home Cleaning",
+  "image": "images/business/silver-pine-home-cleaning.jpg",
+  "scene": "Cleaner sweeping a pine-needle porch step outside a bright Idaho home",
+  "created": "2026-12-09"
+ },
+ "adc5800d-8823-4b5f-8dcd-d23be7ea09a4": {
+  "business": "Chic Cleaning Services",
+  "image": "images/business/chic-cleaning-services.jpg",
+  "scene": "Cleaner polishing a wooden dining table in a bright kitchen-dining area",
+  "created": "2026-12-09"
+ },
+ "9287355d-666c-448c-8e2b-49457c75dfb6": {
+  "business": "Feather & Steel Cleaning LLC",
+  "image": "images/business/feather-steel-cleaning-llc.jpg",
+  "scene": "Cleaner wiping a farmhouse kitchen island in a bright home",
+  "created": "2026-12-09"
+ },
+ "cfb3f172-6ca8-4f7a-8cc3-b7f6acd435a8": {
+  "business": "Touch Of An Angel Cleaning Services",
+  "image": "images/business/touch-of-an-angel-cleaning-services.jpg",
+  "scene": "Cleaner folding towels on a laundry-room counter in a bright home",
+  "created": "2026-12-09"
+ },
+ "1b237705-916b-4b9b-ab06-e2b537b4a0ce": {
+  "business": "Shine Bright Cleaning",
+  "image": "images/business/shine-bright-cleaning.jpg",
+  "scene": "Cleaner vacuuming a living-room carpet with an upright vacuum in bright light",
+  "created": "2026-12-09"
+ },
+ "23e15ea9-7acf-4b22-bacd-a3708621fb04": {
+  "business": "Mint Clean Co.",
+  "image": "images/business/mint-clean-co.jpg",
+  "scene": "Cleaner wiping a white bathroom counter in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "fad25829-9188-4146-9444-d94429e4ff6c": {
+  "business": "Distinguished Cleaning",
+  "image": "images/business/distinguished-cleaning.jpg",
+  "scene": "Cleaner mopping a bright entryway tile floor",
+  "created": "2026-12-09"
+ },
+ "355291cc-2cb0-41a9-9354-f5932fa9025a": {
+  "business": "Good Images LLC",
+  "image": "images/business/good-images-llc.jpg",
+  "scene": "Cleaner dusting a living-room mantel with a cloth in a bright home",
+  "created": "2026-12-09"
+ },
+ "6d694da2-734c-4042-8e2c-ac67e040d26c": {
+  "business": "Oak & Linen Cleaning",
+  "image": "images/business/oak-linen-cleaning.jpg",
+  "scene": "Cleaner making a bed with light linen bedding in a bright bedroom",
+  "created": "2026-12-09"
+ },
+ "ee697cf8-7d9a-4a72-8e6b-fad13b544661": {
+  "business": "Lucy's Cleaning Services",
+  "image": "images/business/lucy-s-cleaning-services.jpg",
+  "scene": "Cleaner wiping a kitchen stovetop in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "ffcafbf9-b1de-41bf-9916-3c025b748bb3": {
+  "business": "Handyman Jim",
+  "image": "images/business/handyman-jim.jpg",
+  "scene": "Worker kneeling on a porch drilling a wooden porch step in bright sunlight",
+  "created": "2026-12-09"
+ },
+ "0213742a-b8db-4708-8734-8427d08ee40e": {
+  "business": "Landers Home Services",
+  "image": "images/business/landers-home-services.jpg",
+  "scene": "Worker using a screwdriver on door-handle hardware at a bright front door",
+  "created": "2026-12-09"
+ },
+ "11cc3542-8390-4de5-ad71-4645d949a0db": {
+  "business": "Blueline Home & Rental Services LLC",
+  "image": "images/business/blueline-home-rental-services-llc.jpg",
+  "scene": "Worker lying under an open kitchen sink cabinet, wrench on the sink pipe",
+  "created": "2026-12-09"
+ },
+ "1afca86f-4f69-49a2-9460-954bd0ae2208": {
+  "business": "Idaho Spruce Home Services",
+  "image": "images/business/idaho-spruce-home-services.jpg",
+  "scene": "Worker hand-planing the edge of a wooden door on sawhorses in a bright driveway",
+  "created": "2026-12-09"
+ },
+ "a877d733-7202-4b83-b6e4-b685f9f445a0": {
+  "business": "Handyman Hero",
+  "image": "images/business/handyman-hero.jpg",
+  "scene": "Worker on a ladder installing a ceiling fan in a bright living room",
+  "created": "2026-12-09"
+ },
+ "50fa82b9-8088-4a89-ba6c-6fcfbf5500c3": {
+  "business": "Diaz Detailing & Coatings LLC",
+  "image": "images/business/diaz-detailing-coatings-llc.jpg",
+  "scene": "Worker applying ceramic coating with an applicator pad on a dark SUV hood",
+  "created": "2026-12-09"
+ },
+ "6d8de18b-c05b-48fb-8e89-a784836d7ef0": {
+  "business": "Sigler Services Mobile Detailing",
+  "image": "images/business/sigler-services-mobile-detailing.jpg",
+  "scene": "Worker shampooing a car seat with an extractor wand through an open car door",
+  "created": "2026-12-09"
+ },
+ "2cf2b491-4baa-4ff1-9a30-6aa396305633": {
+  "business": "Detail 2 U",
+  "image": "images/business/detail-2-u.jpg",
+  "scene": "Worker hand-washing a red coupe with a wash mitt in a bright driveway",
+  "created": "2026-12-09"
+ },
+ "c7c96196-4a8e-4ff1-9bae-27191c74c175": {
+  "business": "Indepth Detailing",
+  "image": "images/business/indepth-detailing.jpg",
+  "scene": "Worker clay-bar treating a silver sedan door panel in a bright driveway",
+  "created": "2026-12-09"
+ },
+ "063191bc-cf76-47ef-887c-213b10df4132": {
+  "business": "Aloha House Cleaning",
+  "image": "images/business/aloha-house-cleaning.jpg",
+  "scene": "Cleaner wiping a kitchen counter beside a bowl of lemons in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "59837377-6312-4c58-baa4-7a1ffaa6344c": {
+  "business": "MaidPro Boise",
+  "image": "images/business/maidpro-boise.jpg",
+  "scene": "Cleaner vacuuming a bedroom carpet with a canister vacuum in bright light",
+  "created": "2026-12-09"
+ },
+ "c81f4801-cca9-4a74-83a9-29b467416008": {
+  "business": "Meticulous Man Services",
+  "image": "images/business/meticulous-man-services.jpg",
+  "scene": "Cleaner scrubbing a shower glass door with a squeegee in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "66eb2603-2cf2-496b-9fae-88eb3037edef": {
+  "business": "The Cleaners Guild Of Idaho",
+  "image": "images/business/the-cleaners-guild-of-idaho.jpg",
+  "scene": "Cleaner polishing a wooden staircase handrail with a cloth in a bright home",
+  "created": "2026-12-09"
+ },
+ "f1a7c28a-01c4-44f5-8ae9-cc10ea794c59": {
+  "business": "JPL Janitorial LLC",
+  "image": "images/business/jpl-janitorial-llc.jpg",
+  "scene": "Cleaner wiping a home-office desk in a bright room",
+  "created": "2026-12-09"
+ },
+ "4977d875-dc7d-4dc3-90ef-e897709b8c46": {
+  "business": "Sophisticated Cleaners",
+  "image": "images/business/sophisticated-cleaners.jpg",
+  "scene": "Cleaner dusting a piano top with a soft cloth in a bright living room",
+  "created": "2026-12-09"
+ },
+ "dd5eb114-507e-42ee-8682-f25fec682ea5": {
+  "business": "Axiom Maintenance Services",
+  "image": "images/business/axiom-maintenance-services.jpg",
+  "scene": "Worker on a small ladder repairing garage door spring hardware in bright daylight",
+  "created": "2026-12-09"
+ },
+ "7011466b-9b26-4f30-b8d6-8573ad8f321a": {
+  "business": "Pocatello Handyman Services",
+  "image": "images/business/pocatello-handyman-services.jpg",
+  "scene": "Worker installing an interior door knob with a screwdriver in a bright hallway",
+  "created": "2026-12-09"
+ },
+ "6537168e-0789-4680-910b-4747aa74d9f6": {
+  "business": "Busy Bee Handyman",
+  "image": "images/business/busy-bee-handyman.jpg",
+  "scene": "Worker assembling a flat-pack bookshelf with an Allen key in a bright living room",
+  "created": "2026-12-09"
+ },
+ "c0cf177e-d2e3-414b-934b-7e9167e11b10": {
+  "business": "Reformation Construction LLC",
+  "image": "images/business/reformation-construction-llc.jpg",
+  "scene": "Worker re-caulking a bathtub edge with a caulk gun in a bright bathroom",
+  "created": "2026-12-09"
+ },
+ "37aa5164-895f-4694-b051-8bfe843dd265": {
+  "business": "KJ Home Services LLC",
+  "image": "images/business/kj-home-services-llc.jpg",
+  "scene": "Worker fixing a running toilet, hands on the tank internals, lid resting beside",
+  "created": "2026-12-09"
+ },
+ "c8d4a33e-e681-43f9-904e-99a99c2cdb71": {
+  "business": "Pocatello Handyman",
+  "image": "images/business/pocatello-handyman.jpg",
+  "scene": "Worker tightening a stair handrail bracket with a drill in a bright home",
+  "created": "2026-12-09"
+ },
+ "103409d1-0b15-4fd9-bebb-b0b3404dc4ef": {
+  "business": "The bRIGHT Cleaning Company",
+  "image": "images/business/the-bright-cleaning-company.jpg",
+  "scene": "Cleaner wiping a kitchen backsplash with a cloth in a bright kitchen",
+  "created": "2026-12-09"
+ },
+ "a88fc1cc-f64b-4961-b8a2-5a49d89fc41c": {
+  "business": "RPCC - Royal Pro Cleaning Co.",
+  "image": "images/business/rpcc-royal-pro-cleaning-co.jpg",
+  "scene": "Cleaner sweeping a kitchen floor with a broom, dustpan resting nearby",
+  "created": "2026-12-09"
+ },
+ "f1058060-dd4e-4191-93d5-b21d69935bab": {
+  "business": "Accessible House Cleaning",
+  "image": "images/business/accessible-house-cleaning.jpg",
+  "scene": "Cleaner wiping a dining-room sideboard in a bright home",
+  "created": "2026-12-09"
+ },
+ "41f87c02-0e03-4826-96ed-50cca9754972": {
+  "business": "Keeping Clean Corp",
+  "image": "images/business/keeping-clean-corp.jpg",
+  "scene": "Cleaner dusting a living-room coffee table with a cloth in bright sunlight",
+  "created": "2026-12-09"
  }
 }

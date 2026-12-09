@@ -4,6 +4,39 @@
    untouched; the "Request a quote" button hands off to the app flow. */
 
 var ZIP_NAMES = {
+    '83201': 'Pocatello',
+    '83301': 'Twin Falls',
+    '83401': 'Idaho Falls',
+    '83605': 'Caldwell',
+    '83606': 'Caldwell',
+    '83607': 'Caldwell',
+    '83616': 'Eagle',
+    '83617': 'Emmett',
+    '83629': 'Horseshoe Bend',
+    '83634': 'Kuna',
+    '83636': 'Letha',
+    '83644': 'Middleton',
+    '83652': 'Nampa',
+    '83653': 'Nampa',
+    '83669': 'Star',
+    '83670': 'Sweet',
+    '83680': 'Meridian',
+    '83686': 'Nampa',
+    '83687': 'Nampa',
+    '83701': 'Boise',
+    '83707': 'Boise',
+    '83708': 'Boise',
+    '83711': 'Boise',
+    '83715': 'Boise',
+    '83717': 'Boise',
+    '83719': 'Boise',
+    '83720': 'Boise',
+    '83721': 'Boise',
+    '83722': 'Boise',
+    '83723': 'Boise',
+    '83725': 'Boise',
+    '83814': 'Coeur d\'Alene',
+
     '03038': 'Derry',
     '03060': 'Nashua',
     '03062': 'Nashua',
@@ -2588,7 +2621,7 @@ var PREFIX_METRO = {
   '780': 'San Antonio', '782': 'San Antonio', '786': 'Austin', '787': 'Austin',
   '800': 'Denver', '802': 'Denver', '803': 'Boulder', '805': 'Fort Collins',
   '809': 'Colorado Springs', '820': 'Cheyenne', '826': 'Casper',
-  '836': 'Boise', '837': 'Boise',
+  '832': 'Pocatello', '833': 'Twin Falls', '834': 'Idaho Falls', '836': 'Boise', '837': 'Boise', '838': "Coeur d'Alene",
   '840': 'Salt Lake City', '841': 'Salt Lake City', '844': 'Ogden', '846': 'Provo',
   '850': 'Phoenix', '852': 'Phoenix', '853': 'Phoenix',
   '871': 'Albuquerque', '874': 'Farmington', '875': 'Santa Fe', '880': 'Las Cruces',
@@ -3084,9 +3117,14 @@ var ZIP_COORDS = {
   '80220':[39.7312,-104.9129],'80222':[39.671,-104.9279],'80224':[39.688,-104.9108],'80226':[39.7123,-105.0918],'80238':[39.7392,-104.9847],'80301':[40.0497,-105.2143],
   '80521':[40.5813,-105.1039],'80524':[40.5986,-105.0581],'80525':[40.5384,-105.0547],'80903':[38.8388,-104.8145],'80905':[38.8377,-104.837],'80907':[38.876,-104.817],
   '80909':[38.852,-104.7735],'80918':[38.9129,-104.7734],'80919':[38.9268,-104.8464],'80920':[38.9497,-104.767],'80921':[39.0487,-104.814],'82001':[41.1437,-104.7962],
-  '82003':[41.2191,-104.6612],'82009':[41.1836,-104.8023],'82070':[41.439,-105.801],'82604':[42.8261,-106.3896],'82609':[42.8406,-106.2806],'83642':[43.615,-116.3975],
-  '83646':[43.6498,-116.4306],'83651':[43.5834,-116.5848],'83702':[43.6322,-116.2052],'83703':[43.6601,-116.2524],'83704':[43.633,-116.2951],'83705':[43.5851,-116.2191],
-  '83706':[43.5885,-116.191],'83709':[43.5741,-116.2941],'83712':[43.6023,-116.1649],'83713':[43.634,-116.3419],'83714':[43.7318,-116.2797],'83716':[43.5345,-115.9711],
+  '82003':[41.2191,-104.6612],'82009':[41.1836,-104.8023],'82070':[41.439,-105.801],'82604':[42.8261,-106.3896],'82609':[42.8406,-106.2806],'83201':[42.8876,-112.4381],
+  '83301':[42.5565,-114.4693],'83401':[43.5518,-111.8919],'83605':[43.6627,-116.7],'83606':[43.7249,-116.7989],'83607':[43.6186,-116.7501],'83616':[43.7069,-116.362],
+  '83617':[43.9089,-116.4927],'83629':[43.9229,-116.1809],'83634':[43.487,-116.3819],'83636':[43.8963,-116.6462],'83642':[43.615,-116.3975],'83644':[43.7191,-116.6112],
+  '83646':[43.6498,-116.4306],'83651':[43.5834,-116.5848],'83652':[43.7071,-116.6208],'83653':[43.5851,-116.753],'83669':[43.7013,-116.4967],'83670':[43.9948,-116.3232],
+  '83680':[43.6121,-116.3915],'83686':[43.5441,-116.566],'83687':[43.5937,-116.536],'83701':[43.6038,-116.2729],'83702':[43.6322,-116.2052],'83703':[43.6601,-116.2524],
+  '83704':[43.633,-116.2951],'83705':[43.5851,-116.2191],'83706':[43.5885,-116.191],'83707':[43.6135,-116.2035],'83708':[43.4599,-116.244],'83709':[43.5741,-116.2941],
+  '83711':[43.4599,-116.244],'83712':[43.6023,-116.1649],'83713':[43.634,-116.3419],'83714':[43.7318,-116.2797],'83715':[43.4599,-116.244],'83716':[43.5345,-115.9711],
+  '83717':[43.4599,-116.244],'83719':[43.4599,-116.244],'83720':[43.4599,-116.244],'83722':[43.4599,-116.244],'83725':[43.4599,-116.244],'83814':[47.6928,-116.785],
   '84010':[40.8775,-111.8727],'84014':[40.9268,-111.877],'84020':[40.5046,-111.881],'84025':[40.9889,-111.8938],'84037':[41.0375,-111.9326],'84044':[40.7009,-112.0809],
   '84054':[40.8446,-111.9191],'84060':[40.6524,-111.5018],'84087':[40.8874,-111.9027],'84094':[40.5688,-111.8617],'84098':[40.7029,-111.5481],'84101':[40.7559,-111.8967],
   '84102':[40.76,-111.8627],'84103':[40.7776,-111.8749],'84104':[40.7499,-111.926],'84105':[40.7372,-111.8581],'84106':[40.7056,-111.8548],'84107':[40.6568,-111.8904],
@@ -3203,13 +3241,14 @@ var STATE_BY_PREFIX = {
   '751':'Texas','752':'Texas','760':'Texas','761':'Texas','762':'Texas','765':'Texas',
   '770':'Texas','773':'Texas','774':'Texas','775':'Texas','780':'Texas','782':'Texas',
   '786':'Texas','787':'Texas','800':'Colorado','802':'Colorado','803':'Colorado','805':'Colorado',
-  '809':'Colorado','820':'Wyoming','826':'Wyoming','836':'Idaho','837':'Idaho','840':'Utah',
-  '841':'Utah','844':'Utah','846':'Utah','850':'Arizona','851':'Arizona','852':'Arizona',
-  '853':'Arizona','871':'New Mexico','874':'New Mexico','875':'New Mexico','880':'New Mexico','881':'New Mexico',
-  '882':'New Mexico','883':'New Mexico','890':'Nevada','891':'Nevada','945':'California','948':'California',
-  '956':'California','957':'California','958':'California','967':'Hawaii','968':'Hawaii','970':'Oregon',
-  '971':'Oregon','972':'Oregon','980':'Washington','981':'Washington','982':'Washington','984':'Washington',
-  '986':'Washington','995':'Alaska','996':'Alaska','997':'Alaska','998':'Alaska',
+  '809':'Colorado','820':'Wyoming','826':'Wyoming','832':'Idaho','833':'Idaho','834':'Idaho',
+  '836':'Idaho','837':'Idaho','838':'Idaho','840':'Utah','841':'Utah','844':'Utah',
+  '846':'Utah','850':'Arizona','851':'Arizona','852':'Arizona','853':'Arizona','871':'New Mexico',
+  '874':'New Mexico','875':'New Mexico','880':'New Mexico','881':'New Mexico','882':'New Mexico','883':'New Mexico',
+  '890':'Nevada','891':'Nevada','945':'California','948':'California','956':'California','957':'California',
+  '958':'California','967':'Hawaii','968':'Hawaii','970':'Oregon','971':'Oregon','972':'Oregon',
+  '980':'Washington','981':'Washington','982':'Washington','984':'Washington','986':'Washington','995':'Alaska',
+  '996':'Alaska','997':'Alaska','998':'Alaska',
 };
 
 
@@ -3362,7 +3401,7 @@ function pageShell(title, metaDesc, canonical, body, jsonLd, ogImage, headExtra)
     '<meta property="og:type" content="website">\n' +
     '<meta property="og:image" content="' + esc(ogImage || 'https://vansquads.com/img/logo.png') + '">\n' +
     '<link rel="icon" type="image/png" href="/img/favicon-512.png">\n' +
-    '<link rel="stylesheet" href="/css/styles.css?v=20261208d">\n' +
+    '<link rel="stylesheet" href="/css/styles.css?v=20261209a">\n' +
     (headExtra || '') +
     (jsonLd ? '<script type="application/ld+json">' + jsonLd + '</script>\n' : '') +
     '<style>' +
@@ -3599,7 +3638,7 @@ export async function onRequest({ request, env, params }) {
     '<script>(function(){' +
     'var box=document.getElementById("pv-email");if(!box)return;' +
     'var bid=box.getAttribute("data-business-id");if(!bid)return;' +
-    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261208d";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
+    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261209a";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
     'function loadLib(){return new Promise(function(res,rej){var s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";s.onload=res;s.onerror=rej;document.head.appendChild(s);});}' +
     'loadCfg().then(loadLib).then(function(){' +
     'if(!window.supabase||!window.VS_CONFIG)return null;' +

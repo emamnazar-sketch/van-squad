@@ -1,0 +1,242 @@
+{
+  "businesses": [
+    {
+      "id": "af72361b-9a0c-4c19-8437-aab924fd8bd3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Forever Young Handyman Services",
+      "category": "Handyman",
+      "phone": "(208) 230-1281",
+      "website": "https://fyhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f925cbf6-270e-4416-bcf7-d693d9f8c55d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Yeti Services",
+      "category": "Handyman",
+      "phone": "(208) 448-9384",
+      "website": "https://servicebyyeti.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "190a2911-d598-49e4-b856-8ba2731e8872",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Quick Handy",
+      "category": "Handyman",
+      "phone": "(208) 863-2167",
+      "website": "https://www.quickhandy.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c9f77d59-062c-4021-81d7-be022dc104dc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "M Property Services",
+      "category": "Handyman",
+      "phone": "(208) 861-2751",
+      "website": "https://www.mpsid.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f30f8257-c61a-48e9-b3c8-669b0f8d1d9b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bear Home Repair",
+      "category": "Handyman",
+      "phone": "(208) 580-4325",
+      "website": "http://bearhomerepair.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "60b14578-1e9c-43a0-ac51-15881b2eb1e2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Boise Handyman Co",
+      "category": "Handyman",
+      "phone": "(208) 477-1169",
+      "website": "https://boisehandyman.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "134546aa-bf9d-4324-94b3-e1c0975a7ff9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Boise Handy",
+      "category": "Handyman",
+      "phone": "(208) 440-6749",
+      "website": "https://www.boisehandy.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7ede41d5-08a1-4f9a-9088-115a704a4c9c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Monty's Handyman Services \u2013 Boise, ID",
+      "category": "Handyman",
+      "phone": "(208) 616-1551",
+      "website": "https://getmontys.com/boise",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        83712,
+        83702,
+        83703,
+        83704,
+        83705,
+        83706,
+        83709,
+        83713,
+        83714,
+        83716,
+        83725,
+        83642,
+        83634
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9b101893-c899-4bc5-bd5f-1b627c05d169",
+      "business_id": "af72361b-9a0c-4c19-8437-aab924fd8bd3",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "52c5dff2-6789-4a62-b460-46c62a89da31",
+      "business_id": "f925cbf6-270e-4416-bcf7-d693d9f8c55d",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6e54c851-630f-4ca3-81c9-f3811e805990",
+      "business_id": "190a2911-d598-49e4-b856-8ba2731e8872",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e19f0a18-f244-40fe-844c-6c8ec3c6f38b",
+      "business_id": "c9f77d59-062c-4021-81d7-be022dc104dc",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d954bd8e-221d-4b62-88b3-3225530a20fc",
+      "business_id": "f30f8257-c61a-48e9-b3c8-669b0f8d1d9b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "904ab17a-05cd-433a-98a7-07ad155ab64a",
+      "business_id": "60b14578-1e9c-43a0-ac51-15881b2eb1e2",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "23787450-97a7-440c-b202-d95662bbb1c5",
+      "business_id": "134546aa-bf9d-4324-94b3-e1c0975a7ff9",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f28a2d35-f608-4654-a6a5-df636ed2495d",
+      "business_id": "7ede41d5-08a1-4f9a-9088-115a704a4c9c",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
