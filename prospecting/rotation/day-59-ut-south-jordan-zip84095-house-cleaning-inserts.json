@@ -1,0 +1,202 @@
+{
+ "businesses": [
+  {
+   "id": "1edd9515-9574-47e6-b378-7b6b49975fa0",
+   "name": "Nalder and Sons LLC",
+   "phone": "(801) 828-0561",
+   "category": "House cleaning",
+   "website": "https://nalderandsonsllc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "23513f98-a5d6-4d11-abe8-0c0416c0ab72",
+   "name": "South Jordan Cleaning Services",
+   "phone": "(385) 527-4801",
+   "category": "House cleaning",
+   "website": "https://southjordancleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "e28df4f5-58b4-4143-bd85-d09b1e9e3f5b",
+   "name": "Maids From Brazil",
+   "phone": "(385) 787-3647",
+   "category": "House cleaning",
+   "website": "https://maidsfrombrazil.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "ee92b7f3-3c1b-4120-bd81-39c141479090",
+   "name": "Elite Cleaning and Organizing",
+   "phone": "(801) 916-8834",
+   "category": "House cleaning",
+   "website": "https://www.cleaningwithelite.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "4dcf7abf-2b62-4a0d-84ae-9d60572174bb",
+   "name": "Wasatch Cleaners",
+   "phone": "(385) 213-8900",
+   "category": "House cleaning",
+   "website": "https://wasatch-cleaners.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "2ac77037-5da4-436a-bf5e-b5d6d4c54a4a",
+   "name": "Happy House Cleaning",
+   "phone": "(801) 651-6682",
+   "category": "House cleaning",
+   "website": "https://happyhousecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "540e498e-e909-4d9c-a319-851196bc2155",
+   "name": "Alaz Services LLC",
+   "phone": "(505) 210-1550",
+   "category": "House cleaning",
+   "website": "https://alazservices.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84095"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "3e7a55f6-3078-41a0-a0bc-1e883aeb6e6b",
+   "business_id": "1edd9515-9574-47e6-b378-7b6b49975fa0",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "fed2e202-8193-49f6-b8f7-55539f91f49d",
+   "business_id": "23513f98-a5d6-4d11-abe8-0c0416c0ab72",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "8165a101-b3ae-4349-ac58-50ac43bb6e35",
+   "business_id": "e28df4f5-58b4-4143-bd85-d09b1e9e3f5b",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "e1ff6b9d-48ef-4f18-8e92-e481df43e690",
+   "business_id": "ee92b7f3-3c1b-4120-bd81-39c141479090",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "54585ed1-58d1-4e38-877d-237d4f9985e7",
+   "business_id": "4dcf7abf-2b62-4a0d-84ae-9d60572174bb",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "7ea46242-5dd0-4198-af65-4f27e3e43f39",
+   "business_id": "2ac77037-5da4-436a-bf5e-b5d6d4c54a4a",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "f20180ab-e100-4387-9bc1-5a65f2a5173e",
+   "business_id": "540e498e-e909-4d9c-a319-851196bc2155",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

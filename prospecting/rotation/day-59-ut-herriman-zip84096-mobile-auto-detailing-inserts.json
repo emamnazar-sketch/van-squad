@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "e0c02ae8-c98d-49b4-958d-300ceffdb816",
+      "name": "Luxe Car Care",
+      "phone": "(801) 688-9917",
+      "category": "Mobile auto detailing",
+      "website": "https://www.luxemobilecardetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84096"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "155e6604-e9e2-4042-bb74-e79e09b2b27a",
+      "name": "Oquirrh Mountain Detailing",
+      "phone": "(385) 224-7960",
+      "category": "Mobile auto detailing",
+      "website": "https://www.oquirrh-mountain-det.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84096"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a021aeaf-2885-47fb-8317-642d368ed949",
+      "name": "TBAS Detailing",
+      "phone": "(801) 664-8372",
+      "category": "Mobile auto detailing",
+      "website": "https://tbasdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84096"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "37e21f17-4fa1-4c9d-be72-75ef494bfafd",
+      "name": "Jordan Valley Detail",
+      "phone": "(801) 707-9881",
+      "category": "Mobile auto detailing",
+      "website": "https://www.jordanvalleydetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84096"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "75787f30-f05b-47b3-9f04-c98e6ee4c941",
+      "name": "On The Move Auto Detailing",
+      "phone": "(801) 247-4419",
+      "category": "Mobile auto detailing",
+      "website": "https://onthemovecardetailing.webflow.io/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84096"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "db307b31-3569-434d-9ba7-09e81e61f528",
+      "business_id": "e0c02ae8-c98d-49b4-958d-300ceffdb816",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "d7c3dbb9-0a6c-4469-8afb-aead42f8673a",
+      "business_id": "155e6604-e9e2-4042-bb74-e79e09b2b27a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "0b866afc-28b9-4448-87af-330ddb9932a1",
+      "business_id": "a021aeaf-2885-47fb-8317-642d368ed949",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "cadfbff4-a28f-4f7e-99de-722a63e291c3",
+      "business_id": "37e21f17-4fa1-4c9d-be72-75ef494bfafd",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "a9a4e8c1-59ba-42df-a97e-6834dad7c034",
+      "business_id": "75787f30-f05b-47b3-9f04-c98e6ee4c941",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}

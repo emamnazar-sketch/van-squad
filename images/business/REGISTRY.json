@@ -30642,5 +30642,635 @@
   "image": "images/business/keeping-clean-corp.jpg",
   "scene": "Cleaner dusting a living-room coffee table with a cloth in bright sunlight",
   "created": "2026-12-09"
+ },
+ "ca35827e-3411-4f4b-88e7-c2dd8be261fa": {
+  "business": "My Pristine Home",
+  "image": "images/business/my-pristine-home.jpg",
+  "scene": "Cleaner wiping a white quartz kitchen island with a blue cloth, spray bottle beside her, Wasatch mountains through large windows",
+  "created": "2026-12-10"
+ },
+ "26543c22-3823-4dbf-b0d0-d7b6cce164a9": {
+  "business": "Glam Home Cleaning",
+  "image": "images/business/glam-home-cleaning.jpg",
+  "scene": "Cleaner vacuuming a light patterned living-room rug with an upright vacuum, stone fireplace and sofa behind",
+  "created": "2026-12-10"
+ },
+ "03c25827-a4aa-46fd-9711-8251fc7d48a8": {
+  "business": "Honor Pro Cleaning Services",
+  "image": "images/business/honor-pro-cleaning-services.jpg",
+  "scene": "Cleaner wiping a large bathroom mirror above a white double vanity",
+  "created": "2026-12-10"
+ },
+ "9603623c-30e4-486b-8b35-13e966cc673c": {
+  "business": "Prime Cleaner",
+  "image": "images/business/prime-cleaner.jpg",
+  "scene": "Cleaner smoothing a white duvet on a made bed in a bright bedroom, laundry basket by the door",
+  "created": "2026-12-10"
+ },
+ "8c32bf18-4f46-4f53-8093-d4651acbe920": {
+  "business": "Real Clean",
+  "image": "images/business/real-clean.jpg",
+  "scene": "Cleaner dusting tall white window blinds with a long-handled duster in a bright living room, snowy Wasatch mountains through the windows",
+  "created": "2026-12-10"
+ },
+ "ad3ca504-bf5b-43aa-a235-cd1a47c1b622": {
+  "business": "Clean Casa",
+  "image": "images/business/clean-casa.jpg",
+  "scene": "Cleaner scrubbing a white farmhouse sink with a sponge in a light-wood kitchen, mountain view through the window",
+  "created": "2026-12-10"
+ },
+ "aece87f5-5e1b-45f7-a887-19560cda7e8e": {
+  "business": "OCDiva Housekeeping",
+  "image": "images/business/ocdiva-housekeeping.jpg",
+  "scene": "Housekeeper arranging folded white towels on open linen-closet shelves, viewed from a sunlit hallway",
+  "created": "2026-12-10"
+ },
+ "267709ad-0d83-4e75-8980-ae25c9255ff7": {
+  "business": "Clean Touch Utah",
+  "image": "images/business/clean-touch-utah.jpg",
+  "scene": "Cleaner vacuuming a light-carpeted bedroom with a cordless stick vacuum, made bed in frame, mountain view window",
+  "created": "2026-12-10"
+ },
+ "24be9b9d-7df2-4200-923f-3ee42731e86d": {
+  "business": "Magic Castle Cleaning",
+  "image": "images/business/magic-castle-cleaning.jpg",
+  "scene": "Cleaner on a step stool wiping a large arched foyer window with a microfiber cloth, brick entryway, Wasatch mountains through the glass",
+  "created": "2026-12-10"
+ },
+ "90f80dac-0139-468b-acb5-bef64c704b10": {
+  "business": "The GreenClean Effect",
+  "image": "images/business/the-greenclean-effect.jpg",
+  "scene": "Cleaner kneeling beside a white bathtub scrubbing its interior with a long-handled brush, houseplant on the sunny windowsill",
+  "created": "2026-12-10"
+ },
+ "71034f82-a1fd-4690-b134-692d7f42cf95": {
+  "business": "PrimeFix Solutions",
+  "image": "images/business/primefix-solutions.jpg",
+  "scene": "Cleaner kneeling on a floor mat wiping inside an open oven with a cloth, baking tray on the counter beside her",
+  "created": "2026-12-10"
+ },
+ "6090a205-4876-4dd0-a82b-36ca5eaa14a4": {
+  "business": "M and O House Cleaning",
+  "image": "images/business/m-and-o-house-cleaning.jpg",
+  "scene": "Cleaner flat-mopping a wide hardwood great-room floor, mop bucket beside a stone fireplace, tall mountain-view windows",
+  "created": "2026-12-10"
+ },
+ "8ffd07e0-2b6f-4370-9adf-a169a72bfe22": {
+  "business": "Lemon Fresh House Cleaning",
+  "image": "images/business/lemon-fresh-house-cleaning.jpg",
+  "scene": "Cleaner kneeling inside an open glass shower scrubbing the tile floor with a hand brush, spray bottle beside her",
+  "created": "2026-12-10"
+ },
+ "136b8667-4a9e-4ece-a70a-bd87308016fe": {
+  "business": "Clean House Group LLC",
+  "image": "images/business/clean-house-group-llc.jpg",
+  "scene": "Cleaner folding fresh white towels at a laundry-room counter, washer and dryer behind him, mountain view through the window",
+  "created": "2026-12-10"
+ },
+ "c0177442-165a-4140-86e5-56120f885133": {
+  "business": "Freedom Cleaning Services",
+  "image": "images/business/freedom-cleaning-services.jpg",
+  "scene": "Cleaner wiping a light wooden kitchen cabinet door with a microfiber cloth, cleaning caddy on the counter beside her",
+  "created": "2026-12-10"
+ },
+ "be94fc7a-c2b7-45f4-af1f-83feafb9a2b5": {
+  "business": "Daisy Maids",
+  "image": "images/business/daisy-maids.jpg",
+  "scene": "Cleaner wiping the inside of an open countertop microwave with a cloth in a bright white kitchen, cleaning cart beside her",
+  "created": "2026-12-10"
+ },
+ "c6d56d1e-f385-4921-9ae3-bd5d25e5e9de": {
+  "business": "American Housekeeping of Utah",
+  "image": "images/business/american-housekeeping-of-utah.jpg",
+  "scene": "Cleaner steam-mopping a light tile kitchen floor, bucket beside her, Utah mountains through large windows",
+  "created": "2026-12-10"
+ },
+ "7b73a955-eedf-4438-84ac-564d93c36400": {
+  "business": "It's Ready Detailing",
+  "image": "images/business/it-s-ready-detailing.jpg",
+  "scene": "Detailer foam-cannon washing a gray pickup truck in a driveway, foam covering the truck, mountains behind",
+  "created": "2026-12-10"
+ },
+ "f0b0aac9-eafe-44cc-b852-ec7e0fe85279": {
+  "business": "SL Mobile Detailing",
+  "image": "images/business/sl-mobile-detailing.jpg",
+  "scene": "Detailer vacuuming the rear seat of a white SUV through its open rear door, shop vacuum on the driveway",
+  "created": "2026-12-10"
+ },
+ "8bf48532-dc02-4ba0-a932-29e59cabbe02": {
+  "business": "Dapper Pros",
+  "image": "images/business/dapper-pros.jpg",
+  "scene": "Detailer machine-polishing the hood of a dark blue sedan in a driveway, supply cart beside him, mountains behind",
+  "created": "2026-12-10"
+ },
+ "4681a97d-8718-47b4-bfff-2d66ed1a59d2": {
+  "business": "Fly Detailz",
+  "image": "images/business/fly-detailz.jpg",
+  "scene": "Detailer vacuuming the open rear cargo area of a gray station wagon in a driveway, shop vacuum beside him, mountains behind",
+  "created": "2026-12-10"
+ },
+ "4d0202f4-648c-4bc0-bba5-7e0116a87d8e": {
+  "business": "Elite Auto Details",
+  "image": "images/business/elite-auto-details.jpg",
+  "scene": "Detailer pressure-washing the side of a dark green pickup truck in a driveway, red-brick home and juniper trees behind",
+  "created": "2026-12-10"
+ },
+ "3181d1f5-d90b-4f9a-b4a8-290c07fd20ae": {
+  "business": "Marin Auto Detailers",
+  "image": "images/business/marin-auto-detailers.jpg",
+  "scene": "Detailer kneeling at the front of a white sedan polishing its headlight with a handheld pad, stucco home and foothills behind",
+  "created": "2026-12-10"
+ },
+ "23202760-d30d-49c8-905e-ee4de5591faa": {
+  "business": "Henry's Pet Grooming",
+  "image": "images/business/henry-s-pet-grooming.jpg",
+  "scene": "Groomer brushing a Siberian husky standing on a portable grooming table in a driveway, unbranded white grooming van open behind",
+  "created": "2026-12-10"
+ },
+ "25de80c8-47b0-465b-bfe9-6ccbc3863850": {
+  "business": "Primp and Go",
+  "image": "images/business/primp-and-go.jpg",
+  "scene": "Groomer clipping a grey miniature schnauzer on a table in a driveway, white van and snow-capped mountains behind",
+  "created": "2026-12-10"
+ },
+ "0f116636-a862-417e-aacd-2d2fd4f03b7b": {
+  "business": "DapperTails Mobile Pet Grooming",
+  "image": "images/business/dappertails-mobile-pet-grooming.jpg",
+  "scene": "Groomer brushing a brown-and-white Australian shepherd on a table on a front lawn, grey van at the curb",
+  "created": "2026-12-10"
+ },
+ "1c5190e0-8a66-406c-8394-58ec07c69ced": {
+  "business": "Bark & Mane of Salt Lake",
+  "image": "images/business/bark-mane-of-salt-lake.jpg",
+  "scene": "Groomer kneeling on a driveway mat combing a large Bernese mountain dog beside an open white grooming van, foothills behind",
+  "created": "2026-12-10"
+ },
+ "55032938-4619-4b7a-a9e7-41c9c48509e4": {
+  "business": "Makeover Rover",
+  "image": "images/business/makeover-rover.jpg",
+  "scene": "Groomer clipping a cream cocker spaniel on a table on a back patio, silver van in the driveway beyond the fence",
+  "created": "2026-12-10"
+ },
+ "a1bdc8d8-5848-4a8d-acee-e766511cdcae": {
+  "business": "Royal Hound Grooming",
+  "image": "images/business/royal-hound-grooming.jpg",
+  "scene": "Groomer brushing a fluffy white Samoyed on a grooming table in a driveway beside an open unbranded grooming van, red-rock hills behind",
+  "created": "2026-12-10"
+ },
+ "70b30cae-ce70-4bae-843f-9543bf8814f7": {
+  "business": "A-1 Rehab Handyman Services LLC",
+  "image": "images/business/a-1-rehab-handyman-services-llc.jpg",
+  "scene": "Handyman standing in a tiled walk-in shower drilling into the tile wall, grab bar leaning on the shower bench, toolbox on the floor",
+  "created": "2026-12-10"
+ },
+ "797884c2-f044-4e68-bbb4-8797ec8c46c4": {
+  "business": "Willden\u2019s Handyman Services",
+  "image": "images/business/willden-s-handyman-services.jpg",
+  "scene": "Handyman kneeling in a bright empty living room pressing a nail gun against white baseboard trim, spare trim boards on the hardwood floor",
+  "created": "2026-12-10"
+ },
+ "3a3510ff-3f22-449b-8e7c-09673d8e779b": {
+  "business": "Salty Home Services",
+  "image": "images/business/salty-home-services.jpg",
+  "scene": "Handywoman crouching at a stucco exterior wall turning a wrench on an outdoor brass hose faucet, bucket below, mountains behind",
+  "created": "2026-12-10"
+ },
+ "54ba0531-43b9-4eeb-8638-8596238ed242": {
+  "business": "Jeff's Window Screens and Handyman Services",
+  "image": "images/business/jeff-s-window-screens-and-handyman-services.jpg",
+  "scene": "Handyman rolling new mesh into a window screen frame on a work table in a sunny driveway, mountains behind",
+  "created": "2026-12-10"
+ },
+ "13c18dbd-4ba9-45e1-af67-37f315752f19": {
+  "business": "HomeKept Services",
+  "image": "images/business/homekept-services.jpg",
+  "scene": "Handywoman kneeling in a bright kitchen, screwdriver fixing the slide rail of a pulled-out wooden drawer, toolbox beside her",
+  "created": "2026-12-10"
+ },
+ "cc769f32-df4b-4172-8270-6cc238362f73": {
+  "business": "Handyman Jacks",
+  "image": "images/business/handyman-jacks.jpg",
+  "scene": "Handyman crouched at a brick wall tightening an outdoor hose faucet with a wrench, bucket below and coiled hose on the grass",
+  "created": "2026-12-10"
+ },
+ "977b273a-9721-47a6-b2fe-db4523c66c1f": {
+  "business": "CleanUp Utah",
+  "image": "images/business/cleanup-utah.jpg",
+  "scene": "Cleaner kneeling wiping the interior of a fully open oven, supply caddy and bowl beside her in a bright white kitchen",
+  "created": "2026-12-10"
+ },
+ "683b983f-ad89-491f-9316-798b38424d27": {
+  "business": "Elite Cleaning and Organizing",
+  "image": "images/business/elite-cleaning-and-organizing.jpg",
+  "scene": "Cleaner folding a white towel at a wide open linen closet stacked with folded towels, supply caddy at her feet",
+  "created": "2026-12-10"
+ },
+ "5aa74f01-2b56-4a13-8c22-ae12e66b8e88": {
+  "business": "Clean Home Happy Home",
+  "image": "images/business/clean-home-happy-home.jpg",
+  "scene": "Cleaner vacuuming a light living-room rug with an upright vacuum, snow-capped Wasatch mountains through large windows",
+  "created": "2026-12-10"
+ },
+ "5a395785-330e-453c-b563-d6499cf0cbd0": {
+  "business": "Total Comfort Cleaners LLC",
+  "image": "images/business/total-comfort-cleaners-llc.jpg",
+  "scene": "Cleaner kneeling inside a walk-in shower, long-handled brush touching the tile wall, supply caddy on the bathroom floor",
+  "created": "2026-12-10"
+ },
+ "d57cb562-df6e-43e1-be84-8a3a4b020d62": {
+  "business": "Lily's House Cleaning",
+  "image": "images/business/lily-s-house-cleaning.jpg",
+  "scene": "Cleaner flat-mopping a tile mudroom floor, mop bucket beside her, winter boots under the bench, snowy backyard through glass doors",
+  "created": "2026-12-10"
+ },
+ "3af3501d-7ada-4432-ade2-447494d3afad": {
+  "business": "Honeydo Home",
+  "image": "images/business/honeydo-home.jpg",
+  "scene": "Handyman setting ceramic tile on a kitchen backsplash with a notched trowel, mortar bucket and spacers on the counter",
+  "created": "2026-12-10"
+ },
+ "0150479e-f1b8-4666-af3e-df97c14c9034": {
+  "business": "Upkeep Home Services",
+  "image": "images/business/upkeep-home-services.jpg",
+  "scene": "Worker pressure washing a white vinyl backyard fence in one spraying moment, wheeled washer and hose on the lawn, mountains behind",
+  "created": "2026-12-10"
+ },
+ "ff316ec8-5536-440b-a6f1-a467b1acaa68": {
+  "business": "VASCO",
+  "image": "images/business/vasco.jpg",
+  "scene": "Handyman drilling a bracket on a straight barn-door rail, wooden sliding door hanging below, ladder and toolbox beside him",
+  "created": "2026-12-10"
+ },
+ "6851c001-80d6-4280-ac72-fdbc5b80a4fa": {
+  "business": "Remodelaholic",
+  "image": "images/business/remodelaholic.jpg",
+  "scene": "Handyman kneeling with a spirit level across the rim of a freestanding soaking tub in a bright bathroom, plumbing tools on a towel",
+  "created": "2026-12-10"
+ },
+ "59132439-5049-4b4f-b71d-fe20f54cf7c6": {
+  "business": "Alcove Home Services",
+  "image": "images/business/alcove-home-services.jpg",
+  "scene": "Handyman kneeling on a backyard deck drilling a deck stair tread, open toolbox beside him, Wasatch foothills behind",
+  "created": "2026-12-10"
+ },
+ "0d610e5d-8e96-4f04-bc15-288c433acefe": {
+  "business": "Free Range Handyman",
+  "image": "images/business/free-range-handyman.jpg",
+  "scene": "Handywoman brush-painting a green front door on a sunny porch, paint can and drop cloth at her feet",
+  "created": "2026-12-10"
+ },
+ "7002e4b9-d56e-42e4-b84e-5e792f543802": {
+  "business": "Grays Handyman and Install",
+  "image": "images/business/grays-handyman-and-install.jpg",
+  "scene": "Handyman pressing a subway tile into a kitchen backsplash, mortar bucket, trowel and stacked tiles on the counter",
+  "created": "2026-12-10"
+ },
+ "34f19c31-ecc0-42f1-a44f-54465e1c7eb6": {
+  "business": "Mark's Mobile Car Wash & Detailing",
+  "image": "images/business/mark-s-mobile-car-wash-detailing.jpg",
+  "scene": "Detailer wiping the windshield of a white SUV through its open driver door in a driveway, supply caddy on the concrete, Wasatch peaks behind",
+  "created": "2026-12-10"
+ },
+ "3cf4dd52-7236-4ade-846b-a996ed0b78c4": {
+  "business": "Choice Auto Detailing",
+  "image": "images/business/choice-auto-detailing.jpg",
+  "scene": "Detailer wiping the windshield of a white sedan with a microfiber cloth in a driveway, brick home and snow-capped mountains behind",
+  "created": "2026-12-10"
+ },
+ "6658cc19-657a-4eac-89f3-15882665a0a7": {
+  "business": "Mr. Shine and Son Mobile Car Wash and Detailing",
+  "image": "images/business/mr-shine-and-son-mobile-car-wash-and-detailing.jpg",
+  "scene": "Detailer hand-washing the door of a blue pickup truck with a soapy mitt, suds bucket at his feet, red-rock hills behind",
+  "created": "2026-12-10"
+ },
+ "9971761b-8c2c-4184-b468-b4ded6fd9e8a": {
+  "business": "Sparkle Auto Detailing",
+  "image": "images/business/sparkle-auto-detailing.jpg",
+  "scene": "Detailer kneeling machine-polishing the front door of a red hatchback, suburban homes and mountains behind",
+  "created": "2026-12-10"
+ },
+ "38defdb9-3c43-442e-8ec7-f2c92b47810e": {
+  "business": "FLX Mobile Detailing",
+  "image": "images/business/flx-mobile-detailing.jpg",
+  "scene": "Detailer extracting the front seat of a dark gray SUV through its open door, extractor unit on the driveway, mountains behind",
+  "created": "2026-12-10"
+ },
+ "98102919-55d7-4c24-a86b-102f5d6f0fa6": {
+  "business": "B-CLEAN USA LLC",
+  "image": "images/business/b-clean-usa-llc.jpg",
+  "scene": "Cleaner kneeling on a mat wiping the inside of an open oven in a bright white kitchen, red-rock hills through the window",
+  "created": "2026-12-10"
+ },
+ "7fe04ae4-93ae-4507-a4e5-31ac5fcd5d88": {
+  "business": "JJEM Cleaning Company",
+  "image": "images/business/jjem-cleaning-company.jpg",
+  "scene": "Cleaner wiping tall white window-blind slats with a microfiber cloth in a bright living room, Wasatch peaks through the blinds",
+  "created": "2026-12-10"
+ },
+ "32ed77d6-66a0-4cb8-9d40-f1179618f5fd": {
+  "business": "Chikas Cleaners",
+  "image": "images/business/chikas-cleaners.jpg",
+  "scene": "Cleaner steam-mopping a glossy hardwood living-room floor, rug rolled aside, steam at the mop head, mountains through large windows",
+  "created": "2026-12-10"
+ },
+ "e3f692d2-e6ad-41e8-a110-9d35e4ee4b58": {
+  "business": "Looks Amazing Cleaning Services LLC",
+  "image": "images/business/looks-amazing-cleaning-services-llc.jpg",
+  "scene": "Cleaner on a step ladder dusting a crystal chandelier with a feather duster over a dining table, mountain view behind",
+  "created": "2026-12-10"
+ },
+ "0d974dbe-3d81-499e-b05d-a8fb3581997a": {
+  "business": "L.G. Cleaning Services LLC",
+  "image": "images/business/l-g-cleaning-services-llc.jpg",
+  "scene": "Cleaner wiping a white kitchen countertop with a cloth, spray bottle beside her, snow-capped mountains through large windows",
+  "created": "2026-12-10"
+ },
+ "97272d74-43a2-432d-aabc-b386529c4af7": {
+  "business": "Upkeep Cleaning Company LLC",
+  "image": "images/business/upkeep-cleaning-company-llc.jpg",
+  "scene": "Cleaner smoothing a white duvet on a bed, laundry basket at the foot of the bed, doorway view, Utah hills through the window",
+  "created": "2026-12-10"
+ },
+ "d0973629-1841-4fa7-9e13-806011aa283a": {
+  "business": "Monster Washers Pressure Washing",
+  "image": "images/business/monster-washers-pressure-washing.jpg",
+  "scene": "Worker pressure washing a concrete front driveway from a street-side wide shot, single spray stream, wheeled washer beside him, red sandstone hills behind",
+  "created": "2026-12-10"
+ },
+ "46cdb4e2-b7f5-4d2b-b7dd-b2f72e2d4f32": {
+  "business": "Pressure Washing Services Utah, LLC",
+  "image": "images/business/pressure-washing-services-utah-llc.jpg",
+  "scene": "Worker pressure washing a concrete back patio from a backyard-lawn wide shot, single spray stream, washer unit on the grass, Wasatch mountains behind",
+  "created": "2026-12-10"
+ },
+ "fa296a20-6ced-4b77-808e-1992f52d1d85": {
+  "business": "MiNT Window Cleaning and Pressure Washing",
+  "image": "images/business/mint-window-cleaning-and-pressure-washing.jpg",
+  "scene": "Worker pressure-washing a stamped concrete backyard patio, Wasatch mountains behind a brick home",
+  "created": "2026-12-10"
+ },
+ "9628f7f6-ada8-4dca-8ce8-77e6891bdfbe": {
+  "business": "Handy's",
+  "image": "images/business/handy-s.jpg",
+  "scene": "Worker pushing a round surface-cleaner disc across a large concrete driveway, viewed from the street, stucco home behind",
+  "created": "2026-12-10"
+ },
+ "d816c9c3-d69b-41ce-ad1c-909ffbc0a002": {
+  "business": "JKV Contractors",
+  "image": "images/business/jkv-contractors.jpg",
+  "scene": "Worker pressure-washing wooden backyard deck boards from the garden side, washer unit on the lawn",
+  "created": "2026-12-10"
+ },
+ "ee13ff50-6b1f-4b45-8f0e-7e13ea5b4296": {
+  "business": "Alvarez Dirt Squad Power Wash, LLC",
+  "image": "images/business/alvarez-dirt-squad-power-wash-llc.jpg",
+  "scene": "Worker pressure-washing a light concrete pool deck beside a blue backyard pool, slightly elevated angle across the pool",
+  "created": "2026-12-10"
+ },
+ "06a18e32-72a8-4bdd-b7e8-d6b5ed3650a8": {
+  "business": "Clean View Pressure Washing Utah",
+  "image": "images/business/clean-view-pressure-washing-utah.jpg",
+  "scene": "Worker pressure washing a wide concrete driveway in one spraying moment, wheeled washer and coiled hose beside him, snow-capped Wasatch mountains behind",
+  "created": "2026-12-10"
+ },
+ "1edd9515-9574-47e6-b378-7b6b49975fa0": {
+  "business": "Nalder and Sons LLC",
+  "image": "images/business/nalder-and-sons-llc.jpg",
+  "scene": "Cleaner wiping light wooden kitchen cabinet doors with a yellow microfiber cloth, supply caddy on the island counter",
+  "created": "2026-12-10"
+ },
+ "23513f98-a5d6-4d11-abe8-0c0416c0ab72": {
+  "business": "South Jordan Cleaning Services",
+  "image": "images/business/south-jordan-cleaning-services.jpg",
+  "scene": "Cleaner flat-mopping a hardwood living room floor, sofa behind her, large windows with a mountain view, shot from the doorway",
+  "created": "2026-12-10"
+ },
+ "e28df4f5-58b4-4143-bd85-d09b1e9e3f5b": {
+  "business": "Maids From Brazil",
+  "image": "images/business/maids-from-brazil.jpg",
+  "scene": "Cleaner folding fresh white towels on a made bed in a bright bedroom, laundry basket of towels on the floor beside her",
+  "created": "2026-12-10"
+ },
+ "4dcf7abf-2b62-4a0d-84ae-9d60572174bb": {
+  "business": "Wasatch Cleaners",
+  "image": "images/business/wasatch-cleaners.jpg",
+  "scene": "Cleaner kneeling scrubbing the inside of an open oven in a bright kitchen, Wasatch mountains through the window behind",
+  "created": "2026-12-10"
+ },
+ "2ac77037-5da4-436a-bf5e-b5d6d4c54a4a": {
+  "business": "Happy House Cleaning",
+  "image": "images/business/happy-house-cleaning.jpg",
+  "scene": "Cleaner wiping the raised lid of a black grand piano in a sunlit living room, supply caddy on the rug",
+  "created": "2026-12-10"
+ },
+ "540e498e-e909-4d9c-a319-851196bc2155": {
+  "business": "Alaz Services LLC",
+  "image": "images/business/alaz-services-llc.jpg",
+  "scene": "Cleaner vacuuming a patterned rug in a bright children's bedroom with a wooden bunk bed, shot from the doorway",
+  "created": "2026-12-10"
+ },
+ "e0c02ae8-c98d-49b4-958d-300ceffdb816": {
+  "business": "Luxe Car Care",
+  "image": "images/business/luxe-car-care.jpg",
+  "scene": "Detailer vacuuming the open cargo area of a silver SUV in a driveway, red-rock hills behind, shop vacuum beside her",
+  "created": "2026-12-10"
+ },
+ "155e6604-e9e2-4042-bb74-e79e09b2b27a": {
+  "business": "Oquirrh Mountain Detailing",
+  "image": "images/business/oquirrh-mountain-detailing.jpg",
+  "scene": "Detailer vacuuming the open cargo area of a gray minivan, rear three-quarter view, snow-dusted mountains behind a stucco home",
+  "created": "2026-12-10"
+ },
+ "a021aeaf-2885-47fb-8317-642d368ed949": {
+  "business": "TBAS Detailing",
+  "image": "images/business/tbas-detailing.jpg",
+  "scene": "Detailer kneeling to polish the front headlight of a silver sedan with a small handheld polisher, brick home and mountains behind, detailing caddy beside him",
+  "created": "2026-12-10"
+ },
+ "37e21f17-4fa1-4c9d-be72-75ef494bfafd": {
+  "business": "Jordan Valley Detail",
+  "image": "images/business/jordan-valley-detail.jpg",
+  "scene": "Detailer machine-polishing the side door panel of a silver SUV in a driveway, polisher pad pressed flat on the panel, dry hills behind",
+  "created": "2026-12-10"
+ },
+ "75787f30-f05b-47b3-9f04-c98e6ee4c941": {
+  "business": "On The Move Auto Detailing",
+  "image": "images/business/on-the-move-auto-detailing.jpg",
+  "scene": "Detailer rinsing a gray boxy off-road SUV with a hose spray, front side angle, red-rock hills behind a suburban home",
+  "created": "2026-12-10"
+ },
+ "48a84a95-114f-4084-b6b1-dae30d61f602": {
+  "business": "Dogs N Divas Grooming",
+  "image": "images/business/dogs-n-divas-grooming.jpg",
+  "scene": "Groomer brushing a black-and-white Border Collie on a portable table in a driveway, white van and Wasatch mountains behind",
+  "created": "2026-12-10"
+ },
+ "15a9dfd5-af47-44f8-9a16-c07233aef18a": {
+  "business": "Petsnippity",
+  "image": "images/business/petsnippity.jpg",
+  "scene": "Groomer clipping a small gray Shih Tzu on a table at the open rear of a silver grooming van, brick home behind",
+  "created": "2026-12-10"
+ },
+ "27f48f54-f876-429c-92cc-c139ef5100f5": {
+  "business": "Geovana's Mobile Pet Spa",
+  "image": "images/business/geovana-s-mobile-pet-spa.jpg",
+  "scene": "Groomer scissor-trimming a Cavalier King Charles Spaniel's ear fur on a table, light-blue van and stucco home behind",
+  "created": "2026-12-10"
+ },
+ "9d47894c-7bd2-45e8-b59b-118e6f89ba2b": {
+  "business": "Zoomin Groomin - Davis County, UT",
+  "image": "images/business/zoomin-groomin-davis-county-ut.jpg",
+  "scene": "Groomer brushing a gray-and-white Siberian Husky on a table in a driveway, white van and snow-capped mountains behind",
+  "created": "2026-12-10"
+ },
+ "e7f0c26f-c3b7-4173-897a-b926bfe4585c": {
+  "business": "Stylish Paws Salon",
+  "image": "images/business/stylish-paws-salon.jpg",
+  "scene": "Groomer brushing a Shih Tzu on a grooming table beside the open unbranded grooming van in a driveway, snow-capped Wasatch mountains behind",
+  "created": "2026-12-10"
+ },
+ "881db651-bc25-4a9a-b805-cbae49bf785b": {
+  "business": "Hero Cleaners",
+  "image": "images/business/hero-cleaners.jpg",
+  "scene": "Cleaner kneeling on a mat wiping the open oven door in a bright kitchen, racks on a towel and bucket beside him",
+  "created": "2026-12-10"
+ },
+ "3fc014e4-1b05-41f8-8f88-8b1af85e8d9d": {
+  "business": "The Breezy Fresh Cleaning Co.",
+  "image": "images/business/the-breezy-fresh-cleaning-co.jpg",
+  "scene": "Cleaner on a step stool squeegeeing a tall bedroom window with red-rock hills outside, bucket on the floor below",
+  "created": "2026-12-10"
+ },
+ "1d1a6b5d-b247-4d92-b81c-a20c765728d8": {
+  "business": "JJ&M Cleaning Services",
+  "image": "images/business/jj-m-cleaning-services.jpg",
+  "scene": "Cleaner wiping a wooden stone-fireplace mantel with a cloth in a bright living room, spray bottle and duster on the hearth",
+  "created": "2026-12-10"
+ },
+ "82e19238-eb55-4d80-8efc-a6beccb15d06": {
+  "business": "Cache Cleaning Services",
+  "image": "images/business/cache-cleaning-services.jpg",
+  "scene": "Cleaner steam-mopping a light tile kitchen floor, red-rock hills through the large window behind him, bucket beside him",
+  "created": "2026-12-10"
+ },
+ "8e9d5fe8-0558-4651-8065-3e3d4d9258ca": {
+  "business": "Angel of Mercy Housekeeping",
+  "image": "images/business/angel-of-mercy-housekeeping.jpg",
+  "scene": "Housekeeper wiping wooden window blinds with a cloth in a sunlit living room, supply caddy at her feet, Utah mountains outside",
+  "created": "2026-12-10"
+ },
+ "0b6123a4-f264-4b4f-8c3d-9205096d61fb": {
+  "business": "Keystone Home and Yard",
+  "image": "images/business/keystone-home-and-yard.jpg",
+  "scene": "Handyman kneeling to set a stone paver into a new front-yard walkway, level and paver stack beside him, mountain home behind",
+  "created": "2026-12-10"
+ },
+ "7eab9e46-78c1-46a9-aca2-322a6e8a6451": {
+  "business": "Desert Wolf Handyman Services",
+  "image": "images/business/desert-wolf-handyman-services.jpg",
+  "scene": "Handyman smoothing a stucco patch with a trowel on a desert home's exterior wall, bucket and drop cloth below, red-rock landscape behind",
+  "created": "2026-12-10"
+ },
+ "7a05e211-1381-4128-843f-6bdab799fe9f": {
+  "business": "Mobile Home Repairs Utah, LLC",
+  "image": "images/business/mobile-home-repairs-utah-llc.jpg",
+  "scene": "Handyman kneeling beside a manufactured home in red-rock Utah, drilling a white vinyl skirting panel into place, spare panel leaning nearby",
+  "created": "2026-12-10"
+ },
+ "e1b4d127-05e9-4416-8a70-e1959eb7bc5a": {
+  "business": "Monty's Handyman Services \u2013 South Valley, UT",
+  "image": "images/business/monty-s-handyman-services-south-valley-ut.jpg",
+  "scene": "Handyman installing a round wall thermostat with a screwdriver in a bright living room, tool tote on the floor, mountains through the window",
+  "created": "2026-12-10"
+ },
+ "fe2b2e25-1874-45cd-bf60-92ad0b674a81": {
+  "business": "Woods Handyman Service",
+  "image": "images/business/woods-handyman-service.jpg",
+  "scene": "Handywoman driving a hinge screw with a screwdriver while hanging a white interior door in a sunlit hallway",
+  "created": "2026-12-10"
+ },
+ "2cad0dc3-6196-41ae-a749-700d7152c943": {
+  "business": "Shawko Handyman Services",
+  "image": "images/business/shawko-handyman-services.jpg",
+  "scene": "Handyman kneeling in an open garage, wrench on a water-heater pipe fitting, bucket and towel beside him, mountains outside",
+  "created": "2026-12-10"
+ },
+ "9d7fce6a-e9c0-4c8d-b912-57dc4627b46e": {
+  "business": "Finishing Touches Cleaning",
+  "image": "images/business/finishing-touches-cleaning.jpg",
+  "scene": "Cleaner steam-mopping a glossy white tile bathroom floor, glass shower behind her, red-rock hills through the window, viewed through the doorway",
+  "created": "2026-12-10"
+ },
+ "1f26fddb-d350-48fb-b0c3-a5d21869299d": {
+  "business": "Maids of Utah",
+  "image": "images/business/maids-of-utah.jpg",
+  "scene": "Cleaner vacuuming a large light living-room rug with a cordless stick vacuum, floor-to-ceiling windows showing red-rock hills and a pool",
+  "created": "2026-12-10"
+ },
+ "57bef038-d423-46e7-8e54-f81658f42c45": {
+  "business": "2 Local Gals Housekeeping",
+  "image": "images/business/2-local-gals-housekeeping.jpg",
+  "scene": "Housekeeper wiping a wooden home-office desk with a cloth, closed laptop pushed aside, bookshelves behind her, desert view through a large window",
+  "created": "2026-12-10"
+ },
+ "9b070478-2e42-4390-9ae0-2c14a78c6474": {
+  "business": "Pristine Shine Home Cleaning LLC",
+  "image": "images/business/pristine-shine-home-cleaning-llc.jpg",
+  "scene": "Cleaner kneeling on a kitchen floor wiping a white cabinet door with a yellow cloth, bucket beside her knee, mountain view through the window",
+  "created": "2026-12-10"
+ },
+ "60a9f8e8-93c4-49e5-908a-7bdd364850e7": {
+  "business": "Frehner Cleaning Services",
+  "image": "images/business/frehner-cleaning-services.jpg",
+  "scene": "Cleaner vacuuming a large beige living-room rug with an upright vacuum, Utah mountains through tall windows, doorway viewpoint",
+  "created": "2026-12-10"
+ },
+ "1d898ef6-7454-41ad-b23d-c52f385fba75": {
+  "business": "Better Home Cleaning",
+  "image": "images/business/better-home-cleaning.jpg",
+  "scene": "Cleaner in yellow gloves scrubbing a white bathtub with a long-handled brush, bright tiled bathroom from the doorway, caddy on the floor",
+  "created": "2026-12-10"
+ },
+ "7aba4f73-8d67-4493-b933-cfc610d752c4": {
+  "business": "Cleaning Mama",
+  "image": "images/business/cleaning-mama.jpg",
+  "scene": "Cleaner squeegeeing tall dining-room windows, soapy streak below the blade, bucket at her feet, Utah yard and mountains outside",
+  "created": "2026-12-10"
+ },
+ "3c1bd994-0de2-4276-a3af-19f461ab5c89": {
+  "business": "Opulence Cleaning Service",
+  "image": "images/business/opulence-cleaning-service.jpg",
+  "scene": "Cleaner kneeling on a mat scrubbing the inside of an open oven with a handheld brush in a bright modern kitchen, baking tray on the counter",
+  "created": "2026-12-10"
+ },
+ "f452ffae-6dbd-4984-8478-43e5f4ebdfad": {
+  "business": "C&H House Cleaning",
+  "image": "images/business/c-h-house-cleaning.jpg",
+  "scene": "Cleaner flat-mopping a light wood living-room floor, mop bucket beside the sofa, dry Utah hills through large windows, shot from the hallway",
+  "created": "2026-12-10"
+ },
+ "6fdc1818-5602-4cd1-98c9-d1db61708b95": {
+  "business": "Bella's Cleaning Club",
+  "image": "images/business/bella-s-cleaning-club.jpg",
+  "scene": "Cleaner smoothing a sage-green duvet with both hands in a sunlit bedroom, laundry basket of folded towels beside the bed",
+  "created": "2026-12-10"
+ },
+ "3c73bb92-bdb2-45f6-9b05-b793d5f06459": {
+  "business": "Dirt Be Gone",
+  "image": "images/business/dirt-be-gone.jpg",
+  "scene": "Cleaner wiping the inside of a large picture window with a microfiber cloth, bucket on the floor below, red-rock garden outside",
+  "created": "2026-12-10"
+ },
+ "77345df1-0ffc-4c33-aabe-fdc558777440": {
+  "business": "Premium House Cleaning",
+  "image": "images/business/premium-house-cleaning.jpg",
+  "scene": "Cleaner in yellow gloves kneeling wiping the inside of an open oven in a bright kitchen, supply caddy beside her, snow-capped mountains through the window",
+  "created": "2026-12-10"
+ },
+ "b52e9701-4050-4a0b-a8b8-807e2e8719f0": {
+  "business": "GGK Cleaning Services",
+  "image": "images/business/ggk-cleaning-services.jpg",
+  "scene": "Cleaner on a step stool wiping a stone fireplace mantel with a microfiber cloth in a bright living room, supply bucket on the hearth",
+  "created": "2026-12-10"
  }
 }

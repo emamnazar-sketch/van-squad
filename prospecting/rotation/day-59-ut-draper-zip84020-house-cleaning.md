@@ -1,0 +1,33 @@
+# Day 59 — UT, Draper, ZIP 84020, House cleaning
+
+Cell: State UT | City Draper | ZIP 84020 | Category "House cleaning" (exact label from js/data.js category set).
+Note: 84020 Mobile auto detailing was covered in a prior rotation (Day 4) — this House cleaning cell is different; all names/phones below were still deduped in full.
+ZIP expansion: not needed — 7 qualifying businesses found serving Draper / 84020.
+Dedupe: checked against day59-dedupe-names.txt + day59-dedupe-phones.txt AND a grep of every file in ~/workspace/van-squad/prospecting/ for every name and phone below. All 7 are clear on exact name and phone at write time.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| My Pristine Home | (385) 386-6296 | House cleaning | Draper | https://mypristinehome.com/ | hello@mypristinehome.com — https://mypristinehome.com/ (own site: "call Jesse directly at 385-386-6296, or send an email to hello@mypristinehome.com") | High — own website: "House Cleaning in Draper," locally owned in Draper, UT, recurring/deep/move-out cleaning performed in customers' homes, service-area list includes Draper; phone printed on the page | Business's own website |
+| Glam Home Cleaning | (801) 509-6661 | House cleaning | Draper | https://glamcleans.com/ | glamhomecleans@gmail.com — https://glamcleans.com/ (own site contact block) | High — own website prints its address "374 E Draper Downs Dr, Draper, UT 84020" and phone (801) 509-6661; testimonials describe the team cleaning customers' houses and a move-out clean in Draper | Business's own website |
+| Honor Pro Cleaning Services | (801) 574-3235 | House cleaning | Draper | http://honorproclean.com/ | honorprocleaningservices@gmail.com — http://honorproclean.com/ (own site estimate block: "801-574-3235" + email) | High — own website: Salt Lake City area house cleaning, recurring cleans performed in customers' homes, licensed/bonded/insured; Google listing address 14416 Henry Day Rd, Draper, UT with the same phone | Business's own website + Google Business listing |
+| Prime Cleaner | (801) 448-1436 | House cleaning | Draper | https://utahprimecleaner.com/ | primecleaner.usa@hotmail.com — https://utahprimecleaner.com/ (own site contact block: "+1 (801) 448 1436" + email) | Medium — own website: "Residential Cleaning Services — thorough and personalized cleaning for your home"; Google listing address 12426 Pony Express Rd, Draper, UT with the same phone; own site does not name Draper in the fetched text, so Medium | Business's own website + Google Business listing |
+| Real Clean | (385) 832-7373 | House cleaning | Draper | https://realcleanutah.com/ | None collected — own contact page masks its email in fetched text; a press-release address (booking@) was NOT counted because it did not come from the business's own site/listing as fetched | High — own website has a dedicated Draper page ("House Cleaning & Post-Construction Cleaning in Draper, UT… our crews serve Draper"), its service-areas page lists Draper, and its contact page gives (385) 832-7373; women-owned, Utah-run, cleaning performed at customers' homes since 2013 | Business's own website |
+| Clean Casa | (385) 455-1808 | House cleaning | Draper | https://cleancasa.co/ | None found on the Draper page | High — own Draper page: "Do you provide house cleaning services throughout Draper, Utah? Yes. Clean Casa serves all of Draper including SunCrest, Draper Park, Eagle Crest, Traverse Ridge," recurring residential cleaning in homes, "Call/Text: (385) 455-1808" printed on the page. Distinct business from Clean Casa Miami (different site, different phone) in an earlier Florida cell | Business's own website |
+| OCDiva Housekeeping | (801) 810-7298 | House cleaning | Draper |  | None found | Medium — Google Business listing at 12180 S 300 E #212, Draper, UT 84020 with phone (801) 810-7298, categories Cleaning Service / Maid & Butler / In-Home Service; Expertise.com describes OCDiva Maid Service house cleaning (one-time and recurring, in homes) at the same Draper address; no own website could be verified, so Medium and website left blank | Google Business listing + Expertise.com profile |
+
+## Exclusions / dedupe skips
+
+- The House Cleaning Squad — (801) 653-0604, HQ 13894 S Bangerter Pkwy Ste 200, Draper, UT 84020 — EXCLUDED: its own homepage is multifamily/commercial only ("Keep your apartment complex clean… REQUEST A BID – For commercial multifamily only"); residential customers get only an instant-quote link, so house cleaning in individual customers' homes could not be confirmed from its own materials. (Same exclusion reasoning as the Day-57 Las Vegas cells.)
+- Queen of Maids — (385) 213-3150 — SKIPPED (dedupe): same name already in the directory from the Day-3 Las Vegas house-cleaning cell (different phone, same published email contact@queenofmaids.com). Same name = skip. Lead not re-collected.
+- Abode House Cleaning / Abode Cleaning — (801) 845-0297 per Google listing — EXCLUDED: its own website describes a platform model ("Abode works with incredible small businesses close to your neighborhood… we have had the pleasure to connect hundreds of wonderful cleaners to neighbors"), i.e. a lead-gen/marketplace, not a local operator; no phone printed on its own site as fetched.
+- One Click Services — (385) 300-8223 per Google listing, Draper address — EXCLUDED: its own website (oneclickservices.com) returned 404 as fetched, so house cleaning in customers' homes could not be verified from the business's own materials.
+- Let the Light Shine Through — window/glass/solar-panel cleaning only, not house cleaning. EXCLUDED (wrong service).
+- Clutter Buddy — organizing/decluttering service; house cleaning in customers' homes not confirmed as its offer. EXCLUDED.
+- Magic Cleaning Corp — (385) 446-0402 per listing, Draper address — EXCLUDED: no own website or second public source could be verified to confirm residential house cleaning.
+- National franchise chains serving Draper (The Cleaning Authority – Salt Lake City, MaidPro, Merry Maids) were not pursued once the local-operator target for the cell was met.
+
+## Files
+
+- Inserts: day-59-ut-draper-zip84020-house-cleaning-inserts.json — 7 businesses + 7 listings, exact specified field set, service_zips ["84020"] for all (no business published additional service-area ZIP numbers; city lists on their sites were not converted into invented ZIPs).
+- Leads: day-59-ut-draper-zip84020-house-cleaning-leads.json — 4 published emails, each taken from the business's own website.
+- No DB insert, no data.js edit, no git, no images (coordinator's central steps).

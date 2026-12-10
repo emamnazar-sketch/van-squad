@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "0b6123a4-f264-4b4f-8c3d-9205096d61fb",
+   "name": "Keystone Home and Yard",
+   "phone": "(385) 601-8339",
+   "category": "Handyman",
+   "website": "https://www.keystonehomeandyard.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "7eab9e46-78c1-46a9-aca2-322a6e8a6451",
+   "name": "Desert Wolf Handyman Services",
+   "phone": "(385) 350-0535",
+   "category": "Handyman",
+   "website": "http://desertwolfutah.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "7a05e211-1381-4128-843f-6bdab799fe9f",
+   "name": "Mobile Home Repairs Utah, LLC",
+   "phone": "(385) 404-5689",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "e1b4d127-05e9-4416-8a70-e1959eb7bc5a",
+   "name": "Monty's Handyman Services \u2013 South Valley, UT",
+   "phone": "(801) 396-7112",
+   "category": "Handyman",
+   "website": "https://getmontys.com/south-valley",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "fe2b2e25-1874-45cd-bf60-92ad0b674a81",
+   "name": "Woods Handyman Service",
+   "phone": "(801) 857-1869",
+   "category": "Handyman",
+   "website": "https://woodshandymanservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "2cad0dc3-6196-41ae-a749-700d7152c943",
+   "name": "Shawko Handyman Services",
+   "phone": "(801) 400-4671",
+   "category": "Handyman",
+   "website": "https://shawko.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    84065
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "896e07cb-6ad2-40e8-8bfa-698a6e23e744",
+   "business_id": "0b6123a4-f264-4b4f-8c3d-9205096d61fb",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "db063066-624b-4a5e-b29d-ebd21c9624ad",
+   "business_id": "7eab9e46-78c1-46a9-aca2-322a6e8a6451",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "41ead42c-8b98-47aa-9da1-a58e30bebe84",
+   "business_id": "7a05e211-1381-4128-843f-6bdab799fe9f",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "df5e4bee-5852-403b-b14f-a2c3189f9c0e",
+   "business_id": "e1b4d127-05e9-4416-8a70-e1959eb7bc5a",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "acec82ce-31eb-4e73-96a6-0a49bb86f632",
+   "business_id": "fe2b2e25-1874-45cd-bf60-92ad0b674a81",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "12c62d02-b460-45a8-9ee0-cb437591315a",
+   "business_id": "2cad0dc3-6196-41ae-a749-700d7152c943",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  }
+ ]
+}

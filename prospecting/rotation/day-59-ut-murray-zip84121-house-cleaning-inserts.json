@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "id": "267709ad-0d83-4e75-8980-ae25c9255ff7",
+   "name": "Clean Touch Utah",
+   "phone": "(385) 259-5417",
+   "category": "House cleaning",
+   "website": "https://www.cleantouchutah.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84121"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "24be9b9d-7df2-4200-923f-3ee42731e86d",
+   "name": "Magic Castle Cleaning",
+   "phone": "(801) 618-2548",
+   "category": "House cleaning",
+   "website": "https://magiccastlecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84121"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "90f80dac-0139-468b-acb5-bef64c704b10",
+   "name": "The GreenClean Effect",
+   "phone": "(801) 989-2658",
+   "category": "House cleaning",
+   "website": "https://www.thegreencleaneffect.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84121"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "71034f82-a1fd-4690-b134-692d7f42cf95",
+   "name": "PrimeFix Solutions",
+   "phone": "(385) 286-7842",
+   "category": "House cleaning",
+   "website": "https://www.primefixut.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84121"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6090a205-4876-4dd0-a82b-36ca5eaa14a4",
+   "name": "M and O House Cleaning",
+   "phone": "(801) 893-4961",
+   "category": "House cleaning",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84121"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "e0cc281d-aba1-474e-bb8d-e17505448085",
+   "business_id": "267709ad-0d83-4e75-8980-ae25c9255ff7",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "fcc08ba9-98a1-49c8-9c69-def864862680",
+   "business_id": "24be9b9d-7df2-4200-923f-3ee42731e86d",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "4acaab51-7ac2-4bbd-97b3-66545befa127",
+   "business_id": "90f80dac-0139-468b-acb5-bef64c704b10",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "8079324d-7cbf-4f19-b106-a4ed3c96025a",
+   "business_id": "71034f82-a1fd-4690-b134-692d7f42cf95",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "21e90a04-0587-419e-83be-60c868fccb34",
+   "business_id": "6090a205-4876-4dd0-a82b-36ca5eaa14a4",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

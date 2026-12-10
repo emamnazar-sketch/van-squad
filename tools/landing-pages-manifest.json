@@ -497,7 +497,7 @@
   "categorySlug": "handyman",
   "count": 25,
   "zips": 4,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/handyman/bangor/",
@@ -1475,8 +1475,8 @@
   "metroSlug": "salt-lake-city",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 1,
+  "count": 25,
+  "zips": 4,
   "blog": "how-much-does-a-handyman-cost-in-salt-lake-city"
  },
  {
@@ -2590,6 +2590,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/logan/",
+  "metro": "Logan",
+  "metroSlug": "logan",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/louisville/",
   "metro": "Louisville",
   "metroSlug": "louisville",
@@ -2890,6 +2900,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/provo/",
+  "metro": "Provo",
+  "metroSlug": "provo",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/raleigh/",
   "metro": "Raleigh",
   "metroSlug": "raleigh",
@@ -2965,8 +2985,8 @@
   "metroSlug": "salt-lake-city",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 26,
+  "count": 43,
+  "zips": 30,
   "blog": "how-much-does-house-cleaning-cost-in-salt-lake-city"
  },
  {
@@ -3043,6 +3063,16 @@
   "url": "https://vansquads.com/house-cleaning/springfield/",
   "metro": "Springfield",
   "metroSlug": "springfield",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/st-george/",
+  "metro": "St. George",
+  "metroSlug": "st-george",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 6,
@@ -3920,6 +3950,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/ogden/",
+  "metro": "Ogden",
+  "metroSlug": "ogden",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/oklahoma-city/",
   "metro": "Oklahoma City",
   "metroSlug": "oklahoma-city",
@@ -4065,8 +4105,8 @@
   "metroSlug": "salt-lake-city",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 14,
-  "zips": 2,
+  "count": 25,
+  "zips": 4,
   "blog": "how-much-does-mobile-car-detailing-cost-in-salt-lake-city"
  },
  {
@@ -4695,8 +4735,8 @@
   "metroSlug": "salt-lake-city",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 5,
-  "zips": 1,
+  "count": 16,
+  "zips": 3,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-salt-lake-city"
  },
  {
@@ -5705,8 +5745,8 @@
   "metroSlug": "salt-lake-city",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 5,
-  "zips": 1,
+  "count": 12,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-salt-lake-city"
  },
  {

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "881db651-bc25-4a9a-b805-cbae49bf785b",
+      "name": "Hero Cleaners",
+      "phone": "(435) 277-0370",
+      "category": "House cleaning",
+      "website": "https://theherocleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84321
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3fc014e4-1b05-41f8-8f88-8b1af85e8d9d",
+      "name": "The Breezy Fresh Cleaning Co.",
+      "phone": "(801) 712-5112",
+      "category": "House cleaning",
+      "website": "https://thebreezyfresh.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84321
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1d1a6b5d-b247-4d92-b81c-a20c765728d8",
+      "name": "JJ&M Cleaning Services",
+      "phone": "(435) 868-9051",
+      "category": "House cleaning",
+      "website": "https://jjmcleaningservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84321
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "82e19238-eb55-4d80-8efc-a6beccb15d06",
+      "name": "Cache Cleaning Services",
+      "phone": "(435) 787-8606",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84321
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8e9d5fe8-0558-4651-8065-3e3d4d9258ca",
+      "name": "Angel of Mercy Housekeeping",
+      "phone": "(435) 213-3098",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84321
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "0c95fa6e-fee9-4812-8a39-0246f5318598",
+      "business_id": "881db651-bc25-4a9a-b805-cbae49bf785b",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "655a7ac9-48a1-4357-b427-a0fb37fd2df9",
+      "business_id": "3fc014e4-1b05-41f8-8f88-8b1af85e8d9d",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "0bdf6023-1872-4aaf-a13c-209ae2c8c531",
+      "business_id": "1d1a6b5d-b247-4d92-b81c-a20c765728d8",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "91e0540c-aff9-4c58-a838-6bcc205b02fd",
+      "business_id": "82e19238-eb55-4d80-8efc-a6beccb15d06",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "70875210-97f4-416c-9918-37cf62104cc2",
+      "business_id": "8e9d5fe8-0558-4651-8065-3e3d4d9258ca",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

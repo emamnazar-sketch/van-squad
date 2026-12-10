@@ -1,0 +1,202 @@
+{
+ "businesses": [
+  {
+   "id": "7aba4f73-8d67-4493-b933-cfc610d752c4",
+   "name": "Cleaning Mama",
+   "phone": "(801) 396-5083",
+   "category": "House cleaning",
+   "website": "https://www.cleaningmamautah.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "3c1bd994-0de2-4276-a3af-19f461ab5c89",
+   "name": "Opulence Cleaning Service",
+   "phone": "(801) 910-8580",
+   "category": "House cleaning",
+   "website": "https://www.opulencecleaningservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "f452ffae-6dbd-4984-8478-43e5f4ebdfad",
+   "name": "C&H House Cleaning",
+   "phone": "(385) 900-6837",
+   "category": "House cleaning",
+   "website": "http://www.chhousecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6fdc1818-5602-4cd1-98c9-d1db61708b95",
+   "name": "Bella's Cleaning Club",
+   "phone": "(385) 299-9781",
+   "category": "House cleaning",
+   "website": "https://bellascleaningclub.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "3c73bb92-bdb2-45f6-9b05-b793d5f06459",
+   "name": "Dirt Be Gone",
+   "phone": "(385) 360-8031",
+   "category": "House cleaning",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "77345df1-0ffc-4c33-aabe-fdc558777440",
+   "name": "Premium House Cleaning",
+   "phone": "(801) 906-9284",
+   "category": "House cleaning",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "b52e9701-4050-4a0b-a8b8-807e2e8719f0",
+   "name": "GGK Cleaning Services",
+   "phone": "(801) 648-0338",
+   "category": "House cleaning",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "84084"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "dcf2ed39-4bad-4aa3-81af-70bf9cbe7d2a",
+   "business_id": "7aba4f73-8d67-4493-b933-cfc610d752c4",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "7c394587-333b-476a-b15e-601d551baf5b",
+   "business_id": "3c1bd994-0de2-4276-a3af-19f461ab5c89",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "bee7b045-312b-4ef8-aa94-fb9cb809823d",
+   "business_id": "f452ffae-6dbd-4984-8478-43e5f4ebdfad",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "fcb64ac8-5666-43a8-91a8-fb0e4ff5bfd6",
+   "business_id": "6fdc1818-5602-4cd1-98c9-d1db61708b95",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "603484e8-0949-42ea-b040-20a8774b158f",
+   "business_id": "3c73bb92-bdb2-45f6-9b05-b793d5f06459",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "7035e5ca-a2b6-40a5-9fd4-5dfa71d81a4c",
+   "business_id": "77345df1-0ffc-4c33-aabe-fdc558777440",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "27c73c21-850c-4053-a28f-1838c8abc35b",
+   "business_id": "b52e9701-4050-4a0b-a8b8-807e2e8719f0",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

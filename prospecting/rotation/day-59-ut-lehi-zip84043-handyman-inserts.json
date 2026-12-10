@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "3af3501d-7ada-4432-ade2-447494d3afad",
+      "name": "Honeydo Home",
+      "phone": "(435) 720-5457",
+      "category": "Handyman",
+      "website": "https://honeydohome.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0150479e-f1b8-4666-af3e-df97c14c9034",
+      "name": "Upkeep Home Services",
+      "phone": "(385) 352-3298",
+      "category": "Handyman",
+      "website": "https://upkeephomeservices.com/handyman-services-lehi/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ff316ec8-5536-440b-a6f1-a467b1acaa68",
+      "name": "VASCO",
+      "phone": "(801) 692-7924",
+      "category": "Handyman",
+      "website": "https://www.vascodesignllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6851c001-80d6-4280-ac72-fdbc5b80a4fa",
+      "name": "Remodelaholic",
+      "phone": "(801) 882-4880",
+      "category": "Handyman",
+      "website": "https://www.remodelaholic.com/handyman-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "59132439-5049-4b4f-b71d-fe20f54cf7c6",
+      "name": "Alcove Home Services",
+      "phone": "(801) 762-6164",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0d610e5d-8e96-4f04-bc15-288c433acefe",
+      "name": "Free Range Handyman",
+      "phone": "(801) 512-4222",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7002e4b9-d56e-42e4-b84e-5e792f543802",
+      "name": "Grays Handyman and Install",
+      "phone": "(801) 687-5189",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84043
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "2d12c082-7d64-49c3-88c5-f8e082189287",
+      "business_id": "3af3501d-7ada-4432-ade2-447494d3afad",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "1a98c90e-2986-409e-be59-9f389befe6f7",
+      "business_id": "0150479e-f1b8-4666-af3e-df97c14c9034",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "88525c97-8f81-4fb7-a7ae-c4d5f35cbbcd",
+      "business_id": "ff316ec8-5536-440b-a6f1-a467b1acaa68",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "303bab06-30ff-43ea-bcba-9ab533c5995b",
+      "business_id": "6851c001-80d6-4280-ac72-fdbc5b80a4fa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "ed80b8c1-6ca8-46d5-bd63-ac2386ccd597",
+      "business_id": "59132439-5049-4b4f-b71d-fe20f54cf7c6",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "3712b8e0-24a6-42cf-a12e-1a43dccbaac4",
+      "business_id": "0d610e5d-8e96-4f04-bc15-288c433acefe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "2f705941-7de7-4afe-8b43-415b239f62e3",
+      "business_id": "7002e4b9-d56e-42e4-b84e-5e792f543802",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

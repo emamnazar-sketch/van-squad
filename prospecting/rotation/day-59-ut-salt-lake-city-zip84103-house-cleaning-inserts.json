@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "8ffd07e0-2b6f-4370-9adf-a169a72bfe22",
+      "name": "Lemon Fresh House Cleaning",
+      "phone": "(385) 439-0345",
+      "category": "House cleaning",
+      "website": "https://lemonfreshhousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "136b8667-4a9e-4ece-a70a-bd87308016fe",
+      "name": "Clean House Group LLC",
+      "phone": "(801) 717-9265",
+      "category": "House cleaning",
+      "website": "https://cleanhousegroupllc.my.canva.site/cleaning-services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c0177442-165a-4140-86e5-56120f885133",
+      "name": "Freedom Cleaning Services",
+      "phone": "(801) 349-9127",
+      "category": "House cleaning",
+      "website": "http://www.freedomcleaninggroup.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "be94fc7a-c2b7-45f4-af1f-83feafb9a2b5",
+      "name": "Daisy Maids",
+      "phone": "(801) 955-8228",
+      "category": "House cleaning",
+      "website": "https://www.daisymaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c6d56d1e-f385-4921-9ae3-bd5d25e5e9de",
+      "name": "American Housekeeping of Utah",
+      "phone": "(801) 967-5454",
+      "category": "House cleaning",
+      "website": "https://americanhousekeepingutah.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "87356fc1-71de-4855-ac35-5017d35325e7",
+      "business_id": "8ffd07e0-2b6f-4370-9adf-a169a72bfe22",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "7d754ac5-d4e0-4612-b52f-49c2a517dcb5",
+      "business_id": "136b8667-4a9e-4ece-a70a-bd87308016fe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ab0931d2-f6e1-4823-a35b-2f95732164d6",
+      "business_id": "c0177442-165a-4140-86e5-56120f885133",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "291d2f50-53c1-4b38-88b9-a0681dea0ba2",
+      "business_id": "be94fc7a-c2b7-45f4-af1f-83feafb9a2b5",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ae140878-cd9e-4885-b840-055abdbfdf8a",
+      "business_id": "c6d56d1e-f385-4921-9ae3-bd5d25e5e9de",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

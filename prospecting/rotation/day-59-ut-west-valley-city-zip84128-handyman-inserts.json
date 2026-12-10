@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "70b30cae-ce70-4bae-843f-9543bf8814f7",
+      "name": "A-1 Rehab Handyman Services LLC",
+      "phone": "(801) 414-2940",
+      "category": "Handyman",
+      "website": "https://a1rehabhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "797884c2-f044-4e68-bbb4-8797ec8c46c4",
+      "name": "Willden’s Handyman Services",
+      "phone": "(801) 599-6526",
+      "category": "Handyman",
+      "website": "https://www.willdenshandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3a3510ff-3f22-449b-8e7c-09673d8e779b",
+      "name": "Salty Home Services",
+      "phone": "(385) 421-4304",
+      "category": "Handyman",
+      "website": "https://saltyhomeservices.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "54ba0531-43b9-4eeb-8638-8596238ed242",
+      "name": "Jeff's Window Screens and Handyman Services",
+      "phone": "(801) 598-0525",
+      "category": "Handyman",
+      "website": "http://www.jwsahs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "13c18dbd-4ba9-45e1-af67-37f315752f19",
+      "name": "HomeKept Services",
+      "phone": "(801) 210-0641",
+      "category": "Handyman",
+      "website": "https://homekeptservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cc769f32-df4b-4172-8270-6cc238362f73",
+      "name": "Handyman Jacks",
+      "phone": "(801) 895-2084",
+      "category": "Handyman",
+      "website": "https://handymanjacks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84128
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "6556173d-9249-401d-ad52-b2991b691c3c",
+      "business_id": "70b30cae-ce70-4bae-843f-9543bf8814f7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "142828c5-3906-4b2e-bfdb-23950ba1b76a",
+      "business_id": "797884c2-f044-4e68-bbb4-8797ec8c46c4",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "0b72b343-43b1-4a6a-9e51-0132636cfc73",
+      "business_id": "3a3510ff-3f22-449b-8e7c-09673d8e779b",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "01417bac-dc38-4fe4-9555-1937a55ac1f9",
+      "business_id": "54ba0531-43b9-4eeb-8638-8596238ed242",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "ebdc7b82-45d4-4141-9cb4-a41f380bda0c",
+      "business_id": "13c18dbd-4ba9-45e1-af67-37f315752f19",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "8a448d2d-8c99-4514-ace9-74a2f7f5ebf0",
+      "business_id": "cc769f32-df4b-4172-8270-6cc238362f73",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

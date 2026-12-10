@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "34f19c31-ecc0-42f1-a44f-54465e1c7eb6",
+      "name": "Mark's Mobile Car Wash & Detailing",
+      "phone": "(801) 979-4116",
+      "category": "Mobile auto detailing",
+      "website": "http://www.marksmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3cf4dd52-7236-4ade-846b-a996ed0b78c4",
+      "name": "Choice Auto Detailing",
+      "phone": "(801) 389-5871",
+      "category": "Mobile auto detailing",
+      "website": "https://choiceautodetailingutah.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6658cc19-657a-4eac-89f3-15882665a0a7",
+      "name": "Mr. Shine and Son Mobile Car Wash and Detailing",
+      "phone": "(801) 940-0152",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9971761b-8c2c-4184-b468-b4ded6fd9e8a",
+      "name": "Sparkle Auto Detailing",
+      "phone": "(435) 535-6484",
+      "category": "Mobile auto detailing",
+      "website": "https://sparkleautodetailingllc.com/locations/ogden/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "38defdb9-3c43-442e-8ec7-f2c92b47810e",
+      "name": "FLX Mobile Detailing",
+      "phone": "(435) 239-9478",
+      "category": "Mobile auto detailing",
+      "website": "https://www.flxmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "18b7dd7e-491d-49f3-830c-02685da7398d",
+      "business_id": "34f19c31-ecc0-42f1-a44f-54465e1c7eb6",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "7f6f2301-e2f8-467c-ba51-514ef3280616",
+      "business_id": "3cf4dd52-7236-4ade-846b-a996ed0b78c4",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "32ddd4d5-b3e0-4e2d-a1aa-0cdd2085d385",
+      "business_id": "6658cc19-657a-4eac-89f3-15882665a0a7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "4700d663-318d-4405-880a-23462c373a03",
+      "business_id": "9971761b-8c2c-4184-b468-b4ded6fd9e8a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "ede19fdd-7942-4b9f-8115-6362dcd53525",
+      "business_id": "38defdb9-3c43-442e-8ec7-f2c92b47810e",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}

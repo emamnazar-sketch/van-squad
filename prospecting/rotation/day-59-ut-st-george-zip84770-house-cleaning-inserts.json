@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "9d7fce6a-e9c0-4c8d-b912-57dc4627b46e",
+      "name": "Finishing Touches Cleaning",
+      "phone": "(435) 628-2173",
+      "category": "House cleaning",
+      "website": "https://www.finishingtouchescleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1f26fddb-d350-48fb-b0c3-a5d21869299d",
+      "name": "Maids of Utah",
+      "phone": "(435) 313-2451",
+      "category": "House cleaning",
+      "website": "https://maidsofutah.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "57bef038-d423-46e7-8e54-f81658f42c45",
+      "name": "2 Local Gals Housekeeping",
+      "phone": "(435) 414-0240",
+      "category": "House cleaning",
+      "website": "https://2localgals.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9b070478-2e42-4390-9ae0-2c14a78c6474",
+      "name": "Pristine Shine Home Cleaning LLC",
+      "phone": "(435) 218-9022",
+      "category": "House cleaning",
+      "website": "https://pristineshineclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "60a9f8e8-93c4-49e5-908a-7bdd364850e7",
+      "name": "Frehner Cleaning Services",
+      "phone": "(435) 319-5707",
+      "category": "House cleaning",
+      "website": "https://frehnercleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1d898ef6-7454-41ad-b23d-c52f385fba75",
+      "name": "Better Home Cleaning",
+      "phone": "(435) 612-2672",
+      "category": "House cleaning",
+      "website": "http://betterhomecleaning.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        84770
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "61055498-470e-4662-b63c-952f08912b1d",
+      "business_id": "9d7fce6a-e9c0-4c8d-b912-57dc4627b46e",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9c89c2aa-ea90-4886-9e83-1450104a0825",
+      "business_id": "1f26fddb-d350-48fb-b0c3-a5d21869299d",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9570fde3-3d4e-4ea5-a147-b0da49710c88",
+      "business_id": "57bef038-d423-46e7-8e54-f81658f42c45",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "f55cea24-ccd9-4d19-8147-e7412a9f650d",
+      "business_id": "9b070478-2e42-4390-9ae0-2c14a78c6474",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "27704382-1c57-4f1c-a705-60d03e10a8eb",
+      "business_id": "60a9f8e8-93c4-49e5-908a-7bdd364850e7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "0cf4dba3-1130-4313-bd01-9497ed50ece2",
+      "business_id": "1d898ef6-7454-41ad-b23d-c52f385fba75",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

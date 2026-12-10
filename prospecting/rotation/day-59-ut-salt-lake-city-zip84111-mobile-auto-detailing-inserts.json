@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "7b73a955-eedf-4438-84ac-564d93c36400",
+      "name": "It's Ready Detailing",
+      "phone": "(801) 931-1600",
+      "category": "Mobile auto detailing",
+      "website": "https://www.itsreadydetailing.com/location/salt-lake-city-ut/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f0b0aac9-eafe-44cc-b852-ec7e0fe85279",
+      "name": "SL Mobile Detailing",
+      "phone": "(801) 865-4578",
+      "category": "Mobile auto detailing",
+      "website": "https://slmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8bf48532-dc02-4ba0-a932-29e59cabbe02",
+      "name": "Dapper Pros",
+      "phone": "(801) 695-4595",
+      "category": "Mobile auto detailing",
+      "website": "https://www.dapperpros.com/locations/salt-lake-city",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4681a97d-8718-47b4-bfff-2d66ed1a59d2",
+      "name": "Fly Detailz",
+      "phone": "(385) 564-1414",
+      "category": "Mobile auto detailing",
+      "website": "https://book.squareup.com/appointments/wnmy5onlld64lf/location/LYK7Z0EZQZDEE/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4d0202f4-648c-4bc0-bba5-7e0116a87d8e",
+      "name": "Elite Auto Details",
+      "phone": "(801) 708-2460",
+      "category": "Mobile auto detailing",
+      "website": "https://book.heygoldie.com/Elite-Auto-Details-LLC",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3181d1f5-d90b-4f9a-b4a8-290c07fd20ae",
+      "name": "Marin Auto Detailers",
+      "phone": "(801) 688-7359",
+      "category": "Mobile auto detailing",
+      "website": "https://www.instagram.com/marinautodetailers",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "84111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "5e19d58c-a4a2-4176-8429-0496941bd666",
+      "business_id": "7b73a955-eedf-4438-84ac-564d93c36400",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "6cdbe2a6-6997-4db2-b663-2d5b3e046325",
+      "business_id": "f0b0aac9-eafe-44cc-b852-ec7e0fe85279",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "fdec636b-759a-4f6d-82c7-27e4a71e933e",
+      "business_id": "8bf48532-dc02-4ba0-a932-29e59cabbe02",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "63b403d7-e77b-4d3e-8fe1-3c1c28aaecf0",
+      "business_id": "4681a97d-8718-47b4-bfff-2d66ed1a59d2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "94b74ce6-a248-4aff-a5db-aef4bd656461",
+      "business_id": "4d0202f4-648c-4bc0-bba5-7e0116a87d8e",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "b6a5d98b-7947-45ae-800b-8d4bc9df24e2",
+      "business_id": "3181d1f5-d90b-4f9a-b4a8-290c07fd20ae",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}

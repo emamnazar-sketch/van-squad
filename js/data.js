@@ -5,6 +5,18 @@
   'use strict';
 
   var ZIP_NAMES = {
+    '84041': 'Layton',
+    '84043': 'Lehi',
+    '84065': 'Riverton',
+    '84070': 'Sandy',
+    '84084': 'West Jordan',
+    '84095': 'South Jordan',
+    '84096': 'Herriman',
+    '84121': 'Murray',
+    '84321': 'Logan',
+    '84401': 'Ogden',
+    '84604': 'Provo',
+    '84770': 'St. George',
     '83201': 'Pocatello',
     '83301': 'Twin Falls',
     '83401': 'Idaho Falls',
