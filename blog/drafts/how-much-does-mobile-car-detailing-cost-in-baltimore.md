@@ -4,7 +4,7 @@ slug: how-much-does-mobile-car-detailing-cost-in-baltimore
 date: 2026-12-10
 category: Mobile auto detailing
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Baltimore, MD
 primary_keyword: "how much does mobile car detailing cost in Baltimore"
