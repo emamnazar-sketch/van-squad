@@ -1,0 +1,121 @@
+{
+ "businesses": [
+  {
+   "id": "2e082207-3497-478b-bec8-40f16247f551",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Casa Montana",
+   "category": "House cleaning",
+   "phone": "(406) 898-8019",
+   "website": "https://www.casamt.net/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59718",
+    "59716"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "0ca17eb7-467b-4fe6-993e-f4fc027b27c3",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Mountain Maids of Montana",
+   "category": "House cleaning",
+   "phone": "(406) 319-3900",
+   "website": "https://mountainmaidsmt.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59718",
+    "59716"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "51f485c3-a07b-44df-acb3-32db762a2db9",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Eden Cleaning Service",
+   "category": "House cleaning",
+   "phone": "(406) 581-5184",
+   "website": "https://eden-cleaningservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59718"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "d7f19ee1-39aa-4104-ac22-c3cf07483c2f",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Empress Cleaning, LLC",
+   "category": "House cleaning",
+   "phone": "(406) 595-9293",
+   "website": "http://empresscleaningmt.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59718",
+    "59716"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "e3f94b04-8b97-475f-a409-6c51e435596d",
+   "business_id": "2e082207-3497-478b-bec8-40f16247f551",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "1ea235e8-b404-40eb-8ebd-eb4a06a8c58a",
+   "business_id": "0ca17eb7-467b-4fe6-993e-f4fc027b27c3",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7990516d-6aa1-4f06-8253-990db7963231",
+   "business_id": "51f485c3-a07b-44df-acb3-32db762a2db9",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "2ed8de5f-a667-4c5b-a193-46daa4c14605",
+   "business_id": "d7f19ee1-39aa-4104-ac22-c3cf07483c2f",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

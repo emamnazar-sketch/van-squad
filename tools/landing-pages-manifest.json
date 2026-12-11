@@ -540,6 +540,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/billings/",
+  "metro": "Billings",
+  "metroSlug": "billings",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/birmingham/",
   "metro": "Birmingham",
   "metroSlug": "birmingham",
@@ -588,6 +598,16 @@
   "count": 8,
   "zips": 1,
   "blog": "how-much-does-a-handyman-cost-in-boulder"
+ },
+ {
+  "url": "https://vansquads.com/handyman/bozeman/",
+  "metro": "Bozeman",
+  "metroSlug": "bozeman",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 6,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/handyman/burlington/",
@@ -875,8 +895,8 @@
   "metroSlug": "great-falls",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 3,
-  "zips": 1,
+  "count": 4,
+  "zips": 2,
   "blog": null
  },
  {
@@ -936,6 +956,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/helena/",
+  "metro": "Helena",
+  "metroSlug": "helena",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
   "zips": 1,
   "blog": null
  },
@@ -1030,6 +1060,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/kalispell/",
+  "metro": "Kalispell",
+  "metroSlug": "kalispell",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/kansas-city/",
   "metro": "Kansas City",
   "metroSlug": "kansas-city",
@@ -1107,6 +1147,16 @@
   "categorySlug": "handyman",
   "count": 10,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/livingston/",
+  "metro": "Livingston",
+  "metroSlug": "livingston",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {
@@ -1737,7 +1787,7 @@
   "categorySlug": "house-cleaning",
   "count": 21,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/house-cleaning/bangor/",
@@ -1785,8 +1835,8 @@
   "metroSlug": "billings",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 4,
-  "zips": 2,
+  "count": 9,
+  "zips": 3,
   "blog": null
  },
  {
@@ -1845,8 +1895,8 @@
   "metroSlug": "bozeman",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 5,
-  "zips": 6,
+  "count": 14,
+  "zips": 8,
   "blog": null
  },
  {
@@ -2350,6 +2400,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/helena/",
+  "metro": "Helena",
+  "metroSlug": "helena",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/honolulu/",
   "metro": "Honolulu",
   "metroSlug": "honolulu",
@@ -2467,6 +2527,16 @@
   "categorySlug": "house-cleaning",
   "count": 3,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/kalispell/",
+  "metro": "Kalispell",
+  "metroSlug": "kalispell",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 8,
+  "zips": 2,
   "blog": null
  },
  {
@@ -2676,6 +2746,16 @@
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 17,
+  "zips": 3,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/missoula/",
+  "metro": "Missoula",
+  "metroSlug": "missoula",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
   "zips": 3,
   "blog": null
  },
@@ -3337,7 +3417,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 25,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/baton-rouge/",
@@ -3355,8 +3435,8 @@
   "metroSlug": "billings",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 3,
-  "zips": 2,
+  "count": 4,
+  "zips": 3,
   "blog": "how-much-does-mobile-car-detailing-cost-in-billings"
  },
  {
@@ -3880,6 +3960,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/missoula/",
+  "metro": "Missoula",
+  "metroSlug": "missoula",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/morgantown/",
   "metro": "Morgantown",
   "metroSlug": "morgantown",
@@ -4307,7 +4397,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 9,
   "zips": 34,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/bismarck/",
@@ -5217,7 +5307,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/pressure-washing/baton-rouge/",

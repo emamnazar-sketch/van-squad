@@ -1,0 +1,40 @@
+# Rotation Day 60 — Montana: Billings × Mobile pet grooming × ZIP 59105
+
+- Researched: 2026-12-11 (Day 60 nightly seeding run)
+- Cell: Billings, MT 59105 (Billings Heights) × "Mobile pet grooming" (exact category label).
+- Yield: **1 qualifying business (thin batch — honest, not padded).** Billings' grooming market is almost entirely fixed salons. Citywide sweep (59105 plus expansion ZIPs 59101 / 59102 / 59106, per the thin-cell rule) found exactly ONE operator whose own published materials confirm a come-to-you mobile grooming service. Every other groomer checked is a storefront salon, a national chain salon, a lead-gen listing, or permanently closed — all excluded below with reasons.
+- Sources: each business's own website first, then public listings (Google Business, Yelp, Birdeye). Public information only.
+- All entries are UNVERIFIED / UNCLAIMED seed data. Phones were taken from public sources; never invented.
+- Status: PREPARED, NOT INSERTED — coordinator inserts centrally.
+- Note: Billings 59105 House cleaning was done earlier today (Day 60) — this cell is Mobile pet grooming only; no overlap.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + one-line reason | Source | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Paws & Reflect Pet Salon | (406) 839-0331 | Mobile pet grooming | Billings | — none verifiable live (see website note below) | — none published that could be verified | Medium — the business's own Google Business description states verbatim: "Mobile Salon: We come to you! 406-839-0331 — We offer dog and cat grooming at both locations," and Vetster's Billings groomer profile corroborates: "They also offer mobile pet grooming for those who want to have their pets groomed in their own home… available for both cats and dogs"; main salon phone (406) 839-9116 at 2906 Grand Ave, Billings 59102 matches the Billings Chamber listing | Business's own Google Business description (self-published) + Vetster profile + Billings Chamber listing | Not in any prior prospecting file — name and both phones (839-0331, 839-9116) grepped across ~/workspace/van-squad/prospecting/ incl. all Day-60 files: zero matches |
+
+## Website note (Paws & Reflect)
+- The website on its Google listing, pawsreflectpet.top, currently resolves only to a bare nginx placeholder page — it is NOT the business's live site, so it was not recorded as the website.
+- The Billings Chamber and a local veterinary partner page (Vet-To-Go, "Our Friends") both list its site as www.pawsandreflectpetsalonmt.com and the partner page states "NOW OFFERING MOBILE GROOMING!! (406) 839-9116" — but that domain could not be fetched/verified live in this run, so per the "website when verifiable" rule the inserts file carries an empty website rather than an unverified URL.
+- Phone choice: (406) 839-0331 is the number the business itself publishes specifically for its Mobile Salon in its own listing description; the salon's main number is (406) 839-9116 (2906 Grand Ave, Billings, MT 59102).
+
+## Dedupe
+- Grepped ALL files in ~/workspace/van-squad/prospecting/ (seeded batches, Days 1–59 rotation cells, and every Day-60 file written so far, including today's Billings 59105 house-cleaning, 59102 handyman, and 59106 mobile-auto-detailing cells) for the name "Paws & Reflect" / "Paws and Reflect" and both phones (839-0331, 839-9116): zero matches. Not a duplicate.
+- Zoomin Groomin check: the directory already holds "Zoomin Groomin Bitterroot" (406) 501-4281 from the Missoula cell — its own published service area is Bitterroot/Missoula and does NOT include Billings, and no Zoomin Groomin Billings location page exists, so it is not a candidate here (and not a duplicate of anything in this batch).
+
+## Excluded (checked, did not pass the gates)
+- Blooming Tails Mobile Pet Grooming (1106 Main St, Billings, MT 59105; (406) 248-3787 per listing) — EXCLUDED: genuinely mobile and in the target ZIP (MapQuest reviews describe her coming to customers' houses), but its Google listing status is **Permanently Closed** — a closed business cannot be seeded as active.
+- Mongrel Makeover Dog Groomer (234 Alderson Ave, Billings 59101; (406) 598-6148) — EXCLUDED: fixed full-service salon (drop-off/pick-up in its own listing copy); the only "in-home grooming" mention appears in auto-generated DogRb directory copy, not in the business's own materials — mobile service not confirmed to the batch standard.
+- Premier Mobile Pet Care & Grooming (MT) — EXCLUDED: only an auto-generated DogDog.org profile with no phone, no city, and no own website could be found; no verifiable public phone and no Billings confirmation.
+- Furry Land Mobile Grooming / Aussie Pet Mobile (Bark & Mane) / Zoomin Groomin — EXCLUDED for this cell: national mobile-grooming franchises, but no Billings location/operator could be verified (Furry Land shows only a Butte, MT job posting; Aussie Pet Mobile's Montana operation found is in Missoula; Zoomin Groomin's Montana page covers Bitterroot/Missoula only). No local Billings operator = no listing.
+- Heights Petlantis (2204 Bench Blvd, Billings 59105; (406) 702-2580) and Petlantis Central Ave — EXCLUDED: storefront salons; a facility profile states explicitly "Mobile grooming: No — in-salon only."
+- Heights Pamper Cottage (1831 Main St, Billings 59105; (406) 500-1556) — EXCLUDED: its own description: "Full service grooming salon" — storefront only, no mobile offer.
+- Doggy Doos Pet Grooming (1111 Main St #8b, Billings 59105; (406) 254-7016), Bark Ave Pet Grooming (same address; (406) 259-5305), PetSmart Grooming (1537 Main St, Billings 59105; (406) 371-4890) — EXCLUDED: storefront salons in the target ZIP (PetSmart is also a national chain); no mobile/come-to-you service.
+- The Dashing Hound (2160 Central Ave; (406) 534-8020), Groomingdale's Salon and Pawtique (1436 Central Ave; (406) 969-1537), Jazmins Grooms and Designs (706 Central Ave; (406) 694-9047), The Puppy Parlor (706 Central Ave; (406) 413-1620), K-9 Cottage Pet Grooming (928 Broadwater Ave; (406) 248-1440), Paws, Tails and Toes Grooming (928 Broadwater Ave; (406) 861-4953), Quirky K9 Grooming LLC (301 S 24th St W; (406) 534-2071), What The pup!? (210 S 31st St; (406) 606-7400 — grooming in the groomer's own home, not at the customer's home), All Paws Montana (2648 Poly Dr / 1610 Gleneagles Blvd; (406) 647-0048), All Pets (1204 Central Ave; (406) 652-6858), Dog Gone Grooming (2160 Central Ave #2; (406) 656-1389), Kris's Canine Care (224 Grand Ave; (406) 248-1974), Paws & Claws (Billings; (406) 894-2332) — EXCLUDED: storefront/drop-off salons; none publishes a mobile or come-to-you grooming service in its own materials.
+- Petco Grooming (2618 King Ave W, Billings 59102; (406) 413-6906) — EXCLUDED: national-chain storefront salon.
+- Homeaglow / Thumbtack / Rover-style Billings grooming matches and other national matching platforms — EXCLUDED on the standing gate (national lead-gen, no local operator).
+
+## ZIP note
+- Target ZIP 59105 produced NO qualifying active mobile groomer of its own (its one true mobile operator, Blooming Tails at 1106 Main St, is permanently closed; its other groomers are salons), so per the thin-cell rule the sweep expanded citywide to Billings ZIPs 59101 / 59102 / 59106. The one qualifying business, Paws & Reflect Pet Salon, is based at 2906 Grand Ave, Billings 59102 and publishes a Billings-wide mobile salon ("We come to you!") that serves Billings including 59105.
+- Service ZIPs for Paws & Reflect: ["59105"] only — 59105 is the target cell ZIP inside its stated Billings mobile service area. It publishes no explicit ZIP list, so no other ZIPs were invented (its salon's own 59102 was not added, since the listing is for the mobile service, not the salon address).
+- Email leads: the qualifying business publishes no business email on its listing or any verifiable page, so the leads file is an empty array.
+- Count: 1 business, 1 listing, 0 published-email leads (see -leads.json). Honest thin yield — Billings has one verifiable mobile groomer; the batch ships with 1 rather than padding with salons.

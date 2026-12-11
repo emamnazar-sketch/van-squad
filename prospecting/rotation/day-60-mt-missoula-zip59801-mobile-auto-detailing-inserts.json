@@ -1,0 +1,148 @@
+{
+ "businesses": [
+  {
+   "id": "f225ed86-2d33-462c-a00d-6cfdc6057ac3",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "DetailzOnWheelz",
+   "category": "Mobile auto detailing",
+   "phone": "(406) 499-8430",
+   "website": "https://detailzonwheelz.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59801"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "88faa8ac-1033-4500-8f1f-b839ccefe19c",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Vrba Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(406) 550-2715",
+   "website": "https://vrbadetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59801",
+    "59804"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "f45c36b6-4bd2-43e3-8356-9ad4de89e4e0",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Herd Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(406) 550-0007",
+   "website": "https://herdautodetailing.com/about",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59801",
+    "59803"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "80450e1e-ff29-49ca-ac22-27175c551b12",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Detailing Dynamics",
+   "category": "Mobile auto detailing",
+   "phone": "(406) 304-5445",
+   "website": "https://book.squareup.com/appointments/i8p77bz4m9ew6s/location/L4FWN9KFBT8T4/services",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59801"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "ee551700-7854-4e56-ac06-6321bba55f64",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Squeaky's Mobile Wash & Detail",
+   "category": "Mobile auto detailing",
+   "phone": "(406) 490-1358",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59801"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "8606fde4-3ac2-4ebc-ba86-156da55ba2bc",
+   "business_id": "f225ed86-2d33-462c-a00d-6cfdc6057ac3",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7b4a50e9-7292-4019-8b6c-a5ede353ae5d",
+   "business_id": "88faa8ac-1033-4500-8f1f-b839ccefe19c",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4347b4f5-4560-49ea-8989-456bfc29e942",
+   "business_id": "f45c36b6-4bd2-43e3-8356-9ad4de89e4e0",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7effee39-7f2a-4073-93e5-1b8f9e371a2e",
+   "business_id": "80450e1e-ff29-49ca-ac22-27175c551b12",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "ce7265be-e34a-432c-9bf2-82706b84d1a3",
+   "business_id": "ee551700-7854-4e56-ac06-6321bba55f64",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

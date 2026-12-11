@@ -2538,7 +2538,12 @@
     '98662': 'Vancouver',
     '98665': 'Vancouver',
     '98682': 'Vancouver',
-    '98684': 'Vancouver'
+    '98684': 'Vancouver',
+    '59106': 'Billings',
+    '59404': 'Great Falls',
+    '59602': 'Helena',
+    '59701': 'Butte',
+    '59937': 'Whitefish',
   };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

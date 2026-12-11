@@ -1,0 +1,30 @@
+# Day 60 — Montana, Belgrade, ZIP 59714, House cleaning
+
+Cell: MT | Belgrade | 59714 | House cleaning (exact label)
+Date researched: 2026-12-11 (Day 60 nightly seeding)
+ZIP expansion: NOT needed — 4 qualifying businesses found in Belgrade / ZIP 59714 itself, so adjacent Bozeman ZIP 59715 was not used for new businesses (several 59715 Bozeman cleaners serving Belgrade were already in prospecting — see Dedupe).
+Status: Prepared, not inserted (coordinator inserts centrally).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + one-line reason | Source |
+|---|---|---|---|---|---|---|---|
+| A Personal Touch Cleaning | (406) 599-1268 | House cleaning | Belgrade | https://www.cleanbigsky.com/ | — none published that could be verified (site uses a booking form, no email address shown) | High — own site (titled A Personal Touch Cleaning, trading as Clean Bozeman) offers IN-HOME Maid Service and Private Residences cleaning, and its footer gives "A Personal Touch Cleaning, Inc., 315 Skyway Boulevard, Belgrade, MT 59714. 4065991268"; Google listing as Clean Bozeman at the same Belgrade address with the same phone | Business's own website + Google Business listing |
+| Redwood Cleaning Company | (406) 284-0008 | House cleaning | Belgrade | https://redwoodcleaningcompany.com/ | — none published that could be verified for this Montana business (a 707-area-code gmail on a web PDF belongs to a different California Redwood Cleaning Services and was NOT recorded) | Medium — own homepage lists "House cleaning in Bozeman" and residential / move-in / one-time deep cleans, and its Alignable profile gives 209 Jetway Dr Unit Z2, Belgrade, MT 59714 and "service every home"; the phone is from its Google listing only (not visible on the fetched homepage), so confidence is Medium | Business's own website + Alignable profile + Google Business listing |
+| Bozeman 5 Star Cleaning | (406) 341-2853 | House cleaning | Belgrade | https://bozeman5starcleaning.com/ | — none published that could be verified | Medium — own site offers recurring (weekly/bi-weekly/monthly), deep and move-in/out house cleaning for Bozeman-area homes, and its Google listing gives 1110 Jackrabbit Ln, Belgrade, MT with this phone (also the phone in the owner's own job postings), but the fetched homepage currently displays a different number (916-848-2422), so the long-standing listing number is used and confidence is Medium | Business's own website + Google Business listing |
+| BMS Premier Cleaners | (406) 586-7478 | House cleaning | Belgrade | https://bmspremiercleaners.com/areas-we-serve/bozeman/ | customer@bmspremiercleaners.com — https://bmspremiercleaners.com/areas-we-serve/bozeman/ (business's own Bozeman page, Contact Us block) | Medium — own Bozeman page describes residential and commercial property cleaning and a full-service residential cleaning company, and gives "BMS Premier Cleaners, 104 Buckshot Avenue, Belgrade, MT. +1-406-586-7478" with this email; marked Medium because the business is multi-location (also Boise / Salt Lake City addresses on the same page) and a prior Bozeman pass had classified it as janitorial-only before this residential confirmation was found | Business's own website |
+
+## Service ZIPs note
+- Target ZIP 59714 is the only service_zip for every business: no business publishes a ZIP-coded service-area list, and town names mentioned in general terms (Bozeman, Big Sky, Gallatin Valley) were not converted into invented ZIPs.
+
+## Dedupe
+- Grepped all files under ~/workspace/van-squad/prospecting/ (rotation .md / -inserts.json / -leads.json, including today's day-60 files) for every included name and phone (599-1268, 284-0008, 341-2853, 586-7478): no matches in any prior batch. The only 586-7478 hit is an EXCLUSION note in the Day 60 Bozeman 59718 file (see below), not an inserted business.
+- SKIPPED as duplicates — Bozeman cleaners already in prospecting whose own materials / service_zips already cover Belgrade 59714 (Day 5, Bozeman 59715 House cleaning): Madison River Cleaning ((406) 830-7741, service_zips include 59714), Shine and Bright ((406) 589-0766, service_zips include 59714), Sunshine & Pine Cleaning LLC ((406) 313-3421, service_zips include 59714).
+- SKIPPED as duplicate — Peacock Cleaning ((406) 694-1886, https://peacockcleaningmt.net/): its Google listing shows a Belgrade address (36 Pipkin Wy), but the same name, phone and website were already included today in the Day 60 Billings ZIP 59105 House cleaning batch, so it is not repeated here.
+- Also already in prospecting from today's Day 60 Bozeman 59718 cell (not repeated): Casa Montana, Mountain Maids of Montana, Eden Cleaning Service, Empress Cleaning, LLC.
+
+## Exclusions / skips
+- Pristine Specialty Cleaning ((406) 582-8016, Belgrade) — EXCLUDED on category fit: its own site is natural-stone polishing, tile & grout, fabric/rug protection and leather maintenance in Belgrade/Bozeman/Big Sky homes; general house cleaning is not a stated service.
+- Merry Maids of Belgrade ((406) 412-6837, 39 Jetway Dr Unit D, Belgrade, MT 59714) — EXCLUDED: national franchise chain listing (also excluded in today's Day 60 Bozeman 59718 cell); no separate local business website verified in this pass.
+- Sparkle & Shine Cleaning Services ((406) 402-9422, Belgrade listing), Sunmaid Cleaning ((406) 223-7294, Belgrade listing), Can do cleaning ((406) 539-6375, Belgrade listing) — EXCLUDED: no verifiable business website found; phones appear only in listing data, insufficient verification, and residential house cleaning could not be confirmed from the businesses' own materials.
+- Janitorial and Housekeeping Services By BMS — this name/phone ((406) 586-7478) was excluded in the Day 60 Bozeman 59718 file as janitorial-positioned; it is included here only as BMS Premier Cleaners because its own Bozeman service page, fetched for this cell, explicitly confirms residential cleaning from its Belgrade address. Noted for the coordinator to reconcile the two treatments.
+
+Count: 4 businesses, 4 listings, 1 published-email lead (see -leads.json).

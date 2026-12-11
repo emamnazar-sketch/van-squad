@@ -1,0 +1,124 @@
+{
+ "businesses": [
+  {
+   "id": "26dbaa6c-75a6-4fba-b246-2095b6f3a219",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Zach's Handyman of Bozeman",
+   "category": "Handyman",
+   "phone": "(406) 224-0416",
+   "website": "http://www.handymanofbozeman.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59715"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "deef440c-82ce-4300-a193-011535dac82c",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "The Gallatin Handyman",
+   "category": "Handyman",
+   "phone": "(406) 581-5033",
+   "website": "https://www.thegallatinhandyman.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59715"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "eedc4359-9ea4-4d96-bda5-70d898b50663",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Bozeman Handyman",
+   "category": "Handyman",
+   "phone": "(406) 570-8422",
+   "website": "https://www.bozemanhandyman.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59715",
+    "59714",
+    "59716",
+    "59047",
+    "59741",
+    "59752"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "8ff6c9c9-b372-40f0-b2f8-2eb017b03aea",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Peak Assembly & Moving",
+   "category": "Handyman",
+   "phone": "(406) 624-8258",
+   "website": "https://www.peakassemblyandmoving.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "59715",
+    "59718"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "f5a2149f-9085-4c68-b846-106f0e78c48b",
+   "business_id": "26dbaa6c-75a6-4fba-b246-2095b6f3a219",
+   "title": "Handyman at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "b04aeadd-dc09-4b67-8d09-0f6bebd63dcd",
+   "business_id": "deef440c-82ce-4300-a193-011535dac82c",
+   "title": "Handyman at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "cb0ad089-596b-436f-8762-c85c4596bb22",
+   "business_id": "eedc4359-9ea4-4d96-bda5-70d898b50663",
+   "title": "Handyman at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "fe9c662f-c35f-45e2-a5e1-671488bcc576",
+   "business_id": "8ff6c9c9-b372-40f0-b2f8-2eb017b03aea",
+   "title": "Handyman at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}
