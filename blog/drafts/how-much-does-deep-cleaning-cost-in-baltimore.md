@@ -3,7 +3,7 @@ slug: how-much-does-deep-cleaning-cost-in-baltimore
 date: 2026-12-11
 category: Deep cleaning
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Baltimore, MD
 primary_keyword: "how much does deep cleaning cost in Baltimore"
