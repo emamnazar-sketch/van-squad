@@ -27,7 +27,7 @@
   "categorySlug": "deep-cleaning",
   "count": 6,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/birmingham/",
@@ -630,6 +630,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/casper/",
+  "metro": "Casper",
+  "metroSlug": "casper",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/cedar-rapids/",
   "metro": "Cedar Rapids",
   "metroSlug": "cedar-rapids",
@@ -675,8 +685,8 @@
   "metroSlug": "cheyenne",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 8,
-  "zips": 2,
+  "count": 11,
+  "zips": 3,
   "blog": "how-much-does-a-handyman-cost-in-cheyenne"
  },
  {
@@ -1985,8 +1995,8 @@
   "metroSlug": "cheyenne",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 4,
-  "zips": 1,
+  "count": 11,
+  "zips": 3,
   "blog": "how-much-does-house-cleaning-cost-in-cheyenne"
  },
  {
@@ -3500,6 +3510,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/casper/",
+  "metro": "Casper",
+  "metroSlug": "casper",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/cedar-rapids/",
   "metro": "Cedar Rapids",
   "metroSlug": "cedar-rapids",
@@ -4450,6 +4470,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-pet-grooming/cheyenne/",
+  "metro": "Cheyenne",
+  "metroSlug": "cheyenne",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-pet-grooming/chicago/",
   "metro": "Chicago",
   "metroSlug": "chicago",
@@ -4907,7 +4937,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 6,
   "zips": 4,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-baltimore"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/birmingham/",
@@ -5417,6 +5447,16 @@
   "categorySlug": "pressure-washing",
   "count": 6,
   "zips": 3,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/cheyenne/",
+  "metro": "Cheyenne",
+  "metroSlug": "cheyenne",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {

@@ -1,0 +1,63 @@
+{
+  "businesses": [
+    {
+      "id": "7d19f532-d045-412a-aeef-1e7d964268c1",
+      "name": "Curb Appeal Painting LLC",
+      "phone": "(307) 315-8092",
+      "category": "Pressure washing",
+      "website": "https://curbappealpainting307.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82601"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "dd6e786a-10f5-4657-83b4-383728060989",
+      "name": "Western Power Wash",
+      "phone": "(307) 235-4838",
+      "category": "Pressure washing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82601",
+        "82604"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "5f1512c9-1a74-445b-821e-92e1ef772354",
+      "business_id": "7d19f532-d045-412a-aeef-1e7d964268c1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "84b86995-caac-402b-b980-5168c4f6c4f9",
+      "business_id": "dd6e786a-10f5-4657-83b4-383728060989",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

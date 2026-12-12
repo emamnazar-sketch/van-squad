@@ -2544,6 +2544,16 @@
     '59602': 'Helena',
     '59701': 'Butte',
     '59937': 'Whitefish',
+    '82007': 'Cheyenne',
+    '82501': 'Riverton',
+    '82601': 'Casper',
+    '82716': 'Gillette',
+    '82718': 'Gillette',
+    '82801': 'Sheridan',
+    '82901': 'Rock Springs',
+    '82930': 'Evanston',
+    '83001': 'Jackson',
+    '83002': 'Jackson',
   };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

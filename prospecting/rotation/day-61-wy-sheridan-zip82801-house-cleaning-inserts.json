@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "cbc4ec17-20c6-423e-9a0b-32a67e50df2a",
+      "name": "Miracle Housekeeping & Handyman Services LLC",
+      "phone": "(307) 763-6607",
+      "category": "House cleaning",
+      "website": "https://miraclehousekeepingandhandymanservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "520a8b4b-6508-415a-bd2f-4aa00e0062b8",
+      "name": "American Maid",
+      "phone": "(307) 672-9851",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b131c0ba-6591-4a92-817c-d34feace5df5",
+      "name": "Redinger Cleaning Company",
+      "phone": "(307) 752-0843",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "68d65683-80f4-4467-8070-a63c4ae66bda",
+      "business_id": "cbc4ec17-20c6-423e-9a0b-32a67e50df2a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "df5900e6-1ea3-413f-85c8-0500b3931e1d",
+      "business_id": "520a8b4b-6508-415a-bd2f-4aa00e0062b8",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "72b97990-2383-4a42-8972-53d3716d779e",
+      "business_id": "b131c0ba-6591-4a92-817c-d34feace5df5",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

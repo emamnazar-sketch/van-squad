@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "a455dba2-d3e5-491a-b4e9-c244f8399779",
+      "name": "Premier Green Cleaning Services",
+      "phone": "(307) 690-3605",
+      "category": "House cleaning",
+      "website": "https://premiergreencleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "83001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e4663ce2-cf97-4180-83c7-696751280397",
+      "name": "Crystal Cleaning",
+      "phone": "(307) 690-7315",
+      "category": "House cleaning",
+      "website": "https://crystalcleaningjh.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "83001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c6b131f8-6a4a-4a93-a1f0-7a3b62e5d7eb",
+      "name": "Sondra's Super Cleaning & Property Services",
+      "phone": "(307) 413-4745",
+      "category": "House cleaning",
+      "website": "http://sondrasupercleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "83001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "62a018d2-80e5-471e-ae88-fa58a97a9eea",
+      "name": "ABF Professional Cleaning, Inc",
+      "phone": "(307) 734-9414",
+      "category": "House cleaning",
+      "website": "http://www.abfprofessionalcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "83001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1b314b93-3ec4-4c9b-8f33-1b22868c336a",
+      "name": "O2 Cleaning",
+      "phone": "(307) 227-3480",
+      "category": "House cleaning",
+      "website": "https://o2cleaningjh.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "83001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "ac2b9478-de97-4c1b-9c3f-42ac5ec7065b",
+      "business_id": "a455dba2-d3e5-491a-b4e9-c244f8399779",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "e0dc8e25-5fa5-4b87-9ec3-af4dfde7b9aa",
+      "business_id": "e4663ce2-cf97-4180-83c7-696751280397",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "716cdb7e-54ef-4894-af0e-8a6a3f98bfbd",
+      "business_id": "c6b131f8-6a4a-4a93-a1f0-7a3b62e5d7eb",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "053aea6e-98cd-4c94-bd78-56dba0e5e785",
+      "business_id": "62a018d2-80e5-471e-ae88-fa58a97a9eea",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "b10d90f8-095e-4a59-96b6-a3af2db42098",
+      "business_id": "1b314b93-3ec4-4c9b-8f33-1b22868c336a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

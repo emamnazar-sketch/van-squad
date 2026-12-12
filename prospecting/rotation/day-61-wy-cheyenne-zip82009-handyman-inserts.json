@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "4d0c3fd7-03ad-425d-8f27-3ff2c95f18b7",
+      "name": "Galaxies Gruntworks, LLC",
+      "phone": "(307) 640-7462",
+      "category": "Handyman",
+      "website": "https://galaxiesgruntworks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82009"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1d8e7507-c297-48fa-b5e5-cbc6cfca968c",
+      "name": "LGC General Services",
+      "phone": "(307) 757-7287",
+      "category": "Handyman",
+      "website": "http://ljcgeneral.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82009"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "487ebc12-0b86-49bf-a220-53bb70b42279",
+      "name": "House Calls",
+      "phone": "(307) 221-1266",
+      "category": "Handyman",
+      "website": "https://sites.google.com/view/house-calls-cheyenne",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82009"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "0d5f7c9b-0a29-4c9a-9aad-2f003af5ad83",
+      "business_id": "4d0c3fd7-03ad-425d-8f27-3ff2c95f18b7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a32b65a1-e30c-4d4d-8550-b941bf7a7b67",
+      "business_id": "1d8e7507-c297-48fa-b5e5-cbc6cfca968c",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "4b95b45f-f051-445c-b2da-2d001ae1b868",
+      "business_id": "487ebc12-0b86-49bf-a220-53bb70b42279",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

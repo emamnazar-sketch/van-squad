@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "99cd99af-f016-45b9-8729-da0d8b4c4dba",
+      "name": "Charikos Cleaning Company",
+      "phone": "(307) 223-9816",
+      "category": "House cleaning",
+      "website": "http://charikoscleaningcompany.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82901"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7a9ce91d-176f-4a02-95ec-17c4070cf38c",
+      "name": "307 Spotless Solutions Cleaning",
+      "phone": "(307) 371-3786",
+      "category": "House cleaning",
+      "website": "https://www.307spotlesssolutions.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82901"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e0094772-8228-46b2-ad03-4eac1bf18baa",
+      "name": "Mint Clean LLC",
+      "phone": "(307) 371-2550",
+      "category": "House cleaning",
+      "website": "https://www.mintcleanllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82901"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "a0409c4a-473f-48d3-8f67-dcebc0021806",
+      "business_id": "99cd99af-f016-45b9-8729-da0d8b4c4dba",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "377bdb6e-0c95-48cf-9f5e-608cd1211d12",
+      "business_id": "7a9ce91d-176f-4a02-95ec-17c4070cf38c",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9a869712-c630-410f-baf5-c3f00c86987c",
+      "business_id": "e0094772-8228-46b2-ad03-4eac1bf18baa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

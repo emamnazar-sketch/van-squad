@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "17d9b2a1-a4df-4d5e-8c29-bbb399d8b442",
+      "name": "Blue Collar Pressure Wash",
+      "phone": "(307) 223-2280",
+      "category": "Pressure washing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3633be77-0731-47ce-a47d-3fce628bd3e5",
+      "name": "Bust'n Suds",
+      "phone": "(307) 414-0976",
+      "category": "Pressure washing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "071f4883-5f2c-429e-99ea-03e4d879d020",
+      "name": "Apex Property Care LLC",
+      "phone": "(307) 286-9287",
+      "category": "Pressure washing",
+      "website": "https://windowcleaningcheyenne.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "37b6874d-a31a-4881-bdf3-a20c293fa2f9",
+      "name": "Squeegee Squad - Cheyenne, WY",
+      "phone": "(307) 316-6116",
+      "category": "Pressure washing",
+      "website": "https://squeegeesquad.com/cheyenne-wy/about-us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "218117aa-53bc-45af-b85d-559107131e6f",
+      "business_id": "17d9b2a1-a4df-4d5e-8c29-bbb399d8b442",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "02adb78b-d380-4d3e-8215-f47ff3c4bd72",
+      "business_id": "3633be77-0731-47ce-a47d-3fce628bd3e5",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "621a2cd0-27af-4bbb-89b2-d643c69f2a8c",
+      "business_id": "071f4883-5f2c-429e-99ea-03e4d879d020",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "8e437285-873a-4500-a590-e40b70763de6",
+      "business_id": "37b6874d-a31a-4881-bdf3-a20c293fa2f9",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

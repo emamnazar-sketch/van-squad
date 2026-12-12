@@ -1,0 +1,120 @@
+{
+  "businesses": [
+    {
+      "id": "db55bfd7-a229-4b38-a449-27d5c267f6a7",
+      "name": "A Team Cleaning",
+      "phone": "(307) 660-5758",
+      "category": "House cleaning",
+      "website": "https://ateamclean.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82716"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0ae37a75-4655-44f4-b68a-7744e5f6a374",
+      "name": "We'll Clean It Up",
+      "phone": "(307) 682-3394",
+      "category": "House cleaning",
+      "website": "https://www.wellcleanitupwy.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82716",
+        "82718"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "eb80f94c-0eb8-48f1-ad8b-9826d315c060",
+      "name": "Done Right Cleaning",
+      "phone": "(307) 257-2670",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82716"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ada3a965-dfc6-4343-8938-9ea6d56de910",
+      "name": "Wife Cleaning LLC",
+      "phone": "(307) 670-0195",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "82716",
+        "82718"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "73908929-ff75-4213-8b61-1a606cfba0de",
+      "business_id": "db55bfd7-a229-4b38-a449-27d5c267f6a7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "bd7cfcd3-3966-487d-8b64-df1bfda983ae",
+      "business_id": "0ae37a75-4655-44f4-b68a-7744e5f6a374",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1a17b46a-2cfd-4d0e-bef5-f97f5d023673",
+      "business_id": "eb80f94c-0eb8-48f1-ad8b-9826d315c060",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "7294ce0b-c994-4564-8dbf-c138908f0975",
+      "business_id": "ada3a965-dfc6-4343-8938-9ea6d56de910",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}
