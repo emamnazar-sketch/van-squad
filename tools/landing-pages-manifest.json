@@ -587,7 +587,7 @@
   "categorySlug": "handyman",
   "count": 15,
   "zips": 9,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-boston"
  },
  {
   "url": "https://vansquads.com/handyman/boulder/",
@@ -725,8 +725,8 @@
   "metroSlug": "colorado-springs",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 9,
-  "zips": 5,
+  "count": 13,
+  "zips": 7,
   "blog": "how-much-does-a-handyman-cost-in-colorado-springs"
  },
  {
@@ -775,8 +775,8 @@
   "metroSlug": "denver",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 7,
-  "zips": 1,
+  "count": 20,
+  "zips": 4,
   "blog": "how-much-does-a-handyman-cost-in-denver"
  },
  {
@@ -876,6 +876,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/fort-collins/",
+  "metro": "Fort Collins",
+  "metroSlug": "fort-collins",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
   "zips": 1,
   "blog": null
  },
@@ -1887,6 +1897,16 @@
   "categorySlug": "house-cleaning",
   "count": 29,
   "zips": 40,
+  "blog": "how-much-does-house-cleaning-cost-in-boston"
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/boulder/",
+  "metro": "Boulder",
+  "metroSlug": "boulder",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
   "blog": null
  },
  {
@@ -2055,8 +2075,8 @@
   "metroSlug": "colorado-springs",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 5,
+  "count": 11,
+  "zips": 6,
   "blog": null
  },
  {
@@ -2135,8 +2155,8 @@
   "metroSlug": "denver",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 4,
+  "count": 28,
+  "zips": 33,
   "blog": "how-much-does-house-cleaning-cost-in-denver"
  },
  {
@@ -2275,8 +2295,8 @@
   "metroSlug": "fort-collins",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 3,
+  "count": 13,
+  "zips": 4,
   "blog": null
  },
  {
@@ -3477,6 +3497,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 21,
   "zips": 8,
+  "blog": "how-much-does-mobile-car-detailing-cost-in-boston"
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/boulder/",
+  "metro": "Boulder",
+  "metroSlug": "boulder",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 1,
   "blog": null
  },
  {
@@ -3590,6 +3620,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/colorado-springs/",
+  "metro": "Colorado Springs",
+  "metroSlug": "colorado-springs",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/columbia-south-carolina/",
   "metro": "Columbia, South Carolina",
   "metroSlug": "columbia-south-carolina",
@@ -3635,8 +3675,8 @@
   "metroSlug": "denver",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 16,
-  "zips": 2,
+  "count": 26,
+  "zips": 4,
   "blog": "how-much-does-mobile-car-detailing-cost-in-denver"
  },
  {
@@ -5505,8 +5545,8 @@
   "metroSlug": "denver",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 8,
-  "zips": 1,
+  "count": 13,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-denver"
  },
  {

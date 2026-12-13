@@ -31914,5 +31914,491 @@
   "image": "images/business/top-gun-detail.jpg",
   "scene": "Detailer kneeling in a driveway hand-waxing the side panel of a black pickup truck with a microfiber cloth",
   "created": "2026-12-12"
+ },
+ "bf0e8bd5-18ea-4a0f-8cfe-12896c9a0433": {
+  "business": "The Arvada Handyman",
+  "image": "images/business/the-arvada-handyman.jpg",
+  "scene": "Repairing front door hardware on a brick suburban porch, toolbox beside him, morning sun",
+  "created": "2026-12-13"
+ },
+ "c9942972-f4e4-4bc9-929a-3dcfee054c39": {
+  "business": "Peak2Peak Connect Handyman",
+  "image": "images/business/peak2peak-connect-handyman.jpg",
+  "scene": "Mounting a ceiling light fixture in a bright living room, ladder and toolbox below",
+  "created": "2026-12-13"
+ },
+ "fd8c7645-4850-40bd-8bce-0264da708503": {
+  "business": "Max Quality Handyman",
+  "image": "images/business/max-quality-handyman.jpg",
+  "scene": "Patching drywall in a bright hallway, putty knife on the patch, drop cloth below",
+  "created": "2026-12-13"
+ },
+ "5bac9139-2398-46a5-9064-0d0466d8589b": {
+  "business": "MacMillan Home Services",
+  "image": "images/business/macmillan-home-services.jpg",
+  "scene": "Installing a kitchen faucet at a bright kitchen sink, wrench in hand",
+  "created": "2026-12-13"
+ },
+ "d1be0235-073e-4a1a-9fdc-b14db341de0d": {
+  "business": "Chara Cleaning Services",
+  "image": "images/business/chara-cleaning-services.jpg",
+  "scene": "Wiping a bright kitchen island counter, spray bottle beside her",
+  "created": "2026-12-13"
+ },
+ "be7d9fce-54ba-49f9-b6c0-c32287118e35": {
+  "business": "Elite Sparkle Cleaning LLC",
+  "image": "images/business/elite-sparkle-cleaning-llc.jpg",
+  "scene": "Vacuuming a sunlit living room rug with an upright vacuum",
+  "created": "2026-12-13"
+ },
+ "0d39b3ba-376e-495d-8e60-9df66a1f235e": {
+  "business": "Denver Maids",
+  "image": "images/business/denver-maids.jpg",
+  "scene": "Smoothing fresh white linens on a bed in a bright bedroom",
+  "created": "2026-12-13"
+ },
+ "2e096785-e91a-403f-8f9c-0c067bc13566": {
+  "business": "Sparkclean Cleaning Services",
+  "image": "images/business/sparkclean-cleaning-services.jpg",
+  "scene": "Flat-mopping a light tile entryway floor, bucket nearby",
+  "created": "2026-12-13"
+ },
+ "8267f404-c8a6-411b-afa1-4acc67b14cae": {
+  "business": "M&M Handyman Services LLC",
+  "image": "images/business/m-m-handyman-services-llc.jpg",
+  "scene": "Repairing a wooden fence gate hinge in a sunny backyard, drill in hand",
+  "created": "2026-12-13"
+ },
+ "0f6449aa-b1d5-4d20-9b41-c7f90f79744d": {
+  "business": "Handyman Service Aurora",
+  "image": "images/business/handyman-service-aurora.jpg",
+  "scene": "Assembling a bookshelf in a bright living room, drill on the floor",
+  "created": "2026-12-13"
+ },
+ "18781b95-7a08-4f81-aee6-62c0c80826df": {
+  "business": "Lou of All Trades",
+  "image": "images/business/lou-of-all-trades.jpg",
+  "scene": "Fixing a chrome towel bar on a tiled bathroom wall with a screwdriver",
+  "created": "2026-12-13"
+ },
+ "62c08be2-7760-4ed8-acc3-d5c7bfa22760": {
+  "business": "The Cleaning Fairies",
+  "image": "images/business/the-cleaning-fairies.jpg",
+  "scene": "Dusting wooden shelves in a bright sunlit living room",
+  "created": "2026-12-13"
+ },
+ "b638b250-d651-4413-93cc-27fd051b2299": {
+  "business": "303 Crown Maids",
+  "image": "images/business/303-crown-maids.jpg",
+  "scene": "Polishing a dining table in a bright dining room",
+  "created": "2026-12-13"
+ },
+ "0c49fa9e-2637-4737-bd9a-69b536262204": {
+  "business": "Rocky Mountain Cleaning",
+  "image": "images/business/rocky-mountain-cleaning.jpg",
+  "scene": "Cleaning large windows with a squeegee on a step ladder, mountain light through glass",
+  "created": "2026-12-13"
+ },
+ "57ba5dd7-a887-45fc-baa5-98dd73b6f219": {
+  "business": "The Magic Fairy House & Office Cleaning Services",
+  "image": "images/business/the-magic-fairy-house-office-cleaning-services.jpg",
+  "scene": "Wiping a bathroom mirror and sink in a bright bathroom",
+  "created": "2026-12-13"
+ },
+ "391935f7-5b8f-4abf-a2c1-1e3215257249": {
+  "business": "Holistic Home Cleaning",
+  "image": "images/business/holistic-home-cleaning.jpg",
+  "scene": "Wiping a coffee table in a plant-filled bright living room",
+  "created": "2026-12-13"
+ },
+ "90739e23-1184-4c42-8ed6-6ea08a14f631": {
+  "business": "Meticulous Mobile Detailers",
+  "image": "images/business/meticulous-mobile-detailers.jpg",
+  "scene": "Machine-polishing a sedan hood in a sunny Boulder driveway",
+  "created": "2026-12-13"
+ },
+ "ee3fa3e8-26a4-4232-9adc-d46aad87982c": {
+  "business": "Apex Mobile Solutions LLC",
+  "image": "images/business/apex-mobile-solutions-llc.jpg",
+  "scene": "Vacuuming an SUV rear seat with doors open in a sunny driveway",
+  "created": "2026-12-13"
+ },
+ "ab234b3b-57be-435b-a88a-cbafa28f1ffb": {
+  "business": "Detail Lab",
+  "image": "images/business/detail-lab.jpg",
+  "scene": "Foam-spraying a sedan in a bright driveway",
+  "created": "2026-12-13"
+ },
+ "6598117f-2570-4380-96a9-07745deadc2b": {
+  "business": "Simple Clean Co. LLC",
+  "image": "images/business/simple-clean-co-llc.jpg",
+  "scene": "Wiping a silver sedan side window in a driveway, supply cart beside him",
+  "created": "2026-12-13"
+ },
+ "1aefda63-b9c2-4c1c-8867-cbc9509fb45f": {
+  "business": "LRS Custom Mobile Detailing",
+  "image": "images/business/lrs-custom-mobile-detailing.jpg",
+  "scene": "Buffing a black pickup truck door with a polisher in a sunny driveway",
+  "created": "2026-12-13"
+ },
+ "ca717234-10a9-4a04-9f52-8ad582e00406": {
+  "business": "Hands On Mobile Detail",
+  "image": "images/business/hands-on-mobile-detail.jpg",
+  "scene": "Brushing a soapy SUV front wheel in a driveway, hose coiled beside him",
+  "created": "2026-12-13"
+ },
+ "d21c01d6-6482-4734-9f48-5e73dad45e35": {
+  "business": "S+ Mobile Auto Detailing",
+  "image": "images/business/s-mobile-auto-detailing.jpg",
+  "scene": "Steam-cleaning a rear car seat through an open door in a sunny driveway",
+  "created": "2026-12-13"
+ },
+ "fcbbee69-f247-4164-9216-735f93bf7a87": {
+  "business": "AutoLaundry",
+  "image": "images/business/autolaundry.jpg",
+  "scene": "Rinsing a gray hatchback with a hose in a bright residential driveway",
+  "created": "2026-12-13"
+ },
+ "d0ad61ee-3bde-4661-872e-27b2f12da7e0": {
+  "business": "Citrus Clean House Cleaning",
+  "image": "images/business/citrus-clean-house-cleaning.jpg",
+  "scene": "Wiping light-wood kitchen cabinets in a bright sunlit kitchen",
+  "created": "2026-12-13"
+ },
+ "671b7287-3954-4158-beb8-abb5f801ac1a": {
+  "business": "Once Upon A Clean",
+  "image": "images/business/once-upon-a-clean.jpg",
+  "scene": "Vacuuming carpeted stairs with a handheld vacuum, cleaning caddy beside her",
+  "created": "2026-12-13"
+ },
+ "2e911d4b-7cf1-4aa8-8135-d1deaa44780f": {
+  "business": "Geminis Cleaning LLC",
+  "image": "images/business/geminis-cleaning-llc.jpg",
+  "scene": "Scrubbing a white bathtub with a sponge in a bright tiled bathroom",
+  "created": "2026-12-13"
+ },
+ "33419efe-8ac7-4b68-859d-bba16f214bd9": {
+  "business": "Colorado Springs Handyman",
+  "image": "images/business/colorado-springs-handyman.jpg",
+  "scene": "Replacing a front door handle in a bright entryway, toolbox open",
+  "created": "2026-12-13"
+ },
+ "4d59c22a-858f-4493-9df2-822d71ee2852": {
+  "business": "HOMEfix",
+  "image": "images/business/homefix.jpg",
+  "scene": "Drilling a wooden deck railing post on a sunny back deck",
+  "created": "2026-12-13"
+ },
+ "dd46a8de-e6ef-4eee-a900-b0730abdf7df": {
+  "business": "The Colorado Handyman",
+  "image": "images/business/the-colorado-handyman.jpg",
+  "scene": "Installing a ceiling fan in a bright bedroom from a ladder",
+  "created": "2026-12-13"
+ },
+ "7888a7d0-5f36-4328-b112-2afbe6cf751c": {
+  "business": "The Home Improvement Doctor",
+  "image": "images/business/the-home-improvement-doctor.jpg",
+  "scene": "Painting a bedroom wall with a roller, drop cloth below",
+  "created": "2026-12-13"
+ },
+ "f32f7622-84c0-4b7b-8952-c59e52a36b1b": {
+  "business": "Dashing Maids",
+  "image": "images/business/dashing-maids.jpg",
+  "scene": "Wiping a white marble kitchen island, fruit bowl nearby",
+  "created": "2026-12-13"
+ },
+ "341c3f54-2f9c-499c-b942-5c4fc982bae3": {
+  "business": "The Cleanest House",
+  "image": "images/business/the-cleanest-house.jpg",
+  "scene": "Dusting a grand piano in a bright living room",
+  "created": "2026-12-13"
+ },
+ "178a1c6e-c515-49fb-8aee-fd3aa6041315": {
+  "business": "Castle Fresh",
+  "image": "images/business/castle-fresh.jpg",
+  "scene": "Mopping a hardwood hallway floor, bucket beside her",
+  "created": "2026-12-13"
+ },
+ "db92655d-356a-4bf9-a208-affa6703719e": {
+  "business": "Alchemy Cleaning Co",
+  "image": "images/business/alchemy-cleaning-co.jpg",
+  "scene": "Wiping an oven stovetop in a bright white kitchen",
+  "created": "2026-12-13"
+ },
+ "3d0dec65-f0f2-4d54-a43b-3e1f92204018": {
+  "business": "Down Dirty \u2018N\u2019 Done",
+  "image": "images/business/down-dirty-n-done.jpg",
+  "scene": "Wiping a tall window inside a sunlit sunroom",
+  "created": "2026-12-13"
+ },
+ "db963828-4177-4f66-9dbe-16c5e9c08c34": {
+  "business": "Yes We Can Handymen",
+  "image": "images/business/yes-we-can-handymen.jpg",
+  "scene": "Hanging a large mirror on a living room wall above a sofa",
+  "created": "2026-12-13"
+ },
+ "3a5b75d5-0e44-4003-a4e3-b0fb30dbead7": {
+  "business": "CS Home Solutions",
+  "image": "images/business/cs-home-solutions.jpg",
+  "scene": "Fixing a sink pipe under a bathroom vanity, flashlight on the floor",
+  "created": "2026-12-13"
+ },
+ "65dbe04c-60fd-40e9-9b9c-c4ba67c8ecd0": {
+  "business": "Sparrow Renovation & Repair",
+  "image": "images/business/sparrow-renovation-repair.jpg",
+  "scene": "Laying a tile on a bright bathroom floor",
+  "created": "2026-12-13"
+ },
+ "9a2b5968-3d86-48dd-9d78-58d292dba2c9": {
+  "business": "Mane Lion Property Solutions",
+  "image": "images/business/mane-lion-property-solutions.jpg",
+  "scene": "Repairing a garage door track in a bright garage from a step ladder",
+  "created": "2026-12-13"
+ },
+ "309f5c44-5a66-4370-a757-fef7703c2bb7": {
+  "business": "Relief Handyman Services",
+  "image": "images/business/relief-handyman-services.jpg",
+  "scene": "Assembling patio furniture on a sunny patio with a drill",
+  "created": "2026-12-13"
+ },
+ "ceccad5b-7cd1-4baa-bf2e-1ab80102f050": {
+  "business": "Rocky Ridge Handyman",
+  "image": "images/business/rocky-ridge-handyman.jpg",
+  "scene": "Replacing a porch lantern fixture beside a blue front door from a step ladder",
+  "created": "2026-12-13"
+ },
+ "276379f0-a14a-4e53-ae64-726d0a69f5d4": {
+  "business": "Shine On Me Mobile Detail & Wash",
+  "image": "images/business/shine-on-me-mobile-detail-wash.jpg",
+  "scene": "Hand-washing a white SUV with a sponge in a sunny driveway, bucket beside him",
+  "created": "2026-12-13"
+ },
+ "b3fd0854-f4d3-4d1c-a78a-a53ac179e34e": {
+  "business": "Zz Mobile Detailing",
+  "image": "images/business/zz-mobile-detailing.jpg",
+  "scene": "Polishing a black sedan headlight with a cloth in a sunny driveway",
+  "created": "2026-12-13"
+ },
+ "0f55237d-ad65-47ec-ad27-23ef18fb050f": {
+  "business": "Dent, Hail & Detail",
+  "image": "images/business/dent-hail-detail.jpg",
+  "scene": "Buffing a silver sedan roof with a polisher in a bright driveway",
+  "created": "2026-12-13"
+ },
+ "1a4d88ca-62bd-4d6a-ad63-2c54fd6a0ec2": {
+  "business": "Correct Auto Detail",
+  "image": "images/business/correct-auto-detail.jpg",
+  "scene": "Hand-waxing a blue sedan door with a cloth in a bright driveway",
+  "created": "2026-12-13"
+ },
+ "e983ccea-4f8f-4d60-bce9-1aa4879a1a3b": {
+  "business": "RA Aesthetic Detailing",
+  "image": "images/business/ra-aesthetic-detailing.jpg",
+  "scene": "Wiping a car dashboard through an open driver door in a bright driveway",
+  "created": "2026-12-13"
+ },
+ "7c0ecda2-a5a9-4e41-b3f5-613df0c4b711": {
+  "business": "Colorado Power Wash",
+  "image": "images/business/colorado-power-wash.jpg",
+  "scene": "Pressure washing a concrete driveway, wand in both hands",
+  "created": "2026-12-13"
+ },
+ "df7b5997-a776-48ef-96e4-72b57bd761e8": {
+  "business": "Colorado Power Clean",
+  "image": "images/business/colorado-power-clean.jpg",
+  "scene": "Pressure washing house siding from a driveway",
+  "created": "2026-12-13"
+ },
+ "b3d18ddb-596e-4c97-a41e-8088f706a135": {
+  "business": "Super Cleaning Bros",
+  "image": "images/business/super-cleaning-bros.jpg",
+  "scene": "Pressure washing a patio deck, chairs stacked aside",
+  "created": "2026-12-13"
+ },
+ "937fa74d-7a41-4cdc-9e66-fca8ce4fdd4b": {
+  "business": "Sonlight Window Cleaning",
+  "image": "images/business/sonlight-window-cleaning.jpg",
+  "scene": "Pressure washing a front walkway, porch behind",
+  "created": "2026-12-13"
+ },
+ "d9e509f0-7f9b-4083-a5d5-a7a29f41cd86": {
+  "business": "Super PowerWash Bros",
+  "image": "images/business/super-powerwash-bros.jpg",
+  "scene": "Pressure washing a garage floor with the door open",
+  "created": "2026-12-13"
+ },
+ "552a807e-e8c3-4d29-b984-e55c9936de24": {
+  "business": "Ynot Fix It",
+  "image": "images/business/ynot-fix-it.jpg",
+  "scene": "Installing a ceiling light fixture in a bright kitchen from a step ladder",
+  "created": "2026-12-13"
+ },
+ "e548ea75-0ca0-4df1-83dd-0fc3443c89e8": {
+  "business": "Platinum Home Service",
+  "image": "images/business/platinum-home-service.jpg",
+  "scene": "Repairing a kitchen cabinet door hinge, toolbox open on the floor",
+  "created": "2026-12-13"
+ },
+ "a0978fca-3546-460a-aa6a-7b276d30bfae": {
+  "business": "Property 1 Services",
+  "image": "images/business/property-1-services.jpg",
+  "scene": "Sanding a wall patch in a bright empty room, drop cloth below",
+  "created": "2026-12-13"
+ },
+ "59b553f4-6b1e-4fc0-9706-7b226661feb1": {
+  "business": "The Good Life Home Maintenance Solutions",
+  "image": "images/business/the-good-life-home-maintenance-solutions.jpg",
+  "scene": "Holding a bathroom exhaust fan cover to the ceiling housing from a step ladder",
+  "created": "2026-12-13"
+ },
+ "4004454b-d38c-4810-9483-d70bb926dbf3": {
+  "business": "Honey Helper",
+  "image": "images/business/honey-helper.jpg",
+  "scene": "Hanging sheer curtains on a rod in a bright living room from a step ladder",
+  "created": "2026-12-13"
+ },
+ "c133616a-73e7-4d90-ac23-f24c9745e941": {
+  "business": "Emmanuel Cleans",
+  "image": "images/business/emmanuel-cleans.jpg",
+  "scene": "Wiping a wooden farmhouse kitchen table",
+  "created": "2026-12-13"
+ },
+ "eb31337c-54fb-45c3-afa2-665db3e03733": {
+  "business": "Green Bear Cleaning",
+  "image": "images/business/green-bear-cleaning.jpg",
+  "scene": "Vacuuming a carpeted bedroom with an upright vacuum",
+  "created": "2026-12-13"
+ },
+ "f6169245-f21b-463e-8f9b-9f473f44833d": {
+  "business": "Clean Bees Housekeeping",
+  "image": "images/business/clean-bees-housekeeping.jpg",
+  "scene": "Scrubbing a stainless kitchen sink with a sponge under a sunny window",
+  "created": "2026-12-13"
+ },
+ "761ad6d0-19f7-4108-b51d-4defbccb8075": {
+  "business": "All Star Cleaning Services",
+  "image": "images/business/all-star-cleaning-services.jpg",
+  "scene": "Making a guest bed with white linens in a sunlit bedroom",
+  "created": "2026-12-13"
+ },
+ "7fd6a898-90f6-4840-9d4f-e0172369caa8": {
+  "business": "Two Girls N Broom LLC",
+  "image": "images/business/two-girls-n-broom-llc.jpg",
+  "scene": "Sweeping a wooden front porch with a broom, house and lawn behind",
+  "created": "2026-12-13"
+ },
+ "0c35bdc3-47c4-49ef-8a8e-b20d7fd44588": {
+  "business": "Clean 303",
+  "image": "images/business/clean-303.jpg",
+  "scene": "Polishing a stainless refrigerator in a bright kitchen",
+  "created": "2026-12-13"
+ },
+ "e0a793c5-c182-4eea-91f1-8ded2d3febf6": {
+  "business": "Joshy's Professional Cleaning",
+  "image": "images/business/joshy-s-professional-cleaning.jpg",
+  "scene": "Dusting ceiling fan blades from a step stool in a bright living room",
+  "created": "2026-12-13"
+ },
+ "47034828-494b-4a73-877a-0e95eeda0471": {
+  "business": "Tolkyn Maids LLC",
+  "image": "images/business/tolkyn-maids-llc.jpg",
+  "scene": "Wiping a dining room table, wooden hutch behind",
+  "created": "2026-12-13"
+ },
+ "683dcaaf-3b2c-4902-99c4-cf7d5e900497": {
+  "business": "Hummingbird Cleaning Services",
+  "image": "images/business/hummingbird-cleaning-services.jpg",
+  "scene": "Cleaning a glass shower door with a squeegee in a bright bathroom",
+  "created": "2026-12-13"
+ },
+ "3c06ad33-d354-413c-b953-5e388c1bddca": {
+  "business": "One Fell Swoop LLC",
+  "image": "images/business/one-fell-swoop-llc.jpg",
+  "scene": "Wiping a laundry room counter beside folded towels",
+  "created": "2026-12-13"
+ },
+ "70dc2c46-c9a1-453b-8005-dfe2d8a21f11": {
+  "business": "Simply Grand Cleaning Services",
+  "image": "images/business/simply-grand-cleaning-services.jpg",
+  "scene": "Vacuuming a large area rug in a traditional bright living room",
+  "created": "2026-12-13"
+ },
+ "812b27c5-221f-41b0-b247-fa002269bb3a": {
+  "business": "CompanyClean",
+  "image": "images/business/companyclean.jpg",
+  "scene": "Mopping a bright kitchen tile floor, bucket beside her",
+  "created": "2026-12-13"
+ },
+ "d1d10323-7c44-49e0-bc29-62243b2399a9": {
+  "business": "Clearview Cleaning and Organizing",
+  "image": "images/business/clearview-cleaning-and-organizing.jpg",
+  "scene": "Organizing a pantry shelf in a bright kitchen",
+  "created": "2026-12-13"
+ },
+ "63bb7754-6bf8-4fe6-a4a8-d42330473c55": {
+  "business": "Maid It So Clean",
+  "image": "images/business/maid-it-so-clean.jpg",
+  "scene": "Wiping a bathroom vanity mirror with a blue cloth",
+  "created": "2026-12-13"
+ },
+ "3e1725ae-bb39-4a83-95bf-3adb665ed468": {
+  "business": "Driven Auto Detailing",
+  "image": "images/business/driven-auto-detailing.jpg",
+  "scene": "Hand-washing a red pickup truck in a sunny driveway, mitt on the door",
+  "created": "2026-12-13"
+ },
+ "e1463511-dfea-4f18-9085-fdbbe00916f3": {
+  "business": "Darrell Mathis Mobile Detailing",
+  "image": "images/business/darrell-mathis-mobile-detailing.jpg",
+  "scene": "Vacuuming a pickup truck interior in a driveway, shop vacuum beside him",
+  "created": "2026-12-13"
+ },
+ "31a1047f-3c3f-4856-94a4-32ad9bfbd95f": {
+  "business": "KJ Detailing",
+  "image": "images/business/kj-detailing.jpg",
+  "scene": "Buffing a silver coupe hood with a polisher in a sunny driveway",
+  "created": "2026-12-13"
+ },
+ "b660be19-d0c3-4a5a-8de5-2999c08653bc": {
+  "business": "ChakasCustomz",
+  "image": "images/business/chakascustomz.jpg",
+  "scene": "Wiping a black SUV roof from a step stool in a driveway",
+  "created": "2026-12-13"
+ },
+ "f6248099-fe94-432a-846a-5be59fde4386": {
+  "business": "RR Mobile Detailing LLC",
+  "image": "images/business/rr-mobile-detailing-llc.jpg",
+  "scene": "Foam-washing a white sedan in a driveway, mitt on the door",
+  "created": "2026-12-13"
+ },
+ "67ca81dc-f174-4359-8d7a-9d1faf25198b": {
+  "business": "Summit Cleaning",
+  "image": "images/business/summit-cleaning.jpg",
+  "scene": "Wiping a granite kitchen counter, spray bottle beside her",
+  "created": "2026-12-13"
+ },
+ "70ad9bbb-e06c-4260-b6ec-0ba279878db8": {
+  "business": "Bucket & Shine",
+  "image": "images/business/bucket-shine.jpg",
+  "scene": "Scrubbing a tiled shower with a brush in a bright bathroom",
+  "created": "2026-12-13"
+ },
+ "7750b12e-d6fa-43e1-9e4d-0deea84de175": {
+  "business": "Blue Spruce Maids",
+  "image": "images/business/blue-spruce-maids.jpg",
+  "scene": "Dusting a wooden staircase railing in a bright entryway",
+  "created": "2026-12-13"
+ },
+ "66659446-2896-4ecb-a0e0-c1f097eb79db": {
+  "business": "Maid In Heaven Cleaning Company",
+  "image": "images/business/maid-in-heaven-cleaning-company.jpg",
+  "scene": "Making a bed in a bright guest bedroom with mountain-view windows",
+  "created": "2026-12-13"
+ },
+ "325f62f5-7780-454a-9397-587d9424cabd": {
+  "business": "Clean Queen Maid Service of Westminster",
+  "image": "images/business/clean-queen-maid-service-of-westminster.jpg",
+  "scene": "Wiping a wooden dining table in a sunny dining area",
+  "created": "2026-12-13"
  }
 }
