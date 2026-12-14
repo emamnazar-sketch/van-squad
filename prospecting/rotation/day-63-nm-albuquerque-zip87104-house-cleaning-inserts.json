@@ -1,0 +1,122 @@
+{
+  "businesses": [
+    {
+      "id": "fb6e3e43-b40d-4b66-b3ef-5849ec784f66",
+      "name": "Adove Cleaning Services",
+      "phone": "(505) 391-4477",
+      "category": "House cleaning",
+      "website": "https://www.adovecleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87104",
+        "87107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "edd89a6d-639b-430b-af9f-0ede6ff0c0d9",
+      "name": "Two Maids Rio Rancho",
+      "phone": "(505) 404-0182",
+      "category": "House cleaning",
+      "website": "https://www.twomaidscleaning.com/rio-rancho/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87104",
+        "87107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0223509f-86a8-4ac4-959f-9d4697a733e6",
+      "name": "Alondra's Cleaning Service",
+      "phone": "(505) 200-0194",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87104",
+        "87107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "620a59c7-58f0-4983-b9e3-b02d0538b5e1",
+      "name": "The Cleaning Professionals",
+      "phone": "(505) 378-9696",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87104",
+        "87102"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "600b742b-53bd-40fd-bb5a-a8288cc2d6a3",
+      "business_id": "fb6e3e43-b40d-4b66-b3ef-5849ec784f66",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "f6ceccc6-2816-47a5-8ecd-1105cfca13a7",
+      "business_id": "edd89a6d-639b-430b-af9f-0ede6ff0c0d9",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "4ddc6998-e69f-42fa-b0b4-7a0bad03d496",
+      "business_id": "0223509f-86a8-4ac4-959f-9d4697a733e6",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9896a525-6a58-4b16-8104-1538071a0875",
+      "business_id": "620a59c7-58f0-4983-b9e3-b02d0538b5e1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

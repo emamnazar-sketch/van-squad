@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "8451eb07-0e51-4424-858c-1e84709ed919",
+      "name": "Precision Pressure Wash",
+      "phone": "(505) 592-9637",
+      "category": "Pressure washing",
+      "website": "https://precisionpressureabq.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ec2f07a8-839d-4cd3-b877-2bf89376a4f4",
+      "name": "All Around Pressure Wash and Painting",
+      "phone": "(505) 967-0685",
+      "category": "Pressure washing",
+      "website": "http://aapressurewashpainting.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "58c141fd-c1d6-454a-b0d4-9ceb0e05adf1",
+      "name": "Rinse Crew",
+      "phone": "(505) 985-8556",
+      "category": "Pressure washing",
+      "website": "https://rinse-crew.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b9970e86-84d7-4189-93c9-6845fcd60c05",
+      "name": "Brazas Fire",
+      "phone": "(505) 889-8999",
+      "category": "Pressure washing",
+      "website": "https://brazasfire.com/power-washing-albuquerque-nm/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4b5aa590-115b-4049-bd35-ce8828b282df",
+      "name": "Mobile Services Pressure Washing",
+      "phone": "(505) 271-1100",
+      "category": "Pressure washing",
+      "website": "https://www.mspwnm.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "62fa4c95-ed2d-4a46-a07c-b32749d020b3",
+      "name": "ABQ Power Washing",
+      "phone": "(505) 750-7263",
+      "category": "Pressure washing",
+      "website": "http://abqpowerwashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "4d8ee7ec-f63e-469c-98dc-beedddc2e0e4",
+      "business_id": "8451eb07-0e51-4424-858c-1e84709ed919",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "a8ca75bc-bbae-485a-b483-34f2fe396282",
+      "business_id": "ec2f07a8-839d-4cd3-b877-2bf89376a4f4",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "d01fb1a6-7b1c-440b-bdb4-1980a322b9b3",
+      "business_id": "58c141fd-c1d6-454a-b0d4-9ceb0e05adf1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "a2defa8e-7c37-4a92-96ea-ff6e8ecccd79",
+      "business_id": "b9970e86-84d7-4189-93c9-6845fcd60c05",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "23b4df79-3271-4afe-ba35-f0ba8cb58a0e",
+      "business_id": "4b5aa590-115b-4049-bd35-ce8828b282df",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "a3f7982d-0d50-4270-b52d-df93808885b6",
+      "business_id": "62fa4c95-ed2d-4a46-a07c-b32749d020b3",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

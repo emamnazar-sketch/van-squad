@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "818e7bef-e9be-43dc-bac3-4e08e6af6287",
+      "name": "Ernie's Home Repair Service",
+      "phone": "(575) 416-1204",
+      "category": "Handyman",
+      "website": "https://erniesrepairservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "daee372e-0336-4647-8913-8f3e239b92d2",
+      "name": "American Home Repairs L.L.C",
+      "phone": "(575) 416-0531",
+      "category": "Handyman",
+      "website": "https://sites.google.com/view/americanhomerepairsllc/untitled-page",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bc8f47e1-3f88-4385-840e-71be764f52a2",
+      "name": "Fortified home repair LLC",
+      "phone": "(575) 626-8032",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3b6c2fdc-24c5-44af-b82e-fc62a35591ca",
+      "name": "Stevens Elite Sales & Services",
+      "phone": "(575) 373-7692",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "607e3e1f-d42a-4516-afd9-d208f27b7412",
+      "business_id": "818e7bef-e9be-43dc-bac3-4e08e6af6287",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "8c52d0fe-3e40-4ba2-afb2-7381681b7245",
+      "business_id": "daee372e-0336-4647-8913-8f3e239b92d2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a84f0c50-5a4b-44c3-af11-6abe7c926135",
+      "business_id": "bc8f47e1-3f88-4385-840e-71be764f52a2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a91f3234-ee76-443b-8f25-aaf0b88ea278",
+      "business_id": "3b6c2fdc-24c5-44af-b82e-fc62a35591ca",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

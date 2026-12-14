@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "b52cd3a3-2ba1-440e-af69-dcd1ce35db0d",
+   "name": "Powerhouse Contracting LLC",
+   "phone": "(505) 977-0037",
+   "category": "Handyman",
+   "website": "https://powerhousenm.com/services/handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87107"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "02bfc268-0556-4f47-ada1-7ada5a11f02d",
+   "name": "The Houseman",
+   "phone": "(505) 806-2559",
+   "category": "Handyman",
+   "website": "https://thehouseman.biz/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87107"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "24c013ce-cf16-476c-b22d-c06e74042813",
+   "name": "Handyman Services Albuquerque",
+   "phone": "(505) 206-1853",
+   "category": "Handyman",
+   "website": "https://handymanservicesalbuquerque.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87107"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "dbbb792e-fb55-4ddf-987f-5f159dc1057b",
+   "business_id": "b52cd3a3-2ba1-440e-af69-dcd1ce35db0d",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "1474c3c3-43af-417f-b623-5aa2adde5940",
+   "business_id": "02bfc268-0556-4f47-ada1-7ada5a11f02d",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "2552dff0-58f6-493d-a270-48c29946dbb8",
+   "business_id": "24c013ce-cf16-476c-b22d-c06e74042813",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  }
+ ]
+}

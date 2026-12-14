@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "ef09caff-be47-4163-96a6-ed9e21a44e49",
+      "name": "Scenic Detailing & Services",
+      "phone": "(575) 921-4715",
+      "category": "Mobile auto detailing",
+      "website": "https://www.scenicdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88310"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "72acec1e-1181-41ca-90e3-faa6487e8988",
+      "name": "E&E Detailing",
+      "phone": "(575) 491-0168",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88310"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "27416da6-f607-44bb-b5f4-a7c9a7e7223f",
+      "name": "Pristine Mobile Auto Detailing",
+      "phone": "(575) 489-9061",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88310"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "7ddaebf6-f186-40c7-aed6-a403af412ccc",
+      "business_id": "ef09caff-be47-4163-96a6-ed9e21a44e49",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "d72f3388-9808-45c3-9678-9d37fdca7511",
+      "business_id": "72acec1e-1181-41ca-90e3-faa6487e8988",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "48ab1787-a291-477f-a803-9ad58e93e40d",
+      "business_id": "27416da6-f607-44bb-b5f4-a7c9a7e7223f",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}

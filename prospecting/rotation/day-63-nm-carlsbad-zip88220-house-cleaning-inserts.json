@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "c90727aa-0bc5-4e66-8aa5-27545c9853da",
+      "name": "Paramount Cleaning Services",
+      "phone": "(575) 941-0345",
+      "category": "House cleaning",
+      "website": "http://www.paramountcarlsbad.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "500773c4-be2b-48ad-a52e-6c1cb04c2965",
+      "name": "Seven Happy Rocks LLC",
+      "phone": "(575) 201-3194",
+      "category": "House cleaning",
+      "website": "http://www.sevenhappyrocks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c285487f-673a-4f88-b3f6-f95ea3b2e231",
+      "name": "Ultra Clean Carpet & Janitorial Services, LLC",
+      "phone": "(575) 706-0379",
+      "category": "House cleaning",
+      "website": "http://ultraclean1st.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "afcd5dca-2344-4f4f-8f46-e5dea479d126",
+      "business_id": "c90727aa-0bc5-4e66-8aa5-27545c9853da",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "4a22cc4e-853d-434e-ac7a-57fbb329bc7e",
+      "business_id": "500773c4-be2b-48ad-a52e-6c1cb04c2965",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "b6c6fe2a-643d-4761-8c95-ba6e6c4e1846",
+      "business_id": "c285487f-673a-4f88-b3f6-f95ea3b2e231",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

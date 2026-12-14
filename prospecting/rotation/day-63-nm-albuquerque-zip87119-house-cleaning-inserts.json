@@ -1,0 +1,121 @@
+{
+  "businesses": [
+    {
+      "id": "ae21cf22-3e6c-456c-a391-1686ac82a1c7",
+      "name": "Home Clean Heroes of High Desert",
+      "phone": "(505) 831-8636",
+      "category": "House cleaning",
+      "website": "https://homecleanheroes.com/highdesert/house-cleaning-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87119",
+        "87112"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6b06799f-9d9b-420b-9403-0ce9b0df76c7",
+      "name": "Ann's Cleaning Service",
+      "phone": "(505) 296-1156",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87119",
+        "87111"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2b4db77d-37c0-42f1-8f95-fbe05fb4c563",
+      "name": "Karens Keepers Inc",
+      "phone": "(505) 323-7015",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "58328817-8c91-4a5f-b2a2-604773feccc2",
+      "name": "Albuquerque Maids Cleaning Dynasty LLC",
+      "phone": "(505) 886-2258",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87119",
+        "87123"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "164342e0-35c0-4a82-aa5c-536c65162a39",
+      "business_id": "ae21cf22-3e6c-456c-a391-1686ac82a1c7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "8a9f242b-2761-4f0b-8743-a24ad036a8cc",
+      "business_id": "6b06799f-9d9b-420b-9403-0ce9b0df76c7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "2208a7c8-9af7-4ea5-82a1-f0aec3473b5e",
+      "business_id": "2b4db77d-37c0-42f1-8f95-fbe05fb4c563",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1967132f-c729-4704-9cae-52c97329c44f",
+      "business_id": "58328817-8c91-4a5f-b2a2-604773feccc2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

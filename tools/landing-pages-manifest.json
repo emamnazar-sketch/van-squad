@@ -1,5 +1,15 @@
 [
  {
+  "url": "https://vansquads.com/deep-cleaning/albuquerque/",
+  "metro": "Albuquerque",
+  "metroSlug": "albuquerque",
+  "category": "Deep cleaning",
+  "categorySlug": "deep-cleaning",
+  "count": 3,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/deep-cleaning/atlanta/",
   "metro": "Atlanta",
   "metroSlug": "atlanta",
@@ -57,7 +67,7 @@
   "categorySlug": "deep-cleaning",
   "count": 12,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-boston"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/charleston/",
@@ -415,8 +425,8 @@
   "metroSlug": "albuquerque",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 7,
-  "zips": 2,
+  "count": 10,
+  "zips": 3,
   "blog": "how-much-does-a-handyman-cost-in-albuquerque"
  },
  {
@@ -870,6 +880,16 @@
   "blog": "how-much-does-a-handyman-cost-in-fargo"
  },
  {
+  "url": "https://vansquads.com/handyman/farmington/",
+  "metro": "Farmington",
+  "metroSlug": "farmington",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/fayetteville/",
   "metro": "Fayetteville",
   "metroSlug": "fayetteville",
@@ -1127,6 +1147,16 @@
   "categorySlug": "handyman",
   "count": 3,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/las-cruces/",
+  "metro": "Las Cruces",
+  "metroSlug": "las-cruces",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 4,
   "blog": null
  },
  {
@@ -1510,6 +1540,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/roswell/",
+  "metro": "Roswell",
+  "metroSlug": "roswell",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/rutland/",
   "metro": "Rutland",
   "metroSlug": "rutland",
@@ -1565,8 +1605,8 @@
   "metroSlug": "santa-fe",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 2,
+  "count": 11,
+  "zips": 4,
   "blog": "how-much-does-a-handyman-cost-in-santa-fe"
  },
  {
@@ -1725,8 +1765,8 @@
   "metroSlug": "albuquerque",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 21,
-  "zips": 15,
+  "count": 31,
+  "zips": 17,
   "blog": "how-much-does-house-cleaning-cost-in-albuquerque"
  },
  {
@@ -2625,8 +2665,8 @@
   "metroSlug": "las-cruces",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 12,
+  "zips": 2,
   "blog": "how-much-does-house-cleaning-cost-in-las-cruces"
  },
  {
@@ -3065,8 +3105,8 @@
   "metroSlug": "roswell",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 5,
-  "zips": 2,
+  "count": 8,
+  "zips": 3,
   "blog": null
  },
  {
@@ -3115,8 +3155,8 @@
   "metroSlug": "santa-fe",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 7,
-  "zips": 3,
+  "count": 10,
+  "zips": 4,
   "blog": "how-much-does-house-cleaning-cost-in-santa-fe"
  },
  {
@@ -3380,13 +3420,23 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/alamogordo/",
+  "metro": "Alamogordo",
+  "metroSlug": "alamogordo",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/albuquerque/",
   "metro": "Albuquerque",
   "metroSlug": "albuquerque",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 19,
-  "zips": 2,
+  "count": 28,
+  "zips": 4,
   "blog": "how-much-does-mobile-car-detailing-cost-in-albuquerque"
  },
  {
@@ -4415,8 +4465,8 @@
   "metroSlug": "albuquerque",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 5,
-  "zips": 9,
+  "count": 10,
+  "zips": 10,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-albuquerque"
  },
  {
@@ -5350,6 +5400,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/pressure-washing/albuquerque/",
+  "metro": "Albuquerque",
+  "metroSlug": "albuquerque",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/pressure-washing/atlanta/",
   "metro": "Atlanta",
   "metroSlug": "atlanta",
@@ -5367,7 +5427,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/pressure-washing/baltimore/",
@@ -5427,7 +5487,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 10,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-boston"
  },
  {
   "url": "https://vansquads.com/pressure-washing/burlington/",

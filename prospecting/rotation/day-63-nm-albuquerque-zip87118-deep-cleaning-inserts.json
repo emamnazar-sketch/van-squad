@@ -1,0 +1,93 @@
+{
+ "businesses": [
+  {
+   "category": "Deep cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "d7a0fd4c-2673-4804-a616-bd78718c5793",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Mrs. Clean LLC",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(505) 266-5318",
+   "phone_verified": false,
+   "service_zips": [
+    "87118",
+    "87112"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://mrscleanco.com/"
+  },
+  {
+   "category": "Deep cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "6bd59694-245e-494e-b05f-4b3e4bc66e8e",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Bio-One of Albuquerque",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(505) 400-7370",
+   "phone_verified": false,
+   "service_zips": [
+    "87118",
+    "87109"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://biooneinc.com/albuquerque-nm/deep-cleaning/"
+  },
+  {
+   "category": "Deep cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "49c6fd34-f20e-4826-ad57-79543ff4a282",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "E&G Quality Cleaning Services, LLC",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(505) 967-9133",
+   "phone_verified": false,
+   "service_zips": [
+    "87118",
+    "87107"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://egqualitycleaningservices.com/"
+  }
+ ],
+ "listings": [
+  {
+   "business_id": "d7a0fd4c-2673-4804-a616-bd78718c5793",
+   "id": "a5e5890b-f909-4e17-a492-ccbfad67b2e3",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Deep cleaning at your location"
+  },
+  {
+   "business_id": "6bd59694-245e-494e-b05f-4b3e4bc66e8e",
+   "id": "794c0670-ab22-4daf-bd6c-026e0f05f6f1",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Deep cleaning at your location"
+  },
+  {
+   "business_id": "49c6fd34-f20e-4826-ad57-79543ff4a282",
+   "id": "ce298513-c874-403a-9b0a-36c71c5d4d71",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Deep cleaning at your location"
+  }
+ ]
+}

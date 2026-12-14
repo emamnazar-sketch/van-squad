@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "38260ff1-ab19-46cc-beaa-0a3b3ecf7888",
+      "name": "Las Cruces Cleaning",
+      "phone": "(575) 386-5714",
+      "category": "House cleaning",
+      "website": "https://lascrucescleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9f7dedb7-3cd8-41f1-b9a0-c0ebce3b86b1",
+      "name": "L&L Janitorial Services",
+      "phone": "(575) 642-4220",
+      "category": "House cleaning",
+      "website": "https://www.lljanitorial.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c8df721e-966b-4ab3-806c-b81241693ed0",
+      "name": "Crystal Clear Cleaning LLC",
+      "phone": "(575) 201-8364",
+      "category": "House cleaning",
+      "website": "https://www.cleaningservicelascrucesnm.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5c4c884b-df69-4fc7-bf47-1ffcb115e3f7",
+      "name": "Sensational Janitorial Services, Inc.",
+      "phone": "(575) 527-8820",
+      "category": "House cleaning",
+      "website": "https://cleanmyhouse.biz",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8c852016-0b3b-412b-abb3-f747e5accf6c",
+      "name": "G&M Cleaning Services",
+      "phone": "(575) 650-1752",
+      "category": "House cleaning",
+      "website": "http://gandmcleaningservi.wixsite.com/cleaning-services/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "20fae7f7-e144-42d3-b7ba-2f22701b1ab6",
+      "name": "Clean Care",
+      "phone": "(575) 636-1639",
+      "category": "House cleaning",
+      "website": "https://book.squareup.com/appointments/jpe2ftn1jyuejy/location/LB8QR5R7GWBWP/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "ac9daaa2-17a1-40e6-abc8-f99ba5a0a7fb",
+      "business_id": "38260ff1-ab19-46cc-beaa-0a3b3ecf7888",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ab6750a0-265c-4082-a097-7c1760967c36",
+      "business_id": "9f7dedb7-3cd8-41f1-b9a0-c0ebce3b86b1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "3a5a472f-f756-48a2-93a3-cb27d2b1a07b",
+      "business_id": "c8df721e-966b-4ab3-806c-b81241693ed0",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "06d780b4-8091-47f4-bf20-b7d43b9373d9",
+      "business_id": "5c4c884b-df69-4fc7-bf47-1ffcb115e3f7",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fd901728-5ffd-41d7-b7ea-32b37269f411",
+      "business_id": "8c852016-0b3b-412b-abb3-f747e5accf6c",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "e832155e-6eb5-4d5a-a192-e0c4f3bc8c2e",
+      "business_id": "20fae7f7-e144-42d3-b7ba-2f22701b1ab6",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

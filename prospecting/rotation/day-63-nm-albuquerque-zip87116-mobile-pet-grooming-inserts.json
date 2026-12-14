@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "38f1fd53-3f5b-49bc-92f2-3b3ccfa30af1",
+      "name": "Bath and a Buzz",
+      "phone": "(505) 506-5011",
+      "category": "Mobile pet grooming",
+      "website": "http://bathandabuzz.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87116"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "35122642-262d-4405-a04f-deb415ffb471",
+      "name": "Puppy Cuts Mobile Grooming LLC",
+      "phone": "(505) 584-5880",
+      "category": "Mobile pet grooming",
+      "website": "https://pupcutsllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87116"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ee1df91d-e9eb-4b2f-9308-4f0f6fc008eb",
+      "name": "Wagon Wash Mobile Grooming",
+      "phone": "(505) 225-2448",
+      "category": "Mobile pet grooming",
+      "website": "http://www.wagnwashnm.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87116"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "08c4a70a-6c43-4e49-9db8-b9489d2ce6d9",
+      "name": "Spudz Sudz LLC Mobile Pet Grooming",
+      "phone": "(505) 688-9897",
+      "category": "Mobile pet grooming",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87116"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b36170bf-d2b0-4d0d-a4b2-da77dba84bd3",
+      "name": "Faded Up Paws Mobile Pet Grooming",
+      "phone": "(505) 595-8878",
+      "category": "Mobile pet grooming",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87116"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "76f95e82-391f-464f-b513-f392f7d41f07",
+      "business_id": "38f1fd53-3f5b-49bc-92f2-3b3ccfa30af1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "b0bb6ed8-b148-4ff2-8317-ee86eadc8ad5",
+      "business_id": "35122642-262d-4405-a04f-deb415ffb471",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "50618b64-a410-4ac5-86c6-c331314b73fa",
+      "business_id": "ee1df91d-e9eb-4b2f-9308-4f0f6fc008eb",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "d049108e-5dd0-4a10-86b1-332941ae29a4",
+      "business_id": "08c4a70a-6c43-4e49-9db8-b9489d2ce6d9",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "5d2ba657-b995-43f5-be3e-782f0dba9c46",
+      "business_id": "b36170bf-d2b0-4d0d-a4b2-da77dba84bd3",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile pet grooming at your location"
+    }
+  ]
+}

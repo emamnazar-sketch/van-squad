@@ -1,0 +1,147 @@
+{
+ "businesses": [
+  {
+   "id": "66b55cdc-9743-4a4c-b8f5-95d2b6ea1200",
+   "name": "Pierson Handyman",
+   "phone": "(505) 919-8765",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87506"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "38906376-be7f-4123-8306-3329268375d4",
+   "name": "Paul Griego Handyman Services",
+   "phone": "(505) 346-9216",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87506",
+    "87505"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "583141a8-70df-4847-aff4-c43fc5e54c85",
+   "name": "Melara Handyman Services",
+   "phone": "(505) 490-2364",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87506"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "886ee885-38da-4311-8cd6-ef798979375b",
+   "name": "FM Expert Services",
+   "phone": "(505) 670-1601",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87506"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "2c1aae47-9586-4d84-9576-847f76cffe04",
+   "name": "Ultimate Handyman",
+   "phone": "(505) 316-2127",
+   "category": "Handyman",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "87506"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "be3efec5-4554-48df-a733-f7afb90c5add",
+   "business_id": "66b55cdc-9743-4a4c-b8f5-95d2b6ea1200",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "7f6f584e-2092-49ae-9c3f-2e0e55d33be3",
+   "business_id": "38906376-be7f-4123-8306-3329268375d4",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "5a95d9fd-e239-45c2-a480-2692efab70f3",
+   "business_id": "583141a8-70df-4847-aff4-c43fc5e54c85",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "b8c832e7-3339-4fde-a6fd-b8eb36b07f5a",
+   "business_id": "886ee885-38da-4311-8cd6-ef798979375b",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "22796f82-555b-48d0-b78b-e68ac2b98cbe",
+   "business_id": "2c1aae47-9586-4d84-9576-847f76cffe04",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  }
+ ]
+}

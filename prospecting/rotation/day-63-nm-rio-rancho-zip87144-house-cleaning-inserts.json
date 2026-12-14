@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "97bb2e03-c0a0-48c8-9d98-49fd14d7dadb",
+      "name": "Streamline Services LLC",
+      "phone": "(307) 287-4898",
+      "category": "House cleaning",
+      "website": "http://www.streamlinenm.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87144"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d7467631-3cf9-4885-ac65-5abbf96125d2",
+      "name": "Solstice Estate Care",
+      "phone": "(505) 933-5042",
+      "category": "House cleaning",
+      "website": "https://solsticeestatecare.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87144"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "16037f9b-af5b-4a0c-be59-b3a2915d3140",
+      "business_id": "97bb2e03-c0a0-48c8-9d98-49fd14d7dadb",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fbe1c53c-a2b3-42f6-8ce8-2ce611d9246d",
+      "business_id": "d7467631-3cf9-4885-ac65-5abbf96125d2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "07a04856-48c9-40e6-80e5-f6e5ca12e213",
+      "name": "Silvers Co",
+      "phone": "(505) 557-3079",
+      "category": "House cleaning",
+      "website": "https://silverscompany.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87508"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2a7482ca-0c29-4dac-a9c5-93d1007cfdda",
+      "name": "Sun Green Cleaner",
+      "phone": "(505) 913-1607",
+      "category": "House cleaning",
+      "website": "https://www.sungreencleaner.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87508"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bcabd98c-c051-46d6-8708-10c7681fafd5",
+      "name": "Aurora\u2019s Busy Bee\u2019s Cleaning Company LLC",
+      "phone": "(505) 310-5042",
+      "category": "House cleaning",
+      "website": "https://www.aurorasbusybees.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87508",
+        "87507"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "b6ba7bc1-b24b-4920-8134-7ade9091d117",
+      "business_id": "07a04856-48c9-40e6-80e5-f6e5ca12e213",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "548aae07-6d87-4399-9080-409c13c5449a",
+      "business_id": "2a7482ca-0c29-4dac-a9c5-93d1007cfdda",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "bb9d63c9-73a5-4905-8bbc-f511b1312904",
+      "business_id": "bcabd98c-c051-46d6-8708-10c7681fafd5",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

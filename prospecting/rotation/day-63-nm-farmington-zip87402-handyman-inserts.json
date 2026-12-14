@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "ded9f8f3-b411-4d15-9fe9-aeab412c25d0",
+      "name": "Four Corners Fix-It",
+      "phone": "(720) 759-8637",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87402"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c8ec05af-3d8e-4b9f-ba1c-d487be731fc3",
+      "name": "Jane of All Trades",
+      "phone": "(505) 947-1258",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87402",
+        "87401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "327a8087-e97c-4c19-886a-20f8ae5d9e57",
+      "name": "Brooks Dan T",
+      "phone": "(505) 564-8836",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "87402"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "4852e0aa-dfe7-492e-a8b4-88c3181f093e",
+      "business_id": "ded9f8f3-b411-4d15-9fe9-aeab412c25d0",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "ccdf5071-9c1d-4873-8b3f-486b0055e15b",
+      "business_id": "c8ec05af-3d8e-4b9f-ba1c-d487be731fc3",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "5216d5d6-4f4c-4216-ad7f-67c1d63d18c0",
+      "business_id": "327a8087-e97c-4c19-886a-20f8ae5d9e57",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

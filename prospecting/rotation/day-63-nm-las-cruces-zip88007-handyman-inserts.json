@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "40453549-e10c-461b-b670-cd80a2c648e3",
+      "name": "AP Home Repairs & Handyman Services",
+      "phone": "(575) 373-7452",
+      "category": "Handyman",
+      "website": "https://handyman--home-repair-services.yolasite.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88007"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c0d3b9fa-1b48-427b-bce3-f11b7c7a2eb1",
+      "name": "HD Home",
+      "phone": "(575) 386-0444",
+      "category": "Handyman",
+      "website": "https://handymanlascruces.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88007"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b5d0e78e-e339-4a6f-926f-c9bda0760acf",
+      "name": "DS Maintenance N Repair",
+      "phone": "(915) 759-1203",
+      "category": "Handyman",
+      "website": "https://sites.google.com/view/dsmaintenancenrepair/home",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "88007",
+        "88001"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "b902786b-5bfb-44c8-a549-eb78f6b5c951",
+      "business_id": "40453549-e10c-461b-b670-cd80a2c648e3",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "43074637-5de4-4722-bb98-996255f29e51",
+      "business_id": "c0d3b9fa-1b48-427b-bce3-f11b7c7a2eb1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "40a600ef-0ca4-4f03-801a-eed437b2fc01",
+      "business_id": "b5d0e78e-e339-4a6f-926f-c9bda0760acf",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

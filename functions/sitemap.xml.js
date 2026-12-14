@@ -94,7 +94,7 @@ var PREFIX_METRO = {
   '832': 'Pocatello', '833': 'Twin Falls', '834': 'Idaho Falls', '836': 'Boise', '837': 'Boise', '838': "Coeur d'Alene",
   '840': 'Salt Lake City', '841': 'Salt Lake City', '843': 'Logan', '844': 'Ogden', '846': 'Provo', '847': 'St. George',
   '850': 'Phoenix', '852': 'Phoenix', '853': 'Phoenix',
-  '871': 'Albuquerque', '874': 'Farmington', '875': 'Santa Fe', '880': 'Las Cruces',
+  '871': 'Albuquerque', '873': 'Gallup', '874': 'Farmington', '875': 'Santa Fe', '880': 'Las Cruces',
   '881': 'Clovis', '882': 'Roswell', '883': 'Alamogordo',
   '890': 'Las Vegas', '891': 'Las Vegas',
   '945': 'Oakland', '948': 'Oakland',
