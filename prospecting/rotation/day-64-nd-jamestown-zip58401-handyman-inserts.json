@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "896886cb-bd5f-44e6-9e7a-3ea7452ede47",
+      "name": "L.P. Local Remodeling & Home Repair",
+      "phone": "(701) 269-9058",
+      "category": "Handyman",
+      "website": "https://www.lplocalremodelingandhomerepair.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2a40573c-e423-4f56-b560-f4aa8eb1fb4a",
+      "name": "Steck's Handyman",
+      "phone": "(701) 952-3728",
+      "category": "Handyman",
+      "website": "https://www.steckspropertypreservation.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "96aedffa-2bdf-4ca4-b848-1d4ec85e1f03",
+      "name": "TimberCraft Handyman Services",
+      "phone": "(701) 840-7528",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0b36970b-b927-496f-a070-1ee33a1810c4",
+      "name": "Buffalo City Handyman, LLC",
+      "phone": "(701) 799-9465",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9bc27f75-0043-4c82-af8c-8efa19d92c8b",
+      "name": "Helping Hand Handyman",
+      "phone": "(701) 368-1019",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a8a5da17-f493-4a6d-8620-09a80188efc1",
+      "name": "Justins Handyman Services, LLC",
+      "phone": "(701) 269-5950",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "158737d4-0e17-4cc1-87ff-788768c223a8",
+      "business_id": "896886cb-bd5f-44e6-9e7a-3ea7452ede47",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "5a6bf97e-e768-427b-b3c8-e8c3596b55d0",
+      "business_id": "2a40573c-e423-4f56-b560-f4aa8eb1fb4a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "b741257f-13d2-404d-bf95-5b41878558e1",
+      "business_id": "96aedffa-2bdf-4ca4-b848-1d4ec85e1f03",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "13d164bb-ad0a-4ace-8eb2-fac8c0ea35be",
+      "business_id": "0b36970b-b927-496f-a070-1ee33a1810c4",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a52c5919-1e21-4468-9300-3fc5b6ddeeae",
+      "business_id": "9bc27f75-0043-4c82-af8c-8efa19d92c8b",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "444d6408-51cc-44f6-bdab-660391a40837",
+      "business_id": "a8a5da17-f493-4a6d-8620-09a80188efc1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

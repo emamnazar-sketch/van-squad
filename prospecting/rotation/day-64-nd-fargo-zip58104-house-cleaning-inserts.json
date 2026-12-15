@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "2f536386-c729-4ee0-a515-ffea342942f6",
+      "name": "Ultra Cleaning Services LLC",
+      "phone": "(218) 790-1514",
+      "category": "House cleaning",
+      "website": "https://ultracleaningservicesfm.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6edd4e87-50ca-421d-bf0a-5ce8e66e9cfb",
+      "name": "AlfreJoy Cleaning LLC",
+      "phone": "(763) 878-3434",
+      "category": "House cleaning",
+      "website": "https://alfrejoycleaning.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1a8aba13-7732-45a5-ad81-ca60199960b8",
+      "name": "J&M Business Cleaning, LLC",
+      "phone": "(701) 552-1057",
+      "category": "House cleaning",
+      "website": "https://www.jmbusinesscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c86bcf65-b809-4768-976d-cad9cefe64da",
+      "business_id": "2f536386-c729-4ee0-a515-ffea342942f6",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "d5ca36e8-df26-4029-b542-e08fac18fb31",
+      "business_id": "6edd4e87-50ca-421d-bf0a-5ce8e66e9cfb",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "4b5a4b7f-0641-42b3-8c27-e9d5743e4791",
+      "business_id": "1a8aba13-7732-45a5-ad81-ca60199960b8",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

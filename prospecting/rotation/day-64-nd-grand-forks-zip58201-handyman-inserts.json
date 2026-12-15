@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "c642df3c-e12d-4b5a-ae47-682918e01377",
+      "name": "Red Level Improvements",
+      "phone": "(701) 864-3881",
+      "category": "Handyman",
+      "website": "http://redlevelimprovements.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58201"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "aaf72ba7-6ea0-46c2-ab1c-82225e0c8ed3",
+      "name": "GF Handyman Services",
+      "phone": "(701) 741-2808",
+      "category": "Handyman",
+      "website": "http://gfhandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58201"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "46151246-6696-4b8b-88eb-4a78f52f2646",
+      "name": "My Handyman Services",
+      "phone": "(701) 740-6360",
+      "category": "Handyman",
+      "website": "http://myhandymanservicesnd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58201"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "739b1e3d-9fa7-4bb7-87f8-7e6dccd73894",
+      "name": "SK's Handyman and Construction",
+      "phone": "(701) 739-5694",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58201"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d2457507-b21a-45df-9541-eaea1bc757d2",
+      "name": "Lunski's Handyman Services LLC",
+      "phone": "(701) 317-4731",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58201"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "485bda31-b457-495b-aac0-6dc333aa3f73",
+      "business_id": "c642df3c-e12d-4b5a-ae47-682918e01377",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "6d79406c-96a9-429f-b23f-c8cae0836f69",
+      "business_id": "aaf72ba7-6ea0-46c2-ab1c-82225e0c8ed3",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "9f4f8024-280f-4ae4-94b4-61446a858f8a",
+      "business_id": "46151246-6696-4b8b-88eb-4a78f52f2646",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "13fc6166-3c6c-49f9-99d0-79300a1e2c5c",
+      "business_id": "739b1e3d-9fa7-4bb7-87f8-7e6dccd73894",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "dbc4e761-b330-49a1-9eb6-779e6416ab4a",
+      "business_id": "d2457507-b21a-45df-9541-eaea1bc757d2",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

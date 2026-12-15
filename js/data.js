@@ -923,6 +923,7 @@
     '58102': 'Fargo',
     '58103': 'Fargo',
     '58104': 'Fargo',
+    '58106': 'Fargo',
     '58105': 'Fargo',
     '58201': 'Grand Forks',
     '58202': 'Grand Forks',

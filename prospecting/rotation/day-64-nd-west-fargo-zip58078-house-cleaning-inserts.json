@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "24e8eec7-1af7-4bd7-9419-67fbd2550259",
+      "name": "A Klean Place",
+      "phone": "(612) 471-5475",
+      "category": "House cleaning",
+      "website": "https://www.akleanplace.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7b0ddf3e-0d3a-44ab-8f5c-f3f96a9f7573",
+      "name": "Mama Ducks Cleaning Service",
+      "phone": "(701) 371-7889",
+      "category": "House cleaning",
+      "website": "https://mamaduckscleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078",
+        "58047"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b23df596-35f2-442d-aa79-0eae13eb00ce",
+      "name": "Gracious Cleaning Services",
+      "phone": "(701) 405-5866",
+      "category": "House cleaning",
+      "website": "https://www.graciouscleaningservicellc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "de06fee6-e686-4d83-9528-6982e63965f6",
+      "business_id": "24e8eec7-1af7-4bd7-9419-67fbd2550259",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "67c9ff17-8d73-417e-bfff-0c6b52dbf439",
+      "business_id": "7b0ddf3e-0d3a-44ab-8f5c-f3f96a9f7573",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "57f79617-70e6-47c5-adc3-847785d011b0",
+      "business_id": "b23df596-35f2-442d-aa79-0eae13eb00ce",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

@@ -497,7 +497,7 @@
   "categorySlug": "handyman",
   "count": 16,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/handyman/baltimore/",
@@ -875,8 +875,8 @@
   "metroSlug": "fargo",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 8,
-  "zips": 1,
+  "count": 12,
+  "zips": 2,
   "blog": "how-much-does-a-handyman-cost-in-fargo"
  },
  {
@@ -916,6 +916,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/grand-forks/",
+  "metro": "Grand Forks",
+  "metroSlug": "grand-forks",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
   "zips": 1,
   "blog": null
  },
@@ -1087,6 +1097,16 @@
   "categorySlug": "handyman",
   "count": 7,
   "zips": 28,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/jamestown/",
+  "metro": "Jamestown",
+  "metroSlug": "jamestown",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
+  "zips": 1,
   "blog": null
  },
  {
@@ -1287,6 +1307,16 @@
   "categorySlug": "handyman",
   "count": 11,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/minot/",
+  "metro": "Minot",
+  "metroSlug": "minot",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 1,
   "blog": null
  },
  {
@@ -1837,7 +1867,7 @@
   "categorySlug": "house-cleaning",
   "count": 17,
   "zips": 34,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/house-cleaning/baltimore/",
@@ -1915,8 +1945,8 @@
   "metroSlug": "bismarck",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 12,
-  "zips": 3,
+  "count": 20,
+  "zips": 4,
   "blog": "how-much-does-house-cleaning-cost-in-bismarck"
  },
  {
@@ -2305,8 +2335,8 @@
   "metroSlug": "fargo",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 14,
-  "zips": 4,
+  "count": 20,
+  "zips": 6,
   "blog": "how-much-does-house-cleaning-cost-in-fargo"
  },
  {
@@ -2365,7 +2395,7 @@
   "metroSlug": "grand-forks",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
+  "count": 8,
   "zips": 4,
   "blog": "how-much-does-house-cleaning-cost-in-grand-forks"
  },
@@ -3487,7 +3517,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 7,
   "zips": 5,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/baltimore/",
@@ -3527,6 +3557,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 7,
   "zips": 4,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/bismarck/",
+  "metro": "Bismarck",
+  "metroSlug": "bismarck",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3767,6 +3807,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 4,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/fargo/",
+  "metro": "Fargo",
+  "metroSlug": "fargo",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 5,
   "blog": null
  },
  {
@@ -4067,6 +4117,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 8,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/minot/",
+  "metro": "Minot",
+  "metroSlug": "minot",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 2,
   "blog": null
  },
  {
@@ -5470,6 +5530,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/pressure-washing/bismarck/",
+  "metro": "Bismarck",
+  "metroSlug": "bismarck",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 4,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/pressure-washing/boise/",
   "metro": "Boise",
   "metroSlug": "boise",
@@ -5645,7 +5715,7 @@
   "metroSlug": "fargo",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 4,
+  "count": 7,
   "zips": 4,
   "blog": "how-much-does-pressure-washing-cost-in-fargo"
  },

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "b04d0036-c26b-4746-9900-acd548d1c4a4",
+      "name": "EZ Handyman LLC",
+      "phone": "(701) 240-8838",
+      "category": "Handyman",
+      "website": "http://ezhandymanminot.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58701"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "97cab074-15e1-4f2e-aeaa-19951e34505a",
+      "name": "The Schuh Crew Handyman & Cleaning Services",
+      "phone": "(701) 340-3273",
+      "category": "Handyman",
+      "website": "http://theschuhcrewhandymanandcleanin.godaddysites.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58701"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6f295c59-35fb-45f6-8816-0bab8d213688",
+      "name": "All Around Handyman Services",
+      "phone": "(701) 509-7065",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58701"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "dee13d04-4374-43de-b089-e07ad7559f5c",
+      "name": "Handy Little Truck",
+      "phone": "(701) 818-9245",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58701"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "918def7c-08cb-4d2e-bb0d-1f7c27fe6982",
+      "name": "FTK llc.",
+      "phone": "(701) 340-5524",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58701"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "e5553e43-044c-4570-8d54-83356add5e97",
+      "business_id": "b04d0036-c26b-4746-9900-acd548d1c4a4",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "2cfa1789-e184-458c-821b-2a6cda99a407",
+      "business_id": "97cab074-15e1-4f2e-aeaa-19951e34505a",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "5821b708-9a85-4e4d-9ae2-55139402d6bd",
+      "business_id": "6f295c59-35fb-45f6-8816-0bab8d213688",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a3a74744-ff18-4dbf-86ff-850e7ec1a3e4",
+      "business_id": "dee13d04-4374-43de-b089-e07ad7559f5c",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "4dfafea4-dde4-4f9d-b4b7-6beefb21527d",
+      "business_id": "918def7c-08cb-4d2e-bb0d-1f7c27fe6982",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

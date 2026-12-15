@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "8e2a9262-1d4a-45f3-98ac-64bf44ac3bfe",
+      "name": "Amazing Handyman Services",
+      "phone": "(701) 200-8082",
+      "category": "Handyman",
+      "website": "https://handymanfargo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "74400305-e409-460d-b933-736b1533ddcc",
+      "name": "Rock Solid Handymen Services",
+      "phone": "(701) 261-6340",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "27175b30-8e01-41e3-aa4b-817ab19fef2f",
+      "name": "Fargo Fix It Handyman Services",
+      "phone": "(701) 799-8281",
+      "category": "Handyman",
+      "website": "https://www.fargomoorheadhandyman.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "da25a602-64eb-4c5d-9a6f-2a13e539fd26",
+      "name": "Miller Construction Services",
+      "phone": "(701) 235-1700",
+      "category": "Handyman",
+      "website": "https://miller-services.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58078"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "05dfa617-fcf6-485e-b739-d02d11aa5925",
+      "business_id": "8e2a9262-1d4a-45f3-98ac-64bf44ac3bfe",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "aab9f8f2-e947-4a14-84c8-842195c3b5f3",
+      "business_id": "74400305-e409-460d-b933-736b1533ddcc",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "171148bd-8501-487c-8dff-f1224afa44ff",
+      "business_id": "27175b30-8e01-41e3-aa4b-817ab19fef2f",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "11fc3fa1-df38-438d-bcc6-19fab03ffa8a",
+      "business_id": "da25a602-64eb-4c5d-9a6f-2a13e539fd26",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

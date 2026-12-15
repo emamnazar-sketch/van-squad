@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "9f088502-03d6-4910-b5c4-3cb008b2ae4b",
+      "name": "Keely's Cleaning Crew",
+      "phone": "(701) 595-7377",
+      "category": "House cleaning",
+      "website": "https://keelyscc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2bc8d30d-d392-4b52-a384-48773ddf08be",
+      "name": "Sunny Side Cleaning",
+      "phone": "(701) 595-0795",
+      "category": "House cleaning",
+      "website": "http://www.sunnysideclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9acbede1-bfac-4b0f-83be-9d251fec55ad",
+      "name": "Northern Standard Cleaning Services",
+      "phone": "(701) 213-7913",
+      "category": "House cleaning",
+      "website": "https://northernstandardnd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "717cac0f-4481-4bee-9bde-1d10123ae635",
+      "name": "Anco Cleaning Company",
+      "phone": "(701) 222-8866",
+      "category": "House cleaning",
+      "website": "http://www.ancoclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "759ece30-e800-4082-8a55-823c0dff85d5",
+      "name": "Scrubbing Bubbles Cleaning",
+      "phone": "(701) 333-8677",
+      "category": "House cleaning",
+      "website": "https://www.scrubbingbubblescleaning.com/contact-us",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c43f924c-ef65-4b62-862a-bdcd7d645c08",
+      "business_id": "9f088502-03d6-4910-b5c4-3cb008b2ae4b",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "818ca0ae-7dfe-41c0-9d5c-01f0387b4f02",
+      "business_id": "2bc8d30d-d392-4b52-a384-48773ddf08be",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "6c341dec-495e-452e-bb9a-481dbbf89d6a",
+      "business_id": "9acbede1-bfac-4b0f-83be-9d251fec55ad",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "6f19f0da-e567-41fe-8576-05c1cf9fd4a2",
+      "business_id": "717cac0f-4481-4bee-9bde-1d10123ae635",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ecab41b6-9f98-435e-b50a-00a60a2265c5",
+      "business_id": "759ece30-e800-4082-8a55-823c0dff85d5",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

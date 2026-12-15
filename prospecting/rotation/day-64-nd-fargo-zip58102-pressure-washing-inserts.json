@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "9bb7080a-c6b8-458b-ad63-b2676d557c7b",
+      "name": "Home Revival USA",
+      "phone": "(701) 360-1191",
+      "category": "Pressure washing",
+      "website": "https://homerevivalusa.com/pressure-washing-service-fargo/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58102"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "664680f2-cf90-480c-9d98-5d2063b314d0",
+      "name": "Hermanson Exterior",
+      "phone": "(701) 253-0533",
+      "category": "Pressure washing",
+      "website": "http://hermansonexterior.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58102"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ccf34c04-8c2d-4e4c-9799-bb6fbc2adb97",
+      "name": "A & B Window Cleaning, LLC",
+      "phone": "(701) 261-0494",
+      "category": "Pressure washing",
+      "website": "http://www.aandbwindowcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58102",
+        "58104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "4545abb7-e3db-4a9b-9ee9-fdd2d3076671",
+      "business_id": "9bb7080a-c6b8-458b-ad63-b2676d557c7b",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "8902b5a2-331c-4fc0-bf6e-75a5d30ce5bc",
+      "business_id": "664680f2-cf90-480c-9d98-5d2063b314d0",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "2519fe47-8e75-43ca-a9a6-b50da56fae89",
+      "business_id": "ccf34c04-8c2d-4e4c-9799-bb6fbc2adb97",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

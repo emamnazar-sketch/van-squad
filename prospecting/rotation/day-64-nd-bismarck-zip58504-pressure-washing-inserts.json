@@ -1,0 +1,125 @@
+{
+  "businesses": [
+    {
+      "id": "ec1ea93b-4d6e-4a5c-95cf-91805844aefd",
+      "name": "Prairie Pros LLC",
+      "phone": "(701) 260-9707",
+      "category": "Pressure washing",
+      "website": "https://www.prairieprosllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58504",
+        "58501",
+        "58554"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6a9566d1-d64c-4530-ad1e-2030d2346176",
+      "name": "All Clean Solutions",
+      "phone": "(701) 587-1158",
+      "category": "Pressure washing",
+      "website": "https://acsbismarck.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58504",
+        "58501",
+        "58554"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3de63683-8523-44bd-a30b-9e76fd15ac0e",
+      "name": "Rakcoon Outdoor Services",
+      "phone": "(701) 805-5580",
+      "category": "Pressure washing",
+      "website": "https://www.rakcoonoutdoorservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58504",
+        "58501",
+        "58554"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "44a11c32-a8eb-4911-b334-8cd0264a5505",
+      "name": "Precision Masonry",
+      "phone": "(701) 419-0040",
+      "category": "Pressure washing",
+      "website": "https://www.precisionmasonrynd.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58504",
+        "58501"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "a7f4af7e-a322-48ac-ac15-3cfbeace7b14",
+      "business_id": "ec1ea93b-4d6e-4a5c-95cf-91805844aefd",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "4463ff22-0ff2-45dd-9e67-498fb650b68e",
+      "business_id": "6a9566d1-d64c-4530-ad1e-2030d2346176",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "178c060f-4ba1-4cb7-90e4-ed32be25ba1d",
+      "business_id": "3de63683-8523-44bd-a30b-9e76fd15ac0e",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "a5c30978-44b3-41ca-9622-4b10f46d977c",
+      "business_id": "44a11c32-a8eb-4911-b334-8cd0264a5505",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

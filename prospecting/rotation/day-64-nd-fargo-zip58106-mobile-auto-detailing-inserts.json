@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "e4809642-5780-4dfa-b5ff-b0594b383b23",
+      "name": "Khan's Detailing",
+      "phone": "(701) 738-9454",
+      "category": "Mobile auto detailing",
+      "website": "https://autodetailingfargo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58106"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "46046c30-18be-4c58-9deb-32e782c9237e",
+      "name": "Buff & Beyond",
+      "phone": "(218) 252-5172",
+      "category": "Mobile auto detailing",
+      "website": "https://buffandbeyondbooking.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58106"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f5a06ba6-a10b-4091-8188-e1c0a7e1e814",
+      "name": "Bender Detailing LLC",
+      "phone": "(701) 561-2680",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "58106"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "82caa0c6-6205-467e-be55-fc5621291bb7",
+      "business_id": "e4809642-5780-4dfa-b5ff-b0594b383b23",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "c6c34540-2db9-4ba4-8adc-8117a8bb48af",
+      "business_id": "46046c30-18be-4c58-9deb-32e782c9237e",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "0293cc3d-ed22-49f4-8fce-7c47728d2b6d",
+      "business_id": "f5a06ba6-a10b-4091-8188-e1c0a7e1e814",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}
