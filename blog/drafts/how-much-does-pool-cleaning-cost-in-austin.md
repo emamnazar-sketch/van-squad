@@ -4,7 +4,7 @@ slug: how-much-does-pool-cleaning-cost-in-austin
 date: 2026-12-15
 category: Pool cleaning & maintenance
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Austin, TX
 primary_keyword: "how much does pool cleaning cost in Austin"
