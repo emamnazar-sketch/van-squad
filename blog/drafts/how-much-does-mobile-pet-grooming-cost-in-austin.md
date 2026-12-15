@@ -4,7 +4,7 @@ slug: how-much-does-mobile-pet-grooming-cost-in-austin
 date: 2026-12-15
 category: Mobile pet grooming
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Austin, TX
 primary_keyword: "how much does mobile pet grooming cost in Austin"
