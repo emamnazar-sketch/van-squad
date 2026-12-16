@@ -4,7 +4,7 @@ slug: how-much-does-house-cleaning-cost-in-chicago
 date: 2026-12-16
 category: House cleaning
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Chicago, IL
 primary_keyword: "how much does house cleaning cost in Chicago"
