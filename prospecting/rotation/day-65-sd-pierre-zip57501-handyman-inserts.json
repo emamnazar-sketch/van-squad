@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "fce615fe-d6d1-4d1a-95fc-8f4e0cf4c341",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Ones LLC",
+      "category": "Handyman",
+      "phone": "(605) 332-8130",
+      "website": "https://handyonesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "57501"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "229edf07-d456-4a96-b11c-9adfeaf1864b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "R.A.Gs In Home Services",
+      "category": "Handyman",
+      "phone": "(573) 433-0184",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "57501"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "395fe431-4e10-416d-90d2-95ee9ac57d73",
+      "business_id": "fce615fe-d6d1-4d1a-95fc-8f4e0cf4c341",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5e6dc9dc-90ad-4f05-be1a-6e898344f332",
+      "business_id": "229edf07-d456-4a96-b11c-9adfeaf1864b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "3202da84-4d3d-4969-9b07-a8f17f6ae020",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Black Mountain Cleaners",
+      "category": "House cleaning",
+      "phone": "(605) 214-5095",
+      "website": "https://bmcleaners.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "57783"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "405b1bbc-b408-4978-8f70-daed6a32bfa2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A Royal Clean LLC",
+      "category": "House cleaning",
+      "phone": "(605) 210-0539",
+      "website": "https://aroyalclean.jobbersites.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "57783"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "765c6972-fbcf-487d-bf32-f4bdd6e243d6",
+      "business_id": "3202da84-4d3d-4969-9b07-a8f17f6ae020",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d590b219-1314-43ea-adb4-216a9f8d214c",
+      "business_id": "405b1bbc-b408-4978-8f70-daed6a32bfa2",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

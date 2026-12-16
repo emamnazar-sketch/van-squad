@@ -910,6 +910,7 @@
     '57108': 'Sioux Falls',
     '57110': 'Sioux Falls',
     '57117': 'Sioux Falls',
+    '57201': 'Watertown',
     '57301': 'Mitchell',
     '57401': 'Aberdeen',
     '57501': 'Pierre',

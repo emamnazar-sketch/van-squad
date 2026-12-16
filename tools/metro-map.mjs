@@ -65,7 +65,7 @@ export const PREFIX_METRO = {
   '537': 'Madison', '543': 'Green Bay', '549': 'Appleton',
   '551': 'Saint Paul', '553': 'Minneapolis', '554': 'Minneapolis', '558': 'Duluth',
   '559': 'Rochester', '565': 'Moorhead', '567': 'Grand Forks',
-  '570': 'Sioux Falls', '571': 'Sioux Falls', '573': 'Mitchell', '574': 'Aberdeen',
+  '570': 'Sioux Falls', '571': 'Sioux Falls', '572': 'Watertown', '573': 'Mitchell', '574': 'Aberdeen',
   '575': 'Pierre', '577': 'Rapid City', '580': 'Fargo', '581': 'Fargo',
   '582': 'Grand Forks', '584': 'Jamestown', '585': 'Bismarck', '586': 'Dickinson',
   '587': 'Minot', '588': 'Williston',

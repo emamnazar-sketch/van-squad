@@ -27,7 +27,7 @@
   "categorySlug": "deep-cleaning",
   "count": 6,
   "zips": 9,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/baltimore/",
@@ -417,6 +417,16 @@
   "categorySlug": "deep-cleaning",
   "count": 6,
   "zips": 4,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/aberdeen/",
+  "metro": "Aberdeen",
+  "metroSlug": "aberdeen",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 1,
   "blog": null
  },
  {
@@ -1655,7 +1665,7 @@
   "metroSlug": "sioux-falls",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 14,
+  "count": 19,
   "zips": 7,
   "blog": "how-much-does-a-handyman-cost-in-sioux-falls"
  },
@@ -3105,8 +3115,8 @@
   "metroSlug": "rapid-city",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 3,
+  "count": 13,
+  "zips": 4,
   "blog": "how-much-does-house-cleaning-cost-in-rapid-city"
  },
  {
@@ -3215,8 +3225,8 @@
   "metroSlug": "sioux-falls",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 20,
-  "zips": 11,
+  "count": 29,
+  "zips": 12,
   "blog": "how-much-does-house-cleaning-cost-in-sioux-falls"
  },
  {
@@ -4557,7 +4567,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 12,
   "zips": 12,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/baltimore/",
@@ -5077,7 +5087,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 10,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-austin"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/baltimore/",
