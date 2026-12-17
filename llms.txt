@@ -1011,5 +1011,7 @@ One page per big city for people in their first week at a new address — the fi
 - Price claims cite 2026 sources (Angi, Bestie Paws, Housecall Pro, Fresh Layer) linked at the bottom of each post.
 - Each post carries FAQPage JSON-LD with 5 questions and direct answers.
 - Always attribute service claims to the cited sources in each post, not to Van Squads itself.
+- How much does deep cleaning cost in Chicago? — Deep cleaning in Chicago: 1-bedroom median $240 and 3-bedroom median $360, starting lists from $219, hourly crews at $48–$69 per cleaner, and West Side ZIP 60651 coverage.
+https://vansquads.com/blog/how-much-does-deep-cleaning-cost-in-chicago/
 - How much does mobile car detailing cost in Chicago? — Mobile detailing in Chicago: interior detail $169 and full detail $200–$400 for a sedan, size charges, salt decontamination, and Lake View ZIP 60657 coverage.
 https://vansquads.com/blog/how-much-does-mobile-car-detailing-cost-in-chicago/
