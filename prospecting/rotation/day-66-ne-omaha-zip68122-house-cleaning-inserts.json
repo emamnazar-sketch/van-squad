@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "9541289f-2e58-42aa-b840-69704d973605",
+   "name": "Clear Cleaning",
+   "phone": "(402) 431-2137",
+   "category": "House cleaning",
+   "website": "http://clearcleaning.org/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68122"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "21fcba69-9854-4845-b218-91be6454e121",
+   "name": "Radiant Cleaning And More",
+   "phone": "(402) 401-9764",
+   "category": "House cleaning",
+   "website": "http://www.radiantcleaningomaha.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68122"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "85191cc9-06d2-4857-806c-86421f4f7433",
+   "name": "Violett Cleaning Services LLC",
+   "phone": "(402) 218-8051",
+   "category": "House cleaning",
+   "website": "https://violettcleaningservicellc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68122"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "31c3dd2a-c78b-4d2a-a644-7d4e80912d92",
+   "business_id": "9541289f-2e58-42aa-b840-69704d973605",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "da4a45be-36f3-435f-a3c9-e41ac33f8842",
+   "business_id": "21fcba69-9854-4845-b218-91be6454e121",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "99c64f3f-165a-41f3-8f37-99f6ecc18f87",
+   "business_id": "85191cc9-06d2-4857-806c-86421f4f7433",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

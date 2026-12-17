@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "55ef39e0-ec40-4f9d-b988-160a8c83fac0",
+      "name": "Colli's Handyman Services LLC",
+      "phone": "(402) 709-9727",
+      "category": "Handyman",
+      "website": "https://collishandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7a406cd5-4fcf-4e23-a0e5-1594b1667541",
+      "name": "G and F Handyman Services LLC",
+      "phone": "(402) 278-6004",
+      "category": "Handyman",
+      "website": "https://www.gandfhandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f6f9a66b-294c-4337-bb88-182148a42d9f",
+      "name": "HomeGrown Handyman LLC",
+      "phone": "(402) 850-2434",
+      "category": "Handyman",
+      "website": "https://homegrownhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68117"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "5837bc65-d35d-48f4-857f-8532fa9ca0c8",
+      "business_id": "55ef39e0-ec40-4f9d-b988-160a8c83fac0",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "428b6170-7d3b-4016-85ff-f49ca4cf9c17",
+      "business_id": "7a406cd5-4fcf-4e23-a0e5-1594b1667541",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "4838b4f1-5e46-4ca5-8676-7d6ad4686d22",
+      "business_id": "f6f9a66b-294c-4337-bb88-182148a42d9f",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "Handyman at your location"
+    }
+  ]
+}

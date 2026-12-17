@@ -717,7 +717,7 @@
   "categorySlug": "handyman",
   "count": 19,
   "zips": 10,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/handyman/cincinnati/",
@@ -937,6 +937,16 @@
   "categorySlug": "handyman",
   "count": 5,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/grand-island/",
+  "metro": "Grand Island",
+  "metroSlug": "grand-island",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 8,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1215,8 +1225,8 @@
   "metroSlug": "lincoln",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 5,
-  "zips": 1,
+  "count": 8,
+  "zips": 3,
   "blog": "how-much-does-a-handyman-cost-in-lincoln"
  },
  {
@@ -1445,8 +1455,8 @@
   "metroSlug": "omaha",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 12,
-  "zips": 6,
+  "count": 18,
+  "zips": 8,
   "blog": "how-much-does-a-handyman-cost-in-omaha"
  },
  {
@@ -2107,7 +2117,7 @@
   "categorySlug": "house-cleaning",
   "count": 23,
   "zips": 12,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/house-cleaning/cincinnati/",
@@ -2755,7 +2765,7 @@
   "metroSlug": "lincoln",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 14,
+  "count": 17,
   "zips": 10,
   "blog": "how-much-does-house-cleaning-cost-in-lincoln"
  },
@@ -2985,8 +2995,8 @@
   "metroSlug": "omaha",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 19,
-  "zips": 4,
+  "count": 36,
+  "zips": 9,
   "blog": "how-much-does-house-cleaning-cost-in-omaha"
  },
  {
@@ -4055,8 +4065,8 @@
   "metroSlug": "lincoln",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 3,
-  "zips": 1,
+  "count": 6,
+  "zips": 2,
   "blog": "how-much-does-mobile-car-detailing-cost-in-lincoln"
  },
  {
@@ -4245,8 +4255,8 @@
   "metroSlug": "omaha",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 8,
-  "zips": 4,
+  "count": 12,
+  "zips": 6,
   "blog": "how-much-does-mobile-car-detailing-cost-in-omaha"
  },
  {
@@ -5647,7 +5657,7 @@
   "categorySlug": "pressure-washing",
   "count": 11,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/pressure-washing/cincinnati/",

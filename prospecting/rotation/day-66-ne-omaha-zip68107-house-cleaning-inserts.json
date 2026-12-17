@@ -1,0 +1,230 @@
+{
+  "businesses": [
+    {
+      "id": "59bd04a0-805f-4186-b883-86b5b4fbf9ad",
+      "name": "Immaculate Cleaning Group",
+      "phone": "(402) 937-9340",
+      "category": "House cleaning",
+      "website": "http://immaculatecleaning.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0f148aad-b126-4473-9ef2-ff962141f3c9",
+      "name": "Duster Cleaning Services LLC",
+      "phone": "(402) 210-4712",
+      "category": "House cleaning",
+      "website": "https://dustercleaningservicesnellc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d4339a99-1742-459d-a173-64de9b00a3fc",
+      "name": "Karina's Cleaning Solutions",
+      "phone": "(402) 209-6262",
+      "category": "House cleaning",
+      "website": "https://karinascleaningsolutions.jobbersites.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "426461f7-c7ad-4d27-b883-61820d854cd8",
+      "name": "RJ Cleaning",
+      "phone": "(402) 415-4936",
+      "category": "House cleaning",
+      "website": "http://rjcleans.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b1ba7abd-7f9e-44c5-b3ec-8ac05e00a840",
+      "name": "Portillo Cleaning",
+      "phone": "(402) 718-4214",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ec32e111-f12f-478b-8448-793c327b03d1",
+      "name": "Nicely Clean",
+      "phone": "(402) 301-9168",
+      "category": "House cleaning",
+      "website": "https://alwaysnicelyclean.com/pricing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "df6ac5a6-4c74-4d23-b630-6f475249e1bf",
+      "name": "Spring Clean",
+      "phone": "(402) 333-8787",
+      "category": "House cleaning",
+      "website": "https://www.springcleanomaha.com/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c852ee75-1dac-4207-b0b3-809b9fa86e35",
+      "name": "Quiñonez Cleaning",
+      "phone": "(402) 403-2254",
+      "category": "House cleaning",
+      "website": "https://www.quinonezcleaning.com/post/house-cleaning-services-in-omaha-ne-4-companies-to-compare",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68107"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "97fb7707-6661-4c5f-ad0c-b997758f893e",
+      "business_id": "59bd04a0-805f-4186-b883-86b5b4fbf9ad",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "58800f39-b50d-4313-a2c4-22ae30b2a1a6",
+      "business_id": "0f148aad-b126-4473-9ef2-ff962141f3c9",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "3810ab7f-f954-4277-9341-51c98b7c28a6",
+      "business_id": "d4339a99-1742-459d-a173-64de9b00a3fc",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "bb4b24aa-55d5-4591-b27b-8a74408a53d3",
+      "business_id": "426461f7-c7ad-4d27-b883-61820d854cd8",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ddb1b4e0-5413-4b7c-9a2e-5ed39e3db383",
+      "business_id": "b1ba7abd-7f9e-44c5-b3ec-8ac05e00a840",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "13bc3e6a-8d3c-430c-9c74-eafb2d065e96",
+      "business_id": "ec32e111-f12f-478b-8448-793c327b03d1",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "58d98d13-a6f1-4981-8afb-21ea1fadd847",
+      "business_id": "df6ac5a6-4c74-4d23-b630-6f475249e1bf",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ca9cd51a-8dca-415c-ac8e-8a372f73247f",
+      "business_id": "c852ee75-1dac-4207-b0b3-809b9fa86e35",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    }
+  ]
+}

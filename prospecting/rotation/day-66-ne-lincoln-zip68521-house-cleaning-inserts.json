@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "88638818-6af9-411c-889c-ee5229d7f123",
+      "name": "Xtreme Clean + Away Assist",
+      "phone": "(402) 318-1237",
+      "category": "House cleaning",
+      "website": "https://xtremecleanne.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68521"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "80e91fb9-d66a-4e6e-98ee-02851d420bf3",
+      "name": "LVL Cleaning Services",
+      "phone": "(402) 937-2794",
+      "category": "House cleaning",
+      "website": "https://www.lvlcleaningservices.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68521"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5264d6c2-eb2b-46ce-ac68-2c61524cf442",
+      "name": "J&R Fresh Cleaners LLC",
+      "phone": "(402) 840-7731",
+      "category": "House cleaning",
+      "website": "https://jrfreshcleanersllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68521"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d0b945ef-114b-42d4-a627-0c7f5751ebe0",
+      "business_id": "88638818-6af9-411c-889c-ee5229d7f123",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1207640f-1754-43db-b0e1-782738f275f3",
+      "business_id": "80e91fb9-d66a-4e6e-98ee-02851d420bf3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d7bb6b7c-f120-4524-b119-978ed6aff9a0",
+      "business_id": "5264d6c2-eb2b-46ce-ac68-2c61524cf442",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

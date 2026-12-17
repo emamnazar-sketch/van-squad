@@ -2613,6 +2613,17 @@
     '80528': 'Fort Collins',
     '80917': 'Colorado Springs',
     '80923': 'Colorado Springs',
+  '68025': 'Fremont',
+  '68046': 'Papillion',
+  '68107': 'Omaha',
+  '68117': 'Omaha',
+  '68123': 'Bellevue',
+  '68127': 'Omaha',
+  '68128': 'La Vista',
+  '68137': 'Omaha',
+  '68527': 'Lincoln',
+  '68601': 'Columbus',
+  '69101': 'North Platte'
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "d9f9b149-9c7d-4075-8615-d883182c3068",
+   "name": "Renegade Woodworks & Handyman Services",
+   "phone": "(308) 627-1119",
+   "category": "Handyman",
+   "website": "https://www.renegadecustomwoodworks.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68847"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "28bdb086-6531-4f78-a1db-f3bc5868040d",
+   "name": "Vanderbeek Contracting",
+   "phone": "(308) 627-9200",
+   "category": "Handyman",
+   "website": "http://www.vanderbeekcontracting.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68847"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "4d5754b5-0b95-44ab-b6fb-99cda31d14a7",
+   "name": "Lawhorne Construction LLC",
+   "phone": "(308) 218-7764",
+   "category": "Handyman",
+   "website": "https://lawhorneconstructionllc.godaddysites.com",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68847"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "b183712f-71c4-4558-9677-e5a115d4e0a9",
+   "business_id": "d9f9b149-9c7d-4075-8615-d883182c3068",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "2ab7fb20-d77b-49d6-acdd-030751985144",
+   "business_id": "28bdb086-6531-4f78-a1db-f3bc5868040d",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "699c4e23-1eb7-43ce-864c-29f859036418",
+   "business_id": "4d5754b5-0b95-44ab-b6fb-99cda31d14a7",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  }
+ ]
+}

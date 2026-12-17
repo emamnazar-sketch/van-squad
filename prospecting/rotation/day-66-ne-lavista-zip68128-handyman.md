@@ -1,0 +1,36 @@
+# Rotation Day 66 — Nebraska: La Vista × Handyman × ZIP 68128
+
+Cell: NE | La Vista | 68128 | Handyman
+Date researched: 2026-12-17
+No business below publishes a ZIP-level service-area list on its own materials (they name cities), so service_zips = ["68128"] only for every business — no ZIPs were invented. No adjacent-ZIP expansion was needed: 4 businesses fully qualified. All four are Omaha-metro / regional operators whose OWN websites explicitly name La Vista in their service areas, and all do the work at the customer's home.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source | Dedupe / notes |
+|---|---|---|---|---|---|---|---|---|
+| Jake's Odd Jobs, Inc. | (402) 853-0554 | Handyman | La Vista | https://www.jakesoddjobs.com/ | jake@jakesoddjobs.com — https://www.jakesoddjobs.com/about (own website, contact block) | High — own site (About page): "your local, reliable, and affordable handyman company," family-owned, home repair and maintenance done in customers' homes; its "AREAS WE SERVICE" list explicitly includes La Vista; site prints "CALL OR TEXT (402) 853-0554" and the email. Lincoln-based regional operator serving the Omaha metro incl. La Vista | Business's own website | Not in live DB (name/phone checked against /tmp/vs_dump_open.json, 5,571 rows) and not in any prior prospecting file (name/phone/site grepped). NOTE: site also prints a second number, (402) 942-4037, as its office / 24-7 emergency line; the number used here is its designated call-or-text number, which matches its Google listing — re-verify on claim. |
+| Handy Home Repair LLC | (531) 224-2639 | Handyman | La Vista | https://handyhomerepairomaha.com/ | — none usable: its site's email link is obfuscated ("[email protected]"), so no address could be recorded | High — own site: faith-driven, veteran-owned single-owner handyman ("one veteran, one truck"), permit-free home repair/improvement at customers' homes; its "Areas we serve" list and its FAQ both explicitly name La Vista; site prints (531) 224-2639 ("531-22-HANDY") | Business's own website | Not in live DB and not in any prior prospecting file (name/phone/domain grepped). Omaha-based. |
+| Villa My Home | (402) 940-7322 | Handyman | La Vista | https://www.villamyhome.com/ | contact@villamyhome.com — https://www.villamyhome.com/ (own website, contact block) | High — own site: "Omaha's Trusted Handyman Service," repairs/upgrades/maintenance done in customers' homes; its FAQ states "We proudly serve Omaha and nearby areas including Papillion, La Vista, Bellevue, and Council Bluffs"; site prints "TEXT 402-940-7322" and the email | Business's own website | Not in live DB and not in any prior prospecting file (name/phone grepped). Omaha-based. |
+| Houston Remodel Service | (402) 507-0092 | Handyman | La Vista | https://houstonremodelservice.com/ | — none published on its own site that could be verified | Medium — own site: local family-owned (the Houston family) Omaha remodeling & repair team with a dedicated "Handyman & Repair" service line ("dependable help with qualified repairs and smaller home projects") done in customers' homes; homepage and Services page both list La Vista among the communities served; site prints 402.507.0092. Medium because handyman is one service line of a remodeling-first business | Business's own website | Not in live DB and not in any prior prospecting file (name/phone grepped). Omaha-based; "Houston" is the family name, not the Texas city. |
+
+## Excluded candidates
+
+- **HomeGrown Handyman LLC** (Omaha; (402) 850-2434) — EXCLUDED AS TONIGHT DUPLICATE: its own site explicitly serves La Vista, but it was already claimed tonight in the Day 66 Omaha 68117 handyman cell.
+- **Colli's Handyman Services LLC** ((402) 709-9727) and **G and F Handyman Services LLC** ((402) 278-6004) — EXCLUDED AS TONIGHT DUPLICATES: already claimed tonight in the Day 66 Omaha 68117 handyman cell (neither names La Vista on its own materials in any case).
+- **Omaha Handyman Service** (Omaha; (402) 671-0393) — EXCLUDED AS DUPLICATE: already in the live DB with the same name and phone (its Areas page claims all of Sarpy County, which would include La Vista).
+- **Hand-E Help Omaha** (Omaha; (402) 955-9322) — EXCLUDED AS DUPLICATE: already in the live DB with the same name and phone, even though its own site's serving-area list includes La Vista.
+- **IFixdIt** ((402) 681-3700), **Spadyman Services** ((402) 660-9376), **Han D Man** ((402) 493-2864) — EXCLUDED AS DUPLICATES: already in the live DB, same names and phones.
+- **Mr. Handyman of Papillion** ((402) 509-2403), **Ace Handyman Services Omaha**, **Handyman Connection of West Omaha** ((402) 769-4820) — EXCLUDED: national franchise / lead-in operations, even though their pages name La Vista.
+- **Waz Electric & Handyman Services** (La Vista address, 7502 Elizabeth St; (402) 850-0843) — EXCLUDED: no verifiable own website found (Google/Meta listing only), so mobile/on-site service and La Vista service could not be confirmed from the business's own materials.
+- **Handyman Stolzy** (La Vista; (531) 375-1139) — EXCLUDED: no verifiable own website (Instagram/Google listing only), so own-materials confirmation was not possible. Same business left unverified in earlier Omaha cells.
+- **Streamline Services** (Papillion; Google listing (402) 690-6154 vs own-site footer 402-657-1759) — EXCLUDED: its own site names Papillion only, with no La Vista service confirmation, and its phone numbers conflict across sources.
+- **Let Me Fix It Handyman Service** (Omaha; (402) 401-4176 per listing) — EXCLUDED: its domain now resolves to a parked "domain for acquisition" page, so no operating own website exists to verify from.
+- **Remarkable Home Repair** (Omaha; (402) 320-4625), **Small Job Handy** (Omaha; (402) 702-7777), **Dandy Handyman** (Omaha; (402) 660-9696) — EXCLUDED: no verifiable own website found, so own-materials confirmation was not possible.
+- **Do All Handyman & Remodeling, LLC** (Omaha; (402) 990-4165) — EXCLUDED (unverified, not disproven): its own website (doallhandymanandremodeling.com) could not be fetched this session, so La Vista service could not be confirmed from its own materials.
+- **Handy Home Improvement** (Omaha; (402) 350-0450) — EXCLUDED: own site states a 10-mile radius around its Omaha (68164) base and does not name La Vista, so La Vista/68128 service could not be confirmed from its own materials.
+- **VCM, LLC / VCM Handyman** — EXCLUDED: its own site is a Williston, ND business, not Nebraska.
+
+## Dedupe summary
+
+- Live DB: every candidate name and phone checked against /tmp/vs_dump_open.json (5,571 businesses). Omaha Handyman Service, Hand-E Help Omaha, IFixdIt, Spadyman Services, and Han D Man matched live rows by name AND phone and were skipped.
+- Tonight's Day 66 files: HomeGrown Handyman LLC, Colli's Handyman Services LLC, and G and F Handyman Services LLC were already claimed in the Omaha 68117 handyman cell and were skipped here.
+- Prospecting files: all files in ~/workspace/van-squad/prospecting/ grepped for every included name, phone, and domain — the 4 included businesses appear in no prior inserts file.
+- Result: 4 businesses, 2 published email leads.

@@ -78,7 +78,7 @@ var PREFIX_METRO = {
   '640': 'Kansas City', '641': 'Kansas City', '652': 'Columbia', '658': 'Springfield',
   '660': 'Lawrence', '661': 'Kansas City', '662': 'Kansas City', '665': 'Manhattan',
   '666': 'Topeka', '670': 'Wichita', '671': 'Wichita', '672': 'Wichita',
-  '680': 'Omaha', '681': 'Omaha', '685': 'Lincoln', '687': 'Norfolk', '688': 'Grand Island',
+  '680': 'Omaha', '681': 'Omaha', '685': 'Lincoln', '687': 'Norfolk', '688': 'Grand Island', '686': 'Columbus, Nebraska', '691': 'North Platte',
   '700': 'New Orleans', '701': 'New Orleans', '704': 'New Orleans', '705': 'Lafayette',
   '708': 'Baton Rouge',
   '720': 'Little Rock', '721': 'Little Rock', '722': 'Little Rock', '724': 'Jonesboro',

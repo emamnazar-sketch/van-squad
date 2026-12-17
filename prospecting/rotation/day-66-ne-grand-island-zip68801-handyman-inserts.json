@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "25b6bc23-5e8d-4ea0-906f-89b99b8546c6",
+      "name": "General Handyman Services",
+      "phone": "(308) 384-6743",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fe0fa002-20a5-44d3-b1d4-ca6880697045",
+      "name": "Rich's Handyman Services LLC",
+      "phone": "(308) 383-6155",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0a39ea16-2aa1-4b32-a4ba-21c387bc587c",
+      "name": "AEConstruction",
+      "phone": "(308) 383-8350",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fe2069c7-7804-4887-afc4-84d4ce23ad11",
+      "name": "Dr Fixit",
+      "phone": "(308) 381-1193",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cafc0d57-c6a4-4352-877c-989719598726",
+      "name": "Handyman Antonio",
+      "phone": "(308) 383-3201",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68801"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "8d2cbdd8-1c12-4262-aa53-5958c53a1882",
+      "business_id": "25b6bc23-5e8d-4ea0-906f-89b99b8546c6",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "513ff061-2bf1-4c49-93d7-918aaa8d37f1",
+      "business_id": "fe0fa002-20a5-44d3-b1d4-ca6880697045",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1eea8f32-9fd0-4725-9bc9-1b0336b4acb2",
+      "business_id": "0a39ea16-2aa1-4b32-a4ba-21c387bc587c",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a08e4eff-410f-4f6b-92c2-4c1452f743b3",
+      "business_id": "fe2069c7-7804-4887-afc4-84d4ce23ad11",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "04bac7ab-c60f-4d0d-b8df-c155ff52a22d",
+      "business_id": "cafc0d57-c6a4-4352-877c-989719598726",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

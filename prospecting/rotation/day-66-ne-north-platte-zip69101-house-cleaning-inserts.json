@@ -1,0 +1,34 @@
+{
+  "businesses": [
+    {
+      "id": "05bc0129-6e30-4c51-b8ff-5f8fa3a4da1c",
+      "name": "Cleaner Image",
+      "phone": "(308) 532-0105",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "69101"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "05bc0129-6e30-4c51-b8ff-5f8fa3a4da1c",
+      "id": "45b8ee3b-b5fa-4244-af33-6e6bf275a423",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

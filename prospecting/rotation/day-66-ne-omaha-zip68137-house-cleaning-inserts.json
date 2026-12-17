@@ -1,0 +1,62 @@
+{
+ "businesses": [
+  {
+   "id": "ca3a0e71-33fb-40f3-b318-499410f8d1e1",
+   "name": "Cano Complete Cleaning",
+   "phone": "(402) 706-9345",
+   "category": "House cleaning",
+   "website": "https://www.canocompletecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68137"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "5e0e5e2d-6ee9-42a8-96d5-1a42d61e58fd",
+   "name": "Mint Fresh Home Cleaning",
+   "phone": "(402) 312-7467",
+   "category": "House cleaning",
+   "website": "https://mintfreshhomecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68137"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "a78829e7-e15b-4cf7-ba54-9f044f90ade3",
+   "business_id": "ca3a0e71-33fb-40f3-b318-499410f8d1e1",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7d8e8cd9-4499-476f-8b31-c8bd7c1a2b1a",
+   "business_id": "5e0e5e2d-6ee9-42a8-96d5-1a42d61e58fd",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

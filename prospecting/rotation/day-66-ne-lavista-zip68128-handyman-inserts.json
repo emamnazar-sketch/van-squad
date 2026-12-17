@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "e35a6752-5468-44d3-91a7-0634348fac87",
+   "name": "Handy Home Repair LLC",
+   "phone": "(531) 224-2639",
+   "category": "Handyman",
+   "website": "https://handyhomerepairomaha.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68128"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "79b0139c-6dd7-4b11-a10f-04f00e654492",
+   "name": "Villa My Home",
+   "phone": "(402) 940-7322",
+   "category": "Handyman",
+   "website": "https://www.villamyhome.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68128"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "7b60fdaa-ec4e-44ff-9d31-a015a2823e8b",
+   "name": "Houston Remodel Service",
+   "phone": "(402) 507-0092",
+   "category": "Handyman",
+   "website": "https://houstonremodelservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68128"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "5f85d744-4d93-4b42-a492-1a9dc00e506c",
+   "business_id": "e35a6752-5468-44d3-91a7-0634348fac87",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "b91a0b46-7b07-49da-acfc-95fabf3616a9",
+   "business_id": "79b0139c-6dd7-4b11-a10f-04f00e654492",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  },
+  {
+   "id": "b5f1aef8-4dac-447b-a5c2-be2fc2a976f9",
+   "business_id": "7b60fdaa-ec4e-44ff-9d31-a015a2823e8b",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "Handyman at your location"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "835e2efa-cd70-473c-9008-72ca55ead811",
+   "name": "True Sparkle LLC",
+   "phone": "(402) 816-4666",
+   "category": "House cleaning",
+   "website": "http://truesparklefremont.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68025"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "68739851-37aa-4ab2-b08c-7ae2381e8037",
+   "name": "Delasancha's Spotless Cleaning LLC",
+   "phone": "(402) 704-9989",
+   "category": "House cleaning",
+   "website": "https://www.delasanchasspotlesscleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68025"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "72804222-0010-45fe-956d-25d16deb4cb4",
+   "name": "Short Notice Cleaning Services",
+   "phone": "(402) 620-0071",
+   "category": "House cleaning",
+   "website": "http://shortnoticecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "68025"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "8b27552a-e53c-49c4-a47e-35eb086ea02a",
+   "business_id": "835e2efa-cd70-473c-9008-72ca55ead811",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "93a1f36e-1a1c-4b27-a496-2619851d3dc3",
+   "business_id": "68739851-37aa-4ab2-b08c-7ae2381e8037",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "44880953-6100-45ff-b41a-958006e6bdb5",
+   "business_id": "72804222-0010-45fe-956d-25d16deb4cb4",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

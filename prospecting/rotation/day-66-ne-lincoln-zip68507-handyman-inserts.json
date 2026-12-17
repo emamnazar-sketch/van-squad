@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "75db8add-a367-4583-9f99-dde4f2ccce40",
+      "name": "Jake's Odd Jobs, Inc.",
+      "phone": "(402) 942-4037",
+      "category": "Handyman",
+      "website": "https://www.jakesoddjobs.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68507",
+        "68527"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "410a10bc-93ea-4bd9-8848-f1e94597d685",
+      "name": "Home Healer Handyman Services, LLC",
+      "phone": "(402) 781-4626",
+      "category": "Handyman",
+      "website": "https://www.homehealerhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68507"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "06118c81-31d3-45bd-af57-860af7484bac",
+      "name": "Big John's Basics",
+      "phone": "(402) 617-2950",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "68507"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "5cbd1b47-be60-419a-acf6-f23864ff5574",
+      "business_id": "75db8add-a367-4583-9f99-dde4f2ccce40",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2d6f22c3-6d83-49d1-97c8-9f2d58f7156e",
+      "business_id": "410a10bc-93ea-4bd9-8848-f1e94597d685",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "712a66cf-b908-494a-8c28-ade0d58a27b6",
+      "business_id": "06118c81-31d3-45bd-af57-860af7484bac",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

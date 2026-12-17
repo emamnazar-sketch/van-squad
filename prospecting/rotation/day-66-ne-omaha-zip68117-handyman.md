@@ -1,0 +1,29 @@
+# Rotation Day 66 — Nebraska: Omaha × Handyman × ZIP 68117
+
+Cell: NE | Omaha | 68117 | Handyman
+Date researched: 2026-12-17
+Target ZIP 68117 is South Omaha. No business below publishes a ZIP-level service-area list on its own materials (they name Omaha / Omaha metro / city names), so service_zips = ["68117"] only for every business — no ZIPs were invented. No adjacent-ZIP expansion was needed: 3 businesses fully qualified (the minimum), after 4 strong candidates were removed as live-DB duplicates (see exclusions).
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source | Dedupe / notes |
+|---|---|---|---|---|---|---|---|---|
+| Colli's Handyman Services LLC | (402) 709-9727 | Handyman | Omaha | https://collishandymanservices.com/ | collishandymanservices@gmail.com — https://collishandymanservices.com/ (own website, contact block) | High — own site: "delivers reliable repairs, remodeling, and maintenance in Omaha, NE," work done in customers' homes, "We proudly provide handyman services throughout Omaha, NE"; site prints this phone, the email, and its address 2014 I St, Omaha, NE 68107 (adjacent South Omaha) | Business's own website | Not in live DB (name/phone checked against /tmp/vs_dump_open.json, 5,571 rows) and not in any prior inserts file. NOTE: this business was left out of the Day 9 (68144) and Day 10 (68124) Omaha handyman cells only because its website returned 403 in those sessions; the site loaded fully this session and own-materials verification is now complete, so it qualifies here for the first time. |
+| G and F Handyman Services LLC | (402) 278-6004 | Handyman | Omaha | https://www.gandfhandymanservices.com/ | — none published on its own site that could be verified | High — own site: locally/family-owned Omaha handyman, "Owner Onsite for Every Job," home repairs and improvements for Omaha homeowners, serving area includes Omaha and Bellevue; the site's "Phone:" field and its Google listing both print (402) 278-6004 | Business's own website + Google Business listing | Not in live DB and not in any prior prospecting inserts file (name/phone grepped). NOTE: the site's Contact Us block also shows a second number, (402) 225-6660; the number used here is the one in the site's Phone field, which matches its Google listing — re-verify on claim. |
+| HomeGrown Handyman LLC | (402) 850-2434 | Handyman | Omaha | https://homegrownhandyman.com/ | jake@homegrownhandyman.com — https://homegrownhandyman.com/ (own website, contact block) | High — own site: locally owned Omaha handyman serving homeowners across Omaha and nearby communities (incl. Bellevue), in-home repairs/installations/painting/drywall, "one scheduled visit" honey-do model; site prints this phone and email | Business's own website | Not in live DB and not in any prior prospecting inserts file (name/phone grepped). |
+
+## Excluded candidates
+
+- **IFixdIt** (Omaha; (402) 681-3700; ifixdithandyman.com; publishes ifixdit@outlook.com) — EXCLUDED AS DUPLICATE: already in the live DB with the same name and phone (found in /tmp/vs_dump_open.json; inserted in an earlier Omaha handyman cell).
+- **Spadyman Services** (Omaha; (402) 660-9376; spadymanservices.com) — EXCLUDED AS DUPLICATE: already in the live DB, same name and phone. (Its site email is behind an obfuscated "[email protected]" placeholder, so no email could be recorded in any case.)
+- **Han D Man** (Omaha; (402) 493-2864; han-d-man.com) — EXCLUDED AS DUPLICATE: already in the live DB, same name and phone.
+- **Mitch's Handyman Solutions / Mitch's handyman solutions LLC** (4410 S 37th St, Omaha; (402) 301-2595) — EXCLUDED AS DUPLICATE: already in the live DB as "Mitch's Handyman Solutions" with the same phone. Its own site also shows no phone in the fetched text and describes commercial-property work.
+- **Avery Handyman Services** (Bellevue; (402) 306-9721) — EXCLUDED: its own website (averyhandy.com) is disabled ("Website Disabled"), so mobile/on-site service could not be confirmed from its own materials; city is also Bellevue, not Omaha.
+- **Remarkable Home Repair** (Omaha; (402) 320-4625) — EXCLUDED: no verifiable own website found (Google listing only), so own-materials confirmation was not possible. Same business left unverified in the Day 9/Day 10 cells.
+- **Ace Handyman Services Omaha** ((402) 509-5629 per Google listing; its own Omaha page prints a different call number) — EXCLUDED: national franchise lead-in with conflicting phone numbers across its own page and listing; local-operator phone could not be pinned to one verified number.
+- **Mr. Handyman of Papillion** ((402) 509-2403) and **Handyman Connection (West Omaha)** ((402) 769-4820) — EXCLUDED: national franchise locations based in Papillion / West Omaha, not this South Omaha cell; not researched further once 3 fully verified local businesses qualified and the closer franchise/duplicate candidates were removed.
+- **Handyman Stolzy** (La Vista; (531) 375-1139), **Correct Home Repair Services LLC** (Omaha; (402) 708-9715, Facebook page only), **HoneyDo Projects LLC** (Omaha; (402) 965-1020, listing only), **Thomas Finn Lawn Care and Handyman** (Omaha; (402) 213-3327, DexKnows listing only) — EXCLUDED: no verifiable own website, so mobile/on-site service could not be confirmed from the business's own materials.
+
+## Dedupe summary
+
+- Live DB: every candidate name and phone checked against /tmp/vs_dump_open.json (5,571 businesses). Four candidates (IFixdIt, Spadyman Services, Han D Man, Mitch's Handyman Solutions) matched live rows by name AND phone and were skipped.
+- Prospecting files: all files in ~/workspace/van-squad/prospecting/ grepped for every included name and phone — the 3 included businesses appear in no prior inserts file. Colli's appears in Day 9/Day 10 batch notes only as an unverifiable exclusion (site 403 then; verified now).
+- Result: 3 businesses, 2 published email leads.
