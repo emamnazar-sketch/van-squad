@@ -311,6 +311,7 @@ var STATIC_URLS = [
   ['https://vansquads.com/blog/how-much-does-house-cleaning-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-pressure-washing-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-deep-cleaning-cost-in-chicago/', 'monthly', '0.7'],
+  ['https://vansquads.com/blog/how-much-does-mobile-pet-grooming-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-mobile-car-detailing-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-a-handyman-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-deep-cleaning-cost-in-houston/', 'monthly', '0.7'],
