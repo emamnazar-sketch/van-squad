@@ -97,7 +97,7 @@
   "categorySlug": "deep-cleaning",
   "count": 7,
   "zips": 15,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/columbus/",
@@ -1155,8 +1155,8 @@
   "metroSlug": "kansas-city",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 13,
-  "zips": 7,
+  "count": 17,
+  "zips": 10,
   "blog": "how-much-does-a-handyman-cost-in-kansas-city"
  },
  {
@@ -1208,6 +1208,16 @@
   "count": 27,
   "zips": 13,
   "blog": "how-much-does-a-handyman-cost-in-las-vegas"
+ },
+ {
+  "url": "https://vansquads.com/handyman/lawrence/",
+  "metro": "Lawrence",
+  "metroSlug": "lawrence",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 2,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/handyman/lexington/",
@@ -1785,8 +1795,8 @@
   "metroSlug": "wichita",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 5,
-  "zips": 5,
+  "count": 11,
+  "zips": 9,
   "blog": null
  },
  {
@@ -2665,8 +2675,8 @@
   "metroSlug": "kansas-city",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 11,
-  "zips": 5,
+  "count": 19,
+  "zips": 8,
   "blog": "how-much-does-house-cleaning-cost-in-kansas-city"
  },
  {
@@ -2735,8 +2745,8 @@
   "metroSlug": "lawrence",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 7,
-  "zips": 2,
+  "count": 11,
+  "zips": 3,
   "blog": null
  },
  {
@@ -2817,6 +2827,16 @@
   "categorySlug": "house-cleaning",
   "count": 8,
   "zips": 3,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/manhattan/",
+  "metro": "Manhattan",
+  "metroSlug": "manhattan",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3445,8 +3465,8 @@
   "metroSlug": "wichita",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 10,
-  "zips": 2,
+  "count": 20,
+  "zips": 6,
   "blog": "how-much-does-house-cleaning-cost-in-wichita"
  },
  {
@@ -3707,7 +3727,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 11,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/cincinnati/",
@@ -4025,8 +4045,8 @@
   "metroSlug": "kansas-city",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 12,
-  "zips": 7,
+  "count": 22,
+  "zips": 9,
   "blog": "how-much-does-mobile-car-detailing-cost-in-kansas-city"
  },
  {
@@ -4480,6 +4500,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/topeka/",
+  "metro": "Topeka",
+  "metroSlug": "topeka",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/tulsa/",
   "metro": "Tulsa",
   "metroSlug": "tulsa",
@@ -4515,8 +4545,8 @@
   "metroSlug": "wichita",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 10,
-  "zips": 2,
+  "count": 13,
+  "zips": 3,
   "blog": "how-much-does-mobile-car-detailing-cost-in-wichita"
  },
  {
@@ -4657,7 +4687,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 3,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-chicago"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/columbia-south-carolina/",
@@ -5067,6 +5097,16 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 6,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-pet-grooming/wichita/",
+  "metro": "Wichita",
+  "metroSlug": "wichita",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 4,
+  "zips": 2,
   "blog": null
  },
  {
@@ -6135,8 +6175,8 @@
   "metroSlug": "wichita",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 4,
-  "zips": 1,
+  "count": 7,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-wichita"
  },
  {
