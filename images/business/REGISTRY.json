@@ -33576,5 +33576,383 @@
   "image": "images/business/cleaner-image.jpg",
   "scene": "Pushing a vacuum across a bright carpeted living room",
   "created": "2026-12-17"
+ },
+ "74f30497-bd34-4eb7-a4a9-f9df75ac0070": {
+  "business": "Ideal Cleaning Services LLC",
+  "image": "images/business/ideal-cleaning-services-llc.jpg",
+  "scene": "Cleaner wiping a bright kitchen counter in a home",
+  "created": "2026-12-18"
+ },
+ "9f0332ff-c002-4fdb-a677-0f6636590d30": {
+  "business": "AC Cleaning Services LLC",
+  "image": "images/business/ac-cleaning-services-llc.jpg",
+  "scene": "Cleaner vacuuming a sunny living room rug",
+  "created": "2026-12-18"
+ },
+ "e37a0546-a71d-4d1a-b41d-8bfcacc583c3": {
+  "business": "Maloney's Cleaning Services",
+  "image": "images/business/maloneys-cleaning-services.jpg",
+  "scene": "Cleaner dusting wooden shelves in a bright bedroom",
+  "created": "2026-12-18"
+ },
+ "7ef3b01b-62cf-4f35-b2a3-702029bb1224": {
+  "business": "All Sleek Services KC",
+  "image": "images/business/all-sleek-services-kc.jpg",
+  "scene": "Cleaner mopping a light tile entryway",
+  "created": "2026-12-18"
+ },
+ "ede56748-b619-4eb4-97a5-968d8bbb2049": {
+  "business": "Lukas Mobile Detailing & Tint",
+  "image": "images/business/lukas-mobile-detailing-tint.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "de371d23-7de7-44df-af13-7a8900461909": {
+  "business": "Eye Detail Mobile",
+  "image": "images/business/eye-detail-mobile.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "b9132d1a-7e73-4b89-b47a-776d5a282e5b": {
+  "business": "Dr. Detail of KC",
+  "image": "images/business/dr-detail-of-kc.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "d180405c-d54c-4f40-812e-47124069f3ae": {
+  "business": "Extreme Mobile Detailing",
+  "image": "images/business/extreme-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "40f235dd-0b31-4894-97c0-d744474999e9": {
+  "business": "Billings Handyman Services",
+  "image": "images/business/billings-handyman-services.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "4d45e56a-91ca-4dca-9995-1838a8c688b5": {
+  "business": "Homefix Lawrence LLC",
+  "image": "images/business/homefix-lawrence-llc.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "0df63346-90fa-4a11-92b0-8ce2d03297d1": {
+  "business": "TruBlue of Lawrence",
+  "image": "images/business/trublue-of-lawrence.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "3b8b21fb-df7e-4791-b895-01c336d0b067": {
+  "business": "Renowned Detailing",
+  "image": "images/business/renowned-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "edf7a781-2371-4674-9bf4-9b88d59c441e": {
+  "business": "Premier Mobile Car Detailing",
+  "image": "images/business/premier-mobile-car-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "92281680-558e-4da0-80e7-5764390c7a13": {
+  "business": "Buff Guy Detailing",
+  "image": "images/business/buff-guy-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "8e08cac9-6121-44ed-b08c-afe4feb6863b": {
+  "business": "Gifted Mobile Auto Detailing",
+  "image": "images/business/gifted-mobile-auto-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "a8eb6915-2a81-4a2e-93a5-378f6c78ba67": {
+  "business": "SleekRide Mobile Car Detailing Overland Park",
+  "image": "images/business/sleekride-mobile-car-detailing-overland-park.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "422ec38a-3132-4863-ae7d-14b31d7ea04f": {
+  "business": "ProDetail Mobile Car Detailing Shawnee",
+  "image": "images/business/prodetail-mobile-car-detailing-shawnee.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "37271339-54d2-4ff4-bb91-c075ea851acc": {
+  "business": "Emerald Cleaning Services",
+  "image": "images/business/emerald-cleaning-services.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "3405fa84-751c-4f4c-9e51-5ed6bce63451": {
+  "business": "Caribbean Shine LLC",
+  "image": "images/business/caribbean-shine-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "c0214acd-e678-41eb-802b-adf805aec3a0": {
+  "business": "Merry Maids of Manhattan",
+  "image": "images/business/merry-maids-of-manhattan.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "19dba50e-40a7-4f04-ad1d-49a57b3d0e8a": {
+  "business": "Legacy Cleaning Company",
+  "image": "images/business/legacy-cleaning-company.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "0fad52e5-be0a-42b2-b6c7-a398b9da9297": {
+  "business": "On Point Handyman",
+  "image": "images/business/on-point-handyman.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "7937a36c-32c2-440d-bb25-372b18a258fd": {
+  "business": "Hometown Hammer",
+  "image": "images/business/hometown-hammer.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "4e9063c8-38f3-4750-bef4-c51da21f045f": {
+  "business": "Cornerstone Handyman LLC",
+  "image": "images/business/cornerstone-handyman-llc.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "2fdacc0b-7f18-45d0-ba91-773794878448": {
+  "business": "Quality Handyman and Home Repair",
+  "image": "images/business/quality-handyman-and-home-repair.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "1f553200-9996-424d-8138-190085550552": {
+  "business": "Step by Step Cleaning Services",
+  "image": "images/business/step-by-step-cleaning-services.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "62eec94b-31db-4d64-8ed0-acbfd178768a": {
+  "business": "Home Sweep Home Cleaning Service",
+  "image": "images/business/home-sweep-home-cleaning-service.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "0f2bab6e-279d-4417-a49e-d71ee4ab6e39": {
+  "business": "La Bella House Cleaning LLC",
+  "image": "images/business/la-bella-house-cleaning-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "fd78887d-3bed-4f14-850b-b91fd198f80c": {
+  "business": "Leylany's Cleaning Services LLC",
+  "image": "images/business/leylanys-cleaning-services-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "33bb9ab0-3315-4ad1-a6d2-13e1c87eba78": {
+  "business": "Tidy Up Angels LLC",
+  "image": "images/business/tidy-up-angels-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "a6cb51c7-9e1d-4a71-ab15-35a69258d431": {
+  "business": "Klean4U",
+  "image": "images/business/klean4u.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "29b74e86-f02d-4f24-a9db-845fc2ed3f6e": {
+  "business": "Molly Maid of Greater Kansas City",
+  "image": "images/business/molly-maid-of-greater-kansas-city.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "c533450e-df0d-4d8b-82e8-a029b5d443e1": {
+  "business": "Laura's Cleaning Service LLC",
+  "image": "images/business/lauras-cleaning-service-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "1b4df950-eb77-483b-b750-f8ae584c1b0a": {
+  "business": "Jimerson Mobile Detailing",
+  "image": "images/business/jimerson-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "46fe8ace-5e98-47b1-958c-4a1c905aa345": {
+  "business": "Angel's Auto Shine Detailing",
+  "image": "images/business/angels-auto-shine-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "10e48fee-8e6c-4dfc-8fb5-3b0d7c05ee8f": {
+  "business": "Road Warrior Mobile Detailing",
+  "image": "images/business/road-warrior-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "c5fd2514-511b-4aba-82b4-8ed108226006": {
+  "business": "Buff Guys Mobile Detail and Customs",
+  "image": "images/business/buff-guys-mobile-detail-and-customs.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "2671a61e-e859-4cd1-b0e9-2469714ace0e": {
+  "business": "Buckley's Mobile Detailing",
+  "image": "images/business/buckleys-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "23e714ba-5b24-4da4-bfad-0ef77e5e0835": {
+  "business": "Topeka Area Grooming Services",
+  "image": "images/business/topeka-area-grooming-services.jpg",
+  "scene": "Mobile pet grooming service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "eb339003-4c19-4249-b13e-269cb57a64b7": {
+  "business": "Molly Maid of Greater Wichita",
+  "image": "images/business/molly-maid-of-greater-wichita.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "540e64cd-6cd8-4d32-aa3a-32eb873c7495": {
+  "business": "A Clean Sweep Services",
+  "image": "images/business/a-clean-sweep-services.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "7a7626cb-4bb9-4825-8737-2d9eeb8b21cb": {
+  "business": "Fox Barre Services",
+  "image": "images/business/fox-barre-services.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "1dc55659-d601-4d11-b307-3b37ad1260d5": {
+  "business": "RP Auto Detailing ICT",
+  "image": "images/business/rp-auto-detailing-ict.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "614d5f85-e76f-4303-8acc-fb8784f673d1": {
+  "business": "Whips Washing",
+  "image": "images/business/whips-washing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "87c62cea-d5c8-4858-a9ca-5b87da57cbbf": {
+  "business": "Kelmor Fleet & RV Detailing",
+  "image": "images/business/kelmor-fleet-rv-detailing.jpg",
+  "scene": "Mobile auto detailing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "29a4d300-1f81-49aa-bba5-3360726c2cab": {
+  "business": "Wichita Home Works LLC",
+  "image": "images/business/wichita-home-works-llc.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "741d63ca-866b-43f3-aeb7-2b30ee7f4d7a": {
+  "business": "Wichita Handyman, LLC",
+  "image": "images/business/wichita-handyman-llc.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "5d42a8b1-a9b2-4782-a830-fa619d5eb1d1": {
+  "business": "Chris's Handyman Services",
+  "image": "images/business/chriss-handyman-services.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "842b1969-07a8-4e74-b85f-e001df601217": {
+  "business": "The Tidy Gnome",
+  "image": "images/business/the-tidy-gnome.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "f95bf3f2-a682-46c9-bc50-452363daf897": {
+  "business": "Meg's House Cleaning",
+  "image": "images/business/megs-house-cleaning.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "4357e5c2-7f27-4f6f-ada3-cfd3efed7687": {
+  "business": "Three Maids and A Mop Housekeeping Services",
+  "image": "images/business/three-maids-and-a-mop-housekeeping-services.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "cb220fc1-2625-48ab-97f9-5c8a66a7d47d": {
+  "business": "Mopsters Mean Clean",
+  "image": "images/business/mopsters-mean-clean.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "ae95d441-83ed-4d83-bb65-53f6f3fdaeaf": {
+  "business": "Vroom and Groom",
+  "image": "images/business/vroom-and-groom.jpg",
+  "scene": "Mobile pet grooming service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "09b0282b-314a-4afb-8849-9f36fa924a0a": {
+  "business": "Comb & Collar Professional Pet Grooming",
+  "image": "images/business/comb-collar-professional-pet-grooming.jpg",
+  "scene": "Mobile pet grooming service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "40284fb4-cb71-4fd8-ba8b-b6887e895a80": {
+  "business": "Thomas Brothers Mobile Wash",
+  "image": "images/business/thomas-brothers-mobile-wash.jpg",
+  "scene": "Pressure washing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "fea12457-1382-402d-a418-96faba606a08": {
+  "business": "Wichita Exterior Cleaning",
+  "image": "images/business/wichita-exterior-cleaning.jpg",
+  "scene": "Pressure washing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "7f020909-f6e2-4aac-98d4-306d2a6e0776": {
+  "business": "Pink's Windows Wichita",
+  "image": "images/business/pinks-windows-wichita.jpg",
+  "scene": "Pressure washing service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "658493b9-7c02-452c-bb6f-6225abd61e5e": {
+  "business": "Christian Cleaning & Restoration",
+  "image": "images/business/christian-cleaning-restoration.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "3408bfdd-9e07-4832-9514-6edfb5f3e5fc": {
+  "business": "Yami Cleaning Services LLC",
+  "image": "images/business/yami-cleaning-services-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "49bbb482-ca53-45db-945e-2cd8c7279ccd": {
+  "business": "Tellez Cleaning services LLc",
+  "image": "images/business/tellez-cleaning-services-llc.jpg",
+  "scene": "House cleaning service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "af2bb104-07af-42e3-b99e-249194822f8a": {
+  "business": "Dark Horse Handyman LLC",
+  "image": "images/business/dark-horse-handyman-llc.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "5b999869-0ac1-4a65-92bf-0abaafc6d0e4": {
+  "business": "Handifingers Handyman Services",
+  "image": "images/business/handifingers-handyman-services.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
+ },
+ "7e27195c-aae7-47d0-b01c-681fb227c953": {
+  "business": "Smart Home Maintenance",
+  "image": "images/business/smart-home-maintenance.jpg",
+  "scene": "Handyman service at a customer's home in Kansas, bright working scene",
+  "created": "2026-12-18"
  }
 }

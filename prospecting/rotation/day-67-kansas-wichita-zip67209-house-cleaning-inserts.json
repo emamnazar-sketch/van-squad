@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "842b1969-07a8-4e74-b85f-e001df601217",
+      "name": "The Tidy Gnome",
+      "phone": "(316) 670-6652",
+      "category": "House cleaning",
+      "website": "https://thetidygnome.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67209"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f95bf3f2-a682-46c9-bc50-452363daf897",
+      "name": "Meg's House Cleaning",
+      "phone": "(316) 806-8840",
+      "category": "House cleaning",
+      "website": "https://www.megshousecleaning.weebly.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67209",
+        "67212"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4357e5c2-7f27-4f6f-ada3-cfd3efed7687",
+      "name": "Three Maids and A Mop Housekeeping Services",
+      "phone": "(316) 204-8914",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67209"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cb220fc1-2625-48ab-97f9-5c8a66a7d47d",
+      "name": "Mopsters Mean Clean",
+      "phone": "(316) 250-7836",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67209"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "29d56532-6647-42eb-a0c1-d4cb544ea4b7",
+      "business_id": "842b1969-07a8-4e74-b85f-e001df601217",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "c75e2170-c441-4093-97f2-b3752bc21c9b",
+      "business_id": "f95bf3f2-a682-46c9-bc50-452363daf897",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9669afb2-e223-443f-ae54-c1b163d4855f",
+      "business_id": "4357e5c2-7f27-4f6f-ada3-cfd3efed7687",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "2848968f-1def-4ede-847e-e9d197b40958",
+      "business_id": "cb220fc1-2625-48ab-97f9-5c8a66a7d47d",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

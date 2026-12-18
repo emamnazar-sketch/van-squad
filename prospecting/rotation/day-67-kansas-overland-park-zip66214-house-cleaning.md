@@ -1,0 +1,29 @@
+# Day 67 — Kansas, Overland Park, ZIP 66214, House cleaning
+
+Cell researched 2026-12-18 (Day 67 run). Insert-ready: **4 businesses**, **2 leads**.
+Category label "House cleaning" verified in ~/workspace/van-squad/js/data.js.
+No ZIP expansion was needed to reach the 3-business floor — 4 qualifying Overland Park operators serve Overland Park city-wide (none publishes a ZIP-by-ZIP list, so service_zips = ["66214"] plus each business's own published address ZIP where it prints one: 66212, 66210, 66211 — all adjacent Overland Park ZIPs).
+Dedupe: checked against every file in ~/workspace/van-squad/prospecting/ (including tonight's parallel Day-67 Wichita cells) by exact name and phone — no collisions for any insert below. Note: this metro was previously worked on Day 11 (ZIP 66210 cell); its five inserts (Tidyuppie Cleaning, Best Clean KC, All Clean By Anabelle, MaidPro Overland Park, Lulu & Mimi's Cleaning) were all skipped here — MaidPro Overland Park is itself addressed in 66214 (11720 W 95th St) but is already in the directory from Day 11.
+
+## Insert-ready
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Tidy Up Angels LLC | (913) 642-2006 | House cleaning | Overland Park | http://www.tidyupangels.com/ | hello@tidyupangels.com — own site https://tidyupangels.com/house-cleaning/ | High — own site: "Recurring House Cleaning in Overland Park, KS… Come home to a clean house every week," professional house cleaning in Overland Park since 2008, prints address 10500 Barkley Street, Suite 102, Overland Park, KS 66212 and phone 913-642-2006; in-home recurring/deep/move-in-out cleaning confirmed | Own website |
+| Klean4U | (913) 777-6010 | House cleaning | Overland Park | https://klean4ukc.com/house-cleaning-service-overland-park-ks/ | klean4userviceskc@gmail.com — own site (same page) | High — own site: "House Cleaning & Maid Services In Overland Park, KS… trusted house cleaning services… helping homeowners," "locally owned, family-operated residential and commercial cleaning company based in Overland Park… since 2001," recurring/deep/move-in-out house cleaning, prints 8101 College Blvd #100, Overland Park, KS 66210 and (913) 777-6010 | Own website |
+| Molly Maid of Greater Kansas City | (913) 956-0340 | House cleaning | Overland Park | https://www.mollymaid.com/locations/greater-kansas-city/?cid=LSTL_MLY000192 | none found on location page | Medium — locally owned and operated franchise location (per its Google/location description: "Locally owned and operated… earning trust in Overland Park for over 40 years"), residential house cleaning with free in-home estimates, prints 6315 W 110th St, Overland Park, KS 66211 and (913) 956-0340; distinct location name/phone from Molly Maid locations used in other states' cells | Own location page + Google Business listing |
+| Laura's Cleaning Service LLC | (913) 787-0723 | House cleaning | Overland Park | https://lauras-cleaningservice.com/ | none recorded — the email printed on its own site is malformed ("laurascleaningop@.com", no domain), so no address was recorded or guessed | Medium — own site is thin but prints "Overland Park Ks" and phone (913) 787-0723; Google Business listing confirms Cleaning Service category, address 8219 W 97th Terrace, Overland Park, and the same phone; house cleaning is in-home by nature of the offer | Own website + Google Business listing |
+
+## Exclusions / dedupe notes
+
+- **MaidPro Overland Park** — (913) 254-3290, 11720 W 95th St, Overland Park, KS 66214 (inside the target ZIP) — already inserted on Day 11 (66210 cell, service_zips included 66214). Duplicate, skipped.
+- **Tidyuppie Cleaning (913) 871-5755, Best Clean KC (913) 318-4664, All Clean By Anabelle (913) 456-6873, Lulu & Mimi's Cleaning (913) 649-6022** — all already inserted on Day 11 for Overland Park. Duplicates, skipped.
+- **Two Maids (Overland Park)** — (913) 624-9484 — exact name "Two Maids" already in the directory from prior cells (Day 11 exclusion noted the same). Same-name dedupe, skipped.
+- **The Cleaning Authority - Lenexa** — (913) 667-7132 / (913) 541-0106, Lenexa-based — exact brand name already in the directory from prior cells; also based outside Overland Park. Skipped.
+- **Ashby Cleaning Service** — (913) 634-6555, Overland Park — own site is commercial/janitorial only (offices, churches, facilities), no residential house cleaning (same finding as Day 11). Excluded on category fit.
+- **Rise N Shine Cleaning LLC** — (816) 456-0254, 9727 Antioch Road, Overland Park, KS 66212 — own main site is commercial/janitorial-focused (buildings, offices, industrial facilities, 59+ buildings maintained); a clear residential house-cleaning offer could not be confirmed from its own main site. Excluded on category fit.
+- **Green Clean KC** — (816) 674-4986, 8220 Travis St, Overland Park — own website (greencleankc.net) could not be fetched this run; listing alone does not confirm the offer from the business's own materials (same gap as Day 11). Excluded this run; re-check candidate.
+- **Morales House Cleaning Service** — (913) 406-5725, Overland Park — Google listing only; no verifiable business-owned website found this run. Excluded.
+- **Team A Cleaning Services** — (913) 293-2557, 8341 England St, Overland Park — listing only, no own website/materials confirming residential house cleaning. Excluded.
+- **Mini Maid (Lenexa) / Tina Maids Of Kansas City (Mission)** — serve Overland Park but are based in other cities, not Overland Park operators (same treatment as Day 11). Not counted for this cell.
+- **Shine of Overland Park, Bin-Go Trash Bin Cleaning, CleanOfficeKC, Kansas City Valet Sanitation** — window/bin/commercial/valet categories, not house cleaning. Excluded on category fit.

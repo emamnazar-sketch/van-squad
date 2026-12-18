@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "ede56748-b619-4eb4-97a5-968d8bbb2049",
+   "name": "Lukas Mobile Detailing & Tint",
+   "phone": "(816) 863-3064",
+   "category": "Mobile auto detailing",
+   "website": "https://lukasmobiledetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66106"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "de371d23-7de7-44df-af13-7a8900461909",
+   "name": "Eye Detail Mobile",
+   "phone": "(816) 330-1146",
+   "category": "Mobile auto detailing",
+   "website": "https://www.eyedetailmobile.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66106"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "b9132d1a-7e73-4b89-b47a-776d5a282e5b",
+   "name": "Dr. Detail of KC",
+   "phone": "(816) 255-0081",
+   "category": "Mobile auto detailing",
+   "website": "https://www.drdetailofkc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66106"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d180405c-d54c-4f40-812e-47124069f3ae",
+   "name": "Extreme Mobile Detailing",
+   "phone": "(816) 642-3058",
+   "category": "Mobile auto detailing",
+   "website": "http://extremellc.square.site/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66106"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "ee45251f-ffe3-4ff2-b011-384791c96aa8",
+   "business_id": "ede56748-b619-4eb4-97a5-968d8bbb2049",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6e7b329d-91a5-4d53-bb3e-df7ba2e5e49e",
+   "business_id": "de371d23-7de7-44df-af13-7a8900461909",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "8649c49a-8456-4b2d-933b-4e26ec52f61c",
+   "business_id": "b9132d1a-7e73-4b89-b47a-776d5a282e5b",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a4040f8f-e807-47ec-9d7a-7bd479ad1d58",
+   "business_id": "d180405c-d54c-4f40-812e-47124069f3ae",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "eb339003-4c19-4249-b13e-269cb57a64b7",
+      "name": "Molly Maid of Greater Wichita",
+      "phone": "(316) 281-4941",
+      "category": "House cleaning",
+      "website": "https://www.mollymaid.com/locations/greater-wichita/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "540e64cd-6cd8-4d32-aa3a-32eb873c7495",
+      "name": "A Clean Sweep Services",
+      "phone": "(316) 350-5948",
+      "category": "House cleaning",
+      "website": "http://www.cleaningserviceswichitaks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7a7626cb-4bb9-4825-8737-2d9eeb8b21cb",
+      "name": "Fox Barre Services",
+      "phone": "(316) 880-5247",
+      "category": "House cleaning",
+      "website": "http://www.foxbarreservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67203"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "eea40149-e736-44ec-b92a-c270a1a2b212",
+      "business_id": "eb339003-4c19-4249-b13e-269cb57a64b7",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "a07d2eb5-bdc2-4926-ba0b-b1760c6985a6",
+      "business_id": "540e64cd-6cd8-4d32-aa3a-32eb873c7495",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "4ea860fc-0343-4a2c-8d52-411aabcc0f98",
+      "business_id": "7a7626cb-4bb9-4825-8737-2d9eeb8b21cb",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

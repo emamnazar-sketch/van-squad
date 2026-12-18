@@ -1,0 +1,120 @@
+{
+  "businesses": [
+    {
+      "id": "74f30497-bd34-4eb7-a4a9-f9df75ac0070",
+      "name": "Ideal Cleaning Services LLC",
+      "phone": "(913) 370-6487",
+      "category": "House cleaning",
+      "website": "http://idealcleaningkc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66103",
+        "66104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9f0332ff-c002-4fdb-a677-0f6636590d30",
+      "name": "AC Cleaning Services LLC",
+      "phone": "(913) 674-7337",
+      "category": "House cleaning",
+      "website": "https://accleaningservicesllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66103",
+        "66104"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e37a0546-a71d-4d1a-b41d-8bfcacc583c3",
+      "name": "Maloney's Cleaning Services",
+      "phone": "(913) 494-1409",
+      "category": "House cleaning",
+      "website": "http://maloneyscleaningservices.squarespace.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7ef3b01b-62cf-4f35-b2a3-702029bb1224",
+      "name": "All Sleek Services KC",
+      "phone": "(913) 333-2976",
+      "category": "House cleaning",
+      "website": "https://www.allserviceskc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66103"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f81912eb-a9ee-4d86-9d0d-30aaa5fd9bbf",
+      "business_id": "74f30497-bd34-4eb7-a4a9-f9df75ac0070",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "43799918-4048-413f-a22c-969a513a6533",
+      "business_id": "9f0332ff-c002-4fdb-a677-0f6636590d30",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "8a4b1152-242b-44d0-bf51-83892cf8a8c9",
+      "business_id": "e37a0546-a71d-4d1a-b41d-8bfcacc583c3",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "8144e1ff-e21e-49b9-9861-f2f2263b6c34",
+      "business_id": "7ef3b01b-62cf-4f35-b2a3-702029bb1224",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

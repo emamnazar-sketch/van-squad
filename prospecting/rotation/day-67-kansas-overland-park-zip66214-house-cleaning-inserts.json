@@ -1,0 +1,121 @@
+{
+  "businesses": [
+    {
+      "id": "33bb9ab0-3315-4ad1-a6d2-13e1c87eba78",
+      "name": "Tidy Up Angels LLC",
+      "phone": "(913) 642-2006",
+      "category": "House cleaning",
+      "website": "http://www.tidyupangels.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66214",
+        "66212"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a6cb51c7-9e1d-4a71-ab15-35a69258d431",
+      "name": "Klean4U",
+      "phone": "(913) 777-6010",
+      "category": "House cleaning",
+      "website": "https://klean4ukc.com/house-cleaning-service-overland-park-ks/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66214",
+        "66210"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "29b74e86-f02d-4f24-a9db-845fc2ed3f6e",
+      "name": "Molly Maid of Greater Kansas City",
+      "phone": "(913) 956-0340",
+      "category": "House cleaning",
+      "website": "https://www.mollymaid.com/locations/greater-kansas-city/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66214",
+        "66211"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c533450e-df0d-4d8b-82e8-a029b5d443e1",
+      "name": "Laura's Cleaning Service LLC",
+      "phone": "(913) 787-0723",
+      "category": "House cleaning",
+      "website": "https://lauras-cleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66214"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "748e41ba-ad06-427b-8dbf-186b9b7f3831",
+      "business_id": "33bb9ab0-3315-4ad1-a6d2-13e1c87eba78",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "41fdea63-69d4-4902-b84b-1caf1f95e295",
+      "business_id": "a6cb51c7-9e1d-4a71-ab15-35a69258d431",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "424e7adf-75ec-4fca-b322-cb98c1fa3ac7",
+      "business_id": "29b74e86-f02d-4f24-a9db-845fc2ed3f6e",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cd75fdd1-c146-40a8-840e-68bc324cebce",
+      "business_id": "c533450e-df0d-4d8b-82e8-a029b5d443e1",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

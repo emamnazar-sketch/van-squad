@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "1b4df950-eb77-483b-b750-f8ae584c1b0a",
+      "name": "Jimerson Mobile Detailing",
+      "phone": "(785) 730-6101",
+      "category": "Mobile auto detailing",
+      "website": "https://jimersonmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66606"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "46fe8ace-5e98-47b1-958c-4a1c905aa345",
+      "name": "Angel's Auto Shine Detailing",
+      "phone": "(785) 559-1229",
+      "category": "Mobile auto detailing",
+      "website": "https://angelsautoshine.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66606"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "10e48fee-8e6c-4dfc-8fb5-3b0d7c05ee8f",
+      "name": "Road Warrior Mobile Detailing",
+      "phone": "(785) 453-6207",
+      "category": "Mobile auto detailing",
+      "website": "https://www.roadwarrior-mobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66606"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c5fd2514-511b-4aba-82b4-8ed108226006",
+      "name": "Buff Guys Mobile Detail and Customs",
+      "phone": "(785) 213-8677",
+      "category": "Mobile auto detailing",
+      "website": "https://www.buffguysdetailandcustoms.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66606"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2671a61e-e859-4cd1-b0e9-2469714ace0e",
+      "name": "Buckley's Mobile Detailing",
+      "phone": "(785) 608-8946",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66606"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "8c94e1b4-7f7c-4ddd-a7d7-b86d8771deb9",
+      "business_id": "1b4df950-eb77-483b-b750-f8ae584c1b0a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "8d0b3133-d2a9-4703-8de2-d85b63f24e1f",
+      "business_id": "46fe8ace-5e98-47b1-958c-4a1c905aa345",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "d1fce704-2f58-47fb-97ac-8d4d37a45e9b",
+      "business_id": "10e48fee-8e6c-4dfc-8fb5-3b0d7c05ee8f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "53b8536f-b470-43d2-a0da-099be39197f8",
+      "business_id": "c5fd2514-511b-4aba-82b4-8ed108226006",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile auto detailing at your location"
+    },
+    {
+      "id": "1cb200ed-d608-4fed-b061-c4945c9bcae1",
+      "business_id": "2671a61e-e859-4cd1-b0e9-2469714ace0e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile auto detailing at your location"
+    }
+  ]
+}

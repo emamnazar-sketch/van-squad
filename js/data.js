@@ -2623,7 +2623,12 @@
   '68137': 'Omaha',
   '68527': 'Lincoln',
   '68601': 'Columbus',
-  '69101': 'North Platte'
+  '69101': 'North Platte',
+    '66061': 'Olathe',
+    '66204': 'Overland Park',
+    '66211': 'Leawood',
+    '66213': 'Overland Park',
+    '66503': 'Manhattan',
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

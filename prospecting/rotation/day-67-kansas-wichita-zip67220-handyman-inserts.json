@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "af2bb104-07af-42e3-b99e-249194822f8a",
+      "name": "Dark Horse Handyman LLC",
+      "phone": "(316) 530-5522",
+      "category": "Handyman",
+      "website": "https://www.darkhorsehandymanllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5b999869-0ac1-4a65-92bf-0abaafc6d0e4",
+      "name": "Handifingers Handyman Services",
+      "phone": "(316) 687-4625",
+      "category": "Handyman",
+      "website": "https://dhandifingers.wixsite.com/handifingers",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7e27195c-aae7-47d0-b01c-681fb227c953",
+      "name": "Smart Home Maintenance",
+      "phone": "(316) 217-3924",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67220"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "9829f804-7a62-4c41-ae02-6692e90c2641",
+      "business_id": "af2bb104-07af-42e3-b99e-249194822f8a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9852f442-76cf-4639-94c8-2ec368d566d1",
+      "business_id": "5b999869-0ac1-4a65-92bf-0abaafc6d0e4",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c5ffef88-4f9a-4322-ae5b-901ee0e20873",
+      "business_id": "7e27195c-aae7-47d0-b01c-681fb227c953",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "businesses": [
+    {
+      "id": "0fad52e5-be0a-42b2-b6c7-a398b9da9297",
+      "name": "On Point Handyman",
+      "phone": "(913) 954-5682",
+      "category": "Handyman",
+      "website": "https://onpointhandymankc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66202"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7937a36c-32c2-440d-bb25-372b18a258fd",
+      "name": "Hometown Hammer",
+      "phone": "(913) 434-2639",
+      "category": "Handyman",
+      "website": "https://hometownhammer.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66202",
+        "66204"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4e9063c8-38f3-4750-bef4-c51da21f045f",
+      "name": "Cornerstone Handyman LLC",
+      "phone": "(913) 226-8468",
+      "category": "Handyman",
+      "website": "https://www.cornerstonehandymanllc.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66202",
+        "66213"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2fdacc0b-7f18-45d0-ba91-773794878448",
+      "name": "Quality Handyman and Home Repair",
+      "phone": "(913) 228-2950",
+      "category": "Handyman",
+      "website": "http://www.qualityhandymankc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "66202"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "2f66119e-c162-4e10-acdb-cc022a68cc6b",
+      "business_id": "0fad52e5-be0a-42b2-b6c7-a398b9da9297",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "572da18e-7ab8-4e67-ac3d-bab18897c324",
+      "business_id": "7937a36c-32c2-440d-bb25-372b18a258fd",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3594745a-5f62-4de4-a3f2-c1e328526080",
+      "business_id": "4e9063c8-38f3-4750-bef4-c51da21f045f",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a9e2425c-303a-45fa-b61d-5e9ddc452b55",
+      "business_id": "2fdacc0b-7f18-45d0-ba91-773794878448",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

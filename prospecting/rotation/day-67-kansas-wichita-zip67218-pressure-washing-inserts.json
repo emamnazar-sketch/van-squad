@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "40284fb4-cb71-4fd8-ba8b-b6887e895a80",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Thomas Brothers Mobile Wash",
+   "category": "Pressure washing",
+   "phone": "(316) 267-7310",
+   "website": "http://www.powerwashingks.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "67218"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "fea12457-1382-402d-a418-96faba606a08",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Wichita Exterior Cleaning",
+   "category": "Pressure washing",
+   "phone": "(316) 641-0208",
+   "website": "https://www.wichitaextcleaning.com",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "67218"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "7f020909-f6e2-4aac-98d4-306d2a6e0776",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Pink's Windows Wichita",
+   "category": "Pressure washing",
+   "phone": "(316) 364-7776",
+   "website": "https://pinkswindows.com/wichita/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "67218"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "803a72f2-851d-462a-b46d-51ffd4fb418e",
+   "business_id": "40284fb4-cb71-4fd8-ba8b-b6887e895a80",
+   "title": "Pressure washing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "fb124515-628b-4c32-80b7-a9f07a9e5bc9",
+   "business_id": "fea12457-1382-402d-a418-96faba606a08",
+   "title": "Pressure washing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "e66dcbf7-f6fd-41fa-8b89-e83e14d57594",
+   "business_id": "7f020909-f6e2-4aac-98d4-306d2a6e0776",
+   "title": "Pressure washing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

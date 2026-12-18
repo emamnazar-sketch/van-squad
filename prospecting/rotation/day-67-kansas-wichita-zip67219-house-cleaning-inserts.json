@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "658493b9-7c02-452c-bb6f-6225abd61e5e",
+      "name": "Christian Cleaning & Restoration",
+      "phone": "(316) 494-0526",
+      "category": "House cleaning",
+      "website": "https://christiancleaningrestoration.com/home-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67219"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3408bfdd-9e07-4832-9514-6edfb5f3e5fc",
+      "name": "Yami Cleaning Services LLC",
+      "phone": "(316) 299-2340",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67219"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "49bbb482-ca53-45db-945e-2cd8c7279ccd",
+      "name": "Tellez Cleaning services LLc",
+      "phone": "(316) 297-9598",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67219"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "e38a428e-6fab-40ac-b55f-e1b9acd92d54",
+      "business_id": "658493b9-7c02-452c-bb6f-6225abd61e5e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "7c2ebcae-970b-4ffe-b66f-cd168fcc00ce",
+      "business_id": "3408bfdd-9e07-4832-9514-6edfb5f3e5fc",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9834e6d9-290a-4310-9bd6-47f42b413dd3",
+      "business_id": "49bbb482-ca53-45db-945e-2cd8c7279ccd",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

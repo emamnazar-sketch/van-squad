@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "3b8b21fb-df7e-4791-b895-01c336d0b067",
+   "name": "Renowned Detailing",
+   "phone": "(913) 200-1495",
+   "category": "Mobile auto detailing",
+   "website": "https://renowneddetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "edf7a781-2371-4674-9bf4-9b88d59c441e",
+   "name": "Premier Mobile Car Detailing",
+   "phone": "(913) 391-1868",
+   "category": "Mobile auto detailing",
+   "website": "https://www.premierdetailingllc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "92281680-558e-4da0-80e7-5764390c7a13",
+   "name": "Buff Guy Detailing",
+   "phone": "(913) 915-2540",
+   "category": "Mobile auto detailing",
+   "website": "https://buffguydetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "8e08cac9-6121-44ed-b08c-afe4feb6863b",
+   "name": "Gifted Mobile Auto Detailing",
+   "phone": "(785) 830-0234",
+   "category": "Mobile auto detailing",
+   "website": "https://giftedmobile.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "a8eb6915-2a81-4a2e-93a5-378f6c78ba67",
+   "name": "SleekRide Mobile Car Detailing Overland Park",
+   "phone": "(913) 440-4551",
+   "category": "Mobile auto detailing",
+   "website": "https://sleekride.site/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "422ec38a-3132-4863-ae7d-14b31d7ea04f",
+   "name": "ProDetail Mobile Car Detailing Shawnee",
+   "phone": "(913) 281-6257",
+   "category": "Mobile auto detailing",
+   "website": "https://prodetail.site/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "66215"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "535ab76a-b37e-4737-a079-50dd723faeed",
+   "business_id": "3b8b21fb-df7e-4791-b895-01c336d0b067",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a91e09cf-477e-4b21-83d9-438fa7a63043",
+   "business_id": "edf7a781-2371-4674-9bf4-9b88d59c441e",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "902b91e5-65bd-4d61-bcdb-0a8e062e07af",
+   "business_id": "92281680-558e-4da0-80e7-5764390c7a13",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9a467134-9204-470e-a70d-dd8931182d1a",
+   "business_id": "8e08cac9-6121-44ed-b08c-afe4feb6863b",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f4f68a3f-b0da-4638-8a6d-2f47013bb024",
+   "business_id": "a8eb6915-2a81-4a2e-93a5-378f6c78ba67",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "2a8d46f3-3236-4665-9444-0c3e8f755172",
+   "business_id": "422ec38a-3132-4863-ae7d-14b31d7ea04f",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

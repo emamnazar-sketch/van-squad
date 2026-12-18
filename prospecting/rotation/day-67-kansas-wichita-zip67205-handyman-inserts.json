@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "29a4d300-1f81-49aa-bba5-3360726c2cab",
+      "name": "Wichita Home Works LLC",
+      "phone": "(316) 303-4485",
+      "category": "Handyman",
+      "website": "https://wichitahomeworks.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67205",
+        "67211"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "741d63ca-866b-43f3-aeb7-2b30ee7f4d7a",
+      "name": "Wichita Handyman, LLC",
+      "phone": "(316) 243-8288",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67205",
+        "67101"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5d42a8b1-a9b2-4782-a830-fa619d5eb1d1",
+      "name": "Chris's Handyman Services",
+      "phone": "(316) 644-0562",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "67205"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "09aff0f5-9c83-48a1-8efc-79c7d4d10d4d",
+      "business_id": "29a4d300-1f81-49aa-bba5-3360726c2cab",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "986ed753-34b3-4c1a-9a03-6b68f7afb138",
+      "business_id": "741d63ca-866b-43f3-aeb7-2b30ee7f4d7a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "0e4e4a57-2ba3-4bbb-9cd8-45750c07787b",
+      "business_id": "5d42a8b1-a9b2-4782-a830-fa619d5eb1d1",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}
