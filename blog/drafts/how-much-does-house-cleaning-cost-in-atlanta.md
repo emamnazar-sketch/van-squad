@@ -4,7 +4,7 @@ slug: how-much-does-house-cleaning-cost-in-atlanta
 date: 2026-12-18
 category: House cleaning
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Atlanta, GA
 primary_keyword: "how much does house cleaning cost in Atlanta"
