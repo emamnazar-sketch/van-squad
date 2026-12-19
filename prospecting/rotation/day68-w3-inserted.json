@@ -1,0 +1,684 @@
+{
+  "businesses": [
+    {
+      "category": "Deep cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "d6b2679a-2355-4b7b-a385-8c027eeb04f3",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Stella's Cleaning Services",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 938-2754",
+      "phone_verified": false,
+      "service_zips": [
+        "73025"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://cleaningwithstella.com/"
+    },
+    {
+      "category": "Deep cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "6dea946d-38c2-40bc-ba21-854170cd3a57",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Graves Cleaning & Property Management",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 697-0562",
+      "phone_verified": false,
+      "service_zips": [
+        "73025",
+        "73003",
+        "73012",
+        "73013",
+        "73026",
+        "73034"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.gravescleaningokc.com/"
+    },
+    {
+      "category": "Deep cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "c14703dc-0059-4f3b-b0b4-cdb2a174c79d",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Home Clean Heroes of Edmond/North OKC",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 363-4630",
+      "phone_verified": false,
+      "service_zips": [
+        "73025"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://homecleanheroes.com/edmond/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "29c2425e-45d3-4faa-8205-d8a1624dfec3",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Absolute Power Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 810-6767",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.absolutepowerwashing.com/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "69774b45-40ee-49f3-8486-0f04952113b2",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Hurricane Power Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 925-2750",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.hpwtulsa.com/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "5c67d45f-a1b6-4c06-9f7e-6772181c3c41",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "All-Home Exteriors",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 521-0439",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": ""
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "ae13b500-8c34-4e3f-ac35-69c8dff22991",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "A Perfect Clean",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 872-0783",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://aperfectclean.net/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "f8c38f2b-1b64-431b-8801-7a8d95323c1d",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Oklahoma ProWash Window Cleaning and Pressure Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 994-2004",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://okprowash.com/"
+    },
+    {
+      "id": "679ec802-8299-41fa-bf9c-26053960f5b5",
+      "name": "Kingdom Keepers Cleaning",
+      "phone": "(580) 595-9515",
+      "category": "House cleaning",
+      "website": "https://kingdomkeeperscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4ea5b16f-8cd6-4d36-83c9-2cc319ca8806",
+      "name": "Merry Maids of Lawton",
+      "phone": "(580) 217-2290",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-lawton-ok",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505",
+        "73501"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f0f5626d-9651-46ce-b386-d7c37fbb5056",
+      "name": "Lawton Cleaning Services",
+      "phone": "(580) 583-6262",
+      "category": "House cleaning",
+      "website": "https://www.lawtoncleaningservices.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "655ae10c-be13-49cc-9961-c62bcdd57ce7",
+      "name": "Spartan Pool & Patio",
+      "phone": "(405) 364-1912",
+      "category": "Pool cleaning & maintenance",
+      "website": "https://www.spartanpoolandpatio.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fa1fb4d2-e27b-4375-8d0b-c514647b6872",
+      "name": "Affordable Pool Solutions",
+      "phone": "(405) 802-1469",
+      "category": "Pool cleaning & maintenance",
+      "website": "http://affordablepoolsolutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d957ad7b-4577-48b2-979c-2cc8b551dd87",
+      "name": "Goodfellas Pool Service",
+      "phone": "(405) 361-5993",
+      "category": "Pool cleaning & maintenance",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "174ec75a-ceb8-4df4-b14e-fb40b860af45",
+      "name": "Elite Detailing 918 LLC",
+      "phone": "(918) 805-9789",
+      "category": "Mobile auto detailing",
+      "website": "http://elitedetailing918.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74055"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f09ffe8a-721a-4e56-b7e4-a1e61b93b4ed",
+      "name": "Dom's Details",
+      "phone": "(918) 973-0968",
+      "category": "Mobile auto detailing",
+      "website": "https://domsdetails.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74055"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5a0445d2-bd36-4ae0-a32c-d466a8148bc4",
+      "name": "The D Taylor",
+      "phone": "(918) 960-4302",
+      "category": "Mobile auto detailing",
+      "website": "http://thedtaylor.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74055"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "585a72f1-ffc0-4c32-82fc-0695cbfa6cce",
+      "name": "Revised Detailing Tulsa",
+      "phone": "(918) 998-4901",
+      "category": "Mobile auto detailing",
+      "website": "https://revised-detailing.lovable.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74055"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "20a98561-1bfe-4b31-8fa3-c73d9add8752",
+      "name": "5Star Detailing",
+      "phone": "(918) 559-8868",
+      "category": "Mobile auto detailing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74055"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "2af02294-d5fa-4ac2-8d35-0381b981b05b",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "2 Girls and a bucket",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 612-0858",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://cleaningservices7.godaddysites.com"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "138b31bc-2737-4863-b3ca-722f3bded326",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Integrity Shines Cleaning Service",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 586-0081",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.integrityshines.com/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "3c2a77f0-39bb-419d-bf1d-cf19f79c14b1",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Pristine Cleaning Concepts",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 564-4414",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.pristinecleanok.com/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "83cb10e1-148f-43dd-aad4-a8f10ea5eafa",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Sandstorm Cleaning",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 880-0174",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://sandstormcleaning.net/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "70ea0ff8-13c2-4bed-a845-d85b0197bc88",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Smith's Cleans",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 780-0359",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.smithscleans.com/"
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "d6b2679a-2355-4b7b-a385-8c027eeb04f3",
+      "id": "97cce377-02e2-4774-b9aa-89143d4da2a5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Deep cleaning at your location"
+    },
+    {
+      "business_id": "6dea946d-38c2-40bc-ba21-854170cd3a57",
+      "id": "8acdd91e-8040-4fe7-9ed5-6d7f987c95e8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Deep cleaning at your location"
+    },
+    {
+      "business_id": "c14703dc-0059-4f3b-b0b4-cdb2a174c79d",
+      "id": "d16dbfd0-19fd-4a8e-92b6-77b810dea077",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Deep cleaning at your location"
+    },
+    {
+      "business_id": "29c2425e-45d3-4faa-8205-d8a1624dfec3",
+      "id": "b1f5bc2f-d31d-496b-88df-1a7b8ede3736",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "69774b45-40ee-49f3-8486-0f04952113b2",
+      "id": "25655016-a5fa-4c33-a6e9-d7412aa93180",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "5c67d45f-a1b6-4c06-9f7e-6772181c3c41",
+      "id": "b136b60a-09d6-4290-bc02-a1b690addd78",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "ae13b500-8c34-4e3f-ac35-69c8dff22991",
+      "id": "c0dece17-5744-4868-ad97-6474d7c68716",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "f8c38f2b-1b64-431b-8801-7a8d95323c1d",
+      "id": "cc869f44-e978-4eac-b2a9-c2f028e6be60",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "f0d1c725-8986-431f-9bfe-9d6d919f02e1",
+      "business_id": "679ec802-8299-41fa-bf9c-26053960f5b5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ceb28cdc-541a-43b0-bbc5-4c1efd848b57",
+      "business_id": "4ea5b16f-8cd6-4d36-83c9-2cc319ca8806",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "f0cd476a-957b-475f-b384-7de8beab537c",
+      "business_id": "f0f5626d-9651-46ce-b386-d7c37fbb5056",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "08b2f9da-636b-4d67-bcee-bd9a3b792ad1",
+      "business_id": "655ae10c-be13-49cc-9961-c62bcdd57ce7",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    },
+    {
+      "id": "e95021fd-3910-40e0-8a20-d4ef027bdf13",
+      "business_id": "fa1fb4d2-e27b-4375-8d0b-c514647b6872",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    },
+    {
+      "id": "21ab6572-c931-4119-a99f-a1b71d97e06c",
+      "business_id": "d957ad7b-4577-48b2-979c-2cc8b551dd87",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    },
+    {
+      "id": "88f66a7e-43b9-438e-89c1-a6012f42cdec",
+      "business_id": "174ec75a-ceb8-4df4-b14e-fb40b860af45",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "69bf30b8-07f9-498d-8c66-5c77173b2744",
+      "business_id": "f09ffe8a-721a-4e56-b7e4-a1e61b93b4ed",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c3bd0fb6-1b44-4bee-89f0-a81327c335fe",
+      "business_id": "5a0445d2-bd36-4ae0-a32c-d466a8148bc4",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b9e601f4-055d-4e3b-bc72-a1a7a42afdd7",
+      "business_id": "585a72f1-ffc0-4c32-82fc-0695cbfa6cce",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "553b9427-9d6a-4187-885b-65388d44931a",
+      "business_id": "20a98561-1bfe-4b31-8fa3-c73d9add8752",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "business_id": "2af02294-d5fa-4ac2-8d35-0381b981b05b",
+      "id": "8f7652e6-fb9a-4f66-bffb-f161f56e524c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "138b31bc-2737-4863-b3ca-722f3bded326",
+      "id": "0a15e051-7caf-4fb4-8663-01b402cc3235",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "3c2a77f0-39bb-419d-bf1d-cf19f79c14b1",
+      "id": "d2502c68-199f-462d-a3b7-cdb75339343f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "83cb10e1-148f-43dd-aad4-a8f10ea5eafa",
+      "id": "f8e1c5ec-8b3c-44b3-982c-713876627007",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "70ea0ff8-13c2-4bed-a845-d85b0197bc88",
+      "id": "fe3f6a35-cbe7-4cb1-89af-535163eeba4c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

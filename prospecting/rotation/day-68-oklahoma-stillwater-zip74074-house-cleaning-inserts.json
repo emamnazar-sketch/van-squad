@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "2af02294-d5fa-4ac2-8d35-0381b981b05b",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "2 Girls and a bucket",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 612-0858",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://cleaningservices7.godaddysites.com"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "138b31bc-2737-4863-b3ca-722f3bded326",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Integrity Shines Cleaning Service",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 586-0081",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.integrityshines.com/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "3c2a77f0-39bb-419d-bf1d-cf19f79c14b1",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Pristine Cleaning Concepts",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 564-4414",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.pristinecleanok.com/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "83cb10e1-148f-43dd-aad4-a8f10ea5eafa",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Sandstorm Cleaning",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 880-0174",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://sandstormcleaning.net/"
+    },
+    {
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "70ea0ff8-13c2-4bed-a845-d85b0197bc88",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Smith's Cleans",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 780-0359",
+      "phone_verified": false,
+      "service_zips": [
+        "74074"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.smithscleans.com/"
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "2af02294-d5fa-4ac2-8d35-0381b981b05b",
+      "id": "8f7652e6-fb9a-4f66-bffb-f161f56e524c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "138b31bc-2737-4863-b3ca-722f3bded326",
+      "id": "0a15e051-7caf-4fb4-8663-01b402cc3235",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "3c2a77f0-39bb-419d-bf1d-cf19f79c14b1",
+      "id": "d2502c68-199f-462d-a3b7-cdb75339343f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "83cb10e1-148f-43dd-aad4-a8f10ea5eafa",
+      "id": "f8e1c5ec-8b3c-44b3-982c-713876627007",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "business_id": "70ea0ff8-13c2-4bed-a845-d85b0197bc88",
+      "id": "fe3f6a35-cbe7-4cb1-89af-535163eeba4c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

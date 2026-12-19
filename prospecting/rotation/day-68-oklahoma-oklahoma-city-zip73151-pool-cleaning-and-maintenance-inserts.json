@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "655ae10c-be13-49cc-9961-c62bcdd57ce7",
+      "name": "Spartan Pool & Patio",
+      "phone": "(405) 364-1912",
+      "category": "Pool cleaning & maintenance",
+      "website": "https://www.spartanpoolandpatio.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fa1fb4d2-e27b-4375-8d0b-c514647b6872",
+      "name": "Affordable Pool Solutions",
+      "phone": "(405) 802-1469",
+      "category": "Pool cleaning & maintenance",
+      "website": "http://affordablepoolsolutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d957ad7b-4577-48b2-979c-2cc8b551dd87",
+      "name": "Goodfellas Pool Service",
+      "phone": "(405) 361-5993",
+      "category": "Pool cleaning & maintenance",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73151"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "08b2f9da-636b-4d67-bcee-bd9a3b792ad1",
+      "business_id": "655ae10c-be13-49cc-9961-c62bcdd57ce7",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    },
+    {
+      "id": "e95021fd-3910-40e0-8a20-d4ef027bdf13",
+      "business_id": "fa1fb4d2-e27b-4375-8d0b-c514647b6872",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    },
+    {
+      "id": "21ab6572-c931-4119-a99f-a1b71d97e06c",
+      "business_id": "d957ad7b-4577-48b2-979c-2cc8b551dd87",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pool cleaning & maintenance at your location"
+    }
+  ]
+}

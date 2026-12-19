@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "5f9b644e-f950-4895-a425-8e4d926451c7",
+   "name": "Chase Mobile Auto Detailing",
+   "phone": "(405) 458-4444",
+   "category": "Mobile auto detailing",
+   "website": "https://chasedetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "73165"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "497fbf10-0e9c-4396-a528-979bab13f56a",
+   "name": "Shine Mobile Car Detailing",
+   "phone": "(405) 568-6390",
+   "category": "Mobile auto detailing",
+   "website": "https://shineokc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "73165"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "630bd66a-35c6-41fc-ab91-6e2948ed9608",
+   "name": "Mirage Mobile Detailing",
+   "phone": "(405) 738-7852",
+   "category": "Mobile auto detailing",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "73165"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c39a9f11-90c1-420c-92ce-20f34c10fe4d",
+   "name": "TCG Detail Services",
+   "phone": "(405) 881-3035",
+   "category": "Mobile auto detailing",
+   "website": "https://tcgdetails.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "73165"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "89bf8690-3dc3-44a7-93a4-7e96b83234f7",
+   "business_id": "5f9b644e-f950-4895-a425-8e4d926451c7",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "5427e294-a180-4d6c-b0e7-d7d65ac3582f",
+   "business_id": "497fbf10-0e9c-4396-a528-979bab13f56a",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "83b2225e-5bc2-4a2f-82a3-b6db2f2ddb70",
+   "business_id": "630bd66a-35c6-41fc-ab91-6e2948ed9608",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "246a6f36-a695-4ea7-b677-eb4237f4fa27",
+   "business_id": "c39a9f11-90c1-420c-92ce-20f34c10fe4d",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

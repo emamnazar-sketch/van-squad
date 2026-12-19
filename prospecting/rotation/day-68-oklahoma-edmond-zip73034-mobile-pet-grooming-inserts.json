@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "52eddb31-81d1-4ba6-856b-a9f0935a9425",
+      "name": "Wag-A-Long Mobile Pet Salon and Spa",
+      "phone": "(405) 888-1254",
+      "category": "Mobile pet grooming",
+      "website": "http://wagalongmobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bc974007-e650-4aad-90b3-f293f8aefacf",
+      "name": "Shine and Design Mobile Grooming",
+      "phone": "(405) 827-2117",
+      "category": "Mobile pet grooming",
+      "website": "https://shineanddesignmobile.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "47afd9b4-1c14-47b4-b319-989b1acb72f4",
+      "name": "Black Tie Mobile Pet Spa",
+      "phone": "(405) 474-2626",
+      "category": "Mobile pet grooming",
+      "website": "https://blacktiemobilepetspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f80897c9-9e50-4304-a332-ee74972e3339",
+      "business_id": "52eddb31-81d1-4ba6-856b-a9f0935a9425",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "cf121c74-6828-4291-a1dd-35d5877046ce",
+      "business_id": "bc974007-e650-4aad-90b3-f293f8aefacf",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "2d00eaa6-8a30-4246-90e4-530eb4a564d1",
+      "business_id": "47afd9b4-1c14-47b4-b319-989b1acb72f4",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    }
+  ]
+}

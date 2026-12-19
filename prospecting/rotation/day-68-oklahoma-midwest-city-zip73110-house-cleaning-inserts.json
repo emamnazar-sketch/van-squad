@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "5ab3fdc8-211c-4b78-99f2-b1b0f7e1990e",
+      "name": "405 Cleaning Solutions",
+      "phone": "(405) 816-9761",
+      "category": "House cleaning",
+      "website": "https://www.405agents.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "91947bf7-56ce-44db-ba30-365d7adf7f81",
+      "name": "Suds In The Bucket",
+      "phone": "(405) 863-1244",
+      "category": "House cleaning",
+      "website": "http://www.sudsinthebucketokc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e47bc1cc-8bf1-435e-922f-fc2f5ad400c4",
+      "name": "Dirty Deeds House Cleaning Service",
+      "phone": "(405) 568-9815",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "bfefb8de-548e-4c0f-bddd-09f8e06741fa",
+      "business_id": "5ab3fdc8-211c-4b78-99f2-b1b0f7e1990e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9634ec81-fc7c-4fa9-ac8d-a8c5fef3cd4c",
+      "business_id": "91947bf7-56ce-44db-ba30-365d7adf7f81",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9d41e1cc-5e6a-44b9-8e27-684590b38859",
+      "business_id": "e47bc1cc-8bf1-435e-922f-fc2f5ad400c4",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

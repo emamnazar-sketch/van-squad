@@ -305,8 +305,8 @@
   "metroSlug": "oklahoma-city",
   "category": "Deep cleaning",
   "categorySlug": "deep-cleaning",
-  "count": 4,
-  "zips": 1,
+  "count": 7,
+  "zips": 7,
   "blog": "how-much-does-deep-cleaning-cost-in-oklahoma-city"
  },
  {
@@ -1455,8 +1455,8 @@
   "metroSlug": "oklahoma-city",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 13,
-  "zips": 2,
+  "count": 22,
+  "zips": 4,
   "blog": "how-much-does-a-handyman-cost-in-oklahoma-city"
  },
  {
@@ -1755,8 +1755,8 @@
   "metroSlug": "tulsa",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": "how-much-does-a-handyman-cost-in-tulsa"
  },
  {
@@ -1877,7 +1877,7 @@
   "categorySlug": "house-cleaning",
   "count": 29,
   "zips": 11,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-atlanta"
  },
  {
   "url": "https://vansquads.com/house-cleaning/augusta/",
@@ -3005,8 +3005,8 @@
   "metroSlug": "oklahoma-city",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 15,
-  "zips": 3,
+  "count": 22,
+  "zips": 27,
   "blog": "how-much-does-house-cleaning-cost-in-oklahoma-city"
  },
  {
@@ -3365,8 +3365,8 @@
   "metroSlug": "tulsa",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
-  "zips": 5,
+  "count": 22,
+  "zips": 10,
   "blog": "how-much-does-house-cleaning-cost-in-tulsa"
  },
  {
@@ -3547,7 +3547,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 15,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-atlanta"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/austin/",
@@ -4265,8 +4265,8 @@
   "metroSlug": "oklahoma-city",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 13,
-  "zips": 2,
+  "count": 22,
+  "zips": 4,
   "blog": "how-much-does-mobile-car-detailing-cost-in-oklahoma-city"
  },
  {
@@ -4515,8 +4515,8 @@
   "metroSlug": "tulsa",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": "how-much-does-mobile-car-detailing-cost-in-tulsa"
  },
  {
@@ -4945,7 +4945,7 @@
   "metroSlug": "oklahoma-city",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 6,
+  "count": 9,
   "zips": 6,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-oklahoma-city"
  },
@@ -5385,8 +5385,8 @@
   "metroSlug": "oklahoma-city",
   "category": "Pool cleaning & maintenance",
   "categorySlug": "pool-cleaning-maintenance",
-  "count": 12,
-  "zips": 7,
+  "count": 15,
+  "zips": 8,
   "blog": "how-much-does-pool-cleaning-cost-in-oklahoma-city"
  },
  {
@@ -5537,7 +5537,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 11,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-atlanta"
  },
  {
   "url": "https://vansquads.com/pressure-washing/austin/",
@@ -5985,8 +5985,8 @@
   "metroSlug": "oklahoma-city",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 5,
-  "zips": 1,
+  "count": 8,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-oklahoma-city"
  },
  {
@@ -6165,8 +6165,8 @@
   "metroSlug": "tulsa",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": "how-much-does-pressure-washing-cost-in-tulsa"
  },
  {

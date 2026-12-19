@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "29c2425e-45d3-4faa-8205-d8a1624dfec3",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Absolute Power Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 810-6767",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://www.absolutepowerwashing.com/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "69774b45-40ee-49f3-8486-0f04952113b2",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Hurricane Power Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 925-2750",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.hpwtulsa.com/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "5c67d45f-a1b6-4c06-9f7e-6772181c3c41",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "All-Home Exteriors",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 521-0439",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": ""
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "ae13b500-8c34-4e3f-ac35-69c8dff22991",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "A Perfect Clean",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 872-0783",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://aperfectclean.net/"
+    },
+    {
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "f8c38f2b-1b64-431b-8801-7a8d95323c1d",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Oklahoma ProWash Window Cleaning and Pressure Washing",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(918) 994-2004",
+      "phone_verified": false,
+      "service_zips": [
+        "74037"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://okprowash.com/"
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "29c2425e-45d3-4faa-8205-d8a1624dfec3",
+      "id": "b1f5bc2f-d31d-496b-88df-1a7b8ede3736",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "69774b45-40ee-49f3-8486-0f04952113b2",
+      "id": "25655016-a5fa-4c33-a6e9-d7412aa93180",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "5c67d45f-a1b6-4c06-9f7e-6772181c3c41",
+      "id": "b136b60a-09d6-4290-bc02-a1b690addd78",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "ae13b500-8c34-4e3f-ac35-69c8dff22991",
+      "id": "c0dece17-5744-4868-ad97-6474d7c68716",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "business_id": "f8c38f2b-1b64-431b-8801-7a8d95323c1d",
+      "id": "cc869f44-e978-4eac-b2a9-c2f028e6be60",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

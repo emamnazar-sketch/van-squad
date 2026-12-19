@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "679ec802-8299-41fa-bf9c-26053960f5b5",
+      "name": "Kingdom Keepers Cleaning",
+      "phone": "(580) 595-9515",
+      "category": "House cleaning",
+      "website": "https://kingdomkeeperscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4ea5b16f-8cd6-4d36-83c9-2cc319ca8806",
+      "name": "Merry Maids of Lawton",
+      "phone": "(580) 217-2290",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-lawton-ok",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505",
+        "73501"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f0f5626d-9651-46ce-b386-d7c37fbb5056",
+      "name": "Lawton Cleaning Services",
+      "phone": "(580) 583-6262",
+      "category": "House cleaning",
+      "website": "https://www.lawtoncleaningservices.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73505"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f0d1c725-8986-431f-9bfe-9d6d919f02e1",
+      "business_id": "679ec802-8299-41fa-bf9c-26053960f5b5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ceb28cdc-541a-43b0-bbc5-4c1efd848b57",
+      "business_id": "4ea5b16f-8cd6-4d36-83c9-2cc319ca8806",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "f0cd476a-957b-475f-b384-7de8beab537c",
+      "business_id": "f0f5626d-9651-46ce-b386-d7c37fbb5056",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

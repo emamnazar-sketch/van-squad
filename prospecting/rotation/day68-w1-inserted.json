@@ -1,0 +1,563 @@
+{
+  "businesses": [
+    {
+      "id": "52eddb31-81d1-4ba6-856b-a9f0935a9425",
+      "name": "Wag-A-Long Mobile Pet Salon and Spa",
+      "phone": "(405) 888-1254",
+      "category": "Mobile pet grooming",
+      "website": "http://wagalongmobilegrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bc974007-e650-4aad-90b3-f293f8aefacf",
+      "name": "Shine and Design Mobile Grooming",
+      "phone": "(405) 827-2117",
+      "category": "Mobile pet grooming",
+      "website": "https://shineanddesignmobile.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "47afd9b4-1c14-47b4-b319-989b1acb72f4",
+      "name": "Black Tie Mobile Pet Spa",
+      "phone": "(405) 474-2626",
+      "category": "Mobile pet grooming",
+      "website": "https://blacktiemobilepetspa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73034"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5ab3fdc8-211c-4b78-99f2-b1b0f7e1990e",
+      "name": "405 Cleaning Solutions",
+      "phone": "(405) 816-9761",
+      "category": "House cleaning",
+      "website": "https://www.405agents.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110",
+        "73069"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "91947bf7-56ce-44db-ba30-365d7adf7f81",
+      "name": "Suds In The Bucket",
+      "phone": "(405) 863-1244",
+      "category": "House cleaning",
+      "website": "http://www.sudsinthebucketokc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e47bc1cc-8bf1-435e-922f-fc2f5ad400c4",
+      "name": "Dirty Deeds House Cleaning Service",
+      "phone": "(405) 568-9815",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73110"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c067071c-c0de-4cad-8a96-33dcb55f4ebb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Reflections Cleaning and Maintenance LLC",
+      "category": "House cleaning",
+      "phone": "(918) 330-8132",
+      "website": "https://reflectionscleaningok.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "73069",
+        "73108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "323830ac-bb1b-40f1-9753-6d8f6f2e9a44",
+      "name": "Merry Maids of Oklahoma City",
+      "phone": "(405) 993-3378",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-oklahoma-city-ok",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73108"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "17e5c190-5ef7-4cf9-8ff6-f21a0205521f",
+      "name": "The Cleaning Authority - Oklahoma City",
+      "phone": "(405) 622-8303",
+      "category": "House cleaning",
+      "website": "https://www.thecleaningauthority.com/oklahomacity",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73003",
+        "73008",
+        "73012",
+        "73013",
+        "73025",
+        "73034",
+        "73099",
+        "73103",
+        "73106",
+        "73107",
+        "73108",
+        "73112",
+        "73116",
+        "73118",
+        "73119",
+        "73120",
+        "73122",
+        "73127",
+        "73128",
+        "73132",
+        "73134",
+        "73142",
+        "73162",
+        "73179"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "602b01bc-c5c0-4760-88c1-1ede55a185f3",
+      "name": "Hive Helper",
+      "phone": "(405) 586-4483",
+      "category": "House cleaning",
+      "website": "https://www.yourhivehelper.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73108"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "39717a2a-2433-4e92-8129-4d992cbec251",
+      "name": "ARC Mobile Detailing",
+      "phone": "(405) 833-6121",
+      "category": "Mobile auto detailing",
+      "website": "https://arcmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "498b5494-106d-4eab-9254-deb063c1f600",
+      "name": "Pristine Touch",
+      "phone": "(405) 414-9802",
+      "category": "Mobile auto detailing",
+      "website": "https://pristinetouchco.lovable.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "87384d45-c679-415d-9dd3-d1fed7405dc2",
+      "name": "CR Mobile Detailing",
+      "phone": "(405) 651-2805",
+      "category": "Mobile auto detailing",
+      "website": "https://crmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "21650fd4-8e41-42f2-a91e-75c0324e6a89",
+      "name": "Showroom Detailing",
+      "phone": "(405) 496-5988",
+      "category": "Mobile auto detailing",
+      "website": "https://www.showroomdetailingokc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9fd19d43-9635-4084-b805-0604fed3066f",
+      "name": "D&D Auto Detailing",
+      "phone": "(405) 802-2553",
+      "category": "Mobile auto detailing",
+      "website": "https://dd-mobile-auto-boat-detailing.square.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "83f3ef12-c932-4a3d-b958-c47c3d30fe29",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Bowman Sales and Services",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 628-4005",
+      "phone_verified": false,
+      "service_zips": [
+        "73129"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "http://bowmansalesandserviceshandyman.com/"
+    },
+    {
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "17eb9c87-376c-4d10-9d2d-f3225c830c99",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Allegiant Remodeling",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 923-6494",
+      "phone_verified": false,
+      "service_zips": [
+        "73129"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://allegiantremodeling.com/"
+    },
+    {
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "75d81d25-28d5-487c-be10-262a26513405",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Mr. Handyman of S. Oklahoma City and Norman",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 276-5332",
+      "phone_verified": false,
+      "service_zips": [
+        "73129"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://www.mrhandyman.com/s-oklahoma-city-norman/"
+    },
+    {
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "email_verified": false,
+      "id": "bfab36b1-b1c4-4731-b632-4277aa0c7587",
+      "is_sample": false,
+      "logo_url": "",
+      "name": "Wade's Custom Construction Co.",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "phone": "(405) 659-8526",
+      "phone_verified": false,
+      "service_zips": [
+        "73129"
+      ],
+      "status": "active",
+      "travel_fee": 0,
+      "travel_radius_miles": 25,
+      "verified": false,
+      "website": "https://wadecustomconstructionllc.com/"
+    }
+  ],
+  "listings": [
+    {
+      "id": "f80897c9-9e50-4304-a332-ee74972e3339",
+      "business_id": "52eddb31-81d1-4ba6-856b-a9f0935a9425",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "cf121c74-6828-4291-a1dd-35d5877046ce",
+      "business_id": "bc974007-e650-4aad-90b3-f293f8aefacf",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "2d00eaa6-8a30-4246-90e4-530eb4a564d1",
+      "business_id": "47afd9b4-1c14-47b4-b319-989b1acb72f4",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Mobile pet grooming at your location"
+    },
+    {
+      "id": "bfefb8de-548e-4c0f-bddd-09f8e06741fa",
+      "business_id": "5ab3fdc8-211c-4b78-99f2-b1b0f7e1990e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9634ec81-fc7c-4fa9-ac8d-a8c5fef3cd4c",
+      "business_id": "91947bf7-56ce-44db-ba30-365d7adf7f81",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9d41e1cc-5e6a-44b9-8e27-684590b38859",
+      "business_id": "e47bc1cc-8bf1-435e-922f-fc2f5ad400c4",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "dc99afc1-3f04-4686-8d95-f69103ee3861",
+      "business_id": "c067071c-c0de-4cad-8a96-33dcb55f4ebb",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false,
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "46fb4d23-ab80-47f7-9484-b15c830f61de",
+      "business_id": "323830ac-bb1b-40f1-9753-6d8f6f2e9a44",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9ec4ef65-50c9-474e-b285-800e7ab171fb",
+      "business_id": "17e5c190-5ef7-4cf9-8ff6-f21a0205521f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fc41a73f-7c22-4e17-822f-f80eb9bdc1ab",
+      "business_id": "602b01bc-c5c0-4760-88c1-1ede55a185f3",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1f990f7c-d21b-4dae-9576-2c3b8b02a704",
+      "business_id": "39717a2a-2433-4e92-8129-4d992cbec251",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8e409405-6594-4aec-8a76-7ab171db7a97",
+      "business_id": "498b5494-106d-4eab-9254-deb063c1f600",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "758945f7-edbf-490d-9bf6-bb2c2a1ae0ec",
+      "business_id": "87384d45-c679-415d-9dd3-d1fed7405dc2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cb05729c-4d51-405d-87c8-f43f4e55e355",
+      "business_id": "21650fd4-8e41-42f2-a91e-75c0324e6a89",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8c9fde10-7642-4558-a0e6-42a47161c37e",
+      "business_id": "9fd19d43-9635-4084-b805-0604fed3066f",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "business_id": "83f3ef12-c932-4a3d-b958-c47c3d30fe29",
+      "id": "6d1b7d49-474e-4607-822b-f765c96b61fc",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "business_id": "17eb9c87-376c-4d10-9d2d-f3225c830c99",
+      "id": "3a70ca10-2f48-4e67-bcf6-369804c4b724",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "business_id": "75d81d25-28d5-487c-be10-262a26513405",
+      "id": "dd8959c6-7eae-44d3-8892-17b876db2c44",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "business_id": "bfab36b1-b1c4-4731-b632-4277aa0c7587",
+      "id": "9ce06ce3-a662-4e6c-bcef-6879e21b911b",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}

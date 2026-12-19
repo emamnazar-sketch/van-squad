@@ -1,0 +1,62 @@
+{
+ "businesses": [
+  {
+   "id": "3ce5d546-5d21-4619-bc40-3babfbcc5a78",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "405 Cleaning Solutions",
+   "category": "House cleaning",
+   "phone": "(405) 816-9761",
+   "website": "https://www.405agents.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "73069"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "c067071c-c0de-4cad-8a96-33dcb55f4ebb",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Reflections Cleaning and Maintenance LLC",
+   "category": "House cleaning",
+   "phone": "(918) 330-8132",
+   "website": "https://reflectionscleaningok.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "73069"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "7c1f96fa-6719-4e71-8017-98a5b3a1bb58",
+   "business_id": "3ce5d546-5d21-4619-bc40-3babfbcc5a78",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  },
+  {
+   "id": "dc99afc1-3f04-4686-8d95-f69103ee3861",
+   "business_id": "c067071c-c0de-4cad-8a96-33dcb55f4ebb",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false,
+   "title": "House cleaning at your location"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "businesses": [
+    {
+      "id": "323830ac-bb1b-40f1-9753-6d8f6f2e9a44",
+      "name": "Merry Maids of Oklahoma City",
+      "phone": "(405) 993-3378",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-oklahoma-city-ok",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73108"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "17e5c190-5ef7-4cf9-8ff6-f21a0205521f",
+      "name": "The Cleaning Authority - Oklahoma City",
+      "phone": "(405) 622-8303",
+      "category": "House cleaning",
+      "website": "https://www.thecleaningauthority.com/oklahomacity",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73003",
+        "73008",
+        "73012",
+        "73013",
+        "73025",
+        "73034",
+        "73099",
+        "73103",
+        "73106",
+        "73107",
+        "73108",
+        "73112",
+        "73116",
+        "73118",
+        "73119",
+        "73120",
+        "73122",
+        "73127",
+        "73128",
+        "73132",
+        "73134",
+        "73142",
+        "73162",
+        "73179"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8410e71c-9efa-4e7d-bbe7-50c45ad5496a",
+      "name": "Reflections Cleaning and Maintenance LLC",
+      "phone": "(918) 330-8132",
+      "category": "House cleaning",
+      "website": "https://reflectionscleaningok.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73108"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "602b01bc-c5c0-4760-88c1-1ede55a185f3",
+      "name": "Hive Helper",
+      "phone": "(405) 586-4483",
+      "category": "House cleaning",
+      "website": "https://www.yourhivehelper.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73108"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "46fb4d23-ab80-47f7-9484-b15c830f61de",
+      "business_id": "323830ac-bb1b-40f1-9753-6d8f6f2e9a44",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "9ec4ef65-50c9-474e-b285-800e7ab171fb",
+      "business_id": "17e5c190-5ef7-4cf9-8ff6-f21a0205521f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "41f4c6d5-2cb3-4492-9443-6b929de558ab",
+      "business_id": "8410e71c-9efa-4e7d-bbe7-50c45ad5496a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fc41a73f-7c22-4e17-822f-f80eb9bdc1ab",
+      "business_id": "602b01bc-c5c0-4760-88c1-1ede55a185f3",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

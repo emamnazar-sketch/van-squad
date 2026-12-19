@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "id": "174ec75a-ceb8-4df4-b14e-fb40b860af45",
+   "name": "Elite Detailing 918 LLC",
+   "phone": "(918) 805-9789",
+   "category": "Mobile auto detailing",
+   "website": "http://elitedetailing918.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "74055"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "f09ffe8a-721a-4e56-b7e4-a1e61b93b4ed",
+   "name": "Dom's Details",
+   "phone": "(918) 973-0968",
+   "category": "Mobile auto detailing",
+   "website": "https://domsdetails.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "74055"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "5a0445d2-bd36-4ae0-a32c-d466a8148bc4",
+   "name": "The D Taylor",
+   "phone": "(918) 960-4302",
+   "category": "Mobile auto detailing",
+   "website": "http://thedtaylor.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "74055"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "585a72f1-ffc0-4c32-82fc-0695cbfa6cce",
+   "name": "Revised Detailing Tulsa",
+   "phone": "(918) 998-4901",
+   "category": "Mobile auto detailing",
+   "website": "https://revised-detailing.lovable.app/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "74055"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "20a98561-1bfe-4b31-8fa3-c73d9add8752",
+   "name": "5Star Detailing",
+   "phone": "(918) 559-8868",
+   "category": "Mobile auto detailing",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "74055"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "88f66a7e-43b9-438e-89c1-a6012f42cdec",
+   "business_id": "174ec75a-ceb8-4df4-b14e-fb40b860af45",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "69bf30b8-07f9-498d-8c66-5c77173b2744",
+   "business_id": "f09ffe8a-721a-4e56-b7e4-a1e61b93b4ed",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "c3bd0fb6-1b44-4bee-89f0-a81327c335fe",
+   "business_id": "5a0445d2-bd36-4ae0-a32c-d466a8148bc4",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "b9e601f4-055d-4e3b-bc72-a1a7a42afdd7",
+   "business_id": "585a72f1-ffc0-4c32-82fc-0695cbfa6cce",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "553b9427-9d6a-4187-885b-65388d44931a",
+   "business_id": "20a98561-1bfe-4b31-8fa3-c73d9add8752",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

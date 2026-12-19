@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "18fad4d0-97a5-4926-a046-c0719c235d79",
+      "name": "Adams & Son Fence & Handyman Service LLC",
+      "phone": "(405) 882-3038",
+      "category": "Handyman",
+      "website": "https://handy-adams.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73099"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ec36b3ad-01fa-4c73-9fcd-3ec429ee51fc",
+      "name": "Mr. Handyman of West Oklahoma City",
+      "phone": "(405) 494-0945",
+      "category": "Handyman",
+      "website": "https://www.mrhandyman.com/west-oklahoma-city/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73099"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "00f42d59-8e17-4b62-bf7d-230bf8ea1f35",
+      "name": "Man of the House OKC",
+      "phone": "(405) 816-1748",
+      "category": "Handyman",
+      "website": "https://www.manofthehouseokc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73099"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "612a27a9-d2a5-487f-880e-4e7b87ab81d7",
+      "name": "Elite Property Maintenance",
+      "phone": "(405) 921-7032",
+      "category": "Handyman",
+      "website": "https://myelitepropertymaintenance.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73099"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b67645bd-9e60-490d-b0f0-a851ed7ba3b9",
+      "name": "LEVEL Handyman & Remodeling",
+      "phone": "(405) 886-9090",
+      "category": "Handyman",
+      "website": "https://levelhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "73099"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "79739781-f372-4f2a-ad51-2dc38c92909b",
+      "business_id": "18fad4d0-97a5-4926-a046-c0719c235d79",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "dd1e5750-e503-41fd-ad62-cc073bfabca7",
+      "business_id": "ec36b3ad-01fa-4c73-9fcd-3ec429ee51fc",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "106e0499-2db4-475c-a435-d374b2c934a5",
+      "business_id": "00f42d59-8e17-4b62-bf7d-230bf8ea1f35",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "d0beb1c6-cd95-4007-8a3b-d549b015149c",
+      "business_id": "612a27a9-d2a5-487f-880e-4e7b87ab81d7",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "ed45ea18-24b6-4517-b316-3c8e1dfa976d",
+      "business_id": "b67645bd-9e60-490d-b0f0-a851ed7ba3b9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "631eaeeb-94a1-4f95-9486-06d7bc13776a",
+      "name": "Tulsa Executive Cleaning",
+      "phone": "(918) 814-3004",
+      "category": "House cleaning",
+      "website": "https://tulsaexecutivecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7f695a79-6916-4524-bb31-c29d9d270de6",
+      "name": "918 Cleaners",
+      "phone": "(918) 933-9339",
+      "category": "House cleaning",
+      "website": "https://918cleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011",
+        "74012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a0de9589-16eb-4daa-ad28-6b97c21ba31e",
+      "name": "Katie's Peachy Clean",
+      "phone": "(918) 640-3019",
+      "category": "House cleaning",
+      "website": "https://www.peachycleantulsa.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011",
+        "74012"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "982639ba-f3da-4802-ab62-b5eb1837cdde",
+      "name": "Maid Brigade of Tulsa",
+      "phone": "(918) 259-0031",
+      "category": "House cleaning",
+      "website": "https://tulsa.maidbrigade.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fc8584a1-664c-43e0-bb22-ac00db4ffde9",
+      "name": "Merry Maids of Tulsa",
+      "phone": "(918) 676-8208",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-broken-arrow-ok",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a9c0a1e3-7332-41be-873f-cb356b2985ae",
+      "name": "MaidPro Tulsa",
+      "phone": "(918) 270-2800",
+      "category": "House cleaning",
+      "website": "https://www.maidpro.com/tulsa/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "74011"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c12e9957-825e-4134-8568-299b3a460f5c",
+      "business_id": "631eaeeb-94a1-4f95-9486-06d7bc13776a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "006d155b-846e-4767-9cef-1f662a4a010d",
+      "business_id": "7f695a79-6916-4524-bb31-c29d9d270de6",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "3fffd6d0-eb55-4613-b0f4-fd80e4de691b",
+      "business_id": "a0de9589-16eb-4daa-ad28-6b97c21ba31e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "5543ed0b-51b7-47e3-a193-2ca1af3715e5",
+      "business_id": "982639ba-f3da-4802-ab62-b5eb1837cdde",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "bdc32b92-b8c7-4011-99d6-72abd06e2127",
+      "business_id": "fc8584a1-664c-43e0-bb22-ac00db4ffde9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "7089013e-25d8-475b-bd04-bdd52c54f8dd",
+      "business_id": "a9c0a1e3-7332-41be-873f-cb356b2985ae",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

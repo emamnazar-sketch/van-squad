@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "category": "Handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "65710cc2-960f-450b-b060-4e03d9a6f5a7",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Do It 4 Me Guy",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(918) 946-7161",
+   "phone_verified": false,
+   "service_zips": [
+    "74146"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.doit4meguy.com/"
+  },
+  {
+   "category": "Handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "7dbd9efa-7cb5-40ec-a844-1ff380901531",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Handyman of Tulsa",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(918) 234-7209",
+   "phone_verified": false,
+   "service_zips": [
+    "74146"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.handymanoftulsa.com"
+  },
+  {
+   "category": "Handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "4621624b-4cf1-4b52-a976-4504ac42e261",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Tulsa Toolman",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(918) 200-9842",
+   "phone_verified": false,
+   "service_zips": [
+    "74146"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.tulsatoolman.com"
+  },
+  {
+   "category": "Handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "9efeba37-99db-4712-8b06-43b63344424e",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Brad of all trades",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(918) 900-1345",
+   "phone_verified": false,
+   "service_zips": [
+    "74146"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "http://bradalltrades.com/"
+  },
+  {
+   "category": "Handyman",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "9b98e3d0-5071-448b-a403-42645a897e41",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Extreme Handyman LLC",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(918) 928-2321",
+   "phone_verified": false,
+   "service_zips": [
+    "74146"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.extreme-handyman-llc.com/"
+  }
+ ],
+ "listings": [
+  {
+   "business_id": "65710cc2-960f-450b-b060-4e03d9a6f5a7",
+   "id": "8da75338-6524-4781-8f89-9c73d5632585",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Handyman at your location"
+  },
+  {
+   "business_id": "7dbd9efa-7cb5-40ec-a844-1ff380901531",
+   "id": "b1dcf9cb-7fb0-4765-87e2-791a95545c64",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Handyman at your location"
+  },
+  {
+   "business_id": "4621624b-4cf1-4b52-a976-4504ac42e261",
+   "id": "b9039462-524d-4803-83a2-ab47e6904c04",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Handyman at your location"
+  },
+  {
+   "business_id": "9efeba37-99db-4712-8b06-43b63344424e",
+   "id": "fb581efc-dde1-48fa-87d2-7dfe457fb020",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Handyman at your location"
+  },
+  {
+   "business_id": "9b98e3d0-5071-448b-a403-42645a897e41",
+   "id": "79d284e2-6c84-4aab-a982-9a67187c2a86",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Handyman at your location"
+  }
+ ]
+}
