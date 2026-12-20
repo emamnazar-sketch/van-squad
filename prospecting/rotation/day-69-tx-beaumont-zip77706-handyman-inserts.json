@@ -1,0 +1,148 @@
+{
+  "businesses": [
+    {
+      "id": "7cdd536c-6098-4c4f-8778-62971a542c8a",
+      "name": "JACE Handyman Services",
+      "phone": "(409) 937-0836",
+      "category": "Handyman",
+      "website": "https://jacehandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "77706"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1e8d18af-5878-484d-9236-8157aaa66884",
+      "name": "Davis Handyman Service",
+      "phone": "(409) 550-5969",
+      "category": "Handyman",
+      "website": "https://davishandymanservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "77706",
+        "77713"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "417eba4f-9ced-4a23-90f8-a5d7bfd27552",
+      "name": "CW's Handyman Services",
+      "phone": "(409) 679-5030",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "77706"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4a7acb98-2865-43c5-8fc5-1b42cd744a20",
+      "name": "BRT Home Repair",
+      "phone": "(409) 350-8937",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "77706",
+        "77707"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "43a05d0c-7790-4de8-bdcc-f54ed22ecc09",
+      "name": "Rope'em Repairs",
+      "phone": "(409) 444-9990",
+      "category": "Handyman",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "77706"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "8197cb66-8b4e-464f-9214-44715913b1ae",
+      "business_id": "7cdd536c-6098-4c4f-8778-62971a542c8a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "b418041a-0d8f-4708-a973-78666619e907",
+      "business_id": "1e8d18af-5878-484d-9236-8157aaa66884",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "c58f2406-7dd9-40bb-b78d-9f5f2b7222d6",
+      "business_id": "417eba4f-9ced-4a23-90f8-a5d7bfd27552",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "008622c1-e358-46bd-843d-483735f762fa",
+      "business_id": "4a7acb98-2865-43c5-8fc5-1b42cd744a20",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "95355b1d-1243-4e04-a7ce-b1134016baff",
+      "business_id": "43a05d0c-7790-4de8-bdcc-f54ed22ecc09",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "businesses": [
+    {
+      "id": "4e4a8c1b-e35b-45c6-82b6-ca24f4fd5f8c",
+      "name": "El Paso Home Hero",
+      "phone": "(915) 525-7299",
+      "category": "Handyman",
+      "website": "https://ephomehero.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ab496a34-3680-4165-b1f4-237f3f9cae10",
+      "name": "D Handymen LLC",
+      "phone": "(915) 257-4921",
+      "category": "Handyman",
+      "website": "https://www.dhandymenllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bddccaae-9465-473a-a68b-d19d2a5d20db",
+      "name": "Todo Construction EP",
+      "phone": "(915) 300-3286",
+      "category": "Handyman",
+      "website": "https://todoconstructionep.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938",
+        "79936"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "eee70374-004a-486d-b842-043b156d8c98",
+      "name": "El Paso Handyman",
+      "phone": "(915) 300-5436",
+      "category": "Handyman",
+      "website": "https://www.epfacilitymaintenance.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938",
+        "79905"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ceaa491e-9276-4ed3-9319-656da01c0663",
+      "name": "JC Home Repair & Remodel",
+      "phone": "(915) 801-9366",
+      "category": "Handyman",
+      "website": "https://jchomehelp.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938",
+        "79925"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a3835a94-c68d-4a6d-9fe9-e8e2076c7657",
+      "name": "Castro Brothers Solutions LLC",
+      "phone": "(915) 265-0916",
+      "category": "Handyman",
+      "website": "https://castrobrotherssolutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79938"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "621302e4-739e-4054-a68e-86ababde9151",
+      "business_id": "4e4a8c1b-e35b-45c6-82b6-ca24f4fd5f8c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "6e8c3d1c-7de9-4764-9023-7d949583a873",
+      "business_id": "ab496a34-3680-4165-b1f4-237f3f9cae10",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "85a03488-0a4f-416a-9bb7-e94c6238490c",
+      "business_id": "bddccaae-9465-473a-a68b-d19d2a5d20db",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a141d545-8aee-41dc-8d76-bd647f480917",
+      "business_id": "eee70374-004a-486d-b842-043b156d8c98",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "987d4950-9b3a-4584-93a2-3c314f347eb0",
+      "business_id": "ceaa491e-9276-4ed3-9319-656da01c0663",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "e2993de6-c487-487e-8703-0ed3b154f7d1",
+      "business_id": "a3835a94-c68d-4a6d-9fe9-e8e2076c7657",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}

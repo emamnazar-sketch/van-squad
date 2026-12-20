@@ -1,0 +1,204 @@
+{
+  "businesses": [
+    {
+      "id": "0ee03ad7-c366-4da8-9e5f-8d0be74819d9",
+      "name": "Brazos Cleaning Services",
+      "phone": "(254) 412-4508",
+      "category": "House cleaning",
+      "website": "https://www.brazoscleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "589baaa6-3691-4b92-98cd-01c76fa22e7e",
+      "name": "Sparkling Homes and Offices",
+      "phone": "(254) 366-3695",
+      "category": "House cleaning",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a4dbcc67-1e7b-49b7-bd63-6785a1d03617",
+      "name": "Sally's Maid Service",
+      "phone": "(254) 262-0800",
+      "category": "House cleaning",
+      "website": "https://sallysmaidservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "50e66a1f-6c9d-4972-ac32-2e548918bfbe",
+      "name": "English Maids",
+      "phone": "(254) 235-6373",
+      "category": "House cleaning",
+      "website": "http://www.englishmaids.biz/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712",
+        "76706"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "88a6afd0-216d-459a-8fdc-79002b74a755",
+      "name": "Merry Maids of Waco",
+      "phone": "(254) 330-8843",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-waco-tx",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712",
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "96b18c9e-8322-41cb-88c3-e5ae2f919f4a",
+      "name": "Molly Maid of Greater Waco",
+      "phone": "(254) 708-0829",
+      "category": "House cleaning",
+      "website": "https://www.mollymaid.com/locations/greater-waco/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "010d032c-60bc-4740-b5e0-93b8950a641b",
+      "name": "Maid My Home - McLennan County",
+      "phone": "(254) 452-5484",
+      "category": "House cleaning",
+      "website": "https://www.maidmyhome.com/franchises/mclennan-county",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76712"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "0cf43291-8d89-436a-b960-c31c84aa80df",
+      "business_id": "0ee03ad7-c366-4da8-9e5f-8d0be74819d9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "71186db1-2884-4896-998d-681124a17de5",
+      "business_id": "589baaa6-3691-4b92-98cd-01c76fa22e7e",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1c95d18a-0481-413d-b305-ced3d8008f60",
+      "business_id": "a4dbcc67-1e7b-49b7-bd63-6785a1d03617",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "f4205683-e828-4aac-aed9-c02f939b776f",
+      "business_id": "50e66a1f-6c9d-4972-ac32-2e548918bfbe",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "84ea1e9b-7798-40a7-8276-6e0fd98e00b5",
+      "business_id": "88a6afd0-216d-459a-8fdc-79002b74a755",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "89eefc19-8d9e-47bc-ba06-f49de431ab7f",
+      "business_id": "96b18c9e-8322-41cb-88c3-e5ae2f919f4a",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "37f1b3f1-8340-4d81-acd0-b771728034e9",
+      "business_id": "010d032c-60bc-4740-b5e0-93b8950a641b",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

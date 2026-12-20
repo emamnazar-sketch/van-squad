@@ -1,0 +1,179 @@
+{
+  "businesses": [
+    {
+      "id": "22df479e-61d1-4e9e-baad-8b76f31bf5ff",
+      "name": "Tidy Pro Cleaning",
+      "phone": "(956) 314-0247",
+      "category": "House cleaning",
+      "website": "https://tidyprocleaningrgv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ef5ed4ec-4f7f-4cbc-b89d-c798115b86e5",
+      "name": "Michelle Cleaning Services",
+      "phone": "(956) 403-2381",
+      "category": "House cleaning",
+      "website": "https://michellecleaningservicesproffesionalrgv.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f1b5b868-ba29-40f0-97b1-c16bf68935cf",
+      "name": "RGV Cleaning",
+      "phone": "(956) 510-4616",
+      "category": "House cleaning",
+      "website": "http://riograndevalleycleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cde89c11-37b1-4781-acf9-257d436db443",
+      "name": "You've Got Maids of McAllen",
+      "phone": "(956) 686-2437",
+      "category": "House cleaning",
+      "website": "http://www.mcallenmaids.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504",
+        "78501"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4976d787-6f58-4ccb-a668-825ee71b6a35",
+      "name": "Esencia House Cleaners of McAllen",
+      "phone": "(832) 863-8122",
+      "category": "House cleaning",
+      "website": "https://esenciahousecleaners.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504",
+        "78501"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "02bbd372-3df7-4c0e-9309-24347db316f8",
+      "name": "Kiwi Cleaning Services",
+      "phone": "(956) 505-5494",
+      "category": "House cleaning",
+      "website": "https://kiwi-cleaners.com/brownsville-tx/areas/mcallen-tx/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "78504",
+        "78501",
+        "78502",
+        "78503"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "90a8470d-d4b9-4b18-a8e4-040f4d1fe2c5",
+      "business_id": "22df479e-61d1-4e9e-baad-8b76f31bf5ff",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "b965065a-7217-42b1-a693-398c0e8db44a",
+      "business_id": "ef5ed4ec-4f7f-4cbc-b89d-c798115b86e5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "5ba4dc2c-4b75-4c3a-9f93-b16a769a231d",
+      "business_id": "f1b5b868-ba29-40f0-97b1-c16bf68935cf",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "217d8ade-3c6f-4d48-a38e-a9f5122eef8b",
+      "business_id": "cde89c11-37b1-4781-acf9-257d436db443",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fa3e1d8f-998a-41af-bc67-cce26242d488",
+      "business_id": "4976d787-6f58-4ccb-a668-825ee71b6a35",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "2a32a34e-b466-4159-9347-02d62ef72abb",
+      "business_id": "02bbd372-3df7-4c0e-9309-24347db316f8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "a15c0536-e749-4dfb-b495-bc17c0081193",
+      "name": "AAA Pressure Washing LLC",
+      "phone": "(806) 318-0118",
+      "category": "Pressure washing",
+      "website": "https://aaapressurewash.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79109"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4d2dfd5a-38a4-4226-af81-a043951e6dc8",
+      "name": "Amarillo Pressure Wash",
+      "phone": "(806) 420-9000",
+      "category": "Pressure washing",
+      "website": "https://www.amarillopressurewash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79109"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "baec9ff2-56e4-4487-8c58-29691bcd5185",
+      "name": "Squeegee Squad of Amarillo",
+      "phone": "(806) 810-0449",
+      "category": "Pressure washing",
+      "website": "https://squeegeesquad.com/amarillo-tx/residential/pressure-soft-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79109"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "63ace767-9b43-4385-9efa-c9b232cd4525",
+      "name": "Pro Sweep Amarillo LLC",
+      "phone": "(806) 656-6120",
+      "category": "Pressure washing",
+      "website": "https://www.prosweepamarillo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79109"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b0bf5540-3f18-465b-9ff0-7fe700c8056d",
+      "name": "S&S Pressure Washing",
+      "phone": "(806) 560-0715",
+      "category": "Pressure washing",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79109"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "824b4460-030b-4d60-83bf-dcdfc5dd45cb",
+      "business_id": "a15c0536-e749-4dfb-b495-bc17c0081193",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "6fe35e32-ace9-4ab4-84b9-30c3a4e851a3",
+      "business_id": "4d2dfd5a-38a4-4226-af81-a043951e6dc8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "0ece3493-f3b1-4b84-9e11-2bf084a4dd35",
+      "business_id": "baec9ff2-56e4-4487-8c58-29691bcd5185",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "7bb4e385-aa21-4dfd-bdb4-0cd217a933cd",
+      "business_id": "63ace767-9b43-4385-9efa-c9b232cd4525",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    },
+    {
+      "id": "59bcbb89-b7ed-4e4b-bc16-61653c80e240",
+      "business_id": "b0bf5540-3f18-465b-9ff0-7fe700c8056d",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Pressure washing at your location"
+    }
+  ]
+}

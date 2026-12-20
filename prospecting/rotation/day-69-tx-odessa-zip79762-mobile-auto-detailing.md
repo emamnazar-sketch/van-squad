@@ -1,0 +1,37 @@
+# Rotation Day 69 — Texas: Odessa × Mobile auto detailing × ZIP 79762
+
+- Researched: 2026-12-20 (nightly rotation, Day 69, Texas rotation 2)
+- Cell: Odessa, TX 79762 (east Odessa). Cell note: Odessa's mobile detailers serve the city as a whole rather than publishing a single ZIP; every business below confirms mobile, come-to-the-customer service covering Odessa, so all carry service_zips = ["79762"] only — no other ZIPs were invented or assumed. Bases span Odessa (79761/79762 area) and, for LVL Auto Solutions and 2LC, the adjoining Midland–Odessa Permian Basin service area — noted per business.
+- Category label "Mobile auto detailing" is the site's exact category label used in prior seeded batches (verified in day-68 inserts of the same category).
+- Sources: each business's own website first, then public listings (Google Business). Public information only.
+- All entries are UNVERIFIED / UNCLAIMED seed data. Phones were taken from public sources (preferring the business's own site); never invented.
+- Status: PREPARED, NOT INSERTED — coordinator inserts centrally.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence | Source |
+|---|---|---|---|---|---|---|---|
+| AutoX Mobile Detailing | (432) 202-8294 | Mobile auto detailing | Odessa | https://www.autoxmobiledetailing.com/ | None published found | High — own site: "Premium mobile detailing… We bring the water, the power and 10+ years of experience to you," "Fully Mobile… at your home, office or job site," "Serving Odessa, Midland and the Permian Basin"; phone (432) 202-8294 printed on its own site ("Or call (432) 202-8294"); its Google listing address is 7151 Faudree Rd, Odessa | Business's own website https://www.autoxmobiledetailing.com/ ; Google listing |
+| Black Label Fleet & Detail | (432) 202-5936 | Mobile auto detailing | Odessa | https://blacklabelfleetdetail.com/ | None published found | High — own site: "100% Fully Mobile," "Based in Odessa… No shop, no waiting room — we bring the full setup to your driveway, office, or job site," fully self-contained with own water/power; phone +14322025936 printed on its own site | Business's own website https://blacklabelfleetdetail.com/ |
+| LVL Auto Solutions | (432) 599-2762 | Mobile auto detailing | Odessa | https://lvlautos.com/ | None published found | High — own site titled "Mobile Auto Detailing Midland & Odessa TX": "We're a fully mobile, on-site detailing service… We currently serve Midland, Odessa, and the surrounding Permian Basin," self-contained mobile units; phone (432) 599-2762 printed on its own site ("Call (432) 599-2762"); base is Midland (4612 Andrews Hwy per its Google listing), Odessa is an explicitly served city | Business's own website https://lvlautos.com/ ; Google listing |
+| J&J AutoCare | (432) 338-4303 | Mobile auto detailing | Odessa | https://book.housecallpro.com/book/JJ-AutoCare/4b7511a3752d420b9a32d88214648465?v2=true | None published found | Medium — its Google Business profile (the business's own description) says "J&J Autocare Mobile Detailing proudly serves Odessa, Midland, Texas… We bring professional detailing directly to your location," at 2317 Field Street Suite E, Odessa, TX 79761 (adjacent ZIP to the target cell), phone (432) 338-4303 on the listing, which links its HousecallPro booking page as its website; marked Medium because the phone and mobile confirmation come from its Google profile/booking page rather than a standalone website | Google Business profile; HousecallPro booking page linked from the listing |
+| PAD Services | (432) 703-8658 | Mobile auto detailing | Odessa | https://www.padservices.org/home | None published found | Medium — its Google listing's own business description says "We come to you!" with full details/polishing/ceramic coating, at 709 E 7th St, Odessa, TX, phone (432) 703-8658 on the listing, which links its own website padservices.org; marked Medium because the phone and mobile confirmation come from its Google listing rather than text fetched from its website (site fetch failed during research) | Google listing; business's own website https://www.padservices.org/home (linked from the listing) |
+| 2LC Mobile Detailing Midland Odessa | (432) 224-0612 | Mobile auto detailing | Odessa |  | None published found | Medium — no own website found; its Google Business profile is named "2LC Mobile Detailing Midland Odessa," describes residential and commercial car detailing in the Odessa/Midland area, lists Odessa, TX as a location, and shows phone (432) 224-0612 ("Call (432) 224-0612"); marked Medium because the phone and mobile confirmation come from its Google profile rather than a standalone website | Google Business profile |
+
+## Dedupe
+- Checked every name and phone against all prior files under ~/workspace/van-squad/prospecting/rotation/ (grep on .md and -inserts.json files) and tonight's other day-69 Texas cells (Amarillo, Corpus Christi, El Paso, Lubbock, Tyler, Waco): no matches for any business or phone in this batch.
+- Name-similarity note (checked, NOT a duplicate): "Showroom Mobile Detailing" (Odessa listing, (417) 208-7527) was NOT used (see Excluded), so no conflict with any prior "Showroom" name.
+
+## Excluded (checked, did not pass the gates)
+- Curbside Detailers (curbsidedetailers.com, (888) 300-4858) — EXCLUDED: toll-free-only number and a multi-city template operation; no local Odessa operator/phone verified.
+- Panda Hub (pandahub.com) and National Detail Pros (nationaldetailpros.com, (800) 601-0626) — EXCLUDED: national lead-gen/marketplace platforms, toll-free numbers, not local Odessa operators.
+- Showroom Mobile Detailing ((417) 208-7527, 701 E 36th St, Odessa) — EXCLUDED: phone is a Missouri (417) area code inconsistent with an Odessa local operator, and no own website/materials found to confirm mobile service.
+- Quality Mobile Detailing ((432) 254-5068, Odessa) — EXCLUDED for this cell: listing-only presence; no own website/materials found to confirm mobile service from the business's own materials beyond its name.
+- Alvarado Mobile Detailing ((432) 413-0844) — EXCLUDED: listing shows "Possibly Temporarily Closed."
+- Flawless Finish Auto Detailing ((432) 349-2468) — EXCLUDED for this cell: social/listing-directory presence only (autoyas.com); its own site (flawlessfinish432.com, named on the listing) could not be verified during research.
+- JTS Mobile Wash ((432) 889-0924), Red Diamond Detail ((432) 260-6983), Complete Auto Reconditioning ((432) 237-9310), West Texas Luxury ((432) 889-9946), Jacob Villarreal Professional Detailing ((432) 202-8570), Desert Rose Detailing (Square booking only) — EXCLUDED for this cell: listing/social/booking-only presence; no own website/materials found to confirm mobile come-to-you service from the businesses' own materials.
+- Soft Suds Auto Spa ((432) 653-0376), Mighty Wash, Tommy's Express Car Wash, Car-Isma Car Wash, ZK Express Tornado Wash — EXCLUDED: fixed-location car-wash facilities in Odessa, not mobile detailing operators.
+
+## ZIP note
+- Target ZIP 79762 (Odessa). No business below publishes 79762 as a named ZIP in its own materials; each confirms mobile service in/covering Odessa. All businesses therefore carry service_zips = ["79762"] only.
+
+## Leads
+0 published emails collected (see -leads.json, empty array): no business in this cell publishes an email address on its own website or listing that could be verified during research. No email was written into any business record.

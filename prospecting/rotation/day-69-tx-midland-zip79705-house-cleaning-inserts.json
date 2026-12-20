@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "a35441a2-4b42-4a68-a560-ed7857d4a2a9",
+      "name": "Blanca's Home Cleaning Services",
+      "phone": "(432) 698-1503",
+      "category": "House cleaning",
+      "website": "https://blancashomecleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8b10f19d-e50b-413f-886a-b1d8f191702c",
+      "name": "Accredible Services",
+      "phone": "(432) 288-5416",
+      "category": "House cleaning",
+      "website": "https://cleaningservicemidlandtx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f204cbc2-9b97-4a8d-ad57-7437dadaff38",
+      "name": "TCC The Cleaning Company",
+      "phone": "(432) 599-4072",
+      "category": "House cleaning",
+      "website": "http://thecleaningco.pro/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2def1966-58d8-41de-a64c-fdc841618ab8",
+      "name": "Lys Victorias Cleaning Services",
+      "phone": "(432) 900-6128",
+      "category": "House cleaning",
+      "website": "https://lysvictoriascleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cda83bde-2a49-4c99-b279-19f7c320f30b",
+      "name": "Molly Maid of Midland & Odessa",
+      "phone": "(432) 547-4176",
+      "category": "House cleaning",
+      "website": "https://www.mollymaid.com/locations/midland-odessa/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9d31a64a-3060-421e-9e5a-456f0908924c",
+      "name": "Crown Luxury Cleaning",
+      "phone": "(432) 901-8338",
+      "category": "House cleaning",
+      "website": "https://cleanbycrown.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f7bb5dca-a3f3-4dae-a811-2659421d9920",
+      "name": "House Cleaning Midland Texas LLC",
+      "phone": "(432) 400-0887",
+      "category": "House cleaning",
+      "website": "https://housecleaningmidlandtx.com/about-us/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79705"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "0f7afd71-08ee-4e3b-9faa-25d34a885e1b",
+      "business_id": "a35441a2-4b42-4a68-a560-ed7857d4a2a9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "bd9ff612-959c-4393-8a83-901c637dafc2",
+      "business_id": "8b10f19d-e50b-413f-886a-b1d8f191702c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "50a75e36-b4cc-4473-b340-159d1fa41c0e",
+      "business_id": "f204cbc2-9b97-4a8d-ad57-7437dadaff38",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "46a29d6a-8312-48a9-b468-4d88aa6f183e",
+      "business_id": "2def1966-58d8-41de-a64c-fdc841618ab8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "2bb01fbb-5845-4021-88dd-e4a841121f46",
+      "business_id": "cda83bde-2a49-4c99-b279-19f7c320f30b",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1b509dc3-523b-4153-9f62-61d2362eb19f",
+      "business_id": "9d31a64a-3060-421e-9e5a-456f0908924c",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "844f6cc7-e89c-4c37-a56e-c2201b5cebf3",
+      "business_id": "f7bb5dca-a3f3-4dae-a811-2659421d9920",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

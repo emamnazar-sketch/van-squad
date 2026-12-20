@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "f78262bb-b15a-48f1-bc6f-93a6e2ce353e",
+   "name": "AutoX Mobile Detailing",
+   "phone": "(432) 202-8294",
+   "category": "Mobile auto detailing",
+   "website": "https://www.autoxmobiledetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "e5744749-aca2-46ca-86a0-d03834632caf",
+   "name": "Black Label Fleet & Detail",
+   "phone": "(432) 202-5936",
+   "category": "Mobile auto detailing",
+   "website": "https://blacklabelfleetdetail.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "b1659718-fa40-43bb-839d-fa4e2ab69fe6",
+   "name": "LVL Auto Solutions",
+   "phone": "(432) 599-2762",
+   "category": "Mobile auto detailing",
+   "website": "https://lvlautos.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c594621b-5861-493c-9e6d-b30fe47dbc14",
+   "name": "J&J AutoCare",
+   "phone": "(432) 338-4303",
+   "category": "Mobile auto detailing",
+   "website": "https://book.housecallpro.com/book/JJ-AutoCare/4b7511a3752d420b9a32d88214648465?v2=true",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "1372fe30-d89e-47b1-8df8-38a063fe1bef",
+   "name": "PAD Services",
+   "phone": "(432) 703-8658",
+   "category": "Mobile auto detailing",
+   "website": "https://www.padservices.org/home",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "ad9cb8f0-e683-4243-a65b-8e9dddd35561",
+   "name": "2LC Mobile Detailing Midland Odessa",
+   "phone": "(432) 224-0612",
+   "category": "Mobile auto detailing",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79762"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "4690630b-34f9-40c1-b61c-68c9fa11cb9c",
+   "business_id": "f78262bb-b15a-48f1-bc6f-93a6e2ce353e",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "1108685b-d2d8-4292-a28a-cdcfd06739fa",
+   "business_id": "e5744749-aca2-46ca-86a0-d03834632caf",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "482603b5-d84f-4527-959b-09b01811eb5e",
+   "business_id": "b1659718-fa40-43bb-839d-fa4e2ab69fe6",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "d19e48c8-951f-4a4f-a9f2-136afb6213ed",
+   "business_id": "c594621b-5861-493c-9e6d-b30fe47dbc14",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9fffc6ad-f73e-47a1-b06a-8ab4f8e08d23",
+   "business_id": "1372fe30-d89e-47b1-8df8-38a063fe1bef",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "c900071d-a424-432e-bc2a-8b93c1cbb644",
+   "business_id": "ad9cb8f0-e683-4243-a65b-8e9dddd35561",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

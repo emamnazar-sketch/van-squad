@@ -1,0 +1,175 @@
+{
+  "businesses": [
+    {
+      "id": "b865485c-de3e-41bf-b1dc-4bd0d2739368",
+      "name": "That 1 Handyman",
+      "phone": "(806) 701-7174",
+      "category": "Handyman",
+      "website": "http://that1handyman.works/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "449a4cc8-dc64-4894-a223-01274f56852f",
+      "name": "Lubbock Repair Partners",
+      "phone": "(806) 319-5006",
+      "category": "Handyman",
+      "website": "https://www.lubbockrepairpartners.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a0cf875a-b6f2-4498-98a4-bae8a145eeb5",
+      "name": "Right Way Renovations",
+      "phone": "(806) 215-5148",
+      "category": "Handyman",
+      "website": "https://www.rightwayrenovations.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a86b7e02-3852-4dbc-8100-5e457d935e4b",
+      "name": "Fix806 Handyman Services",
+      "phone": "(806) 256-8181",
+      "category": "Handyman",
+      "website": "http://www.fix806.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6136eef8-e1bd-46a6-86e4-b75d194c4a5f",
+      "name": "House Doctors",
+      "phone": "(806) 549-1162",
+      "category": "Handyman",
+      "website": "https://housedoctors.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "04575c70-585c-4cdd-925a-9512093aec33",
+      "name": "Settler Construction",
+      "phone": "(806) 535-7272",
+      "category": "Handyman",
+      "website": "http://settlerconstruction.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79407",
+        "79401"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "904b8772-0822-4521-abc9-e03876f6e267",
+      "business_id": "b865485c-de3e-41bf-b1dc-4bd0d2739368",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "76e0ff8e-62f4-4748-823a-ed92e7fa507a",
+      "business_id": "449a4cc8-dc64-4894-a223-01274f56852f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "ddbd207a-ba75-4ce6-991f-08feeec0fe8a",
+      "business_id": "a0cf875a-b6f2-4498-98a4-bae8a145eeb5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "d78d4ec3-d492-4eca-9de7-9af89c344b84",
+      "business_id": "a86b7e02-3852-4dbc-8100-5e457d935e4b",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "9dcd8c9a-c5b4-4a33-95f6-b865a66598af",
+      "business_id": "6136eef8-e1bd-46a6-86e4-b75d194c4a5f",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "2a85ec2c-9eef-4bcd-a0d0-e1ff0229cd38",
+      "business_id": "04575c70-585c-4cdd-925a-9512093aec33",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}

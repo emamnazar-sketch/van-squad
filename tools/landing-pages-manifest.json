@@ -17,7 +17,7 @@
   "categorySlug": "deep-cleaning",
   "count": 7,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-atlanta"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/austin/",
@@ -540,6 +540,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/beaumont/",
+  "metro": "Beaumont",
+  "metroSlug": "beaumont",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/bennington/",
   "metro": "Bennington",
   "metroSlug": "bennington",
@@ -837,6 +847,16 @@
   "categorySlug": "handyman",
   "count": 3,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/el-paso/",
+  "metro": "El Paso",
+  "metroSlug": "el-paso",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
+  "zips": 4,
   "blog": null
  },
  {
@@ -1267,6 +1287,16 @@
   "categorySlug": "handyman",
   "count": 5,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/lubbock/",
+  "metro": "Lubbock",
+  "metroSlug": "lubbock",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1770,6 +1800,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/waco/",
+  "metro": "Waco",
+  "metroSlug": "waco",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/wasilla/",
   "metro": "Wasilla",
   "metroSlug": "wasilla",
@@ -1836,6 +1876,16 @@
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 7,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/amarillo/",
+  "metro": "Amarillo",
+  "metroSlug": "amarillo",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
   "zips": 1,
   "blog": null
  },
@@ -2220,6 +2270,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/corpus-christi/",
+  "metro": "Corpus Christi",
+  "metroSlug": "corpus-christi",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/dallas-fort-worth/",
   "metro": "Dallas–Fort Worth",
   "metroSlug": "dallas-fort-worth",
@@ -2307,6 +2367,16 @@
   "categorySlug": "house-cleaning",
   "count": 4,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/el-paso/",
+  "metro": "El Paso",
+  "metroSlug": "el-paso",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 4,
   "blog": null
  },
  {
@@ -2680,6 +2750,16 @@
   "blog": "how-much-does-house-cleaning-cost-in-kansas-city"
  },
  {
+  "url": "https://vansquads.com/house-cleaning/killeen/",
+  "metro": "Killeen",
+  "metroSlug": "killeen",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/knoxville/",
   "metro": "Knoxville",
   "metroSlug": "knoxville",
@@ -2810,6 +2890,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/lubbock/",
+  "metro": "Lubbock",
+  "metroSlug": "lubbock",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/madison/",
   "metro": "Madison",
   "metroSlug": "madison",
@@ -2850,6 +2940,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/mcallen/",
+  "metro": "McAllen",
+  "metroSlug": "mcallen",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/memphis/",
   "metro": "Memphis",
   "metroSlug": "memphis",
@@ -2868,6 +2968,16 @@
   "count": 23,
   "zips": 10,
   "blog": "how-much-does-house-cleaning-cost-in-miami"
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/midland-odessa/",
+  "metro": "Midland–Odessa",
+  "metroSlug": "midland-odessa",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
+  "zips": 1,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/house-cleaning/milwaukee/",
@@ -3400,6 +3510,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/tyler/",
+  "metro": "Tyler",
+  "metroSlug": "tyler",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 4,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/vancouver/",
   "metro": "Vancouver",
   "metroSlug": "vancouver",
@@ -3417,6 +3537,16 @@
   "categorySlug": "house-cleaning",
   "count": 9,
   "zips": 9,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/waco/",
+  "metro": "Waco",
+  "metroSlug": "waco",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 7,
+  "zips": 3,
   "blog": null
  },
  {
@@ -3750,6 +3880,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/college-station/",
+  "metro": "College Station",
+  "metroSlug": "college-station",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 6,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/colorado-springs/",
   "metro": "Colorado Springs",
   "metroSlug": "colorado-springs",
@@ -3836,6 +3976,16 @@
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
   "count": 10,
+  "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/el-paso/",
+  "metro": "El Paso",
+  "metroSlug": "el-paso",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
   "zips": 2,
   "blog": null
  },
@@ -4138,6 +4288,16 @@
   "count": 27,
   "zips": 5,
   "blog": "how-much-does-mobile-car-detailing-cost-in-miami"
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/midland-odessa/",
+  "metro": "Midland–Odessa",
+  "metroSlug": "midland-odessa",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 6,
+  "zips": 1,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/milwaukee/",
@@ -5127,7 +5287,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 7,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-atlanta"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/austin/",
@@ -5526,6 +5686,16 @@
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
   "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/amarillo/",
+  "metro": "Amarillo",
+  "metroSlug": "amarillo",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 5,
   "zips": 1,
   "blog": null
  },

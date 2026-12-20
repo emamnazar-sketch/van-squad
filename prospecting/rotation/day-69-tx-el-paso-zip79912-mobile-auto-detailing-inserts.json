@@ -1,0 +1,147 @@
+{
+ "businesses": [
+  {
+   "id": "2a88a499-1fec-4b27-8efa-fd14c4132b1a",
+   "name": "Super Shine Mobile Detailing",
+   "phone": "(915) 800-8175",
+   "category": "Mobile auto detailing",
+   "website": "https://www.epautowash.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79912",
+    "79932"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "2a7ff5b9-265f-4ef3-9cb3-59f225b7254a",
+   "name": "Maintenance Mobile Detailing",
+   "phone": "(915) 525-9284",
+   "category": "Mobile auto detailing",
+   "website": "http://www.maintenancemobiledetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79912"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "8a84cc72-8995-451c-82a7-31242bdcc547",
+   "name": "El Paso's Mobile Wash & Detail",
+   "phone": "(915) 726-6020",
+   "category": "Mobile auto detailing",
+   "website": "http://elpasosmobilewash.weebly.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79912"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6da370a9-277c-42cd-9d2e-79b1ee59f3db",
+   "name": "All The Way Car Details",
+   "phone": "(915) 268-1617",
+   "category": "Mobile auto detailing",
+   "website": "https://www.allthewaycardetails.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79912"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "4f07a2c2-e8e0-46bd-b6dc-3a70443eb282",
+   "name": "Alpha Auto Detailing",
+   "phone": "(915) 538-8995",
+   "category": "Mobile auto detailing",
+   "website": "http://alphadetailing.company/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "service_zips": [
+    "79912"
+   ],
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "5e741bf1-78ee-4152-a6eb-302cd48c41da",
+   "business_id": "2a88a499-1fec-4b27-8efa-fd14c4132b1a",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "be9f378c-0738-4dd8-970e-21459e12f0c9",
+   "business_id": "2a7ff5b9-265f-4ef3-9cb3-59f225b7254a",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "e711717d-1f11-494d-b959-8db3ae1ed318",
+   "business_id": "8a84cc72-8995-451c-82a7-31242bdcc547",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "db4f30ab-8d2c-428b-92dd-3122a4583a0c",
+   "business_id": "6da370a9-277c-42cd-9d2e-79b1ee59f3db",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "dd3cb75c-7bd4-4595-8ef0-8b5c87c8936d",
+   "business_id": "4f07a2c2-e8e0-46bd-b6dc-3a70443eb282",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "8fcac20a-5d53-4ac2-bcdd-40bb24107939",
+      "name": "Merry Maids of Amarillo",
+      "phone": "(806) 557-3197",
+      "category": "House cleaning",
+      "website": "https://merrymaids.com/home-cleaners-amarillo-tx",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2571044f-7cc6-4998-b400-6cddcebf2bbb",
+      "name": "Two Maids Amarillo",
+      "phone": "(806) 705-5786",
+      "category": "House cleaning",
+      "website": "https://twomaidscleaning.com/amarillo/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d2093207-7448-47a6-8128-3fd5df78c2ac",
+      "name": "Classy Cleaning Services",
+      "phone": "(806) 443-3965",
+      "category": "House cleaning",
+      "website": "https://www.classycleaningservices.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7e59d0d2-5ce0-4cd5-b57a-d721194a1db1",
+      "name": "Maid In Amarillo",
+      "phone": "(806) 463-9494",
+      "category": "House cleaning",
+      "website": "http://www.maidinamarillo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e698f469-2b09-478b-bf8c-a3bb3e65fbb8",
+      "name": "Sweep & Scrub Cleaning Services LLC",
+      "phone": "(806) 282-0826",
+      "category": "House cleaning",
+      "website": "http://sweepscrubamarillotx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1dca87d7-d430-4b75-885d-eee78c5008b0",
+      "name": "Cleaning Cubs",
+      "phone": "(806) 616-6821",
+      "category": "House cleaning",
+      "website": "http://www.cleaningcubs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "79119"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "5e215e68-c79e-472b-ad86-0d8da9238636",
+      "business_id": "8fcac20a-5d53-4ac2-bcdd-40bb24107939",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "1ffb1d19-2574-4199-b95e-184fa90aae2b",
+      "business_id": "2571044f-7cc6-4998-b400-6cddcebf2bbb",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "e12b5fc1-fbd5-477b-849c-88f6f80b61f9",
+      "business_id": "d2093207-7448-47a6-8128-3fd5df78c2ac",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "2adb1205-e5a5-45dc-b787-a0438c8658a1",
+      "business_id": "7e59d0d2-5ce0-4cd5-b57a-d721194a1db1",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "91188ffe-b2f1-43b0-8090-e105084447df",
+      "business_id": "e698f469-2b09-478b-bf8c-a3bb3e65fbb8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "0ed1481d-f624-40e9-9b63-8219a9dcad32",
+      "business_id": "1dca87d7-d430-4b75-885d-eee78c5008b0",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

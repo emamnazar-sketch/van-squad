@@ -1,0 +1,177 @@
+{
+ "businesses": [
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "5fcc803f-d37d-4463-b11c-11667f949ce4",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Total Cleaning Services",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 858-0840",
+   "phone_verified": false,
+   "service_zips": [
+    "79936"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://totalcleaning-ep.com/"
+  },
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "8bcff0e6-9a41-4e51-a36c-7755f35a8218",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Fort Cleaning Services",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 229-6101",
+   "phone_verified": false,
+   "service_zips": [
+    "79936"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.fortcleaningservices.com"
+  },
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "f764cdb5-5a16-4a92-8792-adbab885328f",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Top Tier Home Cleaning",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 268-1871",
+   "phone_verified": false,
+   "service_zips": [
+    "79936"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "http://toptierscrub.com/"
+  },
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "6e407d24-4175-4889-95de-57aa11d940f6",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Maid Mi Dia",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 302-9093",
+   "phone_verified": false,
+   "service_zips": [
+    "79936",
+    "79925"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://maidmidia.com/"
+  },
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "6d031eb0-41a9-40a9-94c9-0335b435e5f9",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "El Paso Cleaning Pros",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 277-2985",
+   "phone_verified": false,
+   "service_zips": [
+    "79936",
+    "79928"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://elpasocleaningpros.com/"
+  },
+  {
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "f2f95580-3ffe-4e61-9ed5-d61da3b1357c",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Two Maids of El Paso",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(915) 910-6803",
+   "phone_verified": false,
+   "service_zips": [
+    "79936",
+    "79911"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://twomaidscleaning.com/el-paso/"
+  }
+ ],
+ "listings": [
+  {
+   "business_id": "5fcc803f-d37d-4463-b11c-11667f949ce4",
+   "id": "cf923e01-33fe-4de9-8ff9-93eb9023207b",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  },
+  {
+   "business_id": "8bcff0e6-9a41-4e51-a36c-7755f35a8218",
+   "id": "389a1d4e-6b71-47fb-8d52-5918cbf80210",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  },
+  {
+   "business_id": "f764cdb5-5a16-4a92-8792-adbab885328f",
+   "id": "fcfbb938-eb53-48d4-9c74-ee131020b2c6",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  },
+  {
+   "business_id": "6e407d24-4175-4889-95de-57aa11d940f6",
+   "id": "48d6b724-ba47-4c6a-8313-3268cfaa2f1e",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  },
+  {
+   "business_id": "6d031eb0-41a9-40a9-94c9-0335b435e5f9",
+   "id": "aae77971-7666-4944-93d8-62886c491f0b",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  },
+  {
+   "business_id": "f2f95580-3ffe-4e61-9ed5-d61da3b1357c",
+   "id": "c5644e9c-6224-4057-b97a-133779289d06",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "House cleaning at your location"
+  }
+ ]
+}

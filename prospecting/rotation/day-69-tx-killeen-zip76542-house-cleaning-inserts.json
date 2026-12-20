@@ -1,0 +1,175 @@
+{
+  "businesses": [
+    {
+      "id": "8b776098-cc04-4df4-ae25-e7e0c5cabf44",
+      "name": "Molly Maid of Bell / Coryell County",
+      "phone": "(254) 308-0840",
+      "category": "House cleaning",
+      "website": "https://www.mollymaid.com/locations/bell-coryell-county/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d66af766-bcc0-44fc-a52f-67e3281f8065",
+      "name": "It's About Time",
+      "phone": "(254) 554-2421",
+      "category": "House cleaning",
+      "website": "http://www.cleaningcentraltexas.com/#!free-estimate",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2a28c4e2-dfbf-4965-a885-703b290efee9",
+      "name": "Oikos Cleaning",
+      "phone": "(254) 892-2444",
+      "category": "House cleaning",
+      "website": "https://oikoscleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4e333e94-ba61-4e3d-b9fc-c4b88ac0597b",
+      "name": "Linda's Cleaning With Love LLC",
+      "phone": "(254) 822-3714",
+      "category": "House cleaning",
+      "website": "https://www.lindaservicestx.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2cfcf9fb-be80-4e18-8706-12e17cd943f7",
+      "name": "Texas Cleaning Services",
+      "phone": "(254) 318-4440",
+      "category": "House cleaning",
+      "website": "https://www.texascleaningservices.org/killeen",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "537c56e8-cac3-47a7-b1f3-cd2e205de3c5",
+      "name": "Killeen Affordable Cleaning",
+      "phone": "(254) 784-5249",
+      "category": "House cleaning",
+      "website": "https://www.killeenaffordablecleaning.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76542",
+        "76543"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "bdce0ad9-f248-4958-acc5-e7c981c8d732",
+      "business_id": "8b776098-cc04-4df4-ae25-e7e0c5cabf44",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "91755ddb-f93e-4288-a600-1071d04a7468",
+      "business_id": "d66af766-bcc0-44fc-a52f-67e3281f8065",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "fcdbea0f-c97b-449f-915a-950b217bc662",
+      "business_id": "2a28c4e2-dfbf-4965-a885-703b290efee9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "dcbbe1b9-96a0-4d8f-b0ff-6c7a7573b8ec",
+      "business_id": "4e333e94-ba61-4e3d-b9fc-c4b88ac0597b",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "73a847d7-6513-4b0a-9e88-40ecf1fad3fb",
+      "business_id": "2cfcf9fb-be80-4e18-8706-12e17cd943f7",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    },
+    {
+      "id": "ea60b442-7af8-4bf0-b03f-97b911ca037c",
+      "business_id": "537c56e8-cac3-47a7-b1f3-cd2e205de3c5",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "House cleaning at your location"
+    }
+  ]
+}

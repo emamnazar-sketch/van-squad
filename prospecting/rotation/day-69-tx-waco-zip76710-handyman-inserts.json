@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "7588ee65-dbd5-4dc5-93e6-34d82d62afff",
+      "name": "Ace Handyman Services Waco",
+      "phone": "(254) 244-2116",
+      "category": "Handyman",
+      "website": "https://www.acehandymanservices.com/offices/waco",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9717b920-3a01-4410-9eab-234d6e00e7cc",
+      "name": "Project by Design",
+      "phone": "(254) 541-0338",
+      "category": "Handyman",
+      "website": "http://www.projectbydesign.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6a643dd7-eed1-4e82-902d-f6ed8505c1a9",
+      "name": "Mr. Handyman of Waco, Temple and Killeen",
+      "phone": "(254) 845-7244",
+      "category": "Handyman",
+      "website": "https://www.mrhandyman.com/locations/texas/waco/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "80f9b805-4cc6-4c33-83ca-c023e33707d2",
+      "name": "Fix It Felix",
+      "phone": "(254) 420-9190",
+      "category": "Handyman",
+      "website": "https://f-17.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fe9c3ddd-cd9d-46e3-88ea-de043bda89a8",
+      "name": "Odd Job Specialists LLC",
+      "phone": "(254) 433-8041",
+      "category": "Handyman",
+      "website": "https://oddjobspecialists.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "service_zips": [
+        "76710"
+      ],
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "2bd5a230-f7cf-43d0-85e5-dbefdcdb06e7",
+      "business_id": "7588ee65-dbd5-4dc5-93e6-34d82d62afff",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "32097d5f-8cc1-402f-acbe-23b5320fc74f",
+      "business_id": "9717b920-3a01-4410-9eab-234d6e00e7cc",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "a93e3c38-db3f-4333-991a-2105f347ed1d",
+      "business_id": "6a643dd7-eed1-4e82-902d-f6ed8505c1a9",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "d7519e26-a477-4189-bb48-0b648078fb39",
+      "business_id": "80f9b805-4cc6-4c33-83ca-c023e33707d2",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    },
+    {
+      "id": "449fe8ee-8f2e-4e8a-a236-d5d019e4e22a",
+      "business_id": "fe9c3ddd-cd9d-46e3-88ea-de043bda89a8",
+      "is_sample": false,
+      "price_type": "quote",
+      "status": "active",
+      "title": "Handyman at your location"
+    }
+  ]
+}
