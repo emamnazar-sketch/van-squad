@@ -313,6 +313,7 @@ var STATIC_URLS = [
   ['https://vansquads.com/blog/how-much-does-deep-cleaning-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-mobile-pet-grooming-cost-in-chicago/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-pool-cleaning-cost-in-atlanta/', 'monthly', '0.7'],
+  ['https://vansquads.com/blog/how-much-does-a-handyman-cost-in-roswell/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-house-cleaning-cost-in-sandy-springs/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-mobile-pet-grooming-cost-in-marietta/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-a-handyman-cost-in-decatur/', 'monthly', '0.7'],
