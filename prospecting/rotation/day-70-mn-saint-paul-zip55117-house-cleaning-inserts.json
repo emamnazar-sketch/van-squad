@@ -1,0 +1,175 @@
+{
+ "businesses": [
+  {
+   "id": "918edc32-2fd6-45e6-a8aa-10785656f496",
+   "name": "Total Cleaning Solutions",
+   "category": "House cleaning",
+   "phone": "(651) 399-6328",
+   "website": "https://www.totalcleaningsolutions01.com/",
+   "service_zips": [
+    "55117"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d0d21567-03fb-4cbd-a117-05a6af498790",
+   "name": "MaidThis Cleaning of Minneapolis",
+   "category": "House cleaning",
+   "phone": "(612) 682-2365",
+   "website": "http://maidthis.com/minneapolis/",
+   "service_zips": [
+    "55117",
+    "55412",
+    "55411",
+    "55405",
+    "55403",
+    "55402",
+    "55401",
+    "55415",
+    "55404",
+    "55454",
+    "55455",
+    "55414",
+    "55413",
+    "55418",
+    "55113",
+    "55108",
+    "55130",
+    "55101",
+    "55155",
+    "55102",
+    "55103",
+    "55104",
+    "55105",
+    "55406",
+    "55407",
+    "55408",
+    "55409",
+    "55410",
+    "55419",
+    "55417"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c990e040-178e-44c5-ac6e-8722ead6bde0",
+   "name": "Cara's Cleaning",
+   "category": "House cleaning",
+   "phone": "(612) 255-4556",
+   "website": "https://carascleaning.com/",
+   "service_zips": [
+    "55117"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "14a18934-1363-442a-af77-ba00e807bfd9",
+   "name": "Nickita's Preferred Cleaning, LLC",
+   "category": "House cleaning",
+   "phone": "(612) 591-1944",
+   "website": "",
+   "service_zips": [
+    "55117"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c840bba6-1d28-4432-8086-b798226ec081",
+   "name": "Cleaning Angels MN",
+   "category": "House cleaning",
+   "phone": "(612) 887-7299",
+   "website": "https://carzorshomecleaning.com/book-your-appointment",
+   "service_zips": [
+    "55117"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "8602d098-cdf4-452c-83e6-c127b73ce5b3",
+   "business_id": "918edc32-2fd6-45e6-a8aa-10785656f496",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "734e9705-614c-477e-88b8-73487769b5c4",
+   "business_id": "d0d21567-03fb-4cbd-a117-05a6af498790",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "530cce1e-e85d-485e-901a-d094ffb6a0ea",
+   "business_id": "c990e040-178e-44c5-ac6e-8722ead6bde0",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a1c0b3dd-03aa-4d42-8fa8-0c7e0e2025d4",
+   "business_id": "14a18934-1363-442a-af77-ba00e807bfd9",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7acd87cd-3eed-46a0-b824-542052eff02f",
+   "business_id": "c840bba6-1d28-4432-8086-b798226ec081",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

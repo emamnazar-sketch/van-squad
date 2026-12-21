@@ -1,0 +1,179 @@
+{
+  "businesses": [
+    {
+      "id": "ac0c2f2b-be44-4b5a-ad58-423c48db7ca9",
+      "name": "Plus Maintenance",
+      "category": "Handyman",
+      "phone": "(612) 529-1356",
+      "website": "http://www.plusmaintenancemn.com/",
+      "service_zips": [
+        "55411",
+        "55429"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3643f0a1-5656-478c-8549-aabf4805ce12",
+      "name": "Platinum Remodeling and Handyman Services",
+      "category": "Handyman",
+      "phone": "(612) 823-5592",
+      "website": "https://www.platinumremodeling.com/",
+      "service_zips": [
+        "55411",
+        "55422"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4c936c26-7195-4621-a3c5-d36199c0dfa8",
+      "name": "TJ's Handyman Service",
+      "category": "Handyman",
+      "phone": "(612) 751-7473",
+      "website": "http://www.handymanminneapolis.net/",
+      "service_zips": [
+        "55411",
+        "55434"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "abf283e0-041b-4b0c-b8f3-c35031140177",
+      "name": "Handy Vlad Home Solutions LLC",
+      "category": "Handyman",
+      "phone": "(763) 381-1889",
+      "website": "https://handyvlad.com/",
+      "service_zips": [
+        "55411",
+        "55416"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f96f0141-ee58-43d5-9aac-7185a1b0f66a",
+      "name": "JP Handyman & Remodeling",
+      "category": "Handyman",
+      "phone": "(612) 363-0398",
+      "website": "https://www.jphandyman.com/",
+      "service_zips": [
+        "55411",
+        "55426"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "18a4a8af-52a6-4ab9-8833-b43ad2dd515c",
+      "name": "Triple Moon Handy Services",
+      "category": "Handyman",
+      "phone": "(612) 729-7239",
+      "website": "http://www.mplshandywoman.com/",
+      "service_zips": [
+        "55411"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f8261db3-bbd9-4043-b1fb-f1f324543c5c",
+      "business_id": "ac0c2f2b-be44-4b5a-ad58-423c48db7ca9",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9c4bdfd0-a40f-465b-95bc-75e8dc9c0188",
+      "business_id": "3643f0a1-5656-478c-8549-aabf4805ce12",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1acab660-ae35-4466-ac7b-091127605d69",
+      "business_id": "4c936c26-7195-4621-a3c5-d36199c0dfa8",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1f6d31e4-e876-42ce-874d-806c2f3f15da",
+      "business_id": "abf283e0-041b-4b0c-b8f3-c35031140177",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "65ed8510-e8bf-4c40-804e-56d7b19a0416",
+      "business_id": "f96f0141-ee58-43d5-9aac-7185a1b0f66a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2cb56628-9e6c-4996-bda1-fefc16d53286",
+      "business_id": "18a4a8af-52a6-4ab9-8833-b43ad2dd515c",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

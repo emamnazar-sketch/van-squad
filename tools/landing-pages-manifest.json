@@ -1365,8 +1365,8 @@
   "metroSlug": "minneapolis",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 11,
-  "zips": 2,
+  "count": 26,
+  "zips": 26,
   "blog": null
  },
  {
@@ -1630,6 +1630,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/rochester/",
+  "metro": "Rochester",
+  "metroSlug": "rochester",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 6,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/roswell/",
   "metro": "Roswell",
   "metroSlug": "roswell",
@@ -1665,8 +1675,8 @@
   "metroSlug": "saint-paul",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 7,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {
@@ -2995,8 +3005,8 @@
   "metroSlug": "minneapolis",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 17,
-  "zips": 3,
+  "count": 31,
+  "zips": 24,
   "blog": null
  },
  {
@@ -3075,8 +3085,8 @@
   "metroSlug": "new-york",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 33,
-  "zips": 71,
+  "count": 34,
+  "zips": 80,
   "blog": null
  },
  {
@@ -3305,8 +3315,8 @@
   "metroSlug": "saint-paul",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 13,
-  "zips": 2,
+  "count": 28,
+  "zips": 14,
   "blog": null
  },
  {
@@ -3396,6 +3406,16 @@
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
   "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/st-cloud/",
+  "metro": "St. Cloud",
+  "metroSlug": "st-cloud",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 3,
   "zips": 1,
   "blog": null
  },
@@ -4315,8 +4335,8 @@
   "metroSlug": "minneapolis",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 8,
-  "zips": 1,
+  "count": 17,
+  "zips": 3,
   "blog": null
  },
  {
@@ -4555,8 +4575,8 @@
   "metroSlug": "saint-paul",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 3,
-  "zips": 1,
+  "count": 10,
+  "zips": 3,
   "blog": null
  },
  {
@@ -6105,8 +6125,8 @@
   "metroSlug": "minneapolis",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 7,
-  "zips": 1,
+  "count": 8,
+  "zips": 12,
   "blog": null
  },
  {
@@ -6267,6 +6287,16 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 4,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/saint-paul/",
+  "metro": "Saint Paul",
+  "metroSlug": "saint-paul",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 3,
+  "zips": 20,
   "blog": null
  },
  {

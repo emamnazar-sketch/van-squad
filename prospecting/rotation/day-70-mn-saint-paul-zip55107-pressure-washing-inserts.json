@@ -1,0 +1,127 @@
+{
+  "businesses": [
+    {
+      "id": "bb4bec7f-a629-45a2-82bb-82196f97a20b",
+      "name": "Fish Window Cleaning",
+      "category": "Pressure washing",
+      "phone": "(651) 209-6030",
+      "website": "https://www.fishwindowcleaning.com/Saint-Paul-MN-863/pressure-washing",
+      "service_zips": [
+        "55107",
+        "55150",
+        "55108",
+        "55155",
+        "55116",
+        "55130",
+        "55113",
+        "55076",
+        "55077",
+        "55409",
+        "55407",
+        "55408",
+        "55454",
+        "55118",
+        "55406",
+        "55404",
+        "55403",
+        "55075",
+        "55106",
+        "55055",
+        "55071",
+        "55105",
+        "55016",
+        "55455",
+        "55419",
+        "55417",
+        "55415",
+        "55120",
+        "55104",
+        "55103",
+        "55102",
+        "55101",
+        "55128",
+        "55125",
+        "55119",
+        "55129",
+        "55114"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6f7c9f5e-d007-40d4-ab24-e09fe69b7e85",
+      "name": "Squeegee Squad - Minneapolis, St. Paul",
+      "category": "Pressure washing",
+      "phone": "(952) 521-0634",
+      "website": "https://squeegeesquad.com/minneapolis-st-paul-mn/residential/pressure-soft-washing/",
+      "service_zips": [
+        "55107"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "dd1875cf-e642-4aa3-b3be-41dc9066c1bc",
+      "name": "RTD Services",
+      "category": "Pressure washing",
+      "phone": "(651) 699-3504",
+      "website": "https://rtdservices.com/",
+      "service_zips": [
+        "55107",
+        "55102"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "41995d7b-c955-4189-91b8-23d9334ad4b9",
+      "business_id": "bb4bec7f-a629-45a2-82bb-82196f97a20b",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bb647f74-0af9-46a6-aa78-89974b082cea",
+      "business_id": "6f7c9f5e-d007-40d4-ab24-e09fe69b7e85",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "baf800e9-9cdd-4bb9-871e-5cd88fc7e11f",
+      "business_id": "dd1875cf-e642-4aa3-b3be-41dc9066c1bc",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

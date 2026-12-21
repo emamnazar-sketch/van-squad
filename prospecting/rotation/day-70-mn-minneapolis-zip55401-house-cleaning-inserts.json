@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "b3587932-0709-4869-9050-8e4f9f81f605",
+      "name": "Angel Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(612) 859-8217",
+      "website": "https://www.angelcleaningmn.com/",
+      "service_zips": [
+        "55401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f0ebe53f-452d-4a5e-878e-cc6756c1a5aa",
+      "name": "Professional Home Cleaning Inc",
+      "category": "House cleaning",
+      "phone": "(612) 200-2269",
+      "website": "https://www.professionalhomecleaningllc.com/",
+      "service_zips": [
+        "55401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ff806047-65c5-4daa-b090-aeac4ce977b3",
+      "name": "Vannies Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(612) 451-3482",
+      "website": "https://vannies-cleaning-services.ueniweb.com/",
+      "service_zips": [
+        "55401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "98fca358-7991-478f-8f0d-83f354477148",
+      "name": "Angel's Sparkling Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(612) 743-4259",
+      "website": "https://www.angelssparkling.com/",
+      "service_zips": [
+        "55401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b39db429-3a76-4d7a-8a20-b0f3f110d9f9",
+      "name": "Bloomington Cleaning",
+      "category": "House cleaning",
+      "phone": "(952) 260-8980",
+      "website": "https://www.bloomingtoncleaning.com/",
+      "service_zips": [
+        "55401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "16e55f84-b0e0-4c29-824e-172908e2298e",
+      "business_id": "b3587932-0709-4869-9050-8e4f9f81f605",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "07ad6e1d-0452-4bfa-81ec-b4ab88669e26",
+      "business_id": "f0ebe53f-452d-4a5e-878e-cc6756c1a5aa",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "818887b5-d4e7-4917-b1a2-387186ed2c96",
+      "business_id": "ff806047-65c5-4daa-b090-aeac4ce977b3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a98a3d75-ded7-4fbb-b996-42e4b9503322",
+      "business_id": "98fca358-7991-478f-8f0d-83f354477148",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "83e88448-d7e1-427b-9566-68baf21b26f1",
+      "business_id": "b39db429-3a76-4d7a-8a20-b0f3f110d9f9",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

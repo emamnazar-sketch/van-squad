@@ -1,0 +1,178 @@
+{
+  "businesses": [
+    {
+      "id": "51a884cb-e928-4541-a76d-7cdc0167f933",
+      "name": "SP Home Pros",
+      "category": "Handyman",
+      "phone": "(507) 218-1195",
+      "website": "http://www.sphomepros.com/",
+      "service_zips": [
+        "55902"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f0a5e8c0-202a-45a8-ac7a-32f49a3f3fbd",
+      "name": "My Handyman Rochester LLC",
+      "category": "Handyman",
+      "phone": "(507) 226-4927",
+      "website": "http://www.myhandymanroch.com/",
+      "service_zips": [
+        "55902",
+        "55904"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4cf71ea8-c3c5-4838-822e-9d711840b604",
+      "name": "Tool Belt Tom",
+      "category": "Handyman",
+      "phone": "(507) 261-4152",
+      "website": "http://toolbelttom.com/",
+      "service_zips": [
+        "55902"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d4be9362-fe69-4071-a568-a022e4b8e56b",
+      "name": "SHS Construction/Serrano's Handyman Services",
+      "category": "Handyman",
+      "phone": "(507) 491-1401",
+      "website": "https://shsconstructionhandyman.com/",
+      "service_zips": [
+        "55902",
+        "55904"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "610a6faa-0635-47a7-870d-076c184b74d4",
+      "name": "T & H Handyman Services",
+      "category": "Handyman",
+      "phone": "(507) 607-2111",
+      "website": "https://www.tandhhandyman.com/",
+      "service_zips": [
+        "55902",
+        "55904"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "69b1b62a-51c7-4eea-8bc5-27b32693c857",
+      "name": "Full Throttle Remodel",
+      "category": "Handyman",
+      "phone": "(507) 421-2369",
+      "website": "http://www.fullthrottleremodelmn.com/",
+      "service_zips": [
+        "55902",
+        "55904"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "0ff8cc6c-1873-4f5b-b734-c73880f514f0",
+      "business_id": "51a884cb-e928-4541-a76d-7cdc0167f933",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "341381cf-61ff-4261-b37b-99fda571c11b",
+      "business_id": "f0a5e8c0-202a-45a8-ac7a-32f49a3f3fbd",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "be77be2a-8b37-4b51-ba1f-2f3f7fb3e4c9",
+      "business_id": "4cf71ea8-c3c5-4838-822e-9d711840b604",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9274d1e9-aeb1-4942-8e71-7d0dd6204c56",
+      "business_id": "d4be9362-fe69-4071-a568-a022e4b8e56b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4a248dd3-73f3-4a7b-a76a-d77bd8afec94",
+      "business_id": "610a6faa-0635-47a7-870d-076c184b74d4",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b46eb03f-c4ca-44f2-9186-feccf34dd84d",
+      "business_id": "69b1b62a-51c7-4eea-8bc5-27b32693c857",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

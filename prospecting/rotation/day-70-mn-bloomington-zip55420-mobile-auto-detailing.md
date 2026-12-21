@@ -1,0 +1,42 @@
+# Rotation Day 70 — Minnesota: Bloomington × Mobile auto detailing × ZIP 55420
+
+- Researched: 2026-12-21 (nightly rotation, Day 70, rotation 2)
+- Cell: Bloomington, MN 55420. All businesses below are operators whose own materials (own website first, then their Google Business listing) confirm mobile, come-to-the-customer detailing, and whose stated service area is Bloomington itself or the Twin Cities metro that includes Bloomington/55420. City recorded as Bloomington per the cell brief; differing base cities are noted in the confidence line.
+- Sources: each business's own website first, then public listings (Google Business). Public information only.
+- All entries are UNVERIFIED / UNCLAIMED seed data. Phones were taken from public sources (own site preferred); never invented.
+- Status: PREPARED, NOT INSERTED — coordinator inserts centrally.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + one-line reason | Source |
+|---|---|---|---|---|---|---|---|
+| Prolific Detail | (612) 441-0018 | Mobile auto detailing | Bloomington | — none found — | — none published that could be verified | Medium — Bloomington-based (5123 W 98th St, Bloomington — adjacent ZIP 55437, see ZIP note); its own Google Business description says "There is no need to bring your car to us, we come right to you!"; phone (612) 441-0018 on its Google listing; no standalone website found, so held at Medium | Google Business listing (business's own description + phone) |
+| Greater Detail Professional Mobile Auto Detailing | (612) 239-2097 | Mobile auto detailing | Bloomington | https://www.greaterdetailmobile.com/ | — none published on its own site that could be verified (site shows an "Email Us" link only, no address) | Medium — own site: "we're completely mobile," serving "Minneapolis, MN and the greater Twin Cities area" (Bloomington/55420 is inside that metro; Bloomington not named individually); based Brooklyn Center/Minneapolis; phone 612-239-2097 on its own site | Business's own website |
+| PrecisionMN Mobile Detailing LLC | (612) 399-6222 | Mobile auto detailing | Bloomington | http://detailermn.com/ | booking@detailermn.com — http://detailermn.com/ (contact line on its own site) | Medium — own site is a mobile detailer ("they come to you" in its own published testimonials; paint correction done "where you are" with garage access), based in Plymouth in the Twin Cities metro; Bloomington not named individually on its site, and bookings were noted as paused for the winter season on its homepage; phone and email on its own site | Business's own website |
+
+## Dedupe
+- Grepped every candidate name AND phone (and the published email) against ALL prior files in ~/workspace/van-squad/prospecting/ on 2026-12-21, including the Day 16 Minnesota cells and tonight's Day-70 files: no matches for any of the 3 businesses above.
+- Dedupe skips (already seeded, NOT re-listed here even though they serve Bloomington): all 8 Day-16 Minneapolis 55423 mobile detailers (Isaac Detailing, Shark Detailing LLC, SHINE Mobile Detailing, Steamology Detailing, Beautiful Details, Mr. Detail — which has a dedicated Bloomington mobile page, Glow on the Go Mobile Detailing — which also has a Bloomington page, Harmony Details); the Day-16 Maplewood 55109 detailers (Royal Cleanse, Northwoods, Suds & Steel); and tonight's Day-70 Minneapolis 55404 / Saint Paul 55101 detailers (Minneapolis Auto Detailing, Elevation Detailing — its FAQ names Bloomington, Driven & Detailed, TwinFlock LLC — its site names Bloomington, The 612 Auto Spa — Bloomington-based, QMD Detailing & Autostyling, Vantage Auto Pros — its service-area page names Bloomington, JP's Signature Car Detailing).
+- Diamond Mobile Detailing (Twin Cities, (651) 336-6173, diamondmobiledetailingmn.com) — genuinely mobile/on-site across the Twin Cities from its own site, but SKIPPED on dedupe: the exact name "Diamond Mobile Detailing" already appears in prior prospecting files (Day 02x Scottsdale and the Day-65 DB dumps — different out-of-state businesses), so the name collides under the same-name dedupe rule (same finding as tonight's Saint Paul 55101 cell).
+
+## Excluded (checked, did not pass the gates)
+- Yedi Detailing (8310 Pillsbury Ave S, Bloomington 55420; (612) 433-8408) — EXCLUDED: its own site presents a fixed Bloomington shop with membership hand washes and pickup & drop-off services; no mobile / come-to-you detailing at the customer's location confirmed from its own materials — storefront-only appearance.
+- The Josh Wash (9200 5th Ave S, Bloomington; (612) 849-4823) — EXCLUDED: its own site and listing describe bringing the car in ("Don't forget to bring your car in"); no mobile/on-site claim in its own materials.
+- Cold Customs (1009 W 80th St, Bloomington; (612) 886-2786), Ziebart (311 W 90th St, Bloomington; (952) 888-7992), Paradise Car Wash, Tommy's Express Car Wash (Bloomington) — EXCLUDED: fixed shop / tunnel-wash locations; mobile/on-site detailing not confirmed from their own materials.
+- Black Label Marine and Auto Mobile Detailing (Burnsville; (651) 509-3631) — EXCLUDED for auto: its own site now states auto detailing is drop-off at its Burnsville garage; only marine/RV work is mobile, and that in the West Metro.
+- Mad Max Mobile Detailing (Eagan; (651) 456-8516) — EXCLUDED: genuinely mobile from its own site, but its own service-area list is Eagan, St. Paul, Apple Valley, Burnsville, Rosemount (Rosemount), Lakeville, Inver Grove Heights and Mendota Heights — Bloomington is not served per its own list.
+- Refresh Detailing (Savage; (952) 333-0136) — EXCLUDED: mobile across the South Metro from its own site, but its own regular service list is Savage, Prior Lake, Shakopee, Burnsville, Lakeville, Apple Valley, Jordan and Credit River — Bloomington is not on it ("ask anyway" is not a confirmed service area).
+- Prestige Auto Detailing (prestigedetailing.org; (952) 666-8859) — EXCLUDED: its own FAQ limits service to the west metro (Minnetonka, Edina, Wayzata, Plymouth, Maple Grove, Eden Prairie); Bloomington not served; also noted as closed for the cold season on its site.
+- Sincere Detailing Pros (3727 Chicago Ave, Minneapolis; (651) 338-9094) — EXCLUDED: fixed Minneapolis shop with pickup/drop-off and a mobile van mentioned only in third-party coverage; Bloomington service and on-site detailing could not be confirmed from its own materials.
+- Resilience Aesthetic Detailing — EXCLUDED: third-party directory describes mobile Bloomington-area service, but its Google listing shows Permanently Closed (Apple Valley address, out-of-state (509) 499-1108 phone) and no verifiable own website/phone from its own materials.
+- The Mobile Detailing Perfectionist (8941 Oakland Ave S, Bloomington; (651) 373-7855) — EXCLUDED: only a Craigslist-linked Google listing; no own website/materials confirming the business, phone, or mobile service.
+- Mobile Detail N Co (sites.google.com/view/mobiledetailnco) — EXCLUDED: own Google Site advertises mobile/home-visit detailing but publishes no verifiable phone and no city/service area that could be confirmed.
+- The Detail Maestro (Twin Cities hub; 320-330-3936) — EXCLUDED: multi-market operator (Portland, Seattle, Orange County, Twin Cities) treated as a lead-gen style hub in every prior Minnesota cell.
+- Twin Cities Car Detailing (twincitiescardetailing.com) — EXCLUDED: names Bloomington on its own site, but the only phone published is (612) 555-0137 — a 555 number, not a verifiable real public phone.
+- Mobile Detailing Expert (mobiledetailingexpert.com/minneapolis) — EXCLUDED: templated multi-city network site; its Minneapolis page publishes an out-of-area (469) 949-6065 number — network/lead-gen style, no verifiable local operator phone.
+
+## ZIP note
+- Target ZIP 55420 (east Bloomington). Only one included business is Bloomington-based — Prolific Detail, at 5123 W 98th St, Bloomington, which is adjacent Bloomington ZIP 55437 (expansion to an adjacent ZIP in the same city, noted per the cell rule). The other two are Twin Cities-metro mobile operators whose own stated areas (greater Twin Cities metro) include Bloomington/55420; Bloomington is not named individually on their sites, which is why both are Medium.
+- No business published its own service-ZIP list, so service_zips = ["55420"] for all rows; no ZIPs were invented.
+
+## Count
+- Qualifying businesses in this cell: 3
+- Published email leads collected: 1 (PrecisionMN Mobile Detailing LLC — see -leads.json)

@@ -1,0 +1,149 @@
+{
+  "businesses": [
+    {
+      "id": "10d99ad0-0b36-4694-b131-f397026a8ad8",
+      "name": "Custom Care Associates",
+      "category": "House cleaning",
+      "phone": "(612) 644-9054",
+      "website": "https://customcareassociates.com",
+      "service_zips": [
+        "55102"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a379ced4-8c98-4e7a-a944-dda513661575",
+      "name": "St Paul Maids",
+      "category": "House cleaning",
+      "phone": "(651) 800-4728",
+      "website": "https://stpaulmaids.com/",
+      "service_zips": [
+        "55102"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9319af25-43d8-4d95-b5b8-0658a8c31c3b",
+      "name": "Tidy House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(651) 615-7219",
+      "website": "https://tidyhousecleaningservicesstpaul.site/",
+      "service_zips": [
+        "55102",
+        "55103"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4c0f334b-be40-4d90-b4c7-eb67e5d9765d",
+      "name": "MaidxChange",
+      "category": "House cleaning",
+      "phone": "(612) 419-8677",
+      "website": "https://maid-x-change.com/",
+      "service_zips": [
+        "55102",
+        "55104"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9d5c52fd-2c3d-4144-bf65-da3d60d45835",
+      "name": "Saint Paul Cleaning",
+      "category": "House cleaning",
+      "phone": "(651) 364-9636",
+      "website": "https://www.saintpaulcleaning.com/",
+      "service_zips": [
+        "55102",
+        "55107"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c3804bc2-d54a-48b9-8788-6708d62d541e",
+      "business_id": "10d99ad0-0b36-4694-b131-f397026a8ad8",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "86245142-010e-4ae5-b3e6-84bd22eb3c5b",
+      "business_id": "a379ced4-8c98-4e7a-a944-dda513661575",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9da084da-0d89-4bab-b284-2d9bd33b99e3",
+      "business_id": "9319af25-43d8-4d95-b5b8-0658a8c31c3b",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e6db36b5-ec3e-4461-83e1-07831cb2f48a",
+      "business_id": "4c0f334b-be40-4d90-b4c7-eb67e5d9765d",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0fa0e251-1146-4b08-abd8-43c4ecccbb07",
+      "business_id": "9d5c52fd-2c3d-4144-bf65-da3d60d45835",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

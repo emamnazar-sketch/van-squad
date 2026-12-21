@@ -1,0 +1,62 @@
+{
+ "businesses": [
+  {
+   "id": "e3bc5ad5-1f63-4de1-a470-d4a71360f73f",
+   "name": "Master Cleaning WK LLC",
+   "category": "House cleaning",
+   "phone": "(612) 360-7385",
+   "website": "https://mastercleaningwk.com/",
+   "service_zips": [
+    "55122"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "758bcc24-44e3-4dd5-a1dd-1d017cc9f0f7",
+   "name": "Grime Guardians",
+   "category": "House cleaning",
+   "phone": "(651) 515-1478",
+   "website": "https://grimeguardians.com/",
+   "service_zips": [
+    "55122"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "54d17802-2f6c-4c4c-9410-cb93a727eb57",
+   "business_id": "e3bc5ad5-1f63-4de1-a470-d4a71360f73f",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "bcd658fe-e137-487b-9610-faa4d7b81d99",
+   "business_id": "758bcc24-44e3-4dd5-a1dd-1d017cc9f0f7",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

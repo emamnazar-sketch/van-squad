@@ -1,0 +1,91 @@
+{
+ "businesses": [
+  {
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "104d06f4-63ba-4485-8612-e26a238721b2",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Driven & Detailed",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(612) 547-6559",
+   "phone_verified": false,
+   "service_zips": [
+    "55101",
+    "55404"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://dd-detailing.com/"
+  },
+  {
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "af1ffe0e-a92d-4c6c-829c-1a155a13ed88",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "Vantage Auto Pros",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(612) 217-1684",
+   "phone_verified": false,
+   "service_zips": [
+    "55101"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://vantageautopros.com/"
+  },
+  {
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "email_verified": false,
+   "id": "8faadc77-da02-426e-9254-a98d89d00ff2",
+   "is_sample": false,
+   "logo_url": "",
+   "name": "JP's Signature Car Detailing",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "phone": "(218) 343-2874",
+   "phone_verified": false,
+   "service_zips": [
+    "55101"
+   ],
+   "status": "active",
+   "travel_fee": 0,
+   "travel_radius_miles": 25,
+   "verified": false,
+   "website": "https://www.minnesotamobiledetail.com/"
+  }
+ ],
+ "listings": [
+  {
+   "business_id": "104d06f4-63ba-4485-8612-e26a238721b2",
+   "id": "c0fd25ff-7249-4764-bac9-1a9187ff18f2",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Mobile auto detailing at your location"
+  },
+  {
+   "business_id": "af1ffe0e-a92d-4c6c-829c-1a155a13ed88",
+   "id": "441dfd4f-70d6-45cf-a99f-130562cb8d24",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Mobile auto detailing at your location"
+  },
+  {
+   "business_id": "8faadc77-da02-426e-9254-a98d89d00ff2",
+   "id": "c26b23e6-9aa5-48e6-8a36-930ae9954cfb",
+   "is_sample": false,
+   "price_type": "quote",
+   "status": "active",
+   "title": "Mobile auto detailing at your location"
+  }
+ ]
+}

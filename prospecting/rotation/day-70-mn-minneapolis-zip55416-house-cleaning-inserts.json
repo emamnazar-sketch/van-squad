@@ -1,0 +1,120 @@
+{
+ "businesses": [
+  {
+   "id": "d5cfb83c-3c42-45ef-afc6-51a6db78d368",
+   "name": "KLY Cleaning",
+   "category": "House cleaning",
+   "phone": "(651) 206-6757",
+   "website": "https://klyclean.com/",
+   "service_zips": [
+    "55416",
+    "55408",
+    "55406"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "9bd535bb-a3ed-4535-9f5a-4569b6fdcfaa",
+   "name": "Kristi Klean",
+   "category": "House cleaning",
+   "phone": "(612) 208-7334",
+   "website": "https://www.kristiklean.com/",
+   "service_zips": [
+    "55416"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d82b0f64-b6cc-4dda-8975-441b2e85159c",
+   "name": "Munoz & Associates Cleaning LLC",
+   "category": "House cleaning",
+   "phone": "(612) 382-8168",
+   "website": "https://mymunozclean.com/",
+   "service_zips": [
+    "55416"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "99442b46-9be2-42d2-a289-a4abe659663c",
+   "name": "Eden Prairie Cleaning",
+   "category": "House cleaning",
+   "phone": "(952) 260-8440",
+   "website": "https://www.edenprairiecleaning.com/",
+   "service_zips": [
+    "55416"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "64014868-bd17-4997-b55b-74f48c51b244",
+   "business_id": "d5cfb83c-3c42-45ef-afc6-51a6db78d368",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "71a9c3ed-1be9-4496-abfd-f9860ea6a25d",
+   "business_id": "9bd535bb-a3ed-4535-9f5a-4569b6fdcfaa",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "60ebf435-f92b-4f45-a40c-6a4dee886666",
+   "business_id": "d82b0f64-b6cc-4dda-8975-441b2e85159c",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6d8cfbf7-e2a3-41d9-b959-1ede5ae3e902",
+   "business_id": "99442b46-9be2-42d2-a289-a4abe659663c",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "df6195fd-e05c-4bab-b338-5842c0767b8a",
+      "name": "Sparkle Plenty Cleaners",
+      "category": "House cleaning",
+      "phone": "(612) 669-1606",
+      "website": "https://www.sparklemn.com/",
+      "service_zips": [
+        "55125"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fc250d6f-88a8-4c6b-9772-ff6711e9a2f2",
+      "name": "Platinum House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(651) 477-8463",
+      "website": "https://platinumhousecleaningserviceswoodbury.site/",
+      "service_zips": [
+        "55125"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7c3806e3-9a97-489f-992c-e3fe4cbac95f",
+      "name": "Premier Maids INC",
+      "category": "House cleaning",
+      "phone": "(651) 756-7950",
+      "website": "http://premier-maids.com/",
+      "service_zips": [
+        "55125"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "dc57a705-3faf-455b-9751-370b16e536e3",
+      "business_id": "df6195fd-e05c-4bab-b338-5842c0767b8a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1e18c422-f5bc-40e1-b4b5-dc0c675013bd",
+      "business_id": "fc250d6f-88a8-4c6b-9772-ff6711e9a2f2",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d5d6f431-d709-4f37-b11e-baf24601877a",
+      "business_id": "7c3806e3-9a97-489f-992c-e3fe4cbac95f",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

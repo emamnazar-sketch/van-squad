@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "1d69804e-3dbf-4c75-8e03-0df71bba4f58",
+   "name": "Kend Luxurious Cleaning LLC",
+   "category": "House cleaning",
+   "phone": "(612) 562-4405",
+   "website": "https://kendluxuriouscleaning.com/",
+   "service_zips": [
+    "56301"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6c3269bc-bd87-4ba2-bfc0-1ad1fcbc115b",
+   "name": "St. Cloud Cleaning Service, LLC",
+   "category": "House cleaning",
+   "phone": "(320) 259-0065",
+   "website": "https://www.stcloudcleaningservicellc.com/home-cleaning",
+   "service_zips": [
+    "56301"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "bec29a40-db6d-49a6-be7d-02a781428154",
+   "name": "HouseWorks",
+   "category": "House cleaning",
+   "phone": "(320) 251-5229",
+   "website": "https://www.buttweiler-environmental.com",
+   "service_zips": [
+    "56301"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "31afdb3a-af69-4da4-91e3-ec077027166c",
+   "business_id": "1d69804e-3dbf-4c75-8e03-0df71bba4f58",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "68c8035a-92c1-4921-ac20-2557ae5cd47f",
+   "business_id": "6c3269bc-bd87-4ba2-bfc0-1ad1fcbc115b",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f9b333b9-4666-4273-a460-081d97f5b562",
+   "business_id": "bec29a40-db6d-49a6-be7d-02a781428154",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

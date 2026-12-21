@@ -1,0 +1,119 @@
+{
+ "businesses": [
+  {
+   "id": "91c8f2ea-0e77-4e95-8e20-6d17c2ca93bd",
+   "name": "Maid for a Day House Cleaning",
+   "category": "House cleaning",
+   "phone": "(952) 831-3510",
+   "website": "http://www.maidforadayhousecleaning.com/contact-us/",
+   "service_zips": [
+    "55416",
+    "55435"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "717bcf95-d9c0-458e-bc8b-c359a16081e5",
+   "name": "Honest House Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(651) 371-8919",
+   "website": "https://honesthousecleaningservicesedina.site/",
+   "service_zips": [
+    "55435"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c006f8ff-038e-49ee-ab54-523f3e94201e",
+   "name": "SmartCrew Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(612) 458-1158",
+   "website": "https://smartcrewpro.com/services/residential/edina",
+   "service_zips": [
+    "55435"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "9574f537-9c19-4b31-ae6c-510dc90419ac",
+   "name": "Burnsville Cleaning",
+   "category": "House cleaning",
+   "phone": "(952) 322-9169",
+   "website": "https://www.burnsvillecleaning.com/areas/edina-mn/",
+   "service_zips": [
+    "55435"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "159c2d35-a8d8-4fb9-b5a6-1edff7dd983c",
+   "business_id": "91c8f2ea-0e77-4e95-8e20-6d17c2ca93bd",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "0c2d63cc-ae59-4ca5-8820-3b7e9767aee5",
+   "business_id": "717bcf95-d9c0-458e-bc8b-c359a16081e5",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "566ed5ec-6fe4-417d-9a68-576cb57d6a59",
+   "business_id": "c006f8ff-038e-49ee-ab54-523f3e94201e",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "c0054efc-6002-4001-b541-22c9a7ac936f",
+   "business_id": "9574f537-9c19-4b31-ae6c-510dc90419ac",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

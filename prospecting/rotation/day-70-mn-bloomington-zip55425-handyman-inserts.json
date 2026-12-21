@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "428346e6-9155-4dd5-820d-36e77d0bca2d",
+      "name": "Fair and Square Repair",
+      "category": "Handyman",
+      "phone": "(612) 314-3711",
+      "website": "http://www.fairandsquarerepair.com/",
+      "service_zips": [
+        "55425"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7f3759aa-2506-4d61-adb7-5cbef7d71d16",
+      "name": "Quality Home Maintenance & Repair",
+      "category": "Handyman",
+      "phone": "(612) 810-7543",
+      "website": "https://www.qualityhomemn.net/",
+      "service_zips": [
+        "55425"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "129d2c1e-fa15-4662-8ee0-96c98ec5fc66",
+      "name": "PrimeCraft Handyman",
+      "category": "Handyman",
+      "phone": "(763) 330-0637",
+      "website": "https://primecrafthandyman.com/",
+      "service_zips": [
+        "55425"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "11b7cf51-8049-4ac9-9e76-ebc39f9d4d5a",
+      "name": "Heart & Hands LLC",
+      "category": "Handyman",
+      "phone": "(612) 203-9538",
+      "website": "https://www.heartandhandsmn.com/",
+      "service_zips": [
+        "55425"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e55971f4-d63f-4bc6-8aed-6bda6db68f86",
+      "name": "Artisan Home Services",
+      "category": "Handyman",
+      "phone": "(952) 222-8360",
+      "website": "https://artisanhs.com/",
+      "service_zips": [
+        "55425"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "9bf4445f-6e78-4845-be9f-0c535cd9fc96",
+      "business_id": "428346e6-9155-4dd5-820d-36e77d0bca2d",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bb7f69c0-d43f-455a-880f-b57448b570d2",
+      "business_id": "7f3759aa-2506-4d61-adb7-5cbef7d71d16",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8c48566a-0c89-43b0-bb7e-bc897c45b68d",
+      "business_id": "129d2c1e-fa15-4662-8ee0-96c98ec5fc66",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "af72af86-2e8c-4db7-ad92-b08277adf6ec",
+      "business_id": "11b7cf51-8049-4ac9-9e76-ebc39f9d4d5a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4b9ade81-d5b6-452b-9303-000d82dd5229",
+      "business_id": "e55971f4-d63f-4bc6-8aed-6bda6db68f86",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

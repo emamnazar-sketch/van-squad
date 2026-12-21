@@ -65,7 +65,7 @@ var PREFIX_METRO = {
   '530': 'Milwaukee', '531': 'Milwaukee', '532': 'Milwaukee', '534': 'Racine',
   '537': 'Madison', '543': 'Green Bay', '549': 'Appleton',
   '551': 'Saint Paul', '553': 'Minneapolis', '554': 'Minneapolis', '558': 'Duluth',
-  '559': 'Rochester', '565': 'Moorhead', '567': 'Grand Forks',
+  '559': 'Rochester', '563': 'St. Cloud', '565': 'Moorhead', '567': 'Grand Forks',
   '570': 'Sioux Falls', '571': 'Sioux Falls', '572': 'Watertown', '573': 'Mitchell', '574': 'Aberdeen',
   '575': 'Pierre', '577': 'Rapid City', '580': 'Fargo', '581': 'Fargo',
   '582': 'Grand Forks', '584': 'Jamestown', '585': 'Bismarck', '586': 'Dickinson',

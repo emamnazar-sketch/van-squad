@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "id": "955a5f4c-3ba7-46c7-b211-ed526f87f6ef",
+   "name": "Minneapolis Auto Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(612) 229-8738",
+   "website": "http://www.minneapolisautodetailing.com/",
+   "service_zips": [
+    "55404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "bbc63ddf-83f6-448d-ab16-004d1e4f2857",
+   "name": "Elevation Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(763) 275-1888",
+   "website": "https://elevationdetail.com/",
+   "service_zips": [
+    "55404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "b7c2f5a2-d05d-4144-9f69-e96b43f1ce57",
+   "name": "TwinFlock LLC",
+   "category": "Mobile auto detailing",
+   "phone": "(612) 513-7577",
+   "website": "https://www.twinflock.com/",
+   "service_zips": [
+    "55404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d7620497-530c-4878-9737-5bcda8bb56e8",
+   "name": "The 612 Auto Spa",
+   "category": "Mobile auto detailing",
+   "phone": "(612) 417-3587",
+   "website": "https://612autospa.com/",
+   "service_zips": [
+    "55404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "5f82ef57-39b7-4036-8dcf-5a86c7423970",
+   "name": "QMD Detailing & Autostyling",
+   "category": "Mobile auto detailing",
+   "phone": "(612) 454-0813",
+   "website": "https://www.qmdautostyling.com/auto-detailing-minneapolis-mn",
+   "service_zips": [
+    "55404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "a11d7f9c-0cad-46de-9463-097dc5f9d011",
+   "business_id": "955a5f4c-3ba7-46c7-b211-ed526f87f6ef",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "2112c02c-f693-4a0e-99f2-f064cc3612f0",
+   "business_id": "bbc63ddf-83f6-448d-ab16-004d1e4f2857",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4c8afd6e-a5af-42a0-b806-f51971e622c8",
+   "business_id": "b7c2f5a2-d05d-4144-9f69-e96b43f1ce57",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a9bdb24b-fb23-44b6-8c3a-be960c0f1c6a",
+   "business_id": "d7620497-530c-4878-9737-5bcda8bb56e8",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f6411a2b-bcdd-4d8f-9455-9450182331f3",
+   "business_id": "5f82ef57-39b7-4036-8dcf-5a86c7423970",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

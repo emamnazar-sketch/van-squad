@@ -1,0 +1,135 @@
+{
+  "businesses": [
+    {
+      "id": "ae930fc2-be06-426f-b0e6-6144eba0c2e5",
+      "name": "The Honey Do Handyman",
+      "category": "Handyman",
+      "phone": "(612) 341-3686",
+      "website": "https://www.thehoneydo-handyman.com/",
+      "service_zips": [
+        "55345",
+        "55331",
+        "55391",
+        "55356",
+        "55364",
+        "55386",
+        "55317",
+        "55346",
+        "55447",
+        "55359",
+        "55343",
+        "55344",
+        "55405",
+        "55408",
+        "55409",
+        "55419",
+        "55410"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1a36f374-e0c2-4f07-9934-748d594d492f",
+      "name": "The Minnetonka Handyman Company",
+      "category": "Handyman",
+      "phone": "(612) 845-6368",
+      "website": "http://www.minnetonkahandyman.com/",
+      "service_zips": [
+        "55345",
+        "55317"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "56e7675c-0a74-4cce-8fd2-653de288248b",
+      "name": "Minnetonka Home Services",
+      "category": "Handyman",
+      "phone": "(952) 479-0464",
+      "website": "https://www.minnetonkahomeservices.com/",
+      "service_zips": [
+        "55345"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f71501e6-c675-4e77-9fb8-0186df249339",
+      "name": "Lake Minnetonka Services Inc",
+      "category": "Handyman",
+      "phone": "(612) 242-6849",
+      "website": "https://lakeminnetonkaservices.com/",
+      "service_zips": [
+        "55345"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "43e42b8d-c121-4af7-8e9b-2469630befd6",
+      "business_id": "ae930fc2-be06-426f-b0e6-6144eba0c2e5",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8380f185-7403-4e64-914c-69e3de1595bd",
+      "business_id": "1a36f374-e0c2-4f07-9934-748d594d492f",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0a18855f-e898-4a49-9700-ce3e23adcca6",
+      "business_id": "56e7675c-0a74-4cce-8fd2-653de288248b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c211f73-742f-422b-8877-ccb46a06c415",
+      "business_id": "f71501e6-c675-4e77-9fb8-0186df249339",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

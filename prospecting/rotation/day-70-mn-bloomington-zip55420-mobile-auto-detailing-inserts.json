@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "ed2846c3-d963-4199-a62a-9c53a5c5ed26",
+      "name": "Prolific Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(612) 441-0018",
+      "website": "",
+      "service_zips": [
+        "55420"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5c8c84c4-2194-4a3d-bddb-83e624aead8b",
+      "name": "Greater Detail Professional Mobile Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(612) 239-2097",
+      "website": "https://www.greaterdetailmobile.com/",
+      "service_zips": [
+        "55420"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "409fb39d-01a7-45bc-8a46-1445de0928ab",
+      "name": "PrecisionMN Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(612) 399-6222",
+      "website": "http://detailermn.com/",
+      "service_zips": [
+        "55420"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "019d9c25-18fa-442b-932a-6975ac2a7320",
+      "business_id": "ed2846c3-d963-4199-a62a-9c53a5c5ed26",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f43fed2d-8894-4bf2-b10e-95838cdd42ea",
+      "business_id": "5c8c84c4-2194-4a3d-bddb-83e624aead8b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3183e722-11bc-4a15-8bc8-778bbe658f7a",
+      "business_id": "409fb39d-01a7-45bc-8a46-1445de0928ab",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
