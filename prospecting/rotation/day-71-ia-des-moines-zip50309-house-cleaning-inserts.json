@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "6e48d443-3e10-49f1-b343-eca2e5d82833",
+   "name": "Diamond House Cleaning",
+   "category": "House cleaning",
+   "phone": "(515) 513-3187",
+   "website": "https://diamondhousecleaningiowa.com/",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "ec0e8ef0-4e10-4e0b-b492-2aebe57cd0b0",
+   "name": "Luna Comercial Cleaning LLC",
+   "category": "House cleaning",
+   "phone": "(515) 400-7514",
+   "website": "https://lunacomercialcleaningllc.com/services/residential-cleaning",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "50d58db3-6a16-4a6a-a79f-1fec56c18a8f",
+   "name": "A Clean Slate Maid & Maintenance Service",
+   "category": "House cleaning",
+   "phone": "(515) 577-2392",
+   "website": "https://desmoinesbestcleaning.com/services/",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d00b7bc3-2e4f-4b29-9d40-94653f3972b8",
+   "name": "Mary's Cleaning Care Inc",
+   "category": "House cleaning",
+   "phone": "(515) 270-1612",
+   "website": "http://maryscleaningcare.com/",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "9a8bb07f-1d7e-4b28-bef4-8e751e0fd969",
+   "name": "Clean It, Inc.",
+   "category": "House cleaning",
+   "phone": "(515) 508-1214",
+   "website": "https://www.cleanit4u.com/",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "f48bc7b6-c277-4e19-9514-3a81c6c5b804",
+   "name": "Clean Des Moines",
+   "category": "House cleaning",
+   "phone": "(515) 251-3952",
+   "website": "https://cleandesmoines.com/",
+   "service_zips": [
+    "50309"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "534397a6-a54b-4a91-bfb6-6e421d7f0e2c",
+   "business_id": "6e48d443-3e10-49f1-b343-eca2e5d82833",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "d2d17989-1af5-4d98-96e3-52afb2f57ccf",
+   "business_id": "ec0e8ef0-4e10-4e0b-b492-2aebe57cd0b0",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "3cbbad5f-3e08-499b-9971-0fffc0eb03a9",
+   "business_id": "50d58db3-6a16-4a6a-a79f-1fec56c18a8f",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "f5e6bdc2-922f-4da0-b281-5794de88d08e",
+   "business_id": "d00b7bc3-2e4f-4b29-9d40-94653f3972b8",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "1848ee1d-19dd-4b6b-9422-05edacb2b9bf",
+   "business_id": "9a8bb07f-1d7e-4b28-bef4-8e751e0fd969",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "c62ca48c-e73b-4b65-8f35-ad39b553da6a",
+   "business_id": "f48bc7b6-c277-4e19-9514-3a81c6c5b804",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

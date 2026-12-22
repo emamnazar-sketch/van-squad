@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "4ebb1633-456f-4eac-bef0-17778a305d57",
+      "name": "Cedar Rapids Handyman",
+      "category": "Handyman",
+      "phone": "(319) 431-7546",
+      "website": "https://cedarrapidshandyman.com/",
+      "service_zips": [
+        "52401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d1747b82-2e0d-4c15-92ca-dbbff2e2201e",
+      "name": "Eastern Iowa Home Repair",
+      "category": "Handyman",
+      "phone": "(319) 743-8940",
+      "website": "https://www.easterniowahomerepair.com",
+      "service_zips": [
+        "52401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "52ac5858-4d13-4f05-99e0-640704d5a227",
+      "name": "A Level Above",
+      "category": "Handyman",
+      "phone": "(319) 440-4814",
+      "website": "",
+      "service_zips": [
+        "52401"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "8646efc9-a045-42e1-9cfc-a1baf1e71026",
+      "business_id": "4ebb1633-456f-4eac-bef0-17778a305d57",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f8862221-b9e4-483c-b7e0-a454cfc27fd2",
+      "business_id": "d1747b82-2e0d-4c15-92ca-dbbff2e2201e",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "53333417-ef8c-4de5-8fbc-8a9d556d1bd6",
+      "business_id": "52ac5858-4d13-4f05-99e0-640704d5a227",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

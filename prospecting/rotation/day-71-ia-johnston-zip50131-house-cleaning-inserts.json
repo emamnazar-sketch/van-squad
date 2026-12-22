@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "939e56de-16ea-4d60-9bbe-897703a7dfe4",
+   "name": "Top Maid",
+   "category": "House cleaning",
+   "phone": "(515) 676-4506",
+   "website": "https://mytopmaid.com/",
+   "service_zips": [
+    "50131"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "5f05bd7e-fb6c-4eeb-8454-3d322cf69f2e",
+   "name": "Luna Happy Cleaners LLC",
+   "category": "House cleaning",
+   "phone": "(515) 770-2512",
+   "website": "https://www.lunahappycleaners.com/",
+   "service_zips": [
+    "50131"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6dd95792-292c-4702-9375-07a1779089a9",
+   "name": "Veronica's Cleaning Service",
+   "category": "House cleaning",
+   "phone": "(515) 974-7106",
+   "website": "https://veronicascleaning.net/",
+   "service_zips": [
+    "50131"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "c9622051-697f-42d4-9eef-081fe516deda",
+   "business_id": "939e56de-16ea-4d60-9bbe-897703a7dfe4",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6f68d6c7-6ffe-42a7-b72f-8057cb7fa32a",
+   "business_id": "5f05bd7e-fb6c-4eeb-8454-3d322cf69f2e",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "be29d839-6f24-481b-b899-1e7a0195e50f",
+   "business_id": "6dd95792-292c-4702-9375-07a1779089a9",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

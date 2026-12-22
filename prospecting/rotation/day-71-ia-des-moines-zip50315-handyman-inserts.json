@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "a4e3b559-3179-4da9-9110-9b1190fd43f6",
+      "name": "Lil' Brother Construction",
+      "category": "Handyman",
+      "phone": "(515) 279-5310",
+      "website": "https://www.lbc-dsm.com/",
+      "service_zips": [
+        "50315"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2179a140-711a-4a63-b9fe-2b22c21274c1",
+      "name": "KC Handyman Service",
+      "category": "Handyman",
+      "phone": "(515) 225-6140",
+      "website": "https://www.kaufmanconstruction.com/greater-des-moines-handyman-services/",
+      "service_zips": [
+        "50315"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "47eb13a5-2da3-43ce-927e-504caa3e5842",
+      "name": "Very Good Handyman",
+      "category": "Handyman",
+      "phone": "(515) 771-2618",
+      "website": "https://www.verygoodhandymandsm.com",
+      "service_zips": [
+        "50315"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "97a6b91c-fd3d-4af9-850d-9f825b5d1d9e",
+      "name": "Josh of All Trades",
+      "category": "Handyman",
+      "phone": "(515) 720-2355",
+      "website": "http://joshofalltrades.com/",
+      "service_zips": [
+        "50315"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "3eba458e-6d1d-4c6b-960b-7c3b29789b40",
+      "business_id": "a4e3b559-3179-4da9-9110-9b1190fd43f6",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d735654d-312d-46aa-8514-34b6b4a72bd7",
+      "business_id": "2179a140-711a-4a63-b9fe-2b22c21274c1",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5d542015-7e2d-4fa1-b339-36bac36b9639",
+      "business_id": "47eb13a5-2da3-43ce-927e-504caa3e5842",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5d06aebd-0c79-4a7f-aadb-3843f509411f",
+      "business_id": "97a6b91c-fd3d-4af9-850d-9f825b5d1d9e",
+      "title": "Handyman services at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

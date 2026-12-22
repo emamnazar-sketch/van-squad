@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "57602a65-5b3a-4ea2-b351-d674684f68d4",
+   "name": "Maganas Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(712) 574-9435",
+   "website": "https://www.maganascleaningllc.com/",
+   "service_zips": [
+    "51103"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6f48aac3-a9c2-4305-b1d9-dda9af727e51",
+   "name": "Sioux City Cleaning Company",
+   "category": "House cleaning",
+   "phone": "(402) 241-7690",
+   "website": "https://siouxcitycleaningcompany.com/",
+   "service_zips": [
+    "51103"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "950efe34-eab5-4ce4-bec7-6041694ad828",
+   "name": "The Wright Clean LLC",
+   "category": "House cleaning",
+   "phone": "(712) 898-0635",
+   "website": "https://thewrightcleanllc.com/",
+   "service_zips": [
+    "51103"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "92a37be0-a96a-40a3-af99-35d5c331d105",
+   "name": "Kristy's Kleaning Services",
+   "category": "House cleaning",
+   "phone": "(712) 223-3330",
+   "website": "http://facebook.com/Kristyskleaning40",
+   "service_zips": [
+    "51103"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "fcfae848-5419-4213-be62-579d96c54676",
+   "business_id": "57602a65-5b3a-4ea2-b351-d674684f68d4",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "556ad4c6-c163-4ade-80be-d32e7664880c",
+   "business_id": "6f48aac3-a9c2-4305-b1d9-dda9af727e51",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "0163220a-0d62-48f5-9b16-d2284cd4c780",
+   "business_id": "950efe34-eab5-4ce4-bec7-6041694ad828",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a38de4e0-b973-42e6-9b8f-e88518e1ed16",
+   "business_id": "92a37be0-a96a-40a3-af99-35d5c331d105",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

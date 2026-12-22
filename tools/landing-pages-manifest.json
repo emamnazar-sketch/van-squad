@@ -675,8 +675,8 @@
   "metroSlug": "cedar-rapids",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 8,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {
@@ -800,6 +800,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/davenport/",
+  "metro": "Davenport",
+  "metroSlug": "davenport",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/denver/",
   "metro": "Denver",
   "metroSlug": "denver",
@@ -815,8 +825,8 @@
   "metroSlug": "des-moines",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 13,
-  "zips": 2,
+  "count": 21,
+  "zips": 23,
   "blog": null
  },
  {
@@ -1647,7 +1657,7 @@
   "categorySlug": "handyman",
   "count": 4,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-roswell"
  },
  {
   "url": "https://vansquads.com/handyman/rutland/",
@@ -2125,8 +2135,8 @@
   "metroSlug": "cedar-rapids",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 9,
+  "zips": 2,
   "blog": null
  },
  {
@@ -2335,8 +2345,8 @@
   "metroSlug": "des-moines",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 12,
-  "zips": 2,
+  "count": 29,
+  "zips": 7,
   "blog": null
  },
  {
@@ -2677,6 +2687,16 @@
   "categorySlug": "house-cleaning",
   "count": 17,
   "zips": 28,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/iowa-city/",
+  "metro": "Iowa City",
+  "metroSlug": "iowa-city",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {
@@ -3317,7 +3337,7 @@
   "categorySlug": "house-cleaning",
   "count": 28,
   "zips": 14,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-saint-paul"
  },
  {
   "url": "https://vansquads.com/house-cleaning/salt-lake-city/",
@@ -3368,6 +3388,16 @@
   "count": 32,
   "zips": 25,
   "blog": "how-much-does-house-cleaning-cost-in-seattle"
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/sioux-city/",
+  "metro": "Sioux City",
+  "metroSlug": "sioux-city",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
+  "blog": null
  },
  {
   "url": "https://vansquads.com/house-cleaning/sioux-falls/",
@@ -3960,6 +3990,16 @@
   "blog": "how-much-does-mobile-car-detailing-cost-in-dallas-fort-worth"
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/davenport/",
+  "metro": "Davenport",
+  "metroSlug": "davenport",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/denver/",
   "metro": "Denver",
   "metroSlug": "denver",
@@ -3975,8 +4015,8 @@
   "metroSlug": "des-moines",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 10,
-  "zips": 5,
+  "count": 17,
+  "zips": 8,
   "blog": null
  },
  {
@@ -4915,8 +4955,8 @@
   "metroSlug": "des-moines",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 4,
-  "zips": 22,
+  "count": 6,
+  "zips": 23,
   "blog": null
  },
  {

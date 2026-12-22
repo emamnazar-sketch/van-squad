@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "094bdc8d-bbd6-4f4e-8d30-ef5090d61ebe",
+      "name": "Sudbuds Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(515) 481-5906",
+      "website": "https://sudbudsdetailing.com/",
+      "service_zips": [
+        "50320"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3f9c014a-1a83-43fc-8be7-f483902bf663",
+      "name": "Little Details",
+      "category": "Mobile auto detailing",
+      "phone": "(515) 650-4600",
+      "website": "https://littledetailsdsm.com/",
+      "service_zips": [
+        "50320"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7cef3cf6-bdb8-4140-8326-0610a67657f0",
+      "name": "Tim Lone Mobile Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(515) 988-6173",
+      "website": "https://lonedetailing.com/",
+      "service_zips": [
+        "50320"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "28c8dfe8-8400-4373-8bd3-e0b0355e163e",
+      "name": "EcuaCar Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(515) 635-9804",
+      "website": "https://www.ecuacardetailing.com/",
+      "service_zips": [
+        "50320"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "58dbacf2-ebf5-4596-a9d3-b43be57ae831",
+      "business_id": "094bdc8d-bbd6-4f4e-8d30-ef5090d61ebe",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2fd4d320-f95f-4954-a3d8-33feb2f4faab",
+      "business_id": "3f9c014a-1a83-43fc-8be7-f483902bf663",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "76fa1d49-f920-4699-89e8-768a8c53781f",
+      "business_id": "7cef3cf6-bdb8-4140-8326-0610a67657f0",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "aebab383-a98f-4913-95de-5a2a1b5537f5",
+      "business_id": "28c8dfe8-8400-4373-8bd3-e0b0355e163e",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

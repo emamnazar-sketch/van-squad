@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "1db18d9a-4ece-44f7-9ce9-65c0e0002d88",
+   "name": "The Clean Club",
+   "category": "House cleaning",
+   "phone": "(515) 339-6391",
+   "website": "https://cleaningwithme.app/the-clean-club",
+   "service_zips": [
+    "50325"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "bd51ccaf-9b5d-43c4-9b20-cbee40e06e80",
+   "name": "Heartland Home Cleaning",
+   "category": "House cleaning",
+   "phone": "(515) 512-5122",
+   "website": "https://heartlandhomecleaning.com/house-cleaning-clive/",
+   "service_zips": [
+    "50325"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "5f074e10-a583-44b5-ad08-ef6bdad620e3",
+   "name": "Mint Cleaning",
+   "category": "House cleaning",
+   "phone": "(515) 517-2278",
+   "website": "",
+   "service_zips": [
+    "50325"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "38cf44d9-e850-4094-a4fb-3be1f53e08c9",
+   "business_id": "1db18d9a-4ece-44f7-9ce9-65c0e0002d88",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a32ad1d0-3ba6-401b-b91c-9f74f5ce10b3",
+   "business_id": "bd51ccaf-9b5d-43c4-9b20-cbee40e06e80",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "665037f4-d112-40ef-b34e-1c4ab538567d",
+   "business_id": "5f074e10-a583-44b5-ad08-ef6bdad620e3",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

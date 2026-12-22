@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "26b7ecde-8a9e-4037-a6ac-f61c3d74b71b",
+      "name": "QC Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(563) 209-2958",
+      "website": "http://www.qcmobiledetailing.net/",
+      "service_zips": [
+        "52806"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "31fccdb8-8003-49b6-b30e-8b2268dbf5f2",
+      "name": "So Fresh N So Clean Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(563) 505-1943",
+      "website": "https://book.squareup.com/appointments/cr67ekxj7yd1rj/location/ACJB5PAWA0RP0/services",
+      "service_zips": [
+        "52806"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d489a6de-4288-4a07-a29b-b72f6285bbb2",
+      "name": "KDR- Kustoms, Detailing & Reconditioning",
+      "category": "Mobile auto detailing",
+      "phone": "(563) 895-2055",
+      "website": "https://www.kdrqc.com/",
+      "service_zips": [
+        "52806"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "2ead15fb-a384-4633-996a-acc168181bba",
+      "business_id": "26b7ecde-8a9e-4037-a6ac-f61c3d74b71b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5c017db3-c9c4-4465-85cf-d01ca54d6233",
+      "business_id": "31fccdb8-8003-49b6-b30e-8b2268dbf5f2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b056d477-ecd1-4355-918d-01bbdb9ddc90",
+      "business_id": "d489a6de-4288-4a07-a29b-b72f6285bbb2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

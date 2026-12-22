@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "a98e340e-9dad-4e66-b603-686d635a0c04",
+   "name": "Rubio's Services, LLC",
+   "category": "House cleaning",
+   "phone": "(515) 633-7067",
+   "website": "http://rubiosservices.com/",
+   "service_zips": [
+    "50021"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "2c7963f1-c668-456a-953e-f7fd02665e42",
+   "name": "Krystal Clean Services",
+   "category": "House cleaning",
+   "phone": "(515) 554-9713",
+   "website": "http://www.krystalcleanservices.com/",
+   "service_zips": [
+    "50021"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c87cd169-bac2-4866-9ef8-ecadbc062e25",
+   "name": "Diamond House Cleaning Iowa",
+   "category": "House cleaning",
+   "phone": "(515) 513-3187",
+   "website": "https://diamondhousecleaningiowa.com/",
+   "service_zips": [
+    "50021"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "4033ab18-451d-4ab8-8ff2-f01185b076a2",
+   "name": "Rodan Cleaning",
+   "category": "House cleaning",
+   "phone": "(515) 276-1618",
+   "website": "https://www.rodancleaning.com/",
+   "service_zips": [
+    "50021"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "7807fa2c-7f7c-464e-8099-116e2367cb7a",
+   "business_id": "a98e340e-9dad-4e66-b603-686d635a0c04",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "5ed5a705-deb4-487a-bde7-71c267fb9c61",
+   "business_id": "2c7963f1-c668-456a-953e-f7fd02665e42",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "1c974e78-3013-4414-9bfb-6ad404abccd8",
+   "business_id": "c87cd169-bac2-4866-9ef8-ecadbc062e25",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "d353df2e-cde3-4a05-8119-f8ece1a7e24a",
+   "business_id": "4033ab18-451d-4ab8-8ff2-f01185b076a2",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}
