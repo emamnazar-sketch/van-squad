@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "d5b7f77e-010f-40aa-be07-78571a838107",
+      "name": "The Guy For That",
+      "category": "Handyman",
+      "phone": "(636) 875-8051",
+      "website": "https://theguyforthat.com/",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cb13ee8f-f486-419e-aced-d6f84688ae39",
+      "name": "Mister Fix-It",
+      "category": "Handyman",
+      "phone": "(636) 486-1011",
+      "website": "https://www.mrfixitstl.com/",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "dd3d65b1-c78d-4e89-91a2-f7ebf13d5249",
+      "name": "Big Mike Fix It",
+      "category": "Handyman",
+      "phone": "(314) 575-0048",
+      "website": "",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "8a496773-2703-4ae9-adc1-8d5401e1122b",
+      "name": "My Handyman St. Louis",
+      "category": "Handyman",
+      "phone": "(314) 339-6900",
+      "website": "https://myhandymanstl.net/",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6e98352f-6407-433c-8e63-d894eadd84c8",
+      "name": "Family Tree Homes LLC",
+      "category": "Handyman",
+      "phone": "(636) 542-8542",
+      "website": "https://familytreehandyman.com/",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "10b31b9f-49ab-4a11-b96a-1d606efc124e",
+      "name": "Remedied Contracting",
+      "category": "Handyman",
+      "phone": "(314) 305-5984",
+      "website": "https://www.remedied-contracting.com/handyman-services",
+      "service_zips": [
+        "63376"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "68a29f2a-d045-4c20-bd6d-779d115a8d3b",
+      "business_id": "d5b7f77e-010f-40aa-be07-78571a838107",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c4329cb1-8375-462b-9ed1-823bf31f90b9",
+      "business_id": "cb13ee8f-f486-419e-aced-d6f84688ae39",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "eb35270f-d8d4-4768-b6d8-821710341e9a",
+      "business_id": "dd3d65b1-c78d-4e89-91a2-f7ebf13d5249",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bc1741e1-8e53-427b-bb64-7ca65efe265f",
+      "business_id": "8a496773-2703-4ae9-adc1-8d5401e1122b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f3148a65-0366-4da3-9cfa-f8a0feb2cff8",
+      "business_id": "6e98352f-6407-433c-8e63-d894eadd84c8",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "387a2b1d-5455-40ca-a46d-12ba9c1205f8",
+      "business_id": "10b31b9f-49ab-4a11-b96a-1d606efc124e",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

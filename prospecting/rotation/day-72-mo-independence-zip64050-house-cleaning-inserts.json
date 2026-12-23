@@ -1,0 +1,120 @@
+{
+  "businesses": [
+    {
+      "id": "dcb12f2d-4a12-4d7d-9ae2-ecc8bfbc5f13",
+      "name": "TLC Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(816) 308-9354",
+      "website": "https://tlccleanserv.com/",
+      "service_zips": [
+        "64050"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "7cc638d1-bfca-4b9b-b646-55c4d0064712",
+      "name": "Saundra's Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(816) 804-8994",
+      "website": "https://saundrascleaningkc.com/",
+      "service_zips": [
+        "64050",
+        "64052"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2e7266d4-7172-4ed5-9958-15557832cfe3",
+      "name": "Cleaning Solutions Pros LLC",
+      "category": "House cleaning",
+      "phone": "(816) 553-5462",
+      "website": "https://independencedeepcleaning.com/",
+      "service_zips": [
+        "64050",
+        "64056"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a15e14a5-7150-4dd0-a291-d8af55c92624",
+      "name": "Kansas City Professional Cleaning Crew",
+      "category": "House cleaning",
+      "phone": "(816) 977-9800",
+      "website": "http://kcproclean.com/",
+      "service_zips": [
+        "64050"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d4f372b2-3f17-4ffc-8b3b-f57f46cd35b3",
+      "business_id": "dcb12f2d-4a12-4d7d-9ae2-ecc8bfbc5f13",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "78e06fda-44c8-4074-a5e9-c6a93a7557bf",
+      "business_id": "7cc638d1-bfca-4b9b-b646-55c4d0064712",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "73793834-d8d6-4576-8cd3-00d46549ab3a",
+      "business_id": "2e7266d4-7172-4ed5-9958-15557832cfe3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7943ac35-cd0a-44d1-8b5c-e4fe744077f7",
+      "business_id": "a15e14a5-7150-4dd0-a291-d8af55c92624",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

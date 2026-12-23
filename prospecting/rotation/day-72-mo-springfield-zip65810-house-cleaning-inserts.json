@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "0b0265f6-3212-4181-9c3c-8320e9170c31",
+      "name": "Elite Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(417) 823-9112",
+      "website": "https://elitecleaningservices.org/",
+      "service_zips": [
+        "65810"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "af80703d-c176-40dd-a4d8-7a27079ac076",
+      "name": "Magers' Elite Cleaning",
+      "category": "House cleaning",
+      "phone": "(417) 833-5284",
+      "website": "https://magerselitecleaning.com/",
+      "service_zips": [
+        "65810"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "187bc66a-ff19-4ad7-bddb-6167c22468e6",
+      "name": "Mandy's Maids & Movers LLC",
+      "category": "House cleaning",
+      "phone": "(417) 300-2151",
+      "website": "http://www.mandysmaidsandmovers.com/",
+      "service_zips": [
+        "65810"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ffb3ab03-504e-48e8-87ac-fab62b2ad6e0",
+      "name": "Penny's Cleaning",
+      "category": "House cleaning",
+      "phone": "(417) 744-5609",
+      "website": "https://pennyscleaning417.com/",
+      "service_zips": [
+        "65810"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e0eb0d1a-a8df-4562-87c8-0a03780059da",
+      "name": "Shepherd's Touch Cleaning",
+      "category": "House cleaning",
+      "phone": "(417) 319-6526",
+      "website": "http://shepherdstouchcleaning.com/",
+      "service_zips": [
+        "65810"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "57919050-e84e-4da8-a7f6-5530dbe8af95",
+      "business_id": "0b0265f6-3212-4181-9c3c-8320e9170c31",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fab48ee3-b03f-4f21-909c-2bd0b3c468f2",
+      "business_id": "af80703d-c176-40dd-a4d8-7a27079ac076",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1217efe-b82d-48f1-bb0f-ca22b6cf963f",
+      "business_id": "187bc66a-ff19-4ad7-bddb-6167c22468e6",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5df81f97-f052-4833-aff9-33b6869f16d1",
+      "business_id": "ffb3ab03-504e-48e8-87ac-fab62b2ad6e0",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0a9d41ce-8443-4f00-92c8-085c01b8a4e5",
+      "business_id": "e0eb0d1a-a8df-4562-87c8-0a03780059da",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

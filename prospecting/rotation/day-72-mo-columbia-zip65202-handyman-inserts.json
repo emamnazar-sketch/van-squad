@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "cb0cb92b-0583-44cd-9996-87858bb14eaa",
+      "name": "JFR Handyman Services",
+      "category": "Handyman",
+      "phone": "573-489-9609",
+      "website": "https://jfrhandyman.com/contact-us",
+      "service_zips": [
+        "65202"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "93ae05a1-f3b3-4667-a382-bdc79610aa4b",
+      "name": "OJJ",
+      "category": "Handyman",
+      "phone": "573-445-6277",
+      "website": "http://oddjobjay.com/",
+      "service_zips": [
+        "65202"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "93e983b6-f8a4-40e5-9bc9-9426805ca42b",
+      "name": "Frank's Home Improvement and Odd Jobs",
+      "category": "Handyman",
+      "phone": "573-289-4943",
+      "website": "",
+      "service_zips": [
+        "65202"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "15a4f7e0-8135-442f-9264-12abdc5ae96b",
+      "business_id": "cb0cb92b-0583-44cd-9996-87858bb14eaa",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "13b22cd3-9168-4ea3-b810-04e6c4f56a81",
+      "business_id": "93ae05a1-f3b3-4667-a382-bdc79610aa4b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4e511fcd-3f67-475b-ba32-cd6283fd777c",
+      "business_id": "93e983b6-f8a4-40e5-9bc9-9426805ca42b",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

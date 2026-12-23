@@ -1,0 +1,94 @@
+{
+  "businesses": [
+    {
+      "id": "1153827b-4779-4e65-b8ed-b68bbfbc32c2",
+      "name": "Show-Me Shine Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(913) 837-0723",
+      "website": "https://showmeshinekc.autos/",
+      "service_zips": [
+        "64063"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1ab3c24a-b848-4c2e-a976-145c3c9aae6e",
+      "name": "Matrix Mobile Details",
+      "category": "Mobile auto detailing",
+      "phone": "(816) 608-7944",
+      "website": "https://matrixmobiledetails.com/",
+      "service_zips": [
+        "64063",
+        "64064",
+        "64081",
+        "64082",
+        "64086"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "28624579-93ed-4565-b95b-434b04ecc287",
+      "name": "KC Mobile Shine",
+      "category": "Mobile auto detailing",
+      "phone": "(913) 991-3388",
+      "website": "https://kcmobileshine.com/",
+      "service_zips": [
+        "64063"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "7128b96c-8838-4073-8486-1f18158e38a9",
+      "business_id": "1153827b-4779-4e65-b8ed-b68bbfbc32c2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "975f2a79-bd28-497c-9204-6630f982e0bf",
+      "business_id": "1ab3c24a-b848-4c2e-a976-145c3c9aae6e",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f782b59b-1caa-4f93-b87d-f428c516875b",
+      "business_id": "28624579-93ed-4565-b95b-434b04ecc287",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

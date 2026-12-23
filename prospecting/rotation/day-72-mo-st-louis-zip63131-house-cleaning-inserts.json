@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "id": "9d35c6ea-c928-4eec-a2f7-ae88de4b7824",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Dazey House Cleaning",
+   "category": "House cleaning",
+   "phone": "(314) 898-3524",
+   "website": "https://dazeyhousecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "63131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "7cdf32b7-cf14-44e1-88ba-fabce1f5cc59",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Dash Maids",
+   "category": "House cleaning",
+   "phone": "(314) 450-7207",
+   "website": "https://dashmaids.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "63131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "6d5185ef-b5aa-4597-a8d6-f597066de486",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Extra Step Cleaning",
+   "category": "House cleaning",
+   "phone": "(314) 365-3650",
+   "website": "http://www.extrastepcleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "63131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "d552a79f-5cf9-4763-a74f-b6821185d7fa",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Clean Town & Country",
+   "category": "House cleaning",
+   "phone": "(314) 888-5325",
+   "website": "https://www.cleantownandcountry.com/service-areas/town-and-country-63131",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "63131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "d84032a1-4d6f-4678-8600-df98aec05607",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Trusty Maid Service",
+   "category": "House cleaning",
+   "phone": "(314) 576-5400",
+   "website": "https://www.trustworthyservices.net/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "63131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "39abd76f-6a89-45bb-80ac-a9e5ae5eacc6",
+   "business_id": "9d35c6ea-c928-4eec-a2f7-ae88de4b7824",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "e23ec983-b45c-4ae0-90b2-ab3d4458eace",
+   "business_id": "7cdf32b7-cf14-44e1-88ba-fabce1f5cc59",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a8ea8583-ab50-4b6c-a6d1-60013f7920fe",
+   "business_id": "6d5185ef-b5aa-4597-a8d6-f597066de486",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "37fd525e-cc94-4c67-913a-ca0f90c97876",
+   "business_id": "d552a79f-5cf9-4763-a74f-b6821185d7fa",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "ec0fd1ea-1466-4261-98bf-1f192ef26ef1",
+   "business_id": "d84032a1-4d6f-4678-8600-df98aec05607",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

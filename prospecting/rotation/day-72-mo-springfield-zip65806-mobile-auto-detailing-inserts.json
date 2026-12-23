@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "a16cd499-de1a-432e-843e-ca2051b8c463",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Majestic Mobile Auto Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(417) 259-9531",
+   "website": "https://majesticmobileauto.wixsite.com/detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "65806"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "faad3251-8d6b-4196-8cf6-7742e1f26933",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Springfield Mobile Auto Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(417) 231-7665",
+   "website": "https://springfield-mobile-auto-detailing.ueniweb.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "65806"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "613ea83f-f58b-4f35-8ff3-9c3db8def182",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Ozark Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(417) 289-0714",
+   "website": "http://www.ozarkmobiledetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "65806"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "1fa8b4ba-5419-4eb5-9a4d-8ae68f30288b",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Lamb Auto Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(417) 552-5262",
+   "website": "https://www.lambautodetail.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "65806"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "73da1257-f290-41b6-9d4c-cc5021017fcb",
+   "business_id": "a16cd499-de1a-432e-843e-ca2051b8c463",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "5c60eaa2-6e21-477c-b73e-8c592236d639",
+   "business_id": "faad3251-8d6b-4196-8cf6-7742e1f26933",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4586b5b0-31ad-4ea8-9035-46daf8604c30",
+   "business_id": "613ea83f-f58b-4f35-8ff3-9c3db8def182",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "bd996d33-3c7c-42ca-b35d-36870961b192",
+   "business_id": "1fa8b4ba-5419-4eb5-9a4d-8ae68f30288b",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

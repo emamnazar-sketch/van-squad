@@ -75,7 +75,7 @@ var PREFIX_METRO = {
   '600': 'Chicago', '601': 'Chicago', '602': 'Chicago', '603': 'Chicago',
   '604': 'Joliet', '605': 'Naperville', '606': 'Chicago', '608': 'Chicago',
   '630': 'St. Louis', '631': 'St. Louis', '633': 'St. Louis',
-  '640': 'Kansas City', '641': 'Kansas City', '652': 'Columbia', '658': 'Springfield',
+  '640': 'Kansas City', '641': 'Kansas City', '645': 'St. Joseph', '648': 'Joplin', '651': 'Jefferson City', '652': 'Columbia', '658': 'Springfield',
   '660': 'Lawrence', '661': 'Kansas City', '662': 'Kansas City', '665': 'Manhattan',
   '666': 'Topeka', '670': 'Wichita', '671': 'Wichita', '672': 'Wichita',
   '680': 'Omaha', '681': 'Omaha', '685': 'Lincoln', '687': 'Norfolk', '688': 'Grand Island', '686': 'Columbus, Nebraska', '691': 'North Platte',

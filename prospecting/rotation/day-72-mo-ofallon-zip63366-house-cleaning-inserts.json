@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "eba1e972-784b-412d-9591-67f281dc79cb",
+      "name": "Butterfly Cleaning",
+      "category": "House cleaning",
+      "phone": "(636) 747-9048",
+      "website": "https://butterflyhouseclean.com/",
+      "service_zips": [
+        "63366"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c254e379-0d62-41f9-9a13-e0518ee52315",
+      "name": "Wall 2 Wall Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(636) 220-5181",
+      "website": "https://wall2wallhomecleaning.com/",
+      "service_zips": [
+        "63366"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0a435dc9-d282-4b18-ba90-de070df4567f",
+      "name": "Sparkling Clean",
+      "category": "House cleaning",
+      "phone": "(636) 288-5462",
+      "website": "https://scmaidservice.com/",
+      "service_zips": [
+        "63366"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "015f0b31-ea0f-4a50-a409-982c82de4086",
+      "business_id": "eba1e972-784b-412d-9591-67f281dc79cb",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "57027cb3-8dec-4d00-8907-29a39d0b7313",
+      "business_id": "c254e379-0d62-41f9-9a13-e0518ee52315",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "88952fad-e232-435f-a850-b107d2083265",
+      "business_id": "0a435dc9-d282-4b18-ba90-de070df4567f",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

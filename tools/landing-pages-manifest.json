@@ -770,6 +770,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/columbia/",
+  "metro": "Columbia",
+  "metroSlug": "columbia",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/columbus/",
   "metro": "Columbus",
   "metroSlug": "columbus",
@@ -1185,8 +1195,8 @@
   "metroSlug": "kansas-city",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 17,
-  "zips": 10,
+  "count": 22,
+  "zips": 11,
   "blog": "how-much-does-a-handyman-cost-in-kansas-city"
  },
  {
@@ -1377,7 +1387,7 @@
   "categorySlug": "handyman",
   "count": 26,
   "zips": 26,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/handyman/minot/",
@@ -1755,8 +1765,8 @@
   "metroSlug": "st-louis",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 4,
-  "zips": 1,
+  "count": 13,
+  "zips": 3,
   "blog": null
  },
  {
@@ -2720,6 +2730,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/jefferson-city/",
+  "metro": "Jefferson City",
+  "metroSlug": "jefferson-city",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/jersey-city/",
   "metro": "Jersey City",
   "metroSlug": "jersey-city",
@@ -2750,6 +2770,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/joplin/",
+  "metro": "Joplin",
+  "metroSlug": "joplin",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/juneau/",
   "metro": "Juneau",
   "metroSlug": "juneau",
@@ -2775,8 +2805,8 @@
   "metroSlug": "kansas-city",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 19,
-  "zips": 8,
+  "count": 34,
+  "zips": 13,
   "blog": "how-much-does-house-cleaning-cost-in-kansas-city"
  },
  {
@@ -3027,7 +3057,7 @@
   "categorySlug": "house-cleaning",
   "count": 31,
   "zips": 24,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/house-cleaning/missoula/",
@@ -3435,8 +3465,8 @@
   "metroSlug": "springfield",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3465,8 +3495,8 @@
   "metroSlug": "st-louis",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 5,
-  "zips": 1,
+  "count": 13,
+  "zips": 3,
   "blog": null
  },
  {
@@ -4255,8 +4285,8 @@
   "metroSlug": "kansas-city",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 22,
-  "zips": 9,
+  "count": 28,
+  "zips": 15,
   "blog": "how-much-does-mobile-car-detailing-cost-in-kansas-city"
  },
  {
@@ -4377,7 +4407,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 17,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/minot/",
@@ -4686,6 +4716,16 @@
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
   "count": 7,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/springfield/",
+  "metro": "Springfield",
+  "metroSlug": "springfield",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 4,
   "zips": 1,
   "blog": null
  },
@@ -6385,8 +6425,8 @@
   "metroSlug": "st-louis",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 6,
-  "zips": 4,
+  "count": 11,
+  "zips": 5,
   "blog": null
  },
  {

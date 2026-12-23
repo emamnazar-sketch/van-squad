@@ -1,0 +1,146 @@
+{
+ "businesses": [
+  {
+   "id": "edd2d2cf-8114-49ba-9ae5-1e2c49552ec5",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Spotless Solution Cleaning",
+   "category": "House cleaning",
+   "phone": "(816) 810-3407",
+   "website": "https://spotlesssolutioncleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "82747283-1bad-4c23-98a4-7a8bc4b89e8b",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Graceful Cleaning",
+   "category": "House cleaning",
+   "phone": "(913) 636-1176",
+   "website": "https://gracefulcleaningkc.com",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "55d8d25d-0843-429c-85f2-28536bdce405",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Compass Pro Clean LLC",
+   "category": "House cleaning",
+   "phone": "(913) 290-3962",
+   "website": "http://www.compassproclean.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "445af385-2e98-43be-a02d-7bb6da9b3ac3",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Ene's Cleaning LLC",
+   "category": "House cleaning",
+   "phone": "(816) 810-6412",
+   "website": "https://www.enescleaning.llc/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "98e1e7ec-704a-47ed-a5e8-9aeb672b27cd",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Spotless Residential Cleaning Service",
+   "category": "House cleaning",
+   "phone": "(816) 572-8455",
+   "website": "http://spotlessresidentialcleaningser.godaddysites.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64131"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "d57d5322-aaee-46ea-8849-5f7176bd5fd8",
+   "business_id": "edd2d2cf-8114-49ba-9ae5-1e2c49552ec5",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "97a090ab-2aa7-44b0-b87a-b7a09194878c",
+   "business_id": "82747283-1bad-4c23-98a4-7a8bc4b89e8b",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "dddacf4e-62b1-4f01-bddb-c5fbdbe70b1f",
+   "business_id": "55d8d25d-0843-429c-85f2-28536bdce405",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "bae9e41e-92e8-446e-87ac-dbdfe1c5339a",
+   "business_id": "445af385-2e98-43be-a02d-7bb6da9b3ac3",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "986f6f47-8909-44e0-8080-06e5578f38af",
+   "business_id": "98e1e7ec-704a-47ed-a5e8-9aeb672b27cd",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

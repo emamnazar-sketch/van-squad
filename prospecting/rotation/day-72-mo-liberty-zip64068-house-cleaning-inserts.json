@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "f702a636-3497-4bd1-bfb1-26c9000afd3e",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Northland Home Cleaning",
+   "category": "House cleaning",
+   "phone": "(816) 718-0561",
+   "website": "https://www.northlandhome.cleaning/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "fbb22b58-2fd5-4480-b267-7ba28b108b57",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "White Oak Residential Kleaning LLC",
+   "category": "House cleaning",
+   "phone": "(816) 200-6742",
+   "website": "https://www.workllc4u.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "401b1040-54f9-4fbb-9e61-a2f36bdef795",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Linda's Cleaning KC",
+   "category": "House cleaning",
+   "phone": "(816) 935-2376",
+   "website": "https://lindascleaningkc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "f768f7ac-0fc3-4a87-ac9c-1d7d479b8fcd",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Insight Cleaner LLC",
+   "category": "House cleaning",
+   "phone": "(816) 394-3349",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "d592f42d-4136-42ff-a60e-79fee98d61a7",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Season's Cleanings",
+   "category": "House cleaning",
+   "phone": "(913) 603-0008",
+   "website": "https://seasonscleanings.co/house-cleaning-liberty-mo",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "3b4a5f14-4665-4999-9bed-c72ade2a04d8",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Red Kingdom Cleaning",
+   "category": "House cleaning",
+   "phone": "(816) 623-1497",
+   "website": "https://redkingdomcleaning.com/services/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "64068"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "7dffa0d0-216b-4f00-aa81-ff7b970b08bb",
+   "business_id": "f702a636-3497-4bd1-bfb1-26c9000afd3e",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4154f84f-6074-44c8-a33f-247fd1dddbce",
+   "business_id": "fbb22b58-2fd5-4480-b267-7ba28b108b57",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "b267d8ad-d465-4471-a266-29444a907ef9",
+   "business_id": "401b1040-54f9-4fbb-9e61-a2f36bdef795",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "ef00b260-346b-4989-829b-3bca8002f0cf",
+   "business_id": "f768f7ac-0fc3-4a87-ac9c-1d7d479b8fcd",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9b3b0f88-dbc3-4748-b458-8e0c901410b8",
+   "business_id": "d592f42d-4136-42ff-a60e-79fee98d61a7",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "575f84ba-ee50-4a06-91fb-8bc9fc45fc67",
+   "business_id": "3b4a5f14-4665-4999-9bed-c72ade2a04d8",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

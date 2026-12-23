@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "19ecfce8-3349-417c-a755-58b11afc13f1",
+      "name": "Taskman Home Services LLC",
+      "category": "Handyman",
+      "phone": "(816) 971-2704",
+      "website": "https://www.gotaskman.net/",
+      "service_zips": [
+        "64151"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b6046bb2-b6f5-422d-be71-82af820d1e91",
+      "name": "HandyBros Services LLC",
+      "category": "Handyman",
+      "phone": "(816) 824-6163",
+      "website": "https://www.handybrosservicesllc.com/",
+      "service_zips": [
+        "64151"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a6a8a656-9763-42a3-a691-5f9ad00b6af8",
+      "name": "Handyman JAK",
+      "category": "Handyman",
+      "phone": "(816) 297-2887",
+      "website": "http://handyman-jak.com/",
+      "service_zips": [
+        "64151"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c9134674-7825-4e90-916d-5368a878ed37",
+      "name": "RemodelWise",
+      "category": "Handyman",
+      "phone": "(816) 301-5076",
+      "website": "https://www.remodelwise.com/services/smaller-projects-repairs",
+      "service_zips": [
+        "64151"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "3ab3093b-9616-4e71-a27b-db622bd1da6a",
+      "name": "Good Vibes Handyman Services",
+      "category": "Handyman",
+      "phone": "(816) 280-1004",
+      "website": "",
+      "service_zips": [
+        "64151"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "2af90d1a-977a-4367-963d-871a9047db01",
+      "business_id": "19ecfce8-3349-417c-a755-58b11afc13f1",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "220d3de3-c850-4b87-85d8-0dd485dc04f2",
+      "business_id": "b6046bb2-b6f5-422d-be71-82af820d1e91",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "73040fed-71da-4043-8a89-217303620985",
+      "business_id": "a6a8a656-9763-42a3-a691-5f9ad00b6af8",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9ef1053d-990f-4f99-a443-5ae26045d36e",
+      "business_id": "c9134674-7825-4e90-916d-5368a878ed37",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2320a8c7-72e7-4c9b-a17a-f0577241158d",
+      "business_id": "3ab3093b-9616-4e71-a27b-db622bd1da6a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
