@@ -247,7 +247,7 @@
   "categorySlug": "deep-cleaning",
   "count": 4,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/nashville/",
@@ -945,8 +945,8 @@
   "metroSlug": "fayetteville",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 4,
-  "zips": 1,
+  "count": 7,
+  "zips": 2,
   "blog": null
  },
  {
@@ -956,6 +956,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/fort-smith/",
+  "metro": "Fort Smith",
+  "metroSlug": "fort-smith",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 3,
   "zips": 1,
   "blog": null
  },
@@ -1285,8 +1295,8 @@
   "metroSlug": "little-rock",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 10,
-  "zips": 2,
+  "count": 17,
+  "zips": 6,
   "blog": null
  },
  {
@@ -2485,8 +2495,8 @@
   "metroSlug": "fayetteville",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 9,
-  "zips": 2,
+  "count": 12,
+  "zips": 3,
   "blog": null
  },
  {
@@ -2647,6 +2657,16 @@
   "categorySlug": "house-cleaning",
   "count": 9,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/hot-springs/",
+  "metro": "Hot Springs",
+  "metroSlug": "hot-springs",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {
@@ -2925,8 +2945,8 @@
   "metroSlug": "little-rock",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 3,
+  "count": 12,
+  "zips": 8,
   "blog": null
  },
  {
@@ -4105,8 +4125,8 @@
   "metroSlug": "fayetteville",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 3,
-  "zips": 1,
+  "count": 5,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4335,8 +4355,8 @@
   "metroSlug": "little-rock",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 8,
-  "zips": 2,
+  "count": 14,
+  "zips": 4,
   "blog": null
  },
  {
@@ -4997,6 +5017,16 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 6,
   "zips": 23,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-pet-grooming/fayetteville/",
+  "metro": "Fayetteville",
+  "metroSlug": "fayetteville",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 3,
+  "zips": 1,
   "blog": null
  },
  {
@@ -5747,7 +5777,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 8,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-saint-paul"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/san-antonio/",
@@ -6165,8 +6195,8 @@
   "metroSlug": "little-rock",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 6,
-  "zips": 5,
+  "count": 10,
+  "zips": 6,
   "blog": null
  },
  {
@@ -6207,7 +6237,7 @@
   "categorySlug": "pressure-washing",
   "count": 8,
   "zips": 12,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/pressure-washing/nashville/",

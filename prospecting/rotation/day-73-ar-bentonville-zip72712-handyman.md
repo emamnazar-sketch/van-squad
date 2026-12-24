@@ -1,0 +1,19 @@
+# Day 73 — Bentonville, AR × ZIP 72712 × Handyman
+
+Count: 3 qualifying businesses
+ZIP note: All 3 found serving Bentonville (72712) — no expansion to an adjacent ZIP needed. No included business publishes a ZIP-code service list, so service_zips = ["72712"] for all entries.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| I Know A Guy Handyman Service | 479-715-1144 | Handyman | Bentonville | http://iknowaguynwa.com/ | info@iknowaguynwa.com — http://iknowaguynwa.com/ | High — own site says "We serve Bentonville, Bella Vista, Rogers, Pea Ridge", lists residential handyman work at customers' homes (TV mounting, drywall, faucet/sink, furniture assembly), and publishes phone 479-715-1144 and the email; Google listing address 12 Bluestem Ln, Bentonville agrees on phone | Own website; Google listing | No match on name/phone/email in any prospecting file, tonight's day-73 files, or open-dump.json (6,055 rows). A different "I Know A Guy Handyman Services" in Fort Worth, TX (817-239-6838, iknowaguydfw.org) was excluded in a day-13 cell — different business, phone and site |
+| Trailside Handyman | 479-326-1940 | Handyman | Bentonville | http://www.trailside-handyman.com/ | None published found | High — own site ("Trailside-Handyman") offers residential home repair services (plumbing, electrical, flooring, pressure washing) for NWA clients, publishes phone 479-326-1940 twice, free quotes by appointment; Google listing address 502 SW Arch St, Bentonville agrees on phone | Own website; Google listing | No match on name/phone in any prospecting file, tonight's day-73 files, or open-dump.json |
+| Pinnacle NWA Handyman | 479-326-7999 | Handyman | Bentonville | https://pnwahandyman.com/ | None published found | High — own site describes a licensed & insured handyman company doing home repairs/improvements in the customer's home ("When you invite someone into your home") and publishes "Phone: (479) 326-7999"; public listings describe it as a handyman in Bentonville, AR with the same phone and website | Own website; Google / DirtTrades listing; LinkedIn company page (website pnwahandyman.com) | No match on name/phone in any prospecting file, tonight's day-73 files, or open-dump.json |
+
+## Exclusions
+- Mr. Handyman of Bentonville, Rogers and Springdale (479-888-8547) — excluded: national franchise.
+- Ace Handyman Services NW Arkansas, Handyman Connection, TruBlue Home Service Ally — excluded: national franchises.
+- Bella Vista Handyman / Bogard Services — excluded: conflicting identity/phones — the shared own site bellavistahandyman.webstarts.com is titled "BELLA VISTA HANDYMAN, CO." and prints (479) 270-1000, while the Bella Vista Handyman Google listing prints 479-437-7777 and the Bogard Services listing (same site, same 270-1000) uses a different name; no single name+phone could be recorded without guessing.
+- Schneider Handyman — excluded: conflicting phones on its own site (479-334-3550 and 479-283-3138), same finding as the day-19 Fayetteville cell.
+- Pro Hog Handyman (479-222-0202) — excluded: its own website prohoghandyman.com is now a parked domain / lead-gen page ("Links to independent local providers, no affiliation with prior owner") with a placeholder (888) 123-4567 number.
+- Home Front Services LLC (479-321-6816) — excluded: its published website homefrontservicesnwa.com returns 404, so on-site handyman work could not be confirmed from its own materials.
+- HandyPro of NWA (479-389-4515), NWA Maintenance Solutions (479-685-8791), Mike's Home Maintenance (479-257-2238) — not included: no verifiable own website found; listing-only, on-site work not confirmed from their own materials, and the cell was filled with own-site-verified businesses.

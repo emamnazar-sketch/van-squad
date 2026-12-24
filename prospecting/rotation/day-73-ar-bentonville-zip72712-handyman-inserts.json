@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "cd619c88-2729-49a0-9c57-ed67a970bfbf",
+      "name": "I Know A Guy Handyman Service",
+      "category": "Handyman",
+      "phone": "479-715-1144",
+      "website": "http://iknowaguynwa.com/",
+      "service_zips": [
+        "72712"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5329b82c-cbab-481c-93af-45a7eae750ea",
+      "name": "Trailside Handyman",
+      "category": "Handyman",
+      "phone": "479-326-1940",
+      "website": "http://www.trailside-handyman.com/",
+      "service_zips": [
+        "72712"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "802fe03b-36a7-4738-aa57-978ae2d29507",
+      "name": "Pinnacle NWA Handyman",
+      "category": "Handyman",
+      "phone": "479-326-7999",
+      "website": "https://pnwahandyman.com/",
+      "service_zips": [
+        "72712"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d209517e-373e-4d27-85d9-05175042cf54",
+      "business_id": "cd619c88-2729-49a0-9c57-ed67a970bfbf",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3f221834-3517-4742-974c-f6789afc8731",
+      "business_id": "5329b82c-cbab-481c-93af-45a7eae750ea",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "344071c1-1a68-4b22-90fd-b35c49a0141f",
+      "business_id": "802fe03b-36a7-4738-aa57-978ae2d29507",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "64de8d86-aa25-4ac4-8e5c-cc11d26a27b1",
+      "name": "Repurpose American",
+      "category": "Handyman",
+      "phone": "501-519-6895",
+      "website": "https://repurposeamericanar.com/",
+      "service_zips": [
+        "72076"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bc9aa7fd-d92d-47e3-9854-05af169f5cc7",
+      "name": "Derrick Jacksonville",
+      "category": "Handyman",
+      "phone": "870-714-2062",
+      "website": "https://derrick-jacksonville.ueniweb.com/",
+      "service_zips": [
+        "72076"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f3567d63-99b9-47f6-89a3-13ffa4e8a35e",
+      "name": "Everything But The Roof",
+      "category": "Handyman",
+      "phone": "501-350-5944",
+      "website": "",
+      "service_zips": [
+        "72076"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4f87fce0-2d10-41ac-9912-d392500b988c",
+      "name": "Frank Porto Affordable Handyman",
+      "category": "Handyman",
+      "phone": "501-837-7302",
+      "website": "",
+      "service_zips": [
+        "72076"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "a39ceeb7-75f5-46e8-9de2-5c60b5758c40",
+      "business_id": "64de8d86-aa25-4ac4-8e5c-cc11d26a27b1",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "234665d1-4f55-4331-a862-cf6b229174c0",
+      "business_id": "bc9aa7fd-d92d-47e3-9854-05af169f5cc7",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "05f522f9-70c4-4fb3-af03-db7cb85a4506",
+      "business_id": "f3567d63-99b9-47f6-89a3-13ffa4e8a35e",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72991dfe-4fe8-4d09-8d78-94294c6539cb",
+      "business_id": "4f87fce0-2d10-41ac-9912-d392500b988c",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

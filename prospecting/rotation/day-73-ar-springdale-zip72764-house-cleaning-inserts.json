@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "3e44dd41-3fe0-45db-8a73-d4671491fa58",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Genesis Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(479) 270-0554",
+   "website": "https://genesiscleaningservices.net/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72764"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "1827ad34-336e-4ad1-a5e4-280c8483297e",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "The Tidy Ozark Cleaning Co",
+   "category": "House cleaning",
+   "phone": "(479) 685-2585",
+   "website": "https://thetidyozarkcleaning.com/cleaning-services/springdale",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72764"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "509b225c-5737-432d-82d3-842b6b065460",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Grace & Order Cleaning",
+   "category": "House cleaning",
+   "phone": "(479) 409-6173",
+   "website": "https://graceandordercleaning.com/professional-cleaning-services/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72764"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "6bb042d4-cdfc-434b-9d15-db6c056db848",
+   "business_id": "3e44dd41-3fe0-45db-8a73-d4671491fa58",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "b0fcfaf0-4954-4749-8976-106989c8f56c",
+   "business_id": "1827ad34-336e-4ad1-a5e4-280c8483297e",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "51cbc5cb-2852-44db-9df3-23e4116af1c3",
+   "business_id": "509b225c-5737-432d-82d3-842b6b065460",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

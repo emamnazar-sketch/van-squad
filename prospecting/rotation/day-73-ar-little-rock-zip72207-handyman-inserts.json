@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "ccd48b99-0a40-4b6c-9593-ff77edb00d74",
+      "name": "UniqHandy",
+      "category": "Handyman",
+      "phone": "844-459-1313",
+      "website": "https://www.uniqhandy.com/",
+      "service_zips": [
+        "72207"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "089db25e-b652-4da5-9991-69080c259d92",
+      "name": "Abstract Design and Handyman Services",
+      "category": "Handyman",
+      "phone": "501-864-8451",
+      "website": "https://abstract-designs-and-handyman.ueniweb.com/",
+      "service_zips": [
+        "72207",
+        "72204"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "72215368-8bfc-4b9a-9168-47a7814d825e",
+      "name": "Please Rent My Husband the Handyman",
+      "category": "Handyman",
+      "phone": "501-993-8783",
+      "website": "http://www.please-rent-my-husband-the-handyman.com/",
+      "service_zips": [
+        "72207",
+        "72205"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c320046a-8d19-4908-b24c-412e9b115ab8",
+      "business_id": "ccd48b99-0a40-4b6c-9593-ff77edb00d74",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bd326a5b-756f-49f1-9aff-532da381e1cd",
+      "business_id": "089db25e-b652-4da5-9991-69080c259d92",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dd3574de-e4f8-4a15-9557-c8162fc41b21",
+      "business_id": "72215368-8bfc-4b9a-9168-47a7814d825e",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

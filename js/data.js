@@ -2810,7 +2810,24 @@
   '65101': 'Jefferson City',
   '65806': 'Springfield',
   '65810': 'Springfield',
-};
+    '71913': 'Hot Springs',
+    '72019': 'Benton',
+    '72022': 'Bryant',
+    '72032': 'Conway',
+    '72076': 'Jacksonville',
+    '72116': 'North Little Rock',
+    '72118': 'North Little Rock',
+    '72201': 'Little Rock',
+    '72202': 'Little Rock',
+    '72207': 'Little Rock',
+    '72227': 'Little Rock',
+    '72404': 'Jonesboro',
+    '72704': 'Fayetteville',
+    '72712': 'Bentonville',
+    '72758': 'Rogers',
+    '72764': 'Springdale',
+    '72903': 'Fort Smith'
+  };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
   var SERVICE_GROUPS = [

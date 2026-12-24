@@ -1,0 +1,90 @@
+{
+ "businesses": [
+  {
+   "id": "306330c2-8922-4b16-bb7b-532362ee9421",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Posh Pups NWA",
+   "category": "Mobile pet grooming",
+   "phone": "(479) 715-5200",
+   "website": "http://PoshpupsNWA.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72758"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "64d22ec3-4581-4774-b9e2-1a44646281f1",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Pawtastic Mobile Pet Spa",
+   "category": "Mobile pet grooming",
+   "phone": "(479) 349-3397",
+   "website": "https://www.nwamobilegroomer.com",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72758"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "effbd90c-6469-4f2b-977a-3768370f0157",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Wags to Riches Pet Grooming",
+   "category": "Mobile pet grooming",
+   "phone": "(855) 924-7692",
+   "website": "http://wagstorichesnwa.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "72758"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "82e28111-7f4d-4e75-8022-71f2f8306fe3",
+   "business_id": "306330c2-8922-4b16-bb7b-532362ee9421",
+   "title": "Mobile pet grooming at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "fb5e3d63-f5c4-4a0e-bc9a-dfa64431e6db",
+   "business_id": "64d22ec3-4581-4774-b9e2-1a44646281f1",
+   "title": "Mobile pet grooming at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6eae5726-d30e-4994-a6cd-0175a1804a0c",
+   "business_id": "effbd90c-6469-4f2b-977a-3768370f0157",
+   "title": "Mobile pet grooming at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+# Day 73 — AR / Bryant / ZIP 72022 / House cleaning
+
+Cell: Arkansas × Bryant × 72022 × "House cleaning" (exact label verified in ~/workspace/van-squad/js/data.js).
+Researched 2026-12-24 (Day 73, rotation 2). Public information only; business's own website first, then public listings (Google Business, Yelp, Birdeye).
+Status: PREPARED, NOT INSERTED.
+
+**ZIP note — expansion used and recorded:** ZIP 72022 itself yielded only 1 qualifying business. Per the cell rule the sweep expanded to Bryant's other ZIP, 72089 (same city) — the same Bryant listings recur there and no additional qualifying business was found. Even after expansion the cell is honestly short: Bryant was already swept once on Day 19 (rotation 1, Benton 72015 cell, which covered all of Benton and Bryant — 72015, 72019, 72022), and that sweep's two qualifiers (KJ's Cleaning Crew, Benton; CWP Cleaning With Pride Inc., Alexander) are already in the live DB, so they cannot be reused here. Every other Bryant-area name fails a named gate below, using the SAME gate calls the Day 19 cell made — no gate was reversed or bent to pad this cell.
+
+**Count: 1 insert-ready business, 0 email leads.**
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Yuri's Cleaning | (501) 559-1222 | House cleaning | Bryant | https://yuriscleaning.com/house-cleaning-bryant-ar/ | — none published (its own site offers call/WhatsApp/email contact but prints no email address; none was guessed) | Medium — own site has a dedicated Bryant page ("House cleaning in Bryant, Arkansas") offering weekly/bi-weekly whole-home residential cleaning in Bryant homes ("Kitchens, bathrooms, bedrooms, floors — your whole home"), lists Bryant in its own published service area (Benton, Bryant, Alexander, Haskell, Bauxite, Shannon Hills, Little Rock, North Little Rock, Malvern, Hot Springs, Sheridan, Cabot, Leola), is owner-led by Yuri Lopez ("You'll talk to Yuri, not a call center"), fully insured, 5.0★ / 21 Google reviews, and prints (501) 559-1222 on its own Bryant page and homepage; Medium, not High, because the business publishes no street/base address, so Bryant is recorded from its dedicated Bryant page and service-area list rather than a Bryant address. No ZIP list published, so service_zips = [72022] only. | Business's own website https://yuriscleaning.com/house-cleaning-bryant-ar/ and homepage https://yuriscleaning.com/ |
+
+## Dedupe / exclusion notes
+
+- Deduped against the live DB dump ~/workspace/goals/van-squad-directory-website/hidden_files/day73-work/open-dump.json (6,055 rows) AND every file in ~/workspace/van-squad/prospecting/rotation/ (name AND phone, grep), AND tonight's Day 73 files: Yuri's Cleaning / (501) 559-1222 has zero name or phone collisions in any source — it appears in no prior batch file and no dump row.
+- **KJ's Cleaning Crew ((501) 326-7596, Benton) and CWP Cleaning With Pride Inc. ((501) 258-0212, Alexander) — NOT REUSED:** both were the Day 19 Benton cell's qualifiers and are already in the live dump under those exact names/phones. Skipped per the same-name/same-phone rule.
+- **Duty Calls Cleaning Services ((501) 529-2011, 1814 N Reynolds Rd, Bryant) — EXCLUDED on category fit, same call as Day 19:** its own homepage names its certified expertise as "Carpet Cleaning, Surface Cleaning, Tile & Grout Cleaning, Upholstery Cleaning, and Hardwood Floor Cleaning & Polishing" only, and its Google description brands it "Duty Calls Carpet Cleaning." No general house-cleaning service (kitchens/baths/recurring whole-home cleans) is confirmed from its own materials.
+- **Jens Clean Team ((501) 366-6873, 19 Neal St, Bryant) — EXCLUDED, same call as Day 19:** bare Google listing only, no own website/materials confirming residential house cleaning, and the listing shows "Possibly Temporarily Closed."
+- **Cleaning Ladies ((501) 778-9185, Benton), ProCare Cleaning & Home Services ((501) 777-7607, Benton), Kings Cleaning and Restoration ((501) 249-3009, Benton) — EXCLUDED, same call as Day 19:** bare Google listings with a generic "Cleaning Service" category and no business-published description or own website confirming residential in-home house cleaning.
+- **Mbrothers Services ((305) 492-2747, Benton) — EXCLUDED, same call as Day 19:** its only published phone is a (305) Miami, FL number — no verifiable local phone.
+- **Supreme Clean Janitorial Team ((501) 800-9144, Benton) — EXCLUDED:** janitorial by name and primary category; no residential house cleaning confirmed.
+- **Clear Mint Cleaning ((501) 786-4770, 10113 Mabelvale Pike, Mabelvale/Little Rock) — EXCLUDED on city/materials:** Little Rock-area base, and no own materials confirming Bryant residential service were verified this run (only a contact page was verifiable).
+- **Incredible Cleaning ((501) 553-8821, PO Box 56181, Little Rock) — EXCLUDED on city/category:** BBB profile is categorized pool maintenance, Little Rock PO Box base; house cleaning not confirmed from its own materials (same call as the Day 73 North Little Rock cell).
+- **DeeDee's Royal Cleaning, Southern Comfort Cleaning, Southern Ritz, Chic~A~Pea Cleaning, Sparkling Clean, Ashtyn Lane — EXCLUDED, no verifiable public phone:** found only inside Angi/HomeAdvisor platform profiles or a 2023 Saline County Favorites finalist list; the platforms mask phone numbers and no own website/public phone could be verified.
+- **National franchises / restoration / lead-gen — EXCLUDED:** Molly Maid of Greater Little Rock, Merry Maids, Two Maids, CottageCare (franchises serving Bryant from Little Rock); ServiceMaster by SRI ((501) 778-2018, Bryant) and SERVPRO of Saline County ((501) 776-2222, Benton) — national restoration franchises, specialty/restoration cleaning, not recurring house cleaning; Homeaglow, Angi, HomeAdvisor, Care.com, Turno, Hello Cleaners ((307) out-of-state number, marketplace pattern) — platforms/lead-gen, never counted.
+- **Storefront/specialty — EXCLUDED:** Aqua Wash Coin Laundry and other Bryant/Benton laundromats (storefront laundry), Arkansas Pro Wash / gutter and exterior-washing companies (exterior only, not interior house cleaning).
+- No storefront-only business was counted; the one insert confirms in-home residential service in its own materials.
+
+## Cell-result summary
+
+AR × Bryant × 72022 (expanded to adjacent Bryant ZIP 72089, same city) × House cleaning: **1 insert-ready NEW business (Medium confidence), 0 email leads.** Thin territory, already swept on Day 19 — every other candidate failed a named gate above, consistent with the Day 19 gate calls; no padding.

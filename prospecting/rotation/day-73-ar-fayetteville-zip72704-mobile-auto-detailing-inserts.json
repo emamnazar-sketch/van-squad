@@ -1,0 +1,62 @@
+{
+  "businesses": [
+    {
+      "id": "b28e83b5-3f14-4af2-bae2-479952e2648c",
+      "name": "Dash Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(479) 225-3381",
+      "website": "https://book.squareup.com/appointments/jrwg8bhlh1hfmo/location/L8463P2D9KGWE/services",
+      "service_zips": [
+        "72704"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ca57ec92-2ee1-46b5-b08e-c85e0dc0aff2",
+      "name": "NWA Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(479) 409-2003",
+      "website": "https://www.nwamobiledetail.com/car-detailing-fayetteville-ar",
+      "service_zips": [
+        "72704"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f992bbab-7057-49cb-8f07-dd766eaf3f40",
+      "business_id": "b28e83b5-3f14-4af2-bae2-479952e2648c",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a0c733f7-3b18-4c18-b5ed-773236ccb4a5",
+      "business_id": "ca57ec92-2ee1-46b5-b08e-c85e0dc0aff2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

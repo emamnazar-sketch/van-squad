@@ -1,0 +1,20 @@
+# Day 73 — Jacksonville, AR × ZIP 72076 × Handyman
+
+Count: 4 qualifying businesses
+ZIP note: All 4 found in target ZIP 72076 itself — no expansion to an adjacent ZIP needed. Repurpose American's own site gives its location as Jacksonville, AR 72076; Derrick Jacksonville's own site gives Warren, Jacksonville, Arkansas, 72076; Everything But The Roof (909 W Main St) and Frank Porto Affordable Handyman (5 Wright Cir) are Jacksonville addresses in the city's principal 72076 delivery area.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Repurpose American | 501-519-6895 | Handyman | Jacksonville | https://repurposeamericanar.com/ | None published found (contact form only) | High — own site is titled for Jacksonville, AR, states "Jacksonville, AR 72076" and phone (501) 519-6895, and describes door/garage-door/sheetrock/woodwork repairs done at customers' houses in the Jacksonville area | Own website (home + contact pages) | No match on name/phone in any prospecting file or day73 open-dump.json (6,055 rows). Previously EXCLUDED from Little Rock cells (day-19 72212 and day-73 72207) precisely because its own site bases it in Jacksonville 72076 — never inserted there; judged on its own materials here, it qualifies for this cell |
+| Derrick Jacksonville | 870-714-2062 | Handyman | Jacksonville | https://derrick-jacksonville.ueniweb.com/ | None published found (message form only; no address published) | High — own site lists Warren, Jacksonville, Arkansas, 72076 and phone (870) 714-2062, and describes small repairs/painting/home repairs where "I will come and fix" problems at the customer's property | Own website | No match on name/phone in any prospecting file or day73 open-dump.json |
+| Everything But The Roof | 501-350-5944 | Handyman | Jacksonville |  | None published found | Medium — Google Business listing at 909 W Main St, Jacksonville, AR with phone, primary category Handyman plus Home Improvement/Local Service; handyman/home-improvement work is performed at customer homes; no own website found | Public Google Business listing (via Meta place record); corroborated as "In Jacksonville" by contractorsranked.com | No match on name/phone in any prospecting file or day73 open-dump.json |
+| Frank Porto Affordable Handyman | 501-837-7302 | Handyman | Jacksonville |  | None published found | Medium — Google Business listing at 5 Wright Cir, Jacksonville, AR with phone, primary category Handyman (secondary: Contractor); local solo operator performing repairs at customer homes; no own website found | Public Google Business listing (via Meta place record) | No match on name/phone in any prospecting file or day73 open-dump.json |
+
+## Exclusions
+- Chris' handyman services (870-308-2484) — excluded: conflicting location evidence — a DIRT/Google-derived listing says Jacksonville, AR, but another public place record for the same name/phone gives a Pine Bluff, AR address (202 Grider Field Ladd Rd); location in 72076 not cleanly verifiable.
+- All-Star Renovations — excluded for this cell: based in Conway, AR (own site: office 11 Arnett Ln, Conway, ~24 miles away), remodeling-focused; it serves 72076 but is not a Jacksonville operator (same reasoning as its day-73 Little Rock exclusion). Its published email info@allstarreno.com was therefore NOT collected as a lead.
+- Williams Home Solutions — excluded: Google/HomeAdvisor records base it in Sherwood, AR, not Jacksonville; construction/remodeling focus.
+- Ace Handyman Services (Little Rock West) — excluded: national franchise.
+- Jake of All Trades / Lawns by Jordan / AGATU Services, LLC — not included: surfaced only through LawnStarter (a lead-gen booking platform) with no verifiable public phone on an own site or Google/Yelp/Birdeye listing.
+- Arkansas Home Inspection company — excluded: home-inspection business, not a general handyman operator.
+- Jays Creations, Ron's Handyman Services, Top-Notch Handyman Service, Howie Do All's Handyman Services — excluded for this cell: Sherwood / Lonoke / Cabot addresses, not Jacksonville.

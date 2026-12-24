@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "4f055c62-1f10-45c5-97f1-d4ea6fa12f7b",
+      "name": "Supernova Detailing Inc",
+      "category": "Mobile auto detailing",
+      "phone": "(573) 218-8941",
+      "website": "http://supernovamobiledetailing.com/",
+      "service_zips": [
+        "72019"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ef60ebff-6fb7-4b76-bf0f-1f9d3154e407",
+      "name": "Sky Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(501) 672-2974",
+      "website": "https://skymobile.is-great.org/index.html",
+      "service_zips": [
+        "72019"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b8870b6d-9850-4e93-926c-e6efc625af7a",
+      "name": "Apex Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(501) 410-2610",
+      "website": "",
+      "service_zips": [
+        "72019"
+      ],
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "53ed5569-84ae-4dd0-bfce-b05fbd2b4fac",
+      "business_id": "4f055c62-1f10-45c5-97f1-d4ea6fa12f7b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8aa8eeb7-ae88-4ef7-a0af-f82eb45e9144",
+      "business_id": "ef60ebff-6fb7-4b76-bf0f-1f9d3154e407",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "426df36f-ddf3-49f3-bac8-ef7117a6544c",
+      "business_id": "b8870b6d-9850-4e93-926c-e6efc625af7a",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

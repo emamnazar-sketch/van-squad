@@ -80,7 +80,7 @@ export const PREFIX_METRO = {
   '680': 'Omaha', '681': 'Omaha', '685': 'Lincoln', '687': 'Norfolk', '688': 'Grand Island', '686': 'Columbus, Nebraska', '691': 'North Platte',
   '700': 'New Orleans', '701': 'New Orleans', '704': 'New Orleans', '705': 'Lafayette',
   '708': 'Baton Rouge',
-  '720': 'Little Rock', '721': 'Little Rock', '722': 'Little Rock', '724': 'Jonesboro',
+  '719': 'Hot Springs', '720': 'Little Rock', '721': 'Little Rock', '722': 'Little Rock', '724': 'Jonesboro',
   '727': 'Fayetteville', '729': 'Fort Smith',
   '730': 'Oklahoma City', '731': 'Oklahoma City', '740': 'Tulsa', '741': 'Tulsa',
   '750': 'Dallas–Fort Worth', '751': 'Dallas–Fort Worth', '752': 'Dallas–Fort Worth',

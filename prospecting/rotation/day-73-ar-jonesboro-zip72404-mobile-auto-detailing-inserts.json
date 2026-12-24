@@ -1,0 +1,34 @@
+{
+ "businesses": [
+  {
+   "id": "ac01b7ca-85a2-4a79-bd87-72ec6850c2ac",
+   "name": "Gale's Mobil Detailing Extended",
+   "category": "Mobile auto detailing",
+   "phone": "(870) 530-9260",
+   "website": "",
+   "service_zips": [
+    "72404"
+   ],
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "4d2e1b99-49ac-49b6-8fc6-d8d3c3a2c540",
+   "business_id": "ac01b7ca-85a2-4a79-bd87-72ec6850c2ac",
+   "title": "Mobile auto detailing at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}
