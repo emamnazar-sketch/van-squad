@@ -1,0 +1,24 @@
+# Day 74 — Louisiana | New Orleans | ZIP 70126 | Handyman
+
+Date: 2026-12-25. Cell target ZIP 70126 (New Orleans East). Public information only; own website first, then Google Business listings.
+
+Expansion note: No qualifying business was found based in 70126 itself with its own website and verifiable public phone. The cell therefore expanded to adjacent ZIPs / the immediate New Orleans metro that serves 70126 — including Quality Maintenance Renovations Refrigeration, based at 6930 Martin Dr in adjacent 70128 (New Orleans East). All included businesses confirm mobile/on-site work at customers' homes from their own materials and serve New Orleans / New Orleans East. No business stated a specific service-area ZIP list on its own site, so service_zips is ["70126"] for most entries, and ["70126","70128"] for the 70128-based entry.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Hung Forever | (504) 982-4309 | Handyman | New Orleans | http://hungforever.com/ | hungforevershs@gmail.com — http://hungforever.com/ | High — own site calls it a local in-home tech/handyman service (TV mounting, smart-home install, furniture assembly at the home), phone and email published on own site | Own website http://hungforever.com/ |
+| Handyman & Maintenance Services LLC | (504) 206-2635 | Handyman | New Orleans | https://www.handymanstevela.com/ | None published | High — own site details handyman repairs at homes in the New Orleans, LA area, locally/family-owned, licensed/insured, phone and New Orleans service area published on own site; based in Chalmette, immediately adjacent to New Orleans East | Own website https://www.handymanstevela.com/ |
+| Quality Maintenance Renovations Refrigeration | (504) 563-0482 | Handyman | New Orleans | https://qualitymaintenance0.wixsite.com/website | None published | Medium — based on Martin Dr in adjacent 70128 (New Orleans East), Google category Handyman, own site says it provides contracting/maintenance services at client homes and projects in the New Orleans area since 2017 and publishes this phone in its contact section | Own website https://qualitymaintenance0.wixsite.com/website + Google listing |
+| Renaissance Man | (504) 909-7557 | Handyman | New Orleans | https://renaissancemannola.com/ | None published | Medium — own site confirms a New Orleans renovation/handyman operator working in customers' homes for 15+ years and publishes this phone; site is thin, so Medium not High | Own website https://renaissancemannola.com/ |
+
+## Dedupe / exclusion notes
+
+- Dedupe: grepped ~/workspace/van-squad/prospecting/ for every included name and phone — no prior inserted match for Hung Forever, Renaissance Man, Handyman & Maintenance Services LLC, or Quality Maintenance Renovations Refrigeration.
+- Duplicate — skipped: New Orleans Handyman, LLC (504) 358-0399, Riley Services LLC (504) 505-9258, One Man And A Toolbox (504) 420-9300, Ace Handyman Services Metairie (504) 290-2669, Elite Touch Handyman Services (504) 360-9684, and Sarcio Services LLC — all already inserted in Day 20, ZIP 70122 Handyman cell.
+- Note on prior exclusion: Day 20 listed Handyman & Maintenance Services LLC and Quality Maintenance Renovations Refrigeration in a grouped exclusion for the 70122 cell. Re-verified today from their own websites (see above) — both publish a phone and confirm on-site work in New Orleans; neither was ever inserted, so neither is a duplicate. Handyman & Maintenance's own site is detailed and passes High; Quality Maintenance passes Medium for this adjacent-ZIP cell.
+- Excluded — Quality Finish (504) 517-5618: own current site is wallpaper / Venetian plaster / specialty finishes only, not a general handyman service.
+- Excluded — Lagniappe Services LLC (504) 523-3286: own site is only a contact page for renovation/repairs to historic homes; no handyman/on-site small-repair confirmation (consistent with Day 20).
+- Excluded — Deskins Repair and Lawn Specialists (504) 681-7799, Handymanplus101 (504) 825-0318, Lemi Duit Commercial Handyman Services (504) 427-4065, Mr. Smiley Anytime Handyman Services (504) 578-6675: listing-only / no verifiable own website confirming mobile handyman service.
+- Excluded — Elite Handyman Services LLC, Slidell (504) 220-4510: own materials show a Slidell / St. Tammany service area only, no New Orleans / 70126 service confirmed.
+- Excluded — 911 Handyman (318) 667-0219, W Lopez Handyman Services (956) 372-5422: non-local area-code / lead-gen style listings, no distinct local New Orleans operator verified from own materials.
+- Excluded — Mr. Handyman and other national call-center / aggregator listings (HomeAdvisor, Thumbtack, Angi): no distinct local operator verified for this cell beyond those already inserted.

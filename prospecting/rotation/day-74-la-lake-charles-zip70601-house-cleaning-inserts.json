@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "6b0d17f9-1900-4bf2-816a-9cf5504e80c9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning by Design",
+      "category": "House cleaning",
+      "phone": "(337) 442-0062",
+      "website": "http://cleaningbydesignswla.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5d5cd170-9324-409d-9181-d4adc6a3a9a8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "CLEANE",
+      "category": "House cleaning",
+      "phone": "(337) 602-6240",
+      "website": "https://www.getcleane.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5a80a17a-201e-4656-92bf-f88db31a3948",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Luck of the Irish Cleaning",
+      "category": "House cleaning",
+      "phone": "(337) 660-1307",
+      "website": "https://luckoftheirishcleaning.square.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1cd98527-93c6-4123-8050-41ae351d5643",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Cut Cleaning LLC",
+      "category": "House cleaning",
+      "phone": "(337) 888-0940",
+      "website": "https://www.cleancutcleaningllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f4745b9d-7da8-4763-9bd9-9e7d804fab94",
+      "business_id": "6b0d17f9-1900-4bf2-816a-9cf5504e80c9",
+      "title": "Cleaning by Design \u2014 House cleaning in Lake Charles",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "08a5603f-5c32-4524-b436-92a03c7fca7b",
+      "business_id": "5d5cd170-9324-409d-9181-d4adc6a3a9a8",
+      "title": "CLEANE \u2014 House cleaning in Lake Charles",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7e611a2c-c7cd-4394-8dcd-53ee8db27c01",
+      "business_id": "5a80a17a-201e-4656-92bf-f88db31a3948",
+      "title": "Luck of the Irish Cleaning \u2014 House cleaning in Lake Charles",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ab8f5abc-fdcb-4c31-87cc-fd69024ed810",
+      "business_id": "1cd98527-93c6-4123-8050-41ae351d5643",
+      "title": "Clean Cut Cleaning LLC \u2014 House cleaning in Lake Charles",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

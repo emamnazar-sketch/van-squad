@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "11412bad-63a7-40b8-a142-1d70dd0acd7a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Grandeur Mobile Detailing LLC",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 655-4860",
+   "website": "https://booksy.com/en-us/713259_grandeur-mobile-detailing-llc_professional-services_21594_shreveport",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "0fef3578-a8b2-4f46-a6b1-a8ef8d9d735a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Magnolia Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 349-5730",
+   "website": "http://magnoliamobiledetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "79eba16c-96b0-48f4-a28c-94fd432fc9ad",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Another Level Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 946-0595",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "6469f7b7-069f-4652-8f5b-f48a464b3039",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Keep it Clean Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 470-8063",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "4901bdb5-dc01-4c76-b7b7-03701337824a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Blackbird Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 268-6338",
+   "website": "",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "b6777c10-909e-4e6a-8e24-167b76c56fab",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Ride Right Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(318) 936-4627",
+   "website": "http://www.facebook.com/Ride-Right-Mobile-Detailing-LLC-100795851423080/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "71115"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "97bd233c-8538-4b53-9e42-487c737af10a",
+   "business_id": "11412bad-63a7-40b8-a142-1d70dd0acd7a",
+   "title": "Grandeur Mobile Detailing LLC \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "57bc6655-d339-472d-bfb1-f7915782c811",
+   "business_id": "0fef3578-a8b2-4f46-a6b1-a8ef8d9d735a",
+   "title": "Magnolia Mobile Detailing \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a11af11d-1222-4ecc-8b69-0723ac7e579c",
+   "business_id": "79eba16c-96b0-48f4-a28c-94fd432fc9ad",
+   "title": "Another Level Mobile Detailing \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "3332d2c9-09bc-4a6d-a88b-ee4e30807e11",
+   "business_id": "6469f7b7-069f-4652-8f5b-f48a464b3039",
+   "title": "Keep it Clean Mobile Detailing \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "cfd6735a-732c-4276-bb42-f81508ebc3ba",
+   "business_id": "4901bdb5-dc01-4c76-b7b7-03701337824a",
+   "title": "Blackbird Mobile Detailing \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "0235590a-c991-4e58-a2e4-8ebf559e0207",
+   "business_id": "b6777c10-909e-4e6a-8e24-167b76c56fab",
+   "title": "Ride Right Mobile Detailing \u2014 Mobile auto detailing in Shreveport",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

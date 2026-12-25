@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "4e568a7f-ed67-4e72-911f-179d6b679c37",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dapper Dazzlers",
+      "category": "House cleaning",
+      "phone": "(225) 223-5163",
+      "website": "https://www.dapperdazzlers.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70806"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d82686fb-5946-4e8e-b0b3-39680b017526",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Heaven Scent Cleaning",
+      "category": "House cleaning",
+      "phone": "(225) 234-1874",
+      "website": "https://heavenscentbrla.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70806"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d83b8787-c0b3-4f9c-98e6-0a53c7a74b17",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Masterco Cleaning",
+      "category": "House cleaning",
+      "phone": "(225) 244-6061",
+      "website": "https://mastercorfm.com/cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70806"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "26f1b60b-212a-41f5-b387-803dda0fd75c",
+      "business_id": "4e568a7f-ed67-4e72-911f-179d6b679c37",
+      "title": "Dapper Dazzlers \u2014 House cleaning in Baton Rouge",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c3cdc771-8d82-4f94-a256-72d7322bcfa8",
+      "business_id": "d82686fb-5946-4e8e-b0b3-39680b017526",
+      "title": "Heaven Scent Cleaning \u2014 House cleaning in Baton Rouge",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "91a5608a-e3e2-4f69-a02a-500d4c1edb46",
+      "business_id": "d83b8787-c0b3-4f9c-98e6-0a53c7a74b17",
+      "title": "Masterco Cleaning \u2014 House cleaning in Baton Rouge",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

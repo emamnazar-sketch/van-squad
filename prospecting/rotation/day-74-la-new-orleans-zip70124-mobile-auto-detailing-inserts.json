@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "240e8e23-9237-42ca-9064-e03b359cab4c",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "RefinedX Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(504) 519-2987",
+   "website": "https://refinedxdetailing.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "70124"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "63561de2-a5b1-4af2-9f1d-190d2f12f3aa",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Bayou Boii’s Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(504) 418-5700",
+   "website": "https://headless-jdnubbfsqff-malikfoy711-140b.wix-site-host.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "70124"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "c51bf36d-b49e-434e-b54a-48a4706a9cff",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Kourt’s Mobile Detailing LLC",
+   "category": "Mobile auto detailing",
+   "phone": "(504) 498-7766",
+   "website": "https://kourts-mobile-detailing-llc.square.site/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "70124"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "37288476-ccb4-4447-ade2-f998f49221d6",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Personal Touch Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "phone": "(504) 535-5329",
+   "website": "https://personaltouchmobiledetailing.as.me/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "70124"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "99afd8c0-9a59-49a0-996b-9fee90bf42bd",
+   "business_id": "240e8e23-9237-42ca-9064-e03b359cab4c",
+   "title": "RefinedX Detailing — Mobile auto detailing in New Orleans",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "878df79d-f792-4056-864f-1576984b3eb3",
+   "business_id": "63561de2-a5b1-4af2-9f1d-190d2f12f3aa",
+   "title": "Bayou Boii’s Mobile Detailing — Mobile auto detailing in New Orleans",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "7b013e53-865d-4434-9d19-f3e3aceb3b87",
+   "business_id": "c51bf36d-b49e-434e-b54a-48a4706a9cff",
+   "title": "Kourt’s Mobile Detailing LLC — Mobile auto detailing in New Orleans",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "e4935715-b674-4919-802f-789a61179f20",
+   "business_id": "37288476-ccb4-4447-ade2-f998f49221d6",
+   "title": "Personal Touch Mobile Detailing — Mobile auto detailing in New Orleans",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

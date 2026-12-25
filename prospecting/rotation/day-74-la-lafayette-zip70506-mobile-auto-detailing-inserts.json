@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "9154aec0-0f6e-4d5a-afbb-eb53eca38ce7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Top Shine Auto Detailing, LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(337) 356-6468",
+      "website": "https://topshineautodetailingla.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f1e70917-d88b-4381-8dbf-61bd29cbf6c4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Into Detail Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(337) 371-1614",
+      "website": "https://www.intodetailmobiledetailing.com/about-us",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "42d9ad51-4685-4d95-9976-892c23fcb421",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "LA DetailZ",
+      "category": "Mobile auto detailing",
+      "phone": "(314) 491-6144",
+      "website": "https://www.zearlmobiledetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4b26ebc6-81ca-4d54-9243-103c0377ae7b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "87 Washes Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(337) 279-2860",
+      "website": "https://www.87washesmobiledetailing.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8b310dc2-151f-4aa6-875f-1405c6a9167c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Legers Cleaning Solutions",
+      "category": "Mobile auto detailing",
+      "phone": "(337) 306-0720",
+      "website": "https://legerscleaningsolutions.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9cc7a67d-4ffb-4863-8184-d0d443938a1b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Coastal Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(337) 399-0929",
+      "website": "https://www.coastaldetailingla.com/about-us",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "70506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3963a426-9e9c-4b92-9c89-e54832707782",
+      "business_id": "9154aec0-0f6e-4d5a-afbb-eb53eca38ce7",
+      "title": "Top Shine Auto Detailing, LLC \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c492be9-74de-4053-8a51-4613acd27d11",
+      "business_id": "f1e70917-d88b-4381-8dbf-61bd29cbf6c4",
+      "title": "Into Detail Mobile Detailing \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "203596eb-5b46-49f2-942f-07c68c8f995f",
+      "business_id": "42d9ad51-4685-4d95-9976-892c23fcb421",
+      "title": "LA DetailZ \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "68d45fbc-99af-417a-a562-68e1d4ae41f0",
+      "business_id": "4b26ebc6-81ca-4d54-9243-103c0377ae7b",
+      "title": "87 Washes Mobile Detailing \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a8cf224c-786f-49af-8a37-036d4906bb49",
+      "business_id": "8b310dc2-151f-4aa6-875f-1405c6a9167c",
+      "title": "Legers Cleaning Solutions \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "12092990-10d2-4205-98bd-cbedca013246",
+      "business_id": "9cc7a67d-4ffb-4863-8184-d0d443938a1b",
+      "title": "Coastal Detailing LLC \u2014 Mobile auto detailing in Lafayette",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

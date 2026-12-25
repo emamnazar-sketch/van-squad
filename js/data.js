@@ -2826,8 +2826,31 @@
     '72712': 'Bentonville',
     '72758': 'Rogers',
     '72764': 'Springdale',
-    '72903': 'Fort Smith'
-  };
+    '72903': 'Fort Smith',
+      '70003': 'Metairie',
+    '70032': 'Arabi',
+    '70043': 'Chalmette',
+    '70063': 'Kenner',
+    '70064': 'Kenner',
+    '70065': 'Kenner',
+    '70072': 'Marrero',
+    '70097': 'Kenner',
+    '70118': 'New Orleans',
+    '70124': 'New Orleans',
+    '70126': 'New Orleans',
+    '70128': 'New Orleans',
+    '70506': 'Lafayette',
+    '70507': 'Lafayette',
+    '70508': 'Lafayette',
+    '70601': 'Lake Charles',
+    '70726': 'Denham Springs',
+    '70806': 'Baton Rouge',
+    '70817': 'Baton Rouge',
+    '70820': 'Baton Rouge',
+    '71106': 'Shreveport',
+    '71111': 'Bossier City',
+    '71115': 'Shreveport',
+};
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
   var SERVICE_GROUPS = [
