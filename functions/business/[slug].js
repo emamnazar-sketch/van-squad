@@ -2955,7 +2955,7 @@ var PREFIX_METRO = {
   '500': 'Des Moines', '501': 'Des Moines', '502': 'Des Moines', '503': 'Des Moines',
   '507': 'Waterloo', '511': 'Sioux City', '522': 'Iowa City', '524': 'Cedar Rapids', '528': 'Davenport',
   '530': 'Milwaukee', '531': 'Milwaukee', '532': 'Milwaukee', '534': 'Racine',
-  '537': 'Madison', '543': 'Green Bay', '549': 'Appleton',
+  '537': 'Madison', '543': 'Green Bay', '547': 'Eau Claire', '549': 'Appleton',
   '551': 'Saint Paul', '553': 'Minneapolis', '554': 'Minneapolis', '558': 'Duluth',
   '559': 'Rochester', '563': 'St. Cloud', '565': 'Moorhead', '567': 'Grand Forks',
   '570': 'Sioux Falls', '571': 'Sioux Falls', '572': 'Watertown', '573': 'Mitchell', '574': 'Aberdeen',

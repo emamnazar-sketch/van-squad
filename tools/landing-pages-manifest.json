@@ -2430,6 +2430,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/eau-claire/",
+  "metro": "Eau Claire",
+  "metroSlug": "eau-claire",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/edison/",
   "metro": "Edison",
   "metroSlug": "edison",
