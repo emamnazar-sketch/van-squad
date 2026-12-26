@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "18c9e212-16a7-4a95-8ba6-91a507ee8357",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Adam The Handyman LLC",
+      "category": "Handyman",
+      "phone": "(414) 507-7015",
+      "website": "https://adamthehandyman.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "34e7bbac-689e-4fcd-990d-2c97058e5e47",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tosa Handyman Services",
+      "category": "Handyman",
+      "phone": "(414) 899-7670",
+      "website": "https://www.tosahandymanservices.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fa797288-fc6e-4fd1-96be-482460945448",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Precision MGMT & Repairs",
+      "category": "Handyman",
+      "phone": "(414) 559-1821",
+      "website": "https://www.precisionmgmtandrepairs.com/handyman-services-in-brookfield-wi-for-residential-and-rental-properties",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f06f734b-19fd-42e1-ad6d-640bcb784086",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "T's Property Care LLC",
+      "category": "Handyman",
+      "phone": "(414) 640-1517",
+      "website": "https://business.google.com/v/_/AKsrIN0x80nDjq5_ZYS7tjYfxztqQeqAQitVxyc2IijWki6auTffuYd7trKw/1e36/_",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53045"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4ad96e35-df77-4a9c-a0ec-5ff6a6ea9aea",
+      "business_id": "18c9e212-16a7-4a95-8ba6-91a507ee8357",
+      "title": "Adam The Handyman LLC \u2014 Handyman in Brookfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "387e4f99-5a76-4f63-b37b-1480d3534685",
+      "business_id": "34e7bbac-689e-4fcd-990d-2c97058e5e47",
+      "title": "Tosa Handyman Services \u2014 Handyman in Brookfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1af3b4f0-cd7b-4baf-aecb-3d3186e836db",
+      "business_id": "fa797288-fc6e-4fd1-96be-482460945448",
+      "title": "Precision MGMT & Repairs \u2014 Handyman in Brookfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "15175111-366d-492b-86b9-f500b98ec40d",
+      "business_id": "f06f734b-19fd-42e1-ad6d-640bcb784086",
+      "title": "T's Property Care LLC \u2014 Handyman in Brookfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

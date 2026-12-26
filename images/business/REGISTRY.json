@@ -36652,5 +36652,461 @@
   "image": "images/business/ride-right-mobile-detailing.jpg",
   "scene": "Detailer rinsing a gray SUV with a hose in a driveway, late-afternoon sun",
   "created": "2026-12-25"
+ },
+ "cec16a54-8f38-45b4-9a91-c383fee9f360": {
+  "business": "Molly Maid of East Metro Milwaukee and Racine",
+  "image": "images/business/molly-maid-of-east-metro-milwaukee-and-racine.jpg",
+  "scene": "Cleaner wiping a bright kitchen island counter, supply caddy beside her",
+  "created": "2026-12-26"
+ },
+ "bbbebf2c-99dc-48f8-aa86-e67f0f8ae15d": {
+  "business": "LimpiaX Cleaning Service",
+  "image": "images/business/limpiax-cleaning-service.jpg",
+  "scene": "Cleaner vacuuming a bright living-room rug, morning light through open windows",
+  "created": "2026-12-26"
+ },
+ "cead85b2-27eb-4d0e-aea0-0a116eaeae70": {
+  "business": "Yikes Cleaning Services",
+  "image": "images/business/yikes-cleaning-services.jpg",
+  "scene": "Cleaner polishing a bathroom mirror in a bright tiled bathroom, supply bucket on floor",
+  "created": "2026-12-26"
+ },
+ "1a335250-8a79-4ddf-9dc3-e3ae607310ac": {
+  "business": "AJ Mobile Detailing",
+  "image": "images/business/aj-mobile-detailing.jpg",
+  "scene": "Detailer polishing a sedan hood in a driveway, unbranded van open behind",
+  "created": "2026-12-26"
+ },
+ "da5a85f6-bc83-42c4-8fbe-248254d228fa": {
+  "business": "Gado-Shine",
+  "image": "images/business/gado-shine.jpg",
+  "scene": "Detailer hand-washing a pickup truck with a foam mitt in a driveway",
+  "created": "2026-12-26"
+ },
+ "05d676f2-3c62-48aa-b8c1-926a62790114": {
+  "business": "Lmtless Auto Spa",
+  "image": "images/business/lmtless-auto-spa.jpg",
+  "scene": "Detailer steam-cleaning an SUV driver seat beside the open door in a driveway",
+  "created": "2026-12-26"
+ },
+ "f495f9ef-5555-46b3-a4fd-53482ab50c15": {
+  "business": "Throttle Detail",
+  "image": "images/business/throttle-detail.jpg",
+  "scene": "Detailer buffing a coupe side panel with a polisher on a residential street",
+  "created": "2026-12-26"
+ },
+ "2c18223a-3305-49cc-b525-5c60f725866c": {
+  "business": "Austen Services LLC",
+  "image": "images/business/austen-services-llc.jpg",
+  "scene": "Handyman mounting a wooden shelf on a living-room wall, level and drill in hand",
+  "created": "2026-12-26"
+ },
+ "0a1beed6-5836-479f-a891-f277ed571cc6": {
+  "business": "CMD Multitasking LLC",
+  "image": "images/business/cmd-multitasking-llc.jpg",
+  "scene": "Handyman replacing a kitchen faucet at a sink, cabinet door open below",
+  "created": "2026-12-26"
+ },
+ "af0783db-aab7-4927-b1d5-bd934eff2432": {
+  "business": "BrewCity Handyman, LLC",
+  "image": "images/business/brewcity-handyman-llc.jpg",
+  "scene": "Handyman repairing a front-porch railing on a brick Milwaukee home",
+  "created": "2026-12-26"
+ },
+ "3e695990-c172-43ed-aa8d-93c5f47d3f2d": {
+  "business": "Milwaukee Handy Crew",
+  "image": "images/business/milwaukee-handy-crew.jpg",
+  "scene": "Handyman applying compound to a drywall patch in a bright hallway",
+  "created": "2026-12-26"
+ },
+ "fd6c3d45-d256-4481-a952-6b9ae0926b97": {
+  "business": "Furry Land Milwaukee",
+  "image": "images/business/furry-land-milwaukee.jpg",
+  "scene": "Groomer brushing a fluffy dog on a table beside an unbranded grooming van in a driveway",
+  "created": "2026-12-26"
+ },
+ "f2ecdf0d-9fc5-4584-a69f-208864456050": {
+  "business": "Property Prep LLC",
+  "image": "images/business/property-prep-llc.jpg",
+  "scene": "Worker pressure-washing a concrete driveway in front of a suburban home",
+  "created": "2026-12-26"
+ },
+ "fe4e534f-bb6e-46d3-b093-a2f6d6da50c4": {
+  "business": "Affordable Power Washing",
+  "image": "images/business/affordable-power-washing.jpg",
+  "scene": "Worker pressure-washing vinyl house siding from the lawn",
+  "created": "2026-12-26"
+ },
+ "d41eff4b-bba8-4b6e-9905-c04ed3100091": {
+  "business": "Every Detail LLC",
+  "image": "images/business/every-detail-llc.jpg",
+  "scene": "Worker pressure-washing a wooden backyard deck",
+  "created": "2026-12-26"
+ },
+ "2452b736-cc15-48ac-a6a1-b5fbb99e3afc": {
+  "business": "Milwaukee Power Washing",
+  "image": "images/business/milwaukee-power-washing.jpg",
+  "scene": "Worker pressure-washing a brick walkway to a front door, morning light",
+  "created": "2026-12-26"
+ },
+ "eac267e4-4008-4d96-8f48-b84839418c75": {
+  "business": "OCS Contracting Services",
+  "image": "images/business/ocs-contracting-services.jpg",
+  "scene": "Worker pressure-washing a concrete patio behind a home",
+  "created": "2026-12-26"
+ },
+ "a1dce7e7-dea8-4df3-8965-167c74cf9eec": {
+  "business": "Wash Warriors",
+  "image": "images/business/wash-warriors.jpg",
+  "scene": "Worker pressure-washing a wide driveway apron, pickup parked on the street",
+  "created": "2026-12-26"
+ },
+ "6395404f-d04f-46e1-9a3f-ba32ae050530": {
+  "business": "All-In Residential",
+  "image": "images/business/all-in-residential.jpg",
+  "scene": "Cleaner dusting a tall bookshelf in a bright sunroom",
+  "created": "2026-12-26"
+ },
+ "27dfc72f-de40-49b8-8015-404fdeadede9": {
+  "business": "Merry Maids of Milwaukee",
+  "image": "images/business/merry-maids-of-milwaukee.jpg",
+  "scene": "Cleaner mopping a bright hardwood kitchen floor, bay-window sunlight",
+  "created": "2026-12-26"
+ },
+ "c05f5410-0e4c-44b8-8e9c-431f36dd75ed": {
+  "business": "Badger Luxe Cleaning",
+  "image": "images/business/badger-luxe-cleaning.jpg",
+  "scene": "Cleaner smoothing fresh white linens on a bed in a bright guest bedroom",
+  "created": "2026-12-26"
+ },
+ "d991a357-271b-42a1-ae93-fe4d2b5fa2a3": {
+  "business": "Molly Maid of Southern Milwaukee County",
+  "image": "images/business/molly-maid-of-southern-milwaukee-county.jpg",
+  "scene": "Cleaner wiping a stainless refrigerator door in a bright modern kitchen",
+  "created": "2026-12-26"
+ },
+ "09dd3d94-de8a-461c-9e74-2b6339839f09": {
+  "business": "Cleaning With Compassion LLC",
+  "image": "images/business/cleaning-with-compassion-llc.jpg",
+  "scene": "Cleaner folding a throw blanket over a sofa arm in a bright family living room",
+  "created": "2026-12-26"
+ },
+ "fbd1dfbd-f984-494a-a154-7539251395be": {
+  "business": "On Demand Detailing",
+  "image": "images/business/on-demand-detailing.jpg",
+  "scene": "Detailer wiping a minivan side with a microfiber cloth in a driveway",
+  "created": "2026-12-26"
+ },
+ "400897fb-b17a-4f02-90f9-9679e3226803": {
+  "business": "Clean Culture Garage",
+  "image": "images/business/clean-culture-garage.jpg",
+  "scene": "Detailer vacuuming a hatchback rear interior through the open door in a driveway",
+  "created": "2026-12-26"
+ },
+ "d4a71c5a-c00f-42ee-849f-689166808900": {
+  "business": "Ricky's Mobile Detailing",
+  "image": "images/business/rickys-mobile-detailing.jpg",
+  "scene": "Detailer applying wax to a sedan roof from a step platform in a driveway",
+  "created": "2026-12-26"
+ },
+ "10463775-c944-45ca-a273-bbc4de2e5a95": {
+  "business": "Spring City Clean",
+  "image": "images/business/spring-city-clean.jpg",
+  "scene": "Cleaner scrubbing a bright farmhouse kitchen sink under a garden window",
+  "created": "2026-12-26"
+ },
+ "908533ad-7592-47f9-a3be-a1de1f0d39ff": {
+  "business": "A Plus Cleaning Services",
+  "image": "images/business/a-plus-cleaning-services.jpg",
+  "scene": "Cleaner carrying a supply caddy up the front steps of a suburban home",
+  "created": "2026-12-26"
+ },
+ "ce1b335c-ce1e-4228-b39e-bbe496581360": {
+  "business": "Essentially For You",
+  "image": "images/business/essentially-for-you.jpg",
+  "scene": "Cleaner wiping a dining-room table in a bright room",
+  "created": "2026-12-26"
+ },
+ "46c5eab5-fced-4326-b6b6-69360c8af2f1": {
+  "business": "AnySize Cleaning Solutions LLC",
+  "image": "images/business/anysize-cleaning-solutions-llc.jpg",
+  "scene": "Cleaner vacuuming a carpeted staircase with a handheld vacuum",
+  "created": "2026-12-26"
+ },
+ "2c697d24-3a9f-4440-bdcd-6be70b2d7e19": {
+  "business": "Cleaning Maid Affordable",
+  "image": "images/business/cleaning-maid-affordable.jpg",
+  "scene": "Cleaner dusting ceiling-fan blades with a long duster in a bright living room",
+  "created": "2026-12-26"
+ },
+ "86eac2eb-5c02-407c-996a-370b3d42f321": {
+  "business": "Pewaukee Cleaning Services",
+  "image": "images/business/pewaukee-cleaning-services.jpg",
+  "scene": "Cleaner wiping glass patio doors from inside a bright sunlit room",
+  "created": "2026-12-26"
+ },
+ "18c9e212-16a7-4a95-8ba6-91a507ee8357": {
+  "business": "Adam The Handyman LLC",
+  "image": "images/business/adam-the-handyman-llc.jpg",
+  "scene": "Handyman installing a ceiling light fixture from a ladder in a bright dining room",
+  "created": "2026-12-26"
+ },
+ "34e7bbac-689e-4fcd-990d-2c97058e5e47": {
+  "business": "Tosa Handyman Services",
+  "image": "images/business/tosa-handyman-services.jpg",
+  "scene": "Handyman caulking a bathtub edge, kneeling beside the tub",
+  "created": "2026-12-26"
+ },
+ "fa797288-fc6e-4fd1-96be-482460945448": {
+  "business": "Precision MGMT & Repairs",
+  "image": "images/business/precision-mgmt-and-repairs.jpg",
+  "scene": "Handyman driving a cabinet hinge screw with the screwdriver on the hinge, kneeling at an open cabinet door",
+  "created": "2026-12-26"
+ },
+ "f06f734b-19fd-42e1-ad6d-640bcb784086": {
+  "business": "T's Property Care LLC",
+  "image": "images/business/ts-property-care-llc.jpg",
+  "scene": "Handyman repairing a wooden fence gate in a sunny backyard",
+  "created": "2026-12-26"
+ },
+ "2bcc2a14-a7ec-4c9c-a9dd-56416c8d0ae9": {
+  "business": "4 Senses House Cleaning",
+  "image": "images/business/4-senses-house-cleaning.jpg",
+  "scene": "Cleaner polishing a granite kitchen island in a bright Madison home",
+  "created": "2026-12-26"
+ },
+ "085813c6-2e9d-43a1-afa7-c66b3de05641": {
+  "business": "True Hippie Cleaning",
+  "image": "images/business/true-hippie-cleaning.jpg",
+  "scene": "Cleaner shaking out a woven rug on a sunny front porch",
+  "created": "2026-12-26"
+ },
+ "c2afbb2a-71c9-4376-bbb3-e990b58a816d": {
+  "business": "MadSpotless LLC",
+  "image": "images/business/madspotless-llc.jpg",
+  "scene": "Cleaner wiping a bright bathroom vanity and faucet, folded towels nearby",
+  "created": "2026-12-26"
+ },
+ "f000f50d-f65c-465d-acdf-d6d23b626002": {
+  "business": "CleanTime LLC",
+  "image": "images/business/cleantime-llc.jpg",
+  "scene": "Cleaner sweeping a bright entryway hardwood floor, dustpan by the door",
+  "created": "2026-12-26"
+ },
+ "b72f166a-5599-40dc-a618-c09dcd419833": {
+  "business": "KleanDay LLC",
+  "image": "images/business/kleanday-llc.jpg",
+  "scene": "Cleaner wiping a bright laundry-room folding counter, basket of folded clothes beside",
+  "created": "2026-12-26"
+ },
+ "cc6fb051-d270-44d4-aa29-4066a2b040fd": {
+  "business": "Shiny Go Clean",
+  "image": "images/business/shiny-go-clean.jpg",
+  "scene": "Cleaner polishing a glass-top dining table in a bright room",
+  "created": "2026-12-26"
+ },
+ "23c110eb-c914-4282-8985-a06dbd096fe8": {
+  "business": "High5ive Mobile Auto Detailing",
+  "image": "images/business/high5ive-mobile-auto-detailing.jpg",
+  "scene": "Detailer squeegeeing a sedan windshield in a driveway, bucket beside the car",
+  "created": "2026-12-26"
+ },
+ "f1a5afb9-2caf-4233-a4e6-38b172608693": {
+  "business": "Ace Handyman Services Madison West",
+  "image": "images/business/ace-handyman-services-madison-west.jpg",
+  "scene": "Handyman hanging a framed picture with a level in a living room",
+  "created": "2026-12-26"
+ },
+ "89e111ed-5c75-4837-8aa4-8ee001d9236e": {
+  "business": "Column One Pro",
+  "image": "images/business/column-one-pro.jpg",
+  "scene": "Handyman fitting a panel into a partially built bookshelf frame on a drop cloth",
+  "created": "2026-12-26"
+ },
+ "a964dc1f-9da3-40c7-876f-c55ded46a8d4": {
+  "business": "Grindstone Guys",
+  "image": "images/business/grindstone-guys.jpg",
+  "scene": "Handyman sanding a wooden deck board with an orbital sander in a sunny backyard",
+  "created": "2026-12-26"
+ },
+ "a0d4c2b6-095a-472c-b34d-7703b8b0fbfd": {
+  "business": "Honeydew Home Services",
+  "image": "images/business/honeydew-home-services.jpg",
+  "scene": "Handyman replacing a front-door lockset, door ajar, tool case beside",
+  "created": "2026-12-26"
+ },
+ "1e6f8cfe-7b54-42de-bb96-d426d79dfb04": {
+  "business": "SOS Handy Solutions LLC",
+  "image": "images/business/sos-handy-solutions-llc.jpg",
+  "scene": "Handyman working a hand auger at an open bathroom vanity drain",
+  "created": "2026-12-26"
+ },
+ "7b240658-db94-4ed3-8c57-0e02169a0a3a": {
+  "business": "The Cleaning Authority - Northeastern Wisconsin",
+  "image": "images/business/the-cleaning-authority-northeastern-wisconsin.jpg",
+  "scene": "Cleaner wiping a bright kitchen stovetop, kettle moved aside",
+  "created": "2026-12-26"
+ },
+ "dd6085f4-8b21-47ce-bc61-7bf602a28f7c": {
+  "business": "Old School Cleaning Company",
+  "image": "images/business/old-school-cleaning-company.jpg",
+  "scene": "Cleaner wringing a mop in a bucket at a bright porch entry",
+  "created": "2026-12-26"
+ },
+ "de8eb7b1-5d92-4bb6-aae1-bf5438279f2c": {
+  "business": "Nice and Neat House Cleaning Service",
+  "image": "images/business/nice-and-neat-house-cleaning-service.jpg",
+  "scene": "Cleaner dusting a mantel and framed photos in a bright living room",
+  "created": "2026-12-26"
+ },
+ "4cc12a75-d2d9-4d52-91f1-6731fd636240": {
+  "business": "Titletown Handyman",
+  "image": "images/business/titletown-handyman.jpg",
+  "scene": "Handyman leveling a new mailbox post at a suburban curb",
+  "created": "2026-12-26"
+ },
+ "56eb43a6-8acf-425e-a965-9d7f545017d9": {
+  "business": "Dad's Handyman Services",
+  "image": "images/business/dads-handyman-services.jpg",
+  "scene": "Handyman painting a bedroom wall with a roller on an extension pole",
+  "created": "2026-12-26"
+ },
+ "3ff8b4d1-9ac6-4ac8-82b4-71dc344352a4": {
+  "business": "New Hope Handyman Services LLC",
+  "image": "images/business/new-hope-handyman-services-llc.jpg",
+  "scene": "Handyman caulking around a kitchen sink, smoothing the bead",
+  "created": "2026-12-26"
+ },
+ "222705ca-b91b-4253-b210-78031cbd35f3": {
+  "business": "Hansen Improvements and Repairs",
+  "image": "images/business/hansen-improvements-and-repairs.jpg",
+  "scene": "Handyman laying a laminate flooring plank in a bright hallway",
+  "created": "2026-12-26"
+ },
+ "92f4f0bb-25a9-4c0a-a51f-a6fce424fe14": {
+  "business": "Ezbeans Cleaning",
+  "image": "images/business/ezbeans-cleaning.jpg",
+  "scene": "Cleaner wiping a bright bathroom shower glass door, bucket on the tiles",
+  "created": "2026-12-26"
+ },
+ "4725a4e4-e9f7-4f2f-9e63-2f4886d78467": {
+  "business": "Sparklewise Cleaning Services",
+  "image": "images/business/sparklewise-cleaning-services.jpg",
+  "scene": "Cleaner fluffing sofa cushions in a bright living room, vacuum nearby",
+  "created": "2026-12-26"
+ },
+ "272ef6a2-3de7-442d-8f7d-aa5dc58ab3cd": {
+  "business": "Merry Maids of Appleton",
+  "image": "images/business/merry-maids-of-appleton.jpg",
+  "scene": "Cleaner wiping wooden kitchen cabinets, step stool beside her",
+  "created": "2026-12-26"
+ },
+ "b04e3528-cec6-4863-8dc4-752f4fee57f6": {
+  "business": "AMK Cleaning Services",
+  "image": "images/business/amk-cleaning-services.jpg",
+  "scene": "Cleaner wiping a bright kitchen window from inside, garden beyond",
+  "created": "2026-12-26"
+ },
+ "4ce8f7b4-f4b7-46dc-b941-6552aadf1682": {
+  "business": "Abby's Green Cleaning Services LLC",
+  "image": "images/business/abbys-green-cleaning-services-llc.jpg",
+  "scene": "Cleaner wiping a wooden staircase banister in a bright entryway",
+  "created": "2026-12-26"
+ },
+ "b9c76308-71b1-48f0-b47a-697b9e9753b8": {
+  "business": "MaidPro Eau Claire",
+  "image": "images/business/maidpro-eau-claire.jpg",
+  "scene": "Cleaner vacuuming a bright nursery carpet, crib and rocking chair in frame",
+  "created": "2026-12-26"
+ },
+ "f2c7499b-25b4-4654-a6be-419ac4fa4582": {
+  "business": "Maug Cleaning",
+  "image": "images/business/maug-cleaning.jpg",
+  "scene": "Cleaner mopping a bright tiled laundry-room floor, washer and dryer behind",
+  "created": "2026-12-26"
+ },
+ "952fb7ba-eb7b-485b-a676-10d5d12ae972": {
+  "business": "Maid Absolutely Clean",
+  "image": "images/business/maid-absolutely-clean.jpg",
+  "scene": "Cleaner scrubbing a bright white bathtub with a brush, kneeling on a bath mat",
+  "created": "2026-12-26"
+ },
+ "3ea89d70-af46-4f5b-b9ed-05940c9923d4": {
+  "business": "MaidPro Kenosha",
+  "image": "images/business/maidpro-kenosha.jpg",
+  "scene": "Cleaner dusting a ceiling chandelier from a step ladder in a bright dining room",
+  "created": "2026-12-26"
+ },
+ "7987e89f-249f-4a85-b94d-e7fc6899acf8": {
+  "business": "Merry Maids of Kenosha",
+  "image": "images/business/merry-maids-of-kenosha.jpg",
+  "scene": "Cleaner wiping a bright marble bathroom counter, cloth in contact",
+  "created": "2026-12-26"
+ },
+ "08b7af96-c353-424b-8b56-3d45d39ff84a": {
+  "business": "Clean & Green Solutions",
+  "image": "images/business/clean-and-green-solutions.jpg",
+  "scene": "Cleaner wiping a glass table in a bright sunroom among potted plants",
+  "created": "2026-12-26"
+ },
+ "eb75551a-84d2-4632-82a8-ae408520549d": {
+  "business": "Cleaning Stars",
+  "image": "images/business/cleaning-stars.jpg",
+  "scene": "Cleaner polishing a stainless oven front in a bright modern kitchen",
+  "created": "2026-12-26"
+ },
+ "305600e5-3bc8-4105-bc23-1ef74cc0ca3d": {
+  "business": "Illuminated Cleaning Co.",
+  "image": "images/business/illuminated-cleaning-co.jpg",
+  "scene": "Cleaner opening sheer curtains to bright sunlight in a tidy living room",
+  "created": "2026-12-26"
+ },
+ "8fc47c8c-4760-42e6-aa64-5844bc4f7fbc": {
+  "business": "Carmen Family Cleaning",
+  "image": "images/business/carmen-family-cleaning.jpg",
+  "scene": "Cleaner vacuuming a bright patterned area rug in a family room",
+  "created": "2026-12-26"
+ },
+ "4711c371-8cf7-4664-b3ec-b8f369d4e763": {
+  "business": "The Cleaning Authority - Kenosha",
+  "image": "images/business/the-cleaning-authority-kenosha.jpg",
+  "scene": "Cleaner wiping a bright kitchen backsplash and cabinet edge, spray bottle in hand",
+  "created": "2026-12-26"
+ },
+ "0c7da269-46da-4bbf-a235-96f88752e7e4": {
+  "business": "Tidy Wiz Cleaning",
+  "image": "images/business/tidy-wiz-cleaning.jpg",
+  "scene": "Cleaner folding sweaters on a shelf in a bright walk-in closet",
+  "created": "2026-12-26"
+ },
+ "9f441748-a39e-45e3-9d99-cad3f95f8100": {
+  "business": "Household Help Inc",
+  "image": "images/business/household-help-inc.jpg",
+  "scene": "Cleaner wiping a dining-room hutch glass door, cloth on the glass",
+  "created": "2026-12-26"
+ },
+ "7209b704-048b-46b0-ba95-8eb05bcb67a7": {
+  "business": "Celestial Care",
+  "image": "images/business/celestial-care.jpg",
+  "scene": "Cleaner packing a folded item into an open box in a bright garage clear-out",
+  "created": "2026-12-26"
+ },
+ "291ef07e-3162-4cf8-832d-7be8ce975259": {
+  "business": "C&E Mobile Detailing",
+  "image": "images/business/c-and-e-mobile-detailing.jpg",
+  "scene": "Detailer rinsing a crossover SUV with a hose sprayer in a front driveway",
+  "created": "2026-12-26"
+ },
+ "3643aa33-bbe4-49f5-a13e-7a501828eae9": {
+  "business": "L&E janitorial services LLC",
+  "image": "images/business/l-and-e-janitorial-services-llc.jpg",
+  "scene": "Cleaner vacuuming a bright bedroom carpet, bed made, curtains open",
+  "created": "2026-12-26"
+ },
+ "d1009485-c1ee-49b6-a3e6-6862fcd5c62a": {
+  "business": "Fresh&Clean Residential Cleaning",
+  "image": "images/business/fresh-and-clean-residential-cleaning.jpg",
+  "scene": "Cleaner carrying a laundry basket of folded towels through a bright hallway",
+  "created": "2026-12-26"
  }
 }

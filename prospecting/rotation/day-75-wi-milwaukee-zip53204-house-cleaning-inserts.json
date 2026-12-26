@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "cec16a54-8f38-45b4-9a91-c383fee9f360",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of East Metro Milwaukee and Racine",
+      "category": "House cleaning",
+      "phone": "(414) 240-3356",
+      "website": "https://www.mollymaid.com/locations/east-metro-milwaukee-racine/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "506d633f-3ef4-4651-9d7b-6bacad1cfce9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sparkly House Cleaning",
+      "category": "House cleaning",
+      "phone": "(414) 581-1555",
+      "website": "https://www.sparklyhousecleaning.com/milwaukee-home-cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bbbebf2c-99dc-48f8-aa86-e67f0f8ae15d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "LimpiaX Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(414) 775-7447",
+      "website": "https://limpiaxcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cead85b2-27eb-4d0e-aea0-0a116eaeae70",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Yikes Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(414) 877-1011",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "98da2b96-76ef-438c-b473-75a81bda857b",
+      "business_id": "cec16a54-8f38-45b4-9a91-c383fee9f360",
+      "title": "Molly Maid of East Metro Milwaukee and Racine \u2014 House cleaning in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2171977e-aa73-4787-82a6-75fa3666854d",
+      "business_id": "506d633f-3ef4-4651-9d7b-6bacad1cfce9",
+      "title": "Sparkly House Cleaning \u2014 House cleaning in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "97cc0393-67d6-4a42-8220-482bd137f8ff",
+      "business_id": "bbbebf2c-99dc-48f8-aa86-e67f0f8ae15d",
+      "title": "LimpiaX Cleaning Service \u2014 House cleaning in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4962a781-a7e9-4aae-b588-53c0f1ed1b9a",
+      "business_id": "cead85b2-27eb-4d0e-aea0-0a116eaeae70",
+      "title": "Yikes Cleaning Services \u2014 House cleaning in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

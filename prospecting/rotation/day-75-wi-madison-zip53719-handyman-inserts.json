@@ -1,0 +1,162 @@
+{
+  "businesses": [
+    {
+      "id": "f1a5afb9-2caf-4233-a4e6-38b172608693",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ace Handyman Services Madison West",
+      "category": "Handyman",
+      "phone": "(608) 352-3138",
+      "website": "https://www.acehandymanservices.com/offices/madison-west",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53719",
+        "53717",
+        "53711",
+        "53562",
+        "53593"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "89e111ed-5c75-4837-8aa4-8ee001d9236e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Column One Pro",
+      "category": "Handyman",
+      "phone": "(608) 695-7340",
+      "website": "http://columnonepro.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53719",
+        "53717",
+        "53711"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a964dc1f-9da3-40c7-876f-c55ded46a8d4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Grindstone Guys",
+      "category": "Handyman",
+      "phone": "(608) 535-9773",
+      "website": "https://grindstoneguys.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53719",
+        "53711",
+        "53703",
+        "53562"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a0d4c2b6-095a-472c-b34d-7703b8b0fbfd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Honeydew Home Services",
+      "category": "Handyman",
+      "phone": "(608) 870-0520",
+      "website": "https://honeydewmsn.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53719",
+        "53597",
+        "53711",
+        "53717"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1e6f8cfe-7b54-42de-bb96-d426d79dfb04",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "SOS Handy Solutions LLC",
+      "category": "Handyman",
+      "phone": "(608) 683-1076",
+      "website": "https://www.soshandysolutions.com/service-areas/handyman-middleton-wi",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53719",
+        "53562",
+        "53711",
+        "53593",
+        "53597"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "add8cab1-e5c4-4755-b994-3ec47f00c8e5",
+      "business_id": "f1a5afb9-2caf-4233-a4e6-38b172608693",
+      "title": "Ace Handyman Services Madison West \u2014 Handyman in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "be83c6e9-b2ce-483d-b721-b7daa921303b",
+      "business_id": "89e111ed-5c75-4837-8aa4-8ee001d9236e",
+      "title": "Column One Pro \u2014 Handyman in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b2651a01-5b65-4e28-b81e-175ddb1d0583",
+      "business_id": "a964dc1f-9da3-40c7-876f-c55ded46a8d4",
+      "title": "Grindstone Guys \u2014 Handyman in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7711dcac-9548-41cf-9f0f-4d91db1e3af6",
+      "business_id": "a0d4c2b6-095a-472c-b34d-7703b8b0fbfd",
+      "title": "Honeydew Home Services \u2014 Handyman in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f1ab4b60-e682-4f92-917f-fe59e056e785",
+      "business_id": "1e6f8cfe-7b54-42de-bb96-d426d79dfb04",
+      "title": "SOS Handy Solutions LLC \u2014 Handyman in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

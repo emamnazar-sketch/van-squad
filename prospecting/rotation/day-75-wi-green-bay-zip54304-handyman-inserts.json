@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "4cc12a75-d2d9-4d52-91f1-6731fd636240",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Titletown Handyman",
+      "category": "Handyman",
+      "phone": "(920) 819-0587",
+      "website": "http://titletownhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54304"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "56eb43a6-8acf-425e-a965-9d7f545017d9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Dad's Handyman Services",
+      "category": "Handyman",
+      "phone": "(920) 327-2009",
+      "website": "https://dadshandyman.co/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54304"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3ff8b4d1-9ac6-4ac8-82b4-71dc344352a4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "New Hope Handyman Services LLC",
+      "category": "Handyman",
+      "phone": "(920) 865-5601",
+      "website": "https://www.newhopehandymanservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54304"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "222705ca-b91b-4253-b210-78031cbd35f3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hansen Improvements and Repairs",
+      "category": "Handyman",
+      "phone": "(920) 590-3162",
+      "website": "http://www.hansenimprovements.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54304"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6aa3dc7f-0cda-4fd3-8ff6-ac5594c26efd",
+      "business_id": "4cc12a75-d2d9-4d52-91f1-6731fd636240",
+      "title": "Titletown Handyman \u2014 Handyman in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9e85b1e4-8274-43a7-8b96-ac5c2625f411",
+      "business_id": "56eb43a6-8acf-425e-a965-9d7f545017d9",
+      "title": "Dad's Handyman Services \u2014 Handyman in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2fb5136e-9a17-4140-9ea9-6cbe1721ab43",
+      "business_id": "3ff8b4d1-9ac6-4ac8-82b4-71dc344352a4",
+      "title": "New Hope Handyman Services LLC \u2014 Handyman in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1bc881c8-f800-4ab3-a4ab-7b141bb975b7",
+      "business_id": "222705ca-b91b-4253-b210-78031cbd35f3",
+      "title": "Hansen Improvements and Repairs \u2014 Handyman in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

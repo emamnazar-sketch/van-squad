@@ -1,0 +1,198 @@
+{
+  "businesses": [
+    {
+      "id": "305600e5-3bc8-4105-bc23-1ef74cc0ca3d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Illuminated Cleaning Co.",
+      "category": "House cleaning",
+      "phone": "(262) 945-0178",
+      "website": "https://www.illuminatedcleaningservice.com/service-areas",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8fc47c8c-4760-42e6-aa64-5844bc4f7fbc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Carmen Family Cleaning",
+      "category": "House cleaning",
+      "phone": "(414) 712-4283",
+      "website": "https://www.carmenfamilycleaningllc.com/blog/cleaning-services-racine-wi/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4711c371-8cf7-4664-b3ec-b8f369d4e763",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaning Authority - Kenosha",
+      "category": "House cleaning",
+      "phone": "(262) 649-4158",
+      "website": "https://www.thecleaningauthority.com/kenosha/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402",
+        "53104",
+        "53108",
+        "53126",
+        "53132",
+        "53139",
+        "53140",
+        "53142",
+        "53143",
+        "53144",
+        "53150",
+        "53154",
+        "53158",
+        "53168",
+        "53177",
+        "53179",
+        "53182",
+        "53185",
+        "53403",
+        "53404",
+        "53405",
+        "53406"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0c7da269-46da-4bbf-a235-96f88752e7e4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tidy Wiz Cleaning",
+      "category": "House cleaning",
+      "phone": "(262) 891-7396",
+      "website": "https://tidywiz.biz/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402",
+        "53403"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9f441748-a39e-45e3-9d99-cad3f95f8100",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Household Help Inc",
+      "category": "House cleaning",
+      "phone": "(262) 619-0868",
+      "website": "https://household-help.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402",
+        "53403"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7209b704-048b-46b0-ba95-8eb05bcb67a7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Celestial Care",
+      "category": "House cleaning",
+      "phone": "(414) 395-4286",
+      "website": "https://www.celestialcareinc.com/deep-cleaning/racine/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53402",
+        "53406"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "d55c255e-77d5-4b09-8c7e-2d724180c87b",
+      "business_id": "305600e5-3bc8-4105-bc23-1ef74cc0ca3d",
+      "title": "Illuminated Cleaning Co. \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "76ccad78-7e12-48e8-a53c-084a574298be",
+      "business_id": "8fc47c8c-4760-42e6-aa64-5844bc4f7fbc",
+      "title": "Carmen Family Cleaning \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4870548a-3159-4ccf-bb55-9cb2abb27fa9",
+      "business_id": "4711c371-8cf7-4664-b3ec-b8f369d4e763",
+      "title": "The Cleaning Authority - Kenosha \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ca499a1-5d72-4cd9-8a84-35a28f1432cb",
+      "business_id": "0c7da269-46da-4bbf-a235-96f88752e7e4",
+      "title": "Tidy Wiz Cleaning \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a545aa79-190b-4957-8605-ff0a5287cee5",
+      "business_id": "9f441748-a39e-45e3-9d99-cad3f95f8100",
+      "title": "Household Help Inc \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "657486bb-a2de-42c6-90e4-0516d9bae4ad",
+      "business_id": "7209b704-048b-46b0-ba95-8eb05bcb67a7",
+      "title": "Celestial Care \u2014 House cleaning in Racine",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "fbd1dfbd-f984-494a-a154-7539251395be",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "On Demand Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(262) 822-6108",
+      "website": "https://ondemanddetailing.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "400897fb-b17a-4f02-90f9-9679e3226803",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Culture Garage",
+      "category": "Mobile auto detailing",
+      "phone": "(414) 629-6554",
+      "website": "https://v1.oakwood.marketing/sites/clean-culture-garage-509cb6/mobile-detailing-milwaukee-area",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d4a71c5a-c00f-42ee-849f-689166808900",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ricky's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(414) 975-6677",
+      "website": "https://www.rickysmobiledetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "291ef07e-3162-4cf8-832d-7be8ce975259",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "C&E Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(262) 212-9781",
+      "website": "https://www.candecardetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "13125a3a-01df-476a-a39a-be1c319c1fb3",
+      "business_id": "fbd1dfbd-f984-494a-a154-7539251395be",
+      "title": "On Demand Detailing \u2014 Mobile auto detailing in West Allis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4e1ae4d7-0909-4e0e-bf1d-218bb026d885",
+      "business_id": "400897fb-b17a-4f02-90f9-9679e3226803",
+      "title": "Clean Culture Garage \u2014 Mobile auto detailing in West Allis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9afd8918-434b-4cf3-b93f-340d913553ce",
+      "business_id": "d4a71c5a-c00f-42ee-849f-689166808900",
+      "title": "Ricky's Mobile Detailing \u2014 Mobile auto detailing in West Allis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "60a41c9d-c077-43aa-b1e4-461d9a2086ba",
+      "business_id": "291ef07e-3162-4cf8-832d-7be8ce975259",
+      "title": "C&E Mobile Detailing \u2014 Mobile auto detailing in West Allis",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

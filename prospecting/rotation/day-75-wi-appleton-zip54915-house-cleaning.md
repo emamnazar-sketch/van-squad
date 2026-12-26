@@ -1,0 +1,32 @@
+# Day 75 — Wisconsin × Appleton × ZIP 54915 × House cleaning
+
+Cell: Wisconsin — Appleton — ZIP 54915 — category "House cleaning"
+Date: 2026-12-26
+Count: 4 businesses
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Ezbeans Cleaning | (920) 450-0385 | House cleaning | Appleton | http://ezbeanscleaning.com/ | ezbeans1920@gmail.com — http://ezbeanscleaning.com/ (shown in Contact section: "Email ezbeans1920@gmail.com") | High — own site says locally owned, woman-owned cleaning service in Appleton / Fox Valley, lists Residential Cleaning / housekeeping, deep and recurring cleans done in customers' homes, and publishes this local phone on its own site | Own website http://ezbeanscleaning.com/ ; Google listing, 539 N Lawe St, Appleton, WI, phone (920) 450-0385 | No match in prior rotation batch files for name or phone |
+| Sparklewise Cleaning Services | (920) 701-7003 | House cleaning | Appleton | https://sparklewisecleaningservices.com/ | None published (contact icons / form only) | High — own site is titled for cleaning services in Appleton, WI, offers house cleaning, deep, recurring and move-in/out cleaning in customers' homes, says insured/bonded, and publishes phone (920) 701-7003 on its own homepage and FAQ page | Own website https://sparklewisecleaningservices.com/ and https://sparklewisecleaningservices.com/cleaning-faq/ | No match in prior rotation batch files for name or phone |
+| Merry Maids of Appleton | (920) 200-3175 | House cleaning | Appleton | https://merrymaids.com/home-cleaners-appleton-wi | None published | Medium — independently owned and operated Appleton franchise (site states franchises are independently owned/operated) with a local Appleton team cleaning homes; own franchise page publishes local phone 920.200.3175, but its Google listing shows a different local number, (920) 945-5651, so the own-site number is used and confidence is Medium | Own franchise page https://merrymaids.com/home-cleaners-appleton-wi ("Business: Merry Maids of Appleton", Phone: 9202003175); Google listing, 3802 N Gillett St, Appleton, WI | No match in prior rotation batch files for this name or either phone; other Merry Maids locations in the dedupe baseline are different cities/phones |
+| Fresh&Clean Residential Cleaning | (920) 219-2976 | House cleaning | Appleton | https://www.freshandcleanresidentialcleaning.com/ | None published | Medium — own site confirms insured, women-owned residential cleaning in Appleton with in-person consultations and cleans in customers' homes, and its public listing gives an Appleton, WI 54915 address with local phone +1 920-219-2976; confidence is Medium because the phone comes from the public listing, not its own site, and its posts also promote an 833 number | Own website https://www.freshandcleanresidentialcleaning.com/ ; public listing https://www.findglocal.com/US/Appleton/187555674433925/Fresh%26Clean-Residential-Cleaning---Appleton-%26--Fox-Valley (Appleton, WI 54915, +19202192976) | No match in prior rotation batch files for name or phone; a different Fresh&Clean Auto Detailing LLC in Cedar Falls, IA was excluded in an earlier cell — unrelated |
+
+## Service ZIPs note
+No business above stated specific service-area ZIPs in its own materials, so service_zips is ["54915"] only for each — no ZIPs were invented. Ezbeans lists service towns (Appleton, Menasha, Neenah, Oshkosh, Kaukauna, Kimberly); Sparklewise lists Appleton, Green Bay, Oshkosh, Neenah, Menasha, Kaukauna; Fresh&Clean lists Appleton, Green Bay, Oshkosh and Fond du Lac — towns only, no ZIPs.
+
+## Exclusions
+- Partners in Grime Fox Cities LLC — EXCLUDED: own site says "based out of Appleton" and offers residential cleaning, but its Google listing address is 650 N Hickory Farm Ln, Grand Chute, WI with phone (920) 850-4665, while other listings give different Appleton addresses — conflicting location, not a clean Appleton verification.
+- Xtreme Clean of the Fox Cities — EXCLUDED: Google listing (1182 N Perkins St, Appleton, (920) 419-9268) describes commercial/residential/janitorial work, but its own website returned 404 and a LinkedIn page gives a different phone (920-450-8415) — phone and residential house-cleaning focus unverified from its own materials.
+- Quality Services LLC — EXCLUDED: own site is commercial janitorial for office/manufacturing buildings (Appleton among service towns) and gives its own address as N515 Plymouth Trail, New Holstein, WI — not an Appleton house-cleaning business.
+- Ultimate Cleaning Limited — EXCLUDED: own site says it specializes in commercial cleaning / facility maintenance only — no residential house cleaning.
+- Integrated Care And Cleaning Services — EXCLUDED: own site is a home-health / caregiver service (post-surgical, dementia, disability care) at 2999 W Spencer St, Appleton; cleaning is incidental to care, not a house-cleaning service.
+- The Cleaning Authority — EXCLUDED (city mismatch): house cleaning confirmed, but its own site/listing address is 1762 Appleton Rd, Menasha, WI 54952, phone (920) 482-6716 — a Menasha business, not Appleton.
+- Badger Luxe Cleaning — EXCLUDED (city mismatch): own Appleton page states "Is there an Appleton office? No. We are based in Green Bay" — a Green Bay business serving Appleton, phone (920) 777-9609.
+- Squeaky Clean (Fox Valley) — EXCLUDED: only phone found is toll-free (833) 239-7035 with no local corroboration.
+- True Joy Cleaning — EXCLUDED: only a local-directory listing ((920) 939-8342) was found; no own website/materials confirming house cleaning in customers' homes.
+- All-In Residential / All-In Building Solutions — EXCLUDED: Milwaukee-based division (414 phone, Sales@allinwi.com) routing Fox Cities work; no distinct local Appleton operator/phone verified.
+- VP Diamond Shine LLC — EXCLUDED: Google listing address is Grand Chute, WI (phone (920) 378-2741), with mixed cleaning/handyman services — city mismatch / conflicting listings.
+- Advanced Cleaning Experts — EXCLUDED: own site says it serves Appleton from its Oshkosh headquarters and specializes in bed-bug prep, hoarding and extreme cleaning — not an Appleton house-cleaning business.
+
+## Dedupe
+Every included name and phone was grep-searched across ~/workspace/van-squad/prospecting/rotation/day-*.md and day-*-inserts.json — no matches. The coordinator dedupes against the live DB centrally.

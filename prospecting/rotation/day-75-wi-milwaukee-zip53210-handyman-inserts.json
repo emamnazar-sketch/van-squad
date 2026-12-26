@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "2c18223a-3305-49cc-b525-5c60f725866c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Austen Services LLC",
+      "category": "Handyman",
+      "phone": "(414) 439-2338",
+      "website": "https://milwaukeehandymanservice.com/services/home-improvement/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53210",
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0a1beed6-5836-479f-a891-f277ed571cc6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "CMD Multitasking LLC",
+      "category": "Handyman",
+      "phone": "(414) 326-6229",
+      "website": "https://chambersmultitasking.com/blog/1-one-visit-one-long-list-what-a-milwaukee-handyman-will-take/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "af0783db-aab7-4927-b1d5-bd934eff2432",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "BrewCity Handyman, LLC",
+      "category": "Handyman",
+      "phone": "(414) 316-0100",
+      "website": "https://brewcityhandyman.com/gallery/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3e695990-c172-43ed-aa8d-93c5f47d3f2d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Milwaukee Handy Crew",
+      "category": "Handyman",
+      "phone": "(414) 793-6656",
+      "website": "https://www.thumbtack.com/wi/south-milwaukee/handyman/milwaukee-handy-crew/service/416722334251188237",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "49ea66d4-494e-4917-bf99-f1f4d1a1f6a8",
+      "business_id": "2c18223a-3305-49cc-b525-5c60f725866c",
+      "title": "Austen Services LLC \u2014 Handyman in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "63f9f44e-e4d8-4106-ab66-2c49ecd5a591",
+      "business_id": "0a1beed6-5836-479f-a891-f277ed571cc6",
+      "title": "CMD Multitasking LLC \u2014 Handyman in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1d166d5a-b1ae-4213-ae38-b61e1ffd67e2",
+      "business_id": "af0783db-aab7-4927-b1d5-bd934eff2432",
+      "title": "BrewCity Handyman, LLC \u2014 Handyman in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ccc0027c-2989-4dbe-9d07-5c8836637158",
+      "business_id": "3e695990-c172-43ed-aa8d-93c5f47d3f2d",
+      "title": "Milwaukee Handy Crew \u2014 Handyman in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

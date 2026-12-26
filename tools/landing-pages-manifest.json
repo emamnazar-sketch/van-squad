@@ -535,8 +535,8 @@
   "metroSlug": "baton-rouge",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 4,
-  "zips": 1,
+  "count": 7,
+  "zips": 2,
   "blog": null
  },
  {
@@ -837,7 +837,7 @@
   "categorySlug": "handyman",
   "count": 21,
   "zips": 23,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/handyman/detroit/",
@@ -1017,6 +1017,16 @@
   "categorySlug": "handyman",
   "count": 4,
   "zips": 2,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/green-bay/",
+  "metro": "Green Bay",
+  "metroSlug": "green-bay",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {
@@ -1240,6 +1250,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/lafayette/",
+  "metro": "Lafayette",
+  "metroSlug": "lafayette",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 3,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/las-cruces/",
   "metro": "Las Cruces",
   "metroSlug": "las-cruces",
@@ -1335,8 +1355,8 @@
   "metroSlug": "madison",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 5,
   "blog": null
  },
  {
@@ -1385,8 +1405,8 @@
   "metroSlug": "milwaukee",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 10,
-  "zips": 2,
+  "count": 18,
+  "zips": 5,
   "blog": null
  },
  {
@@ -1465,8 +1485,8 @@
   "metroSlug": "new-orleans",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 9,
-  "zips": 2,
+  "count": 16,
+  "zips": 5,
   "blog": null
  },
  {
@@ -1960,6 +1980,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/appleton/",
+  "metro": "Appleton",
+  "metroSlug": "appleton",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 4,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/atlanta/",
   "metro": "Atlanta",
   "metroSlug": "atlanta",
@@ -2015,8 +2045,8 @@
   "metroSlug": "baton-rouge",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 9,
+  "zips": 2,
   "blog": null
  },
  {
@@ -2367,7 +2397,7 @@
   "categorySlug": "house-cleaning",
   "count": 29,
   "zips": 7,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/house-cleaning/detroit/",
@@ -2575,8 +2605,8 @@
   "metroSlug": "green-bay",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 5,
-  "zips": 3,
+  "count": 9,
+  "zips": 4,
   "blog": null
  },
  {
@@ -2985,8 +3015,8 @@
   "metroSlug": "madison",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 12,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3065,8 +3095,8 @@
   "metroSlug": "milwaukee",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 10,
-  "zips": 20,
+  "count": 30,
+  "zips": 44,
   "blog": null
  },
  {
@@ -3145,8 +3175,8 @@
   "metroSlug": "new-orleans",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 14,
-  "zips": 4,
+  "count": 21,
+  "zips": 10,
   "blog": null
  },
  {
@@ -3317,6 +3347,16 @@
   "categorySlug": "house-cleaning",
   "count": 6,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/house-cleaning/racine/",
+  "metro": "Racine",
+  "metroSlug": "racine",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 6,
+  "zips": 5,
   "blog": null
  },
  {
@@ -3805,8 +3845,8 @@
   "metroSlug": "baton-rouge",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 9,
-  "zips": 1,
+  "count": 13,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4067,7 +4107,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 17,
   "zips": 8,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/detroit/",
@@ -4310,6 +4350,16 @@
   "blog": "how-much-does-mobile-car-detailing-cost-in-kansas-city"
  },
  {
+  "url": "https://vansquads.com/mobile-auto-detailing/lafayette/",
+  "metro": "Lafayette",
+  "metroSlug": "lafayette",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 6,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-auto-detailing/las-cruces/",
   "metro": "Las Cruces",
   "metroSlug": "las-cruces",
@@ -4375,8 +4425,8 @@
   "metroSlug": "madison",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 4,
-  "zips": 1,
+  "count": 5,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4415,8 +4465,8 @@
   "metroSlug": "milwaukee",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 9,
-  "zips": 2,
+  "count": 17,
+  "zips": 5,
   "blog": null
  },
  {
@@ -4485,8 +4535,8 @@
   "metroSlug": "new-orleans",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 11,
-  "zips": 2,
+  "count": 18,
+  "zips": 5,
   "blog": null
  },
  {
@@ -5160,6 +5210,16 @@
   "blog": "how-much-does-mobile-pet-grooming-cost-in-miami"
  },
  {
+  "url": "https://vansquads.com/mobile-pet-grooming/milwaukee/",
+  "metro": "Milwaukee",
+  "metroSlug": "milwaukee",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 3,
+  "zips": 2,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-pet-grooming/minneapolis/",
   "metro": "Minneapolis",
   "metroSlug": "minneapolis",
@@ -5167,7 +5227,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 3,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-minneapolis"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/naperville/",
@@ -5195,8 +5255,8 @@
   "metroSlug": "new-orleans",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 3,
-  "zips": 1,
+  "count": 7,
+  "zips": 3,
   "blog": null
  },
  {
@@ -5507,7 +5567,7 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 7,
   "zips": 6,
-  "blog": null
+  "blog": "how-much-does-pool-cleaning-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/pool-cleaning-maintenance/edison/",
@@ -6047,7 +6107,7 @@
   "categorySlug": "pressure-washing",
   "count": 12,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-pressure-washing-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/pressure-washing/detroit/",
@@ -6225,8 +6285,8 @@
   "metroSlug": "milwaukee",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 5,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {

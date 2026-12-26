@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "2bcc2a14-a7ec-4c9c-a9dd-56416c8d0ae9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "4 Senses House Cleaning",
+      "category": "House cleaning",
+      "phone": "(608) 716-4141",
+      "website": "https://4senseshousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "085813c6-2e9d-43a1-afa7-c66b3de05641",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "True Hippie Cleaning",
+      "category": "House cleaning",
+      "phone": "(608) 313-4693",
+      "website": "https://www.truehippiecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c2afbb2a-71c9-4376-bbb3-e990b58a816d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MadSpotless LLC",
+      "category": "House cleaning",
+      "phone": "(608) 622-7141",
+      "website": "http://www.madspotless.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f000f50d-f65c-465d-acdf-d6d23b626002",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "CleanTime LLC",
+      "category": "House cleaning",
+      "phone": "(608) 217-4355",
+      "website": "https://www.cleantime-llc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b72f166a-5599-40dc-a618-c09dcd419833",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "KleanDay LLC",
+      "category": "House cleaning",
+      "phone": "(608) 556-5963",
+      "website": "https://kleanday.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cc6fb051-d270-44d4-aa29-4066a2b040fd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shiny Go Clean",
+      "category": "House cleaning",
+      "phone": "(608) 292-6848",
+      "website": "https://www.shinygoclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53703"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "e6dcd8b8-8e50-4196-905f-4291840fb1c8",
+      "business_id": "2bcc2a14-a7ec-4c9c-a9dd-56416c8d0ae9",
+      "title": "4 Senses House Cleaning \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72f215c0-31b6-4ca0-b058-9b7665f1c0a9",
+      "business_id": "085813c6-2e9d-43a1-afa7-c66b3de05641",
+      "title": "True Hippie Cleaning \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8d3db9fa-b91d-4ede-b185-19ff555e3f98",
+      "business_id": "c2afbb2a-71c9-4376-bbb3-e990b58a816d",
+      "title": "MadSpotless LLC \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3213580b-1279-4968-88de-e55810a5e720",
+      "business_id": "f000f50d-f65c-465d-acdf-d6d23b626002",
+      "title": "CleanTime LLC \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4bed2c4d-419e-4e24-ac0f-351d085de573",
+      "business_id": "b72f166a-5599-40dc-a618-c09dcd419833",
+      "title": "KleanDay LLC \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "03ed259e-c871-4593-91e2-bdeba5998cb2",
+      "business_id": "cc6fb051-d270-44d4-aa29-4066a2b040fd",
+      "title": "Shiny Go Clean \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

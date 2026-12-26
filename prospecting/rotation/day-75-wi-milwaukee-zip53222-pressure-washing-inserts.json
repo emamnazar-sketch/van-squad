@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "f2ecdf0d-9fc5-4584-a69f-208864456050",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Property Prep LLC",
+      "category": "Pressure washing",
+      "phone": "(414) 375-0852",
+      "website": "https://propertyprepllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fe4e534f-bb6e-46d3-b093-a2f6d6da50c4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Affordable Power Washing",
+      "category": "Pressure washing",
+      "phone": "(414) 405-8500",
+      "website": "https://affordable-powerwashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d41eff4b-bba8-4b6e-9905-c04ed3100091",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Every Detail LLC",
+      "category": "Pressure washing",
+      "phone": "(414) 301-2440",
+      "website": "https://www.everydetailwi.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2452b736-cc15-48ac-a6a1-b5fbb99e3afc",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Milwaukee Power Washing",
+      "category": "Pressure washing",
+      "phone": "(414) 807-0257",
+      "website": "https://milwaukeepowerwashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "eac267e4-4008-4d96-8f48-b84839418c75",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "OCS Contracting Services",
+      "category": "Pressure washing",
+      "phone": "(414) 376-9769",
+      "website": "https://ocscontractingservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a1dce7e7-dea8-4df3-8965-167c74cf9eec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wash Warriors",
+      "category": "Pressure washing",
+      "phone": "(262) 300-5937",
+      "website": "https://washwarriorswi.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "849ed463-26bf-4e9f-b5d7-dc93102eb03c",
+      "business_id": "f2ecdf0d-9fc5-4584-a69f-208864456050",
+      "title": "Property Prep LLC \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "42161e18-5275-4932-a44a-1e32d0e4d5b3",
+      "business_id": "fe4e534f-bb6e-46d3-b093-a2f6d6da50c4",
+      "title": "Affordable Power Washing \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dbc09646-4872-4b51-8106-dd43730a9ec2",
+      "business_id": "d41eff4b-bba8-4b6e-9905-c04ed3100091",
+      "title": "Every Detail LLC \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b0c456aa-50a9-4ee1-97c0-0acf9761bb0c",
+      "business_id": "2452b736-cc15-48ac-a6a1-b5fbb99e3afc",
+      "title": "Milwaukee Power Washing \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "43a3faf1-8643-4dee-b413-107c59249856",
+      "business_id": "eac267e4-4008-4d96-8f48-b84839418c75",
+      "title": "OCS Contracting Services \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2a981689-adc2-491d-98f5-2627430aeab2",
+      "business_id": "a1dce7e7-dea8-4df3-8965-167c74cf9eec",
+      "title": "Wash Warriors \u2014 Pressure washing in Milwaukee",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

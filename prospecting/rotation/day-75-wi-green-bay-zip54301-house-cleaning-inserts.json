@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "7b240658-db94-4ed3-8c57-0e02169a0a3a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Cleaning Authority - Northeastern Wisconsin",
+      "category": "House cleaning",
+      "phone": "(920) 482-6716",
+      "website": "https://www.thecleaningauthority.com/northeastern-wisconsin",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dd6085f4-8b21-47ce-bc61-7bf602a28f7c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Old School Cleaning Company",
+      "category": "House cleaning",
+      "phone": "(920) 406-9070",
+      "website": "https://www.oldschoolcleaninggreenbaywi.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3643aa33-bbe4-49f5-a13e-7a501828eae9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "L&E janitorial services LLC",
+      "category": "House cleaning",
+      "phone": "(920) 327-1595",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "de8eb7b1-5d92-4bb6-aae1-bf5438279f2c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nice and Neat House Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(920) 471-1449",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "54301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "ff9741e6-d596-4fbb-9245-fe261f5e7881",
+      "business_id": "7b240658-db94-4ed3-8c57-0e02169a0a3a",
+      "title": "The Cleaning Authority - Northeastern Wisconsin \u2014 House cleaning in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "23d04ebf-c0aa-43cb-8acd-83bb15267b09",
+      "business_id": "dd6085f4-8b21-47ce-bc61-7bf602a28f7c",
+      "title": "Old School Cleaning Company \u2014 House cleaning in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ec19ac67-b365-4191-87f2-c713b119f083",
+      "business_id": "3643aa33-bbe4-49f5-a13e-7a501828eae9",
+      "title": "L&E janitorial services LLC \u2014 House cleaning in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bee0bd38-afd5-4ea9-a9c8-e1d96183aee5",
+      "business_id": "de8eb7b1-5d92-4bb6-aae1-bf5438279f2c",
+      "title": "Nice and Neat House Cleaning Service \u2014 House cleaning in Green Bay",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

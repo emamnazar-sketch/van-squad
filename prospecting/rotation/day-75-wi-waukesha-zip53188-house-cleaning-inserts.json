@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "10463775-c944-45ca-a273-bbc4de2e5a95",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Spring City Clean",
+   "category": "House cleaning",
+   "phone": "(262) 370-8225",
+   "website": "https://www.springcityclean.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "908533ad-7592-47f9-a3be-a1de1f0d39ff",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "A Plus Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(262) 720-3585",
+   "website": "http://www.apluscleaningwi.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "ce1b335c-ce1e-4228-b39e-bbe496581360",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Essentially For You",
+   "category": "House cleaning",
+   "phone": "(262) 441-8584",
+   "website": "http://www.essentiallyforyoucleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "46c5eab5-fced-4326-b6b6-69360c8af2f1",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "AnySize Cleaning Solutions LLC",
+   "category": "House cleaning",
+   "phone": "(262) 661-3338",
+   "website": "https://anysizecleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "2c697d24-3a9f-4440-bdcd-6be70b2d7e19",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Cleaning Maid Affordable",
+   "category": "House cleaning",
+   "phone": "(262) 794-2029",
+   "website": "https://cleaningmaidaffordablellc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "86eac2eb-5c02-407c-996a-370b3d42f321",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Pewaukee Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(262) 893-9205",
+   "website": "https://pewaukeecleaning.com/brookfield-house-cleaning/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "53188"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "8270def1-6349-41ea-9311-d4bf5ea3e419",
+   "business_id": "10463775-c944-45ca-a273-bbc4de2e5a95",
+   "title": "Spring City Clean \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "c5502463-fd5d-4525-88ae-574e60fe41d3",
+   "business_id": "908533ad-7592-47f9-a3be-a1de1f0d39ff",
+   "title": "A Plus Cleaning Services \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "cec94cba-cee8-4d49-958a-ad8ffb862b50",
+   "business_id": "ce1b335c-ce1e-4228-b39e-bbe496581360",
+   "title": "Essentially For You \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6de1a621-01b3-44b8-b539-6acd3344ee30",
+   "business_id": "46c5eab5-fced-4326-b6b6-69360c8af2f1",
+   "title": "AnySize Cleaning Solutions LLC \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "44c4cb66-6219-4ce3-a485-fdceb93b7904",
+   "business_id": "2c697d24-3a9f-4440-bdcd-6be70b2d7e19",
+   "title": "Cleaning Maid Affordable \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "10811238-8c96-4426-a977-8703d4142c69",
+   "business_id": "86eac2eb-5c02-407c-996a-370b3d42f321",
+   "title": "Pewaukee Cleaning Services \u2014 House cleaning in Waukesha",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

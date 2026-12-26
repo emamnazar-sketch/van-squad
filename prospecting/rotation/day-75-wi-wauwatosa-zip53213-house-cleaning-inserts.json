@@ -1,0 +1,154 @@
+{
+  "businesses": [
+    {
+      "id": "6395404f-d04f-46e1-9a3f-ba32ae050530",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All-In Residential",
+      "category": "House cleaning",
+      "phone": "(414) 420-7077",
+      "website": "https://allinwi.com/residential/milwaukee",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53213",
+        "53202",
+        "53207",
+        "53211",
+        "53217",
+        "53219",
+        "53045",
+        "53151",
+        "53092"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "27dfc72f-de40-49b8-8015-404fdeadede9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Merry Maids of Milwaukee",
+      "category": "House cleaning",
+      "phone": "(414) 485-8006",
+      "website": "https://merrymaids.com/home-cleaners-milwaukee-wi",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53213"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c05f5410-0e4c-44b8-8e9c-431f36dd75ed",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Badger Luxe Cleaning",
+      "category": "House cleaning",
+      "phone": "(920) 777-9609",
+      "website": "https://badgerluxecleaning.com/cleaning-services-in-milwaukee-wi/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53213"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d991a357-271b-42a1-ae93-fe4d2b5fa2a3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of Southern Milwaukee County",
+      "category": "House cleaning",
+      "phone": "(414) 455-2206",
+      "website": "https://www.mollymaid.com/locations/southern-milwaukee-county/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53213"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "09dd3d94-de8a-461c-9e74-2b6339839f09",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning With Compassion LLC",
+      "category": "House cleaning",
+      "phone": "(414) 839-9934",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "53213"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "37c33ca9-fa45-4584-8b00-ba8516fec657",
+      "business_id": "6395404f-d04f-46e1-9a3f-ba32ae050530",
+      "title": "All-In Residential \u2014 House cleaning in Wauwatosa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "97ea9278-dd1d-43ae-9287-095f16c52f07",
+      "business_id": "27dfc72f-de40-49b8-8015-404fdeadede9",
+      "title": "Merry Maids of Milwaukee \u2014 House cleaning in Wauwatosa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "cba6be7f-54d9-42dc-9345-6073e017b6a6",
+      "business_id": "c05f5410-0e4c-44b8-8e9c-431f36dd75ed",
+      "title": "Badger Luxe Cleaning \u2014 House cleaning in Wauwatosa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ef89437e-22cb-4bbd-9dce-c0f655e85168",
+      "business_id": "d991a357-271b-42a1-ae93-fe4d2b5fa2a3",
+      "title": "Molly Maid of Southern Milwaukee County \u2014 House cleaning in Wauwatosa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b132cbf7-0d56-4115-9852-7c44416f9fe2",
+      "business_id": "09dd3d94-de8a-461c-9e74-2b6339839f09",
+      "title": "Cleaning With Compassion LLC \u2014 House cleaning in Wauwatosa",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

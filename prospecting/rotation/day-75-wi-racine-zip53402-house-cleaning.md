@@ -1,0 +1,32 @@
+# Van Squads — Day 75 — Wisconsin × Racine × ZIP 53402 × House cleaning
+
+- Cell: Wisconsin | Racine | ZIP 53402 | Category: "House cleaning" (label as assigned for this cell)
+- Date: 2026-12-26
+- Count: 6 qualifying businesses
+- ZIP note: No adjacent-ZIP expansion was needed to reach 3+. Target ZIP 53402 is in every business's service_zips. Additional ZIPs are only a business's own stated service-area ZIPs or its own Racine-area address ZIP, noted per business: The Cleaning Authority - Kenosha publishes 53402 in its own served-ZIP list; Tidy Wiz Cleaning is addressed in adjacent 53403; Household Help Inc is headquartered in adjacent 53403; Celestial Care has a Racine office in adjacent 53406.
+- Mobile/on-site: House cleaning is performed inside the customer's home; each business below confirms residential/home cleaning on its own materials or (Household Help) its own LinkedIn specialties page.
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL | Dedupe / exclusion notes |
+|---|---|---|---|---|---|---|---|---|
+| Illuminated Cleaning Co. | (262) 945-0178 | House cleaning | Racine | https://www.illuminatedcleaningservice.com/service-areas | Management@illuminatedcleaningservice.com — https://www.illuminatedcleaningservice.com/service-areas | High — own service-areas page says family-owned, owner-operated, based in Racine/Kenosha area, with a dedicated Racine section offering standard recurring and one-time deep cleans in Racine homes; phone and email on own page | https://www.illuminatedcleaningservice.com/service-areas | No match for name or phone in rotation *.md / *.json |
+| Carmen Family Cleaning | (414) 712-4283 | House cleaning | Racine | https://www.carmenfamilycleaningllc.com/blog/cleaning-services-racine-wi/ | None collected — email on own page was masked in extraction, so none was recorded or guessed | High — own Racine page offers basic, deep, move-in/out and recurring house cleaning in Racine homes, lists Racine in its standard service area, and prints phone (414) 712-4283 on the page | https://www.carmenfamilycleaningllc.com/blog/cleaning-services-racine-wi/ | No match for name or phone in rotation *.md / *.json |
+| The Cleaning Authority - Kenosha | (262) 649-4158 | House cleaning | Racine | https://www.thecleaningauthority.com/kenosha/ | None published found | High — own Kenosha location page (each location individually owned and operated) offers house cleaning in customers' homes, gives Racine address 6233 Bankers Rd., Suite 19, Racine, WI 53403 and phone, and publishes a served-ZIP list that explicitly includes 53402 | https://www.thecleaningauthority.com/kenosha/ | No match for this name or phone in rotation *.md / *.json; other Cleaning Authority locations in other cities are distinct businesses |
+| Tidy Wiz Cleaning | (262) 891-7396 | House cleaning | Racine | https://tidywiz.biz/ | None published found | High — own site offers Move In/Move Out Deep Clean for homeowners/tenants and residential cleaning, and gives its own address 1405 16th St, Racine, WI 53403 (adjacent ZIP); phone on its Google listing | https://tidywiz.biz/ | No match for name or phone in rotation *.md / *.json |
+| Household Help Inc | (262) 619-0868 | House cleaning | Racine | https://household-help.com/ | None published found | Medium — LinkedIn company page lists specialties residential cleaning service / home cleaning and Racine HQ addresses in 53403, and Google listing gives Racine address and this phone with its website; Medium because its own website was blocked by its firewall in this run and could not be read directly | https://household-help.com/ ; LinkedIn company page; Google listing | No match for name or phone in rotation *.md / *.json |
+| Celestial Care | (414) 395-4286 | House cleaning | Racine | https://www.celestialcareinc.com/deep-cleaning/racine/ | info@celestialcarellc.com — https://www.celestialcareinc.com/deep-cleaning/racine/ | Medium — own Racine page offers residential deep cleaning / hoarder cleanouts for single-family homes, apartments and condos throughout Racine and gives a Racine office at 5605 Washington Avenue, Suite 6, Racine, WI 53406 with phone and email on the page; Medium because it specializes in deep/hoarder cleaning rather than general recurring house cleaning | https://www.celestialcareinc.com/deep-cleaning/racine/ | No match for name or phone in rotation *.md / *.json |
+
+## Exclusions
+
+- Power Cat Cleaning Solutions, (414) 745-9337 — EXCLUDED: its own website is an industrial/commercial cleaning-chemicals manufacturer, not a house-cleaning service.
+- Premier Line Services, (262) 664-4954 — EXCLUDED: its own site is high-voltage dry-ice utility cleaning / inspections, not house cleaning.
+- Molly Maid of East Metro Milwaukee and Racine, (414) 240-3356 — DUPLICATE / already used: inserted in the Day 75 Milwaukee ZIP 53204 house-cleaning cell; same name and phone, skipped.
+- Badger Luxe Cleaning, (920) 777-9609 — EXCLUDED: its own Racine page states it has no Racine office and is based in Green Bay, with the same Green Bay line taking Racine bookings — no local Racine operator verified.
+- Homesheen / house-cleaning-services.com, (877) 549-4411 — EXCLUDED: toll-free-only booking platform with no local Racine operator verified.
+- Homeaglow, ServiceMaster Kwik Restore, Home Helpers — EXCLUDED: national platforms / franchise restoration and home-care services, not local house-cleaning operators for this cell.
+- Leeway Cleaning Company, (262) 324-4334; Clever Cleaner Cleaning Service, (262) 412-1451; Jennifer's Cleaning, (262) 417-6603; Surecleancleaningservices, (262) 865-8330; Touch of Class Cleaning, (262) 237-8747 — EXCLUDED for this cell: no own website/materials confirming residential house cleaning could be verified in this run (Google listing phone only).
+- Golden Shine Cleaning LLC (Kenosha, Angi/HomeAdvisor only) — EXCLUDED: no verifiable public phone or own website for the Racine/Kenosha business could be verified; search results conflated it with an unrelated San Diego agency.
+- Mr. Mop & Squeegee, MHC Hood & Exhaust Cleaning — EXCLUDED: window / commercial hood cleaning, not house cleaning.
+
+## Leads
+
+2 published emails collected, in the matching -leads.json: Illuminated Cleaning Co. (Management@illuminatedcleaningservice.com) and Celestial Care (info@celestialcarellc.com). No email was written into any business profile.
