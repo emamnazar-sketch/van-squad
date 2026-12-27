@@ -1,0 +1,32 @@
+# Day 76 — Illinois × Chicago × ZIP 60610 × Mobile auto detailing
+
+Researched 2026-12-27, Day 76
+Cell: Illinois | Chicago | ZIP 60610 | Mobile auto detailing
+Status: PREPARED, NOT INSERTED — coordinator inserts centrally
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Sully's Mobile Detailing LLC | (312) 468-1325 | Mobile auto detailing | Chicago | https://sullysmobiledetail.com/ | None published found | High — own site: "licensed and insured mobile auto detailing company based in Little Village, Chicago, serving the Chicagoland" and "provides high-quality mobile detailing directly to your residence or workplace"; phone 312-468-1325 printed at top of its own site | Business's own website https://sullysmobiledetail.com/ ; Google listing: 2650 W 21st Pl, Chicago, same phone |
+| Iris Mobile Detailing | (312) 772-2035 | Mobile auto detailing | Chicago | https://irisdetails.com/ | Info@IrisDetails.com — https://irisdetails.com/ | High — own site: "We detail your car at your home or work, so you never drive to a shop" and "Mobile auto detailing in Chicago and the surrounding suburbs. Interior and exterior detailing performed at the customer's home or office"; phone and email published on its own site; Chicago address 3847 N Monticello Ave on its own site | Business's own website https://irisdetails.com/ ; Google listing: 3847 N Monticello Ave, Chicago, IL 60618, same phone |
+| AMGX Mobile Detailing | (312) 890-8617 | Mobile auto detailing | Chicago | https://amgx-mobile-detailing.designdetail.io/services/mobile-detailing | amgxmobiledetailing@gmail.com — https://amgx-mobile-detailing.designdetail.io/services/mobile-detailing | High — own site: "Our team arrives at your home, office, or apartment parking lot fully equipped" and "Serving all of Chicago"; phone (shown as 13128908617) and email published on its own site | Business's own website https://amgx-mobile-detailing.designdetail.io/services/mobile-detailing and https://amgx-mobile-detailing.designdetail.io/about |
+| Prime Finish Auto Care | (872) 278-9274 | Mobile auto detailing | Chicago | https://www.primefinishac.com/car-detailing-in-chicago/ | imean.biiz@gmail.com — https://www.primefinishac.com/car-detailing-in-chicago/ | High — own site: "full-service mobile auto detailing company proudly serving Chicago, IL" and "Our fully equipped mobile units handle everything on-site – at your home, office, or dealership lot"; phone and email published on its own site | Business's own website https://www.primefinishac.com/car-detailing-in-chicago/ |
+
+## Dedupe / exclusion notes
+
+- Dedupe checked: every candidate name and phone was grep-searched across ~/workspace/van-squad/prospecting/rotation/*.md and *.json and checked against /tmp/day76-opening.json (live DB dump, 6,241 businesses). The four included businesses and their phones do not appear in any prior inserts file or in the live DB. The only "Sully" hit is the unrelated Sully & Spruce, (425) 967-3231, a Seattle deep-cleaning business in day-03 inserts — different name and phone, not a duplicate.
+- SKIPPED as duplicate — DetailX Chicago / DETAILX Mobile Detailing, (312) 929-9580, https://detailxchicago.com/ : already in the live DB as "DetailX Chicago" with service_zips ["60657"] and in day-22-il-chicago-zip60657-mobile-auto-detailing-inserts.json — same name + same phone = skip, even though it serves downtown.
+- SKIPPED as duplicate — Exquisite Service Solutions, phone (312) 487-1943 on its own site: already in the live DB under the exact name "Exquisite Service Solutions" with phone (312) 487-1493 and service_zips ["60657"], and in day-22-il-chicago-zip60657-mobile-auto-detailing inserts/leads — same name = skip, even though its own mobile page explicitly lists River North and Gold Coast.
+- Excluded — Washos (washos.com): national mobile-detailing platform/marketplace dispatching vetted detailers, no local Chicago phone published (chat/support email only) — national platform, not a local operator for this directory.
+- Excluded — Panda Hub, (872) 253-6656 in listing / 877 toll-free on site: national booking platform, toll-free-only contact.
+- Excluded — 713 Steam, (833) 892-8886: toll-free-only number; own site states corporate headquarters in Houston, TX, with technicians travelling to multiple metros — no local Chicago operator phone.
+- Excluded — Carrectly Auto Care, (773) 800-9085: its own site says detailing is done at its professional facility after free pickup — "Unlike mobile-only detailers who work curbside... we transport your vehicle to our state-of-the-art shop" — detailing is not performed at the customer's location, so it does not meet the mobile/on-site gate for this category.
+- Excluded — River North Hand Car Wash, (312) 335-9669, 356 W Superior St (60610 area), and Gold Coast Car Wash, (312) 988-9524, 875 N Orleans St: fixed-location hand car wash shops in/near the target ZIP — storefront-only, no mobile service confirmed from their own materials.
+- Excluded — Zirius Car Detailing, (708) 982-1300: only site found is a vibepreview.app preview/demo host, not a verifiable established business website — not included on that evidence.
+- Excluded — ShineCraft Car Detailing, (773) 232-3910, 1643 N Dayton St: listing phone only, no verifiable own website found in this run and mobile/on-site service not confirmed from its own materials (unrelated ShineCraft businesses in other states share the name).
+- No toll-free-only numbers were used; every included phone is a local 312/872 Chicago number found on the business's own site.
+
+## ZIP note
+
+- No expansion was needed: the 60610 cell yielded 4 qualifying, non-duplicate businesses. All four are Chicago-based mobile detailers whose own materials state they serve Chicago / Chicagoland, which includes the 60610 River North / Gold Coast / Near North area; Exquisite and Washos explicitly name River North/Gold Coast but were excluded/skipped for the reasons above.
+- service_zips in the inserts file is ["60610"] for every business: no included business published a specific list of service-area ZIPs on its own materials, so no ZIPs were invented beyond the target ZIP.
+- Published emails: three of the four included businesses publish a business email on their own site (Iris Mobile Detailing, AMGX Mobile Detailing, Prime Finish Auto Care) — see the leads file. Sully's Mobile Detailing LLC publishes no email on its own site in this run.

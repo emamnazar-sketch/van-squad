@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "e6f15e6b-9124-4d40-827c-a5835dbe6742",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maiden Poland Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(773) 339-5614",
+      "website": "https://maidenpoland.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60631"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "be32ee0f-15ea-4416-845e-72f519831deb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Spotless Home Cleaners of Chicago",
+      "category": "House cleaning",
+      "phone": "(847) 499-7075",
+      "website": "https://spotlesshomeclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60631"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "866a8612-0488-4b50-b4c3-4abecc548ae1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A1 Polish Services",
+      "category": "House cleaning",
+      "phone": "(773) 792-3621",
+      "website": "https://a1polishservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60631"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "5736e5b1-6bd7-46c7-89b4-06653e081e2e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TSU Cleaning",
+      "category": "House cleaning",
+      "phone": "(708) 914-8330",
+      "website": "https://tsu-cleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60631"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "605b59fd-b347-4043-88c4-92fe44bd548b",
+      "business_id": "e6f15e6b-9124-4d40-827c-a5835dbe6742",
+      "title": "Maiden Poland Cleaning Service \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f2bcabee-9d53-4394-9de0-4cd746f9ef9d",
+      "business_id": "be32ee0f-15ea-4416-845e-72f519831deb",
+      "title": "Spotless Home Cleaners of Chicago \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fc3bf537-9b55-43e7-94e1-9d66fbb85485",
+      "business_id": "866a8612-0488-4b50-b4c3-4abecc548ae1",
+      "title": "A1 Polish Services \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3d679ced-bca7-4f64-9104-537aed6b2fbc",
+      "business_id": "5736e5b1-6bd7-46c7-89b4-06653e081e2e",
+      "title": "TSU Cleaning \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

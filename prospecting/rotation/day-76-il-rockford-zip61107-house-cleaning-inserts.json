@@ -1,0 +1,187 @@
+{
+  "businesses": [
+    {
+      "id": "72463c33-f626-4e8a-a064-06133a178078",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sparkle Squad",
+      "category": "House cleaning",
+      "phone": "(815) 977-8528",
+      "website": "https://sparklesquad.shop/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107",
+        "61101",
+        "61102",
+        "61103",
+        "61104",
+        "61105",
+        "61106",
+        "61108",
+        "61109",
+        "61110",
+        "61112",
+        "61114",
+        "61125",
+        "61126"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0a2948bb-b21a-4f9a-adea-d577d577f7f0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Personal Touch Professional Maid Service",
+      "category": "House cleaning",
+      "phone": "(815) 229-3199",
+      "website": "http://www.rockfordcleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ee262d94-4551-4ffc-bfe7-a57fed6a0e71",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning Gals",
+      "category": "House cleaning",
+      "phone": "(815) 222-3543",
+      "website": "https://www.cleangals.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c386fccf-2786-4a9c-8180-0dde1ce2e304",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "JaneAnn's Custom Cleaning",
+      "category": "House cleaning",
+      "phone": "(779) 537-2200",
+      "website": "https://janeannscustomcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e299850c-becf-48f0-9a1b-96ad6bee3fe5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Les' Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(815) 995-0491",
+      "website": "http://www.lescleaningservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ff97cca2-e862-4d47-b7e1-6a641d53bc22",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Merry Maids of Rockford",
+      "category": "House cleaning",
+      "phone": "(815) 305-1343",
+      "website": "https://merrymaids.com/home-cleaners-machesney-park-il",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "61107"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5161a263-d65b-4b71-82ec-c80d93e3f654",
+      "business_id": "72463c33-f626-4e8a-a064-06133a178078",
+      "title": "Sparkle Squad \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c72696f9-cb1d-4bd8-882a-1c391f2fdc40",
+      "business_id": "0a2948bb-b21a-4f9a-adea-d577d577f7f0",
+      "title": "Personal Touch Professional Maid Service \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "91b36464-7d43-48f4-b1b2-2ae97f8c608b",
+      "business_id": "ee262d94-4551-4ffc-bfe7-a57fed6a0e71",
+      "title": "Cleaning Gals \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "942461df-9808-4826-b90a-37cdb3c7eae7",
+      "business_id": "c386fccf-2786-4a9c-8180-0dde1ce2e304",
+      "title": "JaneAnn's Custom Cleaning \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "55c650ee-2d05-41ea-851e-35ec5c390d9d",
+      "business_id": "e299850c-becf-48f0-9a1b-96ad6bee3fe5",
+      "title": "Les' Cleaning Services \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8d911c31-61a0-44de-b16a-6e95d1a5734a",
+      "business_id": "ff97cca2-e862-4d47-b7e1-6a641d53bc22",
+      "title": "Merry Maids of Rockford \u2014 House cleaning in Rockford",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

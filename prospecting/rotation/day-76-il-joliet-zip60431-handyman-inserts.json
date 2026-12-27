@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "ade03373-72be-451c-80b5-84af6f61997d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Ace Handyman Services of Lincoln Way",
+      "category": "Handyman",
+      "phone": "(815) 446-0984",
+      "website": "https://www.acehandymanservices.com/offices/lincoln-way/city/joliet_services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60431"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d73a4756-79a1-4931-80a7-a4d107b91a02",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Superior Fix Handyman",
+      "category": "Handyman",
+      "phone": "(779) 702-8132",
+      "website": "https://superiorfixhandyman.net",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60431"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "645b2dd9-1a20-4ee2-91c7-2be567bafac3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Handymen",
+      "category": "Handyman",
+      "phone": "(630) 984-0849",
+      "website": "https://handyhandymen.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60431"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f6c7e79c-dd68-4e75-9fdf-be54a74e19e2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Carl's Handyman services",
+      "category": "Handyman",
+      "phone": "(708) 737-4601",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60431"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9fd5939f-b0a7-4c37-84a1-ae29a7233423",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Jose Rios Handyman",
+      "category": "Handyman",
+      "phone": "(815) 530-2705",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60431"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "b49c71d2-318e-49e8-b58c-29f89445d52b",
+      "business_id": "ade03373-72be-451c-80b5-84af6f61997d",
+      "title": "Ace Handyman Services of Lincoln Way \u2014 Handyman in Joliet",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "606ced17-6b81-4305-b534-dbb04af6546e",
+      "business_id": "d73a4756-79a1-4931-80a7-a4d107b91a02",
+      "title": "Superior Fix Handyman \u2014 Handyman in Joliet",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c6e548e3-f411-4c1b-9031-2318d0b4d46a",
+      "business_id": "645b2dd9-1a20-4ee2-91c7-2be567bafac3",
+      "title": "Handy Handymen \u2014 Handyman in Joliet",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a47f01dd-4414-415b-afc5-0f9324bebfee",
+      "business_id": "f6c7e79c-dd68-4e75-9fdf-be54a74e19e2",
+      "title": "Carl's Handyman services \u2014 Handyman in Joliet",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a6ca7aaf-9c11-4d9d-b0f2-cee496486e3f",
+      "business_id": "9fd5939f-b0a7-4c37-84a1-ae29a7233423",
+      "title": "Jose Rios Handyman \u2014 Handyman in Joliet",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

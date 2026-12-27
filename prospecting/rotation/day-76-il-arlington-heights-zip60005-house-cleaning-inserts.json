@@ -1,0 +1,120 @@
+{
+  "businesses": [
+    {
+      "id": "0c58902f-dcd7-49c1-bd8a-cef29ee9ff12",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MaidPro Arlington Heights",
+      "category": "House cleaning",
+      "phone": "(847) 291-4040",
+      "website": "https://www.maidpro.com/arlington-heights-il/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60005"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2626f74f-9709-4655-89ed-9beb3c900659",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HousekeepersNOW",
+      "category": "House cleaning",
+      "phone": "(847) 299-0566",
+      "website": "https://www.housekeepers-now.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60005",
+        "60004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "73f5fabe-9c15-4ebb-bde0-81cfcf82e916",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Upstairs Downstairs Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(847) 808-0003",
+      "website": "https://upstairsdownstairscleaning.com/arlington-heights-il/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60005"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "199d7c46-6b1a-49cd-9b02-f8365a29d72f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Happy Maids",
+      "category": "House cleaning",
+      "phone": "(847) 382-0082",
+      "website": "https://happymaids.com/service-areas/arlington-heights-il-house-cleaning-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60005",
+        "60004"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6e887c1c-273d-4665-ae1b-d39140482585",
+      "business_id": "0c58902f-dcd7-49c1-bd8a-cef29ee9ff12",
+      "title": "MaidPro Arlington Heights \u2014 House cleaning in Arlington Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2e0751a2-608b-4ecd-b3e0-27c98973bef4",
+      "business_id": "2626f74f-9709-4655-89ed-9beb3c900659",
+      "title": "HousekeepersNOW \u2014 House cleaning in Arlington Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "76b6c883-bb97-474e-90a8-e6c5e99ef2e7",
+      "business_id": "73f5fabe-9c15-4ebb-bde0-81cfcf82e916",
+      "title": "Upstairs Downstairs Cleaning Service \u2014 House cleaning in Arlington Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3fbd1e58-919e-4180-9989-36cb24c057cc",
+      "business_id": "199d7c46-6b1a-49cd-9b02-f8365a29d72f",
+      "title": "Happy Maids \u2014 House cleaning in Arlington Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

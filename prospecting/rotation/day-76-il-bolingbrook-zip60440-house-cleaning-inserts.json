@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "24e55088-1ac3-427f-9b42-360dff349580",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Grace House Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(331) 233-1381",
+      "website": "https://housecleaningbolingbrook.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60440"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fc09d876-50a1-4c2d-b889-3f058ae4a415",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maids On Time Inc",
+      "category": "House cleaning",
+      "phone": "(815) 577-0810",
+      "website": "https://maidsontime.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60440"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c2995ae9-feec-4cf4-a8db-536cf2ed2417",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Comfortable Cleaning",
+      "category": "House cleaning",
+      "phone": "(815) 514-0410",
+      "website": "https://comfortable-cleaning.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60440"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9101332b-24bf-4370-a6a6-4977deba3fec",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "C & C Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(630) 486-5756",
+      "website": "https://c-c-cleaning-services-il.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60440"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "dca109c4-8d6c-48ec-8fd0-58bafa61c4c7",
+      "business_id": "24e55088-1ac3-427f-9b42-360dff349580",
+      "title": "Grace House Cleaning Services \u2014 House cleaning in Bolingbrook",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "be5f3fa0-59a7-4498-a5d0-1a67d790841c",
+      "business_id": "fc09d876-50a1-4c2d-b889-3f058ae4a415",
+      "title": "Maids On Time Inc \u2014 House cleaning in Bolingbrook",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fbcd0e19-4911-4ad9-bd96-a7a6845daba1",
+      "business_id": "c2995ae9-feec-4cf4-a8db-536cf2ed2417",
+      "title": "Comfortable Cleaning \u2014 House cleaning in Bolingbrook",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7ac5db74-afdb-41d6-9358-4ddd64afa5a1",
+      "business_id": "9101332b-24bf-4370-a6a6-4977deba3fec",
+      "title": "C & C Cleaning Services \u2014 House cleaning in Bolingbrook",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

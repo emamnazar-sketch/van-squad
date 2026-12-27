@@ -1,0 +1,38 @@
+# Day 76 — Illinois × Chicago × ZIP 60608 × Mobile pet grooming
+
+Researched 2026-12-27, Day 76
+Cell: Illinois | Chicago | ZIP 60608 | Mobile pet grooming
+Status: PREPARED, NOT INSERTED — coordinator inserts centrally
+Qualifying businesses prepared: 2
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Groombar Mobile Chicago | (312) 348-8040 | Mobile pet grooming | Chicago | https://groombar.com/chicago/service-areas/chicago-60608 | chicago@groombar.com — Groombar Chicago's own EIN Presswire release (2026-12-17), https://www.einpresswire.com/article-print/963116565/groombar-chicago-grows-to-16-mobile-grooming-vans-and-four-hubs-across-chicagoland | Medium — own site carries a dedicated 60608 page stating its "state-of-the-art mobile grooming vans bring the full salon experience right to your doorstep" in 60608 (Pilsen / Lower West Side) and Petworks describes the Chicago operation as locally owned with a Chicago hub and a 16-van fleet; the local 312 phone comes from its Google Business profile (its own site prints only the 833 booking line), so the phone rests on the listing rather than the site itself | Business's own website https://groombar.com/chicago/service-areas/chicago-60608 ; Google Business profile "Groombar Mobile Chicago" (Chicago, IL), contact (312) 348-8040 |
+| Blooms Grooms Mobile | (815) 827-1538 | Mobile pet grooming | Chicago | https://www.bloomsgroomsmobile.com/ | None published found | High — own site and About page confirm a "full-service, holistic grooming spa that comes right to your doorstep" in a state-of-the-art mobile grooming van serving the city of Chicago, and the homepage FAQ prints "Text us at (815)827-1538 to receive a quote" on the business's own site | Business's own website https://www.bloomsgroomsmobile.com/ and https://www.bloomsgroomsmobile.com/about-us |
+
+## Dedupe / exclusion notes
+
+- Dedupe checked: every candidate name and phone was grep-searched across ~/workspace/van-squad/prospecting/rotation/*.md and *.json AND the Day 76 opening live-DB dump (/tmp/day76-opening.json, 6,241 businesses). The two included businesses and their phones do not appear in any prior inserts file or in the live DB.
+- SKIPPED as duplicate — Pet Groomer Chicago, (312) 539-8988: already inserted on Day 22 in the Chicago ZIP 60647 Mobile pet grooming cell (day-22-il-chicago-zip60647-mobile-pet-grooming-inserts.json) and present in the live DB (service_zips ["60647"]). Same name + same phone = skip, even though its own site confirms Chicago-wide in-home mobile grooming. Its published email petgroomerchicago@gmail.com was already collected as a lead in that Day 22 cell, so it is not re-listed here.
+- SKIPPED as duplicate — What a Wonderful Woof, (773) 453-4414: inserted on Day 22 (60647 cell) and present in the live DB (service_zips ["60647", "60634"]); its own site also limits its grooming vans to Chicago's Northwest Side and nearby suburbs, not 60608.
+- SKIPPED as duplicate — Meeow Chicago, (773) 917-7848: already in the live DB from the Day 22 cell (service_zips ["60647", "60642"]).
+- Groombar note: Day 22 EXCLUDED Groombar Chicago because at that time the only public phone found was the toll-free (833) 734-7666. That has changed: its Google Business profile now publishes a local Chicago number, (312) 348-8040, so it no longer fails the toll-free-only gate and is included here with the listing as the phone source. Other Groombar entries already in the DB (Groombar West Des Moines, (515) 316-6838; Groombar Meridian, (208) 609-9486) are different local operations with different phones — not duplicates.
+- Blooms Grooms phone note: a public groomer listing (dogdog.org) shows (773) 966-9118 for Blooms Grooms Mobile; the number used here, (815) 827-1538, is the one the business publishes on its own homepage, per the brief's own-site preference. Neither number appears in any prior file or the live DB.
+- Excluded — SpaBARK! Mobile Grooming, (312) 850-2275, 1804 W Lake St, Chicago (adjacent ZIP 60612): own website spabark.com is an "Under Construction" placeholder (re-checked this run) and a listing flags it "Possibly Temporarily Closed"; mobile service cannot be confirmed from the business's own current materials.
+- Excluded — Paw Printz Pet Care (Chicago, owner Bryanna Jackson): Chicago-based mobile groomer per roundups, but no verifiable public phone could be found on its own materials in this run (the same-named Paw Printz Mobile Pet Styling is a different business in Rochester, NY). No verifiable phone = exclude.
+- Excluded — Wet Noses Mobile Grooming, (847) 345-5246: Schaumburg-based; its own materials cover northern DuPage / NW Cook suburbs (Barrington, Bartlett, St. Charles, Elgin, Naperville) — 60608 coverage not confirmed.
+- Excluded — Aussie Pet Mobile territories (NW Chicagoland, (847) 516-7810, Cary-based; Chicago Western Suburbs, vans based in 60188): own service areas are suburban only; city of Chicago / 60608 not served.
+- Excluded — Zoomin Groomin locations serving this region (Glenview / Central Lake County, (847) 242-2988 / 224-412-3660; Southside Chicago, (312) 626-0429): own areas-served lists are the North Shore / Lake County and Oak Lawn–Orland Park–Blue Island respectively; neither covers 60608.
+- Excluded — DapperTails Mobile Pet Grooming of Greater Chicago North, (312) 584-6569: own listing limits service to Chicago's North Side, Evanston, Skokie, Wilmette, Glenview, Lincolnwood and Morton Grove — not 60608.
+- Excluded — Furry Land Mobile Grooming: national franchise whose only published phone is toll-free (877) 726-3345 — toll-free-only.
+- Excluded — Pawgo Pets and Groomit: national booking platforms / lead-gen with no local Chicago operator phone on their own materials (Groomit Chicago books through a (646) New York number).
+- Excluded — Barkbus: own FAQ states it serves Southern California, Dallas, Houston, Phoenix and Atlanta only — no Chicago service.
+- Excluded — Cruisin' Clippers Mobile Dog Grooming: the business behind the Chicago roundup mentions is based in Romulus, Michigan ((734) 941-7290), not Illinois.
+- Excluded — storefront-only groomers found in/near 60608 (no mobile service on their own materials): Howlistic Grooming (1258 S Halsted St), Pet Palace Grooming Salon (2520 S Oakley Ave), Joe's Pet Salon (2747 W Cermak Rd), Esta De Pelos Grooming LLC (2344 S Sawyer Ave), The Grooming Gallery, CleanDog, Sandy's Pet Spa, Windy City Pet Parlor, A Pet's Lodge (boarding/daycare facility), PetSmart and Kriser's grooming salons.
+- No toll-free-only numbers were used; both included phones are local numbers found on public sources, preferring the business's own site where one exists.
+
+## ZIP note
+
+- The 60608 cell itself yielded only 2 qualifying, non-duplicate businesses, so per the brief the search expanded to adjacent Chicago ZIPs 60607, 60612 and 60616. The expansion found no additional qualifying business: the only mobile operator based in those ZIPs is SpaBARK! (60612, excluded above — site under construction / possibly closed), and Groombar (already counted) publishes dedicated pages for 60612 and 60616 as well. The cell is therefore reported honestly at 2 businesses rather than padded.
+- service_zips in the inserts file is ["60608"] for both businesses: Groombar publishes a dedicated 60608 service-area page; Blooms Grooms states city-of-Chicago service without a ZIP list, so no ZIPs were invented beyond the target ZIP.
+- Published emails: Groombar Chicago publishes chicago@groombar.com in its own press release (see leads file). Blooms Grooms Mobile publishes no business email on its own site or listings found in this run.

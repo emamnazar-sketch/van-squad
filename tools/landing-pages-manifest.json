@@ -137,7 +137,7 @@
   "categorySlug": "deep-cleaning",
   "count": 4,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-deep-cleaning-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/deep-cleaning/harrisburg/",
@@ -725,7 +725,7 @@
   "metroSlug": "chicago",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 19,
+  "count": 22,
   "zips": 10,
   "blog": "how-much-does-a-handyman-cost-in-chicago"
  },
@@ -1200,6 +1200,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/handyman/joliet/",
+  "metro": "Joliet",
+  "metroSlug": "joliet",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 5,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/handyman/kalispell/",
   "metro": "Kalispell",
   "metroSlug": "kalispell",
@@ -1446,6 +1456,16 @@
   "category": "Handyman",
   "categorySlug": "handyman",
   "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/handyman/naperville/",
+  "metro": "Naperville",
+  "metroSlug": "naperville",
+  "category": "Handyman",
+  "categorySlug": "handyman",
+  "count": 4,
   "zips": 1,
   "blog": null
  },
@@ -2245,8 +2265,8 @@
   "metroSlug": "chicago",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 23,
-  "zips": 12,
+  "count": 49,
+  "zips": 31,
   "blog": "how-much-does-house-cleaning-cost-in-chicago"
  },
  {
@@ -2815,8 +2835,8 @@
   "metroSlug": "joliet",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 7,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3155,8 +3175,8 @@
   "metroSlug": "naperville",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 6,
-  "zips": 1,
+  "count": 10,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4005,8 +4025,8 @@
   "metroSlug": "chicago",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 11,
-  "zips": 2,
+  "count": 18,
+  "zips": 4,
   "blog": "how-much-does-mobile-car-detailing-cost-in-chicago"
  },
  {
@@ -5025,8 +5045,8 @@
   "metroSlug": "chicago",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 3,
-  "zips": 3,
+  "count": 5,
+  "zips": 4,
   "blog": "how-much-does-mobile-pet-grooming-cost-in-chicago"
  },
  {
@@ -5077,7 +5097,7 @@
   "categorySlug": "mobile-pet-grooming",
   "count": 6,
   "zips": 23,
-  "blog": null
+  "blog": "how-much-does-mobile-pet-grooming-cost-in-des-moines"
  },
  {
   "url": "https://vansquads.com/mobile-pet-grooming/fayetteville/",
@@ -6065,8 +6085,8 @@
   "metroSlug": "chicago",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 11,
-  "zips": 6,
+  "count": 15,
+  "zips": 7,
   "blog": "how-much-does-pressure-washing-cost-in-chicago"
  },
  {

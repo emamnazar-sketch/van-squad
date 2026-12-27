@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "2bf71f32-2866-43e4-8df9-c477a98d98a1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Golden Rule Cleaning & More Inc.",
+      "category": "House cleaning",
+      "phone": "(217) 819-1607",
+      "website": "https://goldenrulecleaningandmore.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "62704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2ede0776-a3af-4b11-971b-76997ebb5c3f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pamela's Cleaning Service LLC",
+      "category": "House cleaning",
+      "phone": "(217) 572-9141",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "62704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "79c682d8-a393-4603-b21c-5e604817a9ca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DClutterBug",
+      "category": "House cleaning",
+      "phone": "(217) 414-2562",
+      "website": "https://dclutterbug.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "62704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "336a69db-8f16-43f3-a65d-fbd6bf6f57d1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cardinal Cleaning, Inc.",
+      "category": "House cleaning",
+      "phone": "(217) 679-6567",
+      "website": "https://cardinalcleaninginc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "62704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0540d7ec-d0fe-46e9-b0e3-200d96def6a1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maids \"R\" Us, Inc.",
+      "category": "House cleaning",
+      "phone": "(217) 757-8872",
+      "website": "https://maidsrusinc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "62704"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "cb3f8f55-2604-47e5-b5f6-90c260577553",
+      "business_id": "2bf71f32-2866-43e4-8df9-c477a98d98a1",
+      "title": "Golden Rule Cleaning & More Inc. \u2014 House cleaning in Springfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "24efb146-fb0a-477c-9c92-936bb9ab80a2",
+      "business_id": "2ede0776-a3af-4b11-971b-76997ebb5c3f",
+      "title": "Pamela's Cleaning Service LLC \u2014 House cleaning in Springfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3642b38e-1f02-448a-a44a-f696ea8fd559",
+      "business_id": "79c682d8-a393-4603-b21c-5e604817a9ca",
+      "title": "DClutterBug \u2014 House cleaning in Springfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "98419d61-a9f4-4c27-95a6-ff4ca3146d86",
+      "business_id": "336a69db-8f16-43f3-a65d-fbd6bf6f57d1",
+      "title": "Cardinal Cleaning, Inc. \u2014 House cleaning in Springfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "db059a4b-90f4-4b1f-8bf7-1dbcbfce802a",
+      "business_id": "0540d7ec-d0fe-46e9-b0e3-200d96def6a1",
+      "title": "Maids \"R\" Us, Inc. \u2014 House cleaning in Springfield",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

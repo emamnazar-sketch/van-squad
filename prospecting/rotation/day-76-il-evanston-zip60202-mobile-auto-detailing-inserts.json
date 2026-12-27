@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "76da135a-e739-4aae-ae28-14ee1d281e13",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Milito Detailing & Mold Removal",
+      "category": "Mobile auto detailing",
+      "phone": "(773) 939-4446",
+      "website": "https://militodetailingandmold.com/interior-detailing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d6ae5b9f-2ea7-4337-98b8-753a84c97754",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Headlight Cleaners Mobile Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(773) 770-5160",
+      "website": "https://headlightcleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d243ea96-4a70-44b7-8049-64e8f5250c1e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "ST Chicagoland Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(773) 609-2279",
+      "website": "https://stchicagolanddetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "1bdeb64e-e10e-4bcd-8323-ebea4e6b9a79",
+      "business_id": "76da135a-e739-4aae-ae28-14ee1d281e13",
+      "title": "Milito Detailing & Mold Removal \u2014 Mobile auto detailing in Evanston",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "23393cb2-5a72-441b-87b7-f774c4d5f8e2",
+      "business_id": "d6ae5b9f-2ea7-4337-98b8-753a84c97754",
+      "title": "Headlight Cleaners Mobile Car Detailing \u2014 Mobile auto detailing in Evanston",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ad179259-1ff3-4f1f-99b9-7baf08f4c750",
+      "business_id": "d243ea96-4a70-44b7-8049-64e8f5250c1e",
+      "title": "ST Chicagoland Mobile Detailing \u2014 Mobile auto detailing in Evanston",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

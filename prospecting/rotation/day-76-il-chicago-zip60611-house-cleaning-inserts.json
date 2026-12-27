@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "7d9d29aa-bd99-494d-b259-5190cf9d828a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Happy Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(312) 614-4554",
+      "website": "https://happyhomechi.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60611"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f5414871-8ab8-4a85-bbff-2bbd36deae2d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Get It Done",
+      "category": "House cleaning",
+      "phone": "(312) 626-0795",
+      "website": "https://getitdonechicago.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60611"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b02b474f-5ec9-4447-9b76-07ee133e3efa",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Organized Design & Cleaning Solutions LLC",
+      "category": "House cleaning",
+      "phone": "(708) 965-9213",
+      "website": "https://odcsgroup.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60611"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a3a3344a-ae13-4c96-abbb-9b9a88c8199f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "EMPIRE House Cleaning",
+      "category": "House cleaning",
+      "phone": "(773) 945-5419",
+      "website": "https://empirecleaningchicago.com/locations/empire-house-cleaning-near-north-side-chicago-il/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60611"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3c53d41d-c37f-4c89-bbe3-197c4f8b0ce3",
+      "business_id": "7d9d29aa-bd99-494d-b259-5190cf9d828a",
+      "title": "Happy Home Cleaning \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "af8a68b6-5120-4aa2-8f60-cb6ac5e965b2",
+      "business_id": "f5414871-8ab8-4a85-bbff-2bbd36deae2d",
+      "title": "Get It Done \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "76ed3e06-88c8-464c-94c0-480963c2018b",
+      "business_id": "b02b474f-5ec9-4447-9b76-07ee133e3efa",
+      "title": "Organized Design & Cleaning Solutions LLC \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "daa3fd70-bdf4-4c7b-abec-4e7d6c13dd7d",
+      "business_id": "a3a3344a-ae13-4c96-abbb-9b9a88c8199f",
+      "title": "EMPIRE House Cleaning \u2014 House cleaning in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

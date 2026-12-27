@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "421799e4-7b73-44e9-a02c-08257e46a5eb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Agape Cleaning Solutions LLC",
+      "category": "House cleaning",
+      "phone": "(773) 790-9487",
+      "website": "https://agapecleaninglake.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a89154b2-3da7-474c-bad6-c98dcf394cb5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Diamond Clean Services LLC",
+      "category": "House cleaning",
+      "phone": "(224) 219-5963",
+      "website": "https://diamondcleanil.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6a0a93c6-3195-41bc-8259-80295343f957",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Deep Cleaners Chicago",
+      "category": "House cleaning",
+      "phone": "(773) 557-7030",
+      "website": "http://www.deepcleanerschicago.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2b0d7279-233b-4102-b7d3-56de9bdf0041",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Z-PROPRE",
+      "category": "House cleaning",
+      "phone": "(224) 944-3571",
+      "website": "http://www.zpropre.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d862adbc-a397-4a11-a629-332537ff884a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Clean Pro Chicago",
+      "category": "House cleaning",
+      "phone": "(224) 647-8490",
+      "website": "https://cleanprochicago.com/service-areas/waukegan/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60085"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "b32e45b6-8942-43c9-bb84-18f483304db0",
+      "business_id": "421799e4-7b73-44e9-a02c-08257e46a5eb",
+      "title": "Agape Cleaning Solutions LLC \u2014 House cleaning in Waukegan",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "260b8031-2df8-4d5b-af0d-8d64e11f72d3",
+      "business_id": "a89154b2-3da7-474c-bad6-c98dcf394cb5",
+      "title": "Diamond Clean Services LLC \u2014 House cleaning in Waukegan",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "550eef7e-a31a-4609-a92c-a15ea4970df0",
+      "business_id": "6a0a93c6-3195-41bc-8259-80295343f957",
+      "title": "Deep Cleaners Chicago \u2014 House cleaning in Waukegan",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e4592d07-f417-4549-856a-a46e2df70b6b",
+      "business_id": "2b0d7279-233b-4102-b7d3-56de9bdf0041",
+      "title": "Z-PROPRE \u2014 House cleaning in Waukegan",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "060d404f-ebc4-4cdd-a6d4-bffa642edc5d",
+      "business_id": "d862adbc-a397-4a11-a629-332537ff884a",
+      "title": "Clean Pro Chicago \u2014 House cleaning in Waukegan",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

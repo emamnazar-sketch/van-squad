@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "0496749f-d068-46a1-bb24-bdbca46b7af6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A Chicago Handyman",
+      "category": "Handyman",
+      "phone": "(773) 891-6737",
+      "website": "https://www.achicagohandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "83907cb9-43f4-480d-8170-810812d25966",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Denis Handyman",
+      "category": "Handyman",
+      "phone": "(312) 667-8649",
+      "website": "https://localhandymanchicago.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e2014b61-7332-46d2-b2df-82ea4483ae1f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "David Home Repairs",
+      "category": "Handyman",
+      "phone": "(773) 584-5550",
+      "website": "http://www.davidhomerepairs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60642"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "96fe9726-e62f-4e11-9b2f-b77d15858399",
+      "business_id": "0496749f-d068-46a1-bb24-bdbca46b7af6",
+      "title": "A Chicago Handyman \u2014 Handyman in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8d9be73a-4d78-43a3-a3c4-3cef69944e90",
+      "business_id": "83907cb9-43f4-480d-8170-810812d25966",
+      "title": "Denis Handyman \u2014 Handyman in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bb0a878a-2d5c-4983-af58-949646f66695",
+      "business_id": "e2014b61-7332-46d2-b2df-82ea4483ae1f",
+      "title": "David Home Repairs \u2014 Handyman in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

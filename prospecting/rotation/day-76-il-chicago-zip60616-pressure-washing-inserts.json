@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "05d60886-3631-44cc-adb9-68c1415cde94",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Moe Maintenance",
+      "category": "Pressure washing",
+      "phone": "(217) 722-5379",
+      "website": "https://moemaintenancechicago.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60616"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e402bfab-3f6b-4d84-9941-c28de8a4e2ac",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bear Power Wash",
+      "category": "Pressure washing",
+      "phone": "(773) 245-0037",
+      "website": "https://bearpowerwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60616"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "32ae0a27-7775-486b-9149-1e5ac8b03ffe",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chicagoland Power Washing",
+      "category": "Pressure washing",
+      "phone": "(708) 575-5561",
+      "website": "https://www.chicagolandpowerwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60616"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6c5142e1-48d7-4613-a369-f4d8b4ed8c15",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Chicago Window Cleaning Corporation",
+      "category": "Pressure washing",
+      "phone": "(872) 350-0001",
+      "website": "https://www.chicagowindowcleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60616"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "c4f98844-516c-4cd7-be50-6e166db48af7",
+      "business_id": "05d60886-3631-44cc-adb9-68c1415cde94",
+      "title": "Moe Maintenance \u2014 Pressure washing in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9b05f323-a605-4dc9-bf54-2b21aad048f2",
+      "business_id": "e402bfab-3f6b-4d84-9941-c28de8a4e2ac",
+      "title": "Bear Power Wash \u2014 Pressure washing in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "292addb3-d1e1-49e2-87bc-132a65c6c6ff",
+      "business_id": "32ae0a27-7775-486b-9149-1e5ac8b03ffe",
+      "title": "Chicagoland Power Washing \u2014 Pressure washing in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a4c2f94f-d137-4e27-adf9-ab63a77c19a9",
+      "business_id": "6c5142e1-48d7-4613-a369-f4d8b4ed8c15",
+      "title": "Chicago Window Cleaning Corporation \u2014 Pressure washing in Chicago",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

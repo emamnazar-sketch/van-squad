@@ -1,0 +1,158 @@
+{
+  "businesses": [
+    {
+      "id": "bb18c641-5fcb-4de0-b2dd-6ade3a8b8a38",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Express Maid",
+      "category": "House cleaning",
+      "phone": "(708) 386-3850",
+      "website": "http://www.expressmaid.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2520983a-70e7-4fb2-9778-a5e5077fec3e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kamila Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(224) 428-1435",
+      "website": "https://kamilacleaningservices.com/locations/oak-park/house-cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60301",
+        "60016",
+        "60025",
+        "60026",
+        "60029",
+        "60053",
+        "60062",
+        "60068",
+        "60082",
+        "60153",
+        "60160",
+        "60176",
+        "60302"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2fe0e47b-1b75-4333-9f61-5821b1d30812",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of Oak Park and the Midwestern Suburbs",
+      "category": "House cleaning",
+      "phone": "(708) 546-3283",
+      "website": "https://www.mollymaid.com/locations/oak-park-mid-western-suburbs/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "72cfeea7-775e-4a0d-bd92-06d0751d0a32",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid Experts Cleaning",
+      "category": "House cleaning",
+      "phone": "(708) 317-8775",
+      "website": "http://themaidexpert.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "13716b7d-058c-41dd-b5f7-601b8d12993e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lunar Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(708) 666-1350",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "60301"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "584ea7e0-a655-4f49-8e33-3f0a021a720b",
+      "business_id": "bb18c641-5fcb-4de0-b2dd-6ade3a8b8a38",
+      "title": "Express Maid \u2014 House cleaning in Oak Park",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "88e36cfe-73bc-4750-929c-96c04eeae666",
+      "business_id": "2520983a-70e7-4fb2-9778-a5e5077fec3e",
+      "title": "Kamila Cleaning Service \u2014 House cleaning in Oak Park",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f70b3439-3d3d-492d-b1c4-324778be3ada",
+      "business_id": "2fe0e47b-1b75-4333-9f61-5821b1d30812",
+      "title": "Molly Maid of Oak Park and the Midwestern Suburbs \u2014 House cleaning in Oak Park",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "93d65040-54c0-458a-abf8-a38def3f5332",
+      "business_id": "72cfeea7-775e-4a0d-bd92-06d0751d0a32",
+      "title": "Maid Experts Cleaning \u2014 House cleaning in Oak Park",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "46552d35-7067-4425-9a34-41ddcb3bc56a",
+      "business_id": "13716b7d-058c-41dd-b5f7-601b8d12993e",
+      "title": "Lunar Cleaning Service \u2014 House cleaning in Oak Park",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
