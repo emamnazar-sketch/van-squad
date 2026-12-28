@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "39522f30-beb3-416a-8f33-ac1faefbae99",
+      "name": "Home Cleaning Plus",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(662) 932-0857",
+      "website": "https://www.homecleaningplusms.com/",
+      "service_zips": [
+        "38654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "19063228-16e6-4526-92f6-109f0e624887",
+      "name": "First Class Cleans",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(662) 812-8505",
+      "website": "https://www.firstclasscleans.com/",
+      "service_zips": [
+        "38654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "33db1aae-dd31-41fb-a80e-e360de35d9d8",
+      "name": "A Touch Of Class Cleaning Service",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(901) 521-1816",
+      "website": "http://atoccleaning.com/",
+      "service_zips": [
+        "38654"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d5743dba-a1b5-46ed-9c37-5a12f676009c",
+      "business_id": "39522f30-beb3-416a-8f33-ac1faefbae99",
+      "title": "Home Cleaning Plus \u2014 House cleaning in Olive Branch",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b16b2040-69dd-41ac-a0a2-13f25aa6ebd3",
+      "business_id": "19063228-16e6-4526-92f6-109f0e624887",
+      "title": "First Class Cleans \u2014 House cleaning in Olive Branch",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0c9216cb-a0ec-421d-8e92-3eeea70de231",
+      "business_id": "33db1aae-dd31-41fb-a80e-e360de35d9d8",
+      "title": "A Touch Of Class Cleaning Service \u2014 House cleaning in Olive Branch",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "e5861429-a695-4ef4-af92-5b795af2f00b",
+      "name": "Home Time Handyman",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 594-3039",
+      "website": "https://hometimehandyman.com/",
+      "service_zips": [
+        "39208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0dfc7a63-f3cb-4b22-895f-3d1c6c4fa8d5",
+      "name": "Steady Home Maintenance",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 500-5040",
+      "website": "https://steadyhomemaintenance.com/",
+      "service_zips": [
+        "39208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1f3d25e9-76db-4f97-9dba-4dec9350a0bd",
+      "name": "Barnes Carpentry & Home Improvement, LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 316-3679",
+      "website": "",
+      "service_zips": [
+        "39208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "570a5e36-32a4-4887-b279-6de901136f23",
+      "name": "Magnolia Custom Innovations LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 342-3946",
+      "website": "",
+      "service_zips": [
+        "39208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "38a99693-7e82-4c9e-896c-773a97a0761d",
+      "name": "Crider's Maintenance Service",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 331-0607",
+      "website": "",
+      "service_zips": [
+        "39208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "022a45c5-8de6-436e-9eee-3d00ace3b2a2",
+      "business_id": "e5861429-a695-4ef4-af92-5b795af2f00b",
+      "title": "Home Time Handyman \u2014 Handyman in Pearl",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ff2674f7-1063-4aec-af30-ef12ddfb6837",
+      "business_id": "0dfc7a63-f3cb-4b22-895f-3d1c6c4fa8d5",
+      "title": "Steady Home Maintenance \u2014 Handyman in Pearl",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "923854d3-02e7-4dc9-9355-8ed95e39f61b",
+      "business_id": "1f3d25e9-76db-4f97-9dba-4dec9350a0bd",
+      "title": "Barnes Carpentry & Home Improvement, LLC \u2014 Handyman in Pearl",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e12272cf-52f2-4b91-8b28-f10896aac749",
+      "business_id": "570a5e36-32a4-4887-b279-6de901136f23",
+      "title": "Magnolia Custom Innovations LLC \u2014 Handyman in Pearl",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f4228861-0edd-45af-86ed-3989f850914e",
+      "business_id": "38a99693-7e82-4c9e-896c-773a97a0761d",
+      "title": "Crider's Maintenance Service \u2014 Handyman in Pearl",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

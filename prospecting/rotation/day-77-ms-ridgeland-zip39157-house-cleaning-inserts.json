@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "6d032820-b224-4843-8118-db948e87dcba",
+      "name": "The Clean Clean",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(769) 487-5908",
+      "website": "https://thecleanclean.net",
+      "service_zips": [
+        "39157"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "39af697d-fcbb-4ceb-8f30-2c2295aafbf9",
+      "name": "Cleaning Jackson",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 522-2522",
+      "website": "https://cleaningjackson.net",
+      "service_zips": [
+        "39157"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "202f5ddb-6722-4a96-b19f-4e8c031aab76",
+      "name": "Maid For Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 278-9413",
+      "website": "https://www.instagram.com/maidforcleaningservices",
+      "service_zips": [
+        "39157"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "7f9b2b61-05a1-40c6-90e9-45b7e96dba6c",
+      "business_id": "6d032820-b224-4843-8118-db948e87dcba",
+      "title": "The Clean Clean \u2014 House cleaning in Ridgeland",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "32bb4bd1-463d-4559-ab77-18f9372fcf19",
+      "business_id": "39af697d-fcbb-4ceb-8f30-2c2295aafbf9",
+      "title": "Cleaning Jackson \u2014 House cleaning in Ridgeland",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "23b6cd8c-5a8f-430a-a004-ae32f0510583",
+      "business_id": "202f5ddb-6722-4a96-b19f-4e8c031aab76",
+      "title": "Maid For Cleaning Services \u2014 House cleaning in Ridgeland",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

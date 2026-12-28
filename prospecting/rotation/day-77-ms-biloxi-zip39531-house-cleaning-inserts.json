@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "c265a083-ec78-4f34-ab36-c09ab61dff98",
+   "name": "CAT 5 Quality Cleaning and Paint Service, LLC",
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(228) 332-7315",
+   "website": "https://cat5biloxi.com/",
+   "service_zips": [
+    "39531"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "25af61ec-fde3-4e15-9feb-b12c8998c0a4",
+   "name": "Knight's Coastal Cleaning Solutions",
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(228) 249-9334",
+   "website": "https://knightsccsolutions.com/",
+   "service_zips": [
+    "39531"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "50ff00a5-0c13-451d-837f-213df15a4701",
+   "name": "XTREME CLEANING 101 LLC",
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(228) 205-0125",
+   "website": "https://xtremecleaning101.com/",
+   "service_zips": [
+    "39531"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "f446a589-fc1b-4574-86d0-3c9515f6a174",
+   "name": "2 Ladies And A Broom",
+   "category": "House cleaning",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(228) 456-3224",
+   "website": "https://2ladiesandabroomllc.com",
+   "service_zips": [
+    "39531"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "a921d535-4d0e-4940-9db2-c0ba9920a99a",
+   "business_id": "c265a083-ec78-4f34-ab36-c09ab61dff98",
+   "title": "CAT 5 Quality Cleaning and Paint Service, LLC \u2014 House cleaning in Biloxi",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "55aaf69e-6e8e-40b6-a97c-cdc1cb5403ac",
+   "business_id": "25af61ec-fde3-4e15-9feb-b12c8998c0a4",
+   "title": "Knight's Coastal Cleaning Solutions \u2014 House cleaning in Biloxi",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "e62efd0a-32e0-411d-b0f9-7c67e73ded40",
+   "business_id": "50ff00a5-0c13-451d-837f-213df15a4701",
+   "title": "XTREME CLEANING 101 LLC \u2014 House cleaning in Biloxi",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "428d73a8-13db-4cc4-8f5d-d683eea3a901",
+   "business_id": "f446a589-fc1b-4574-86d0-3c9515f6a174",
+   "title": "2 Ladies And A Broom \u2014 House cleaning in Biloxi",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

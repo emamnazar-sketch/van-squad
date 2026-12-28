@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "c4f62c84-96f3-409c-81b6-ba872fddf417",
+      "name": "JB&CB Janitorial",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(228) 407-3599",
+      "website": "http://jbcbjanitorial.com/",
+      "service_zips": [
+        "39564"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ec357250-368a-46d4-a287-48d4dfa6df60",
+      "name": "A Clean Sweep Mississippi Gulf Coast LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(228) 832-3218",
+      "website": "",
+      "service_zips": [
+        "39564"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1bc4e008-3bd6-4ead-8955-e71ea899d313",
+      "name": "All About Cleaning Service Company",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(228) 238-6418",
+      "website": "https://allaboutcleaning.pro/",
+      "service_zips": [
+        "39564",
+        "39565"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "a6e865b6-df61-4d33-9158-6e346cc8ba50",
+      "business_id": "c4f62c84-96f3-409c-81b6-ba872fddf417",
+      "title": "JB&CB Janitorial \u2014 House cleaning in Ocean Springs",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4f5c8870-61a8-4b69-9ebe-b643943d61e0",
+      "business_id": "ec357250-368a-46d4-a287-48d4dfa6df60",
+      "title": "A Clean Sweep Mississippi Gulf Coast LLC \u2014 House cleaning in Ocean Springs",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "594a3fc9-92c1-4e6c-bab5-7843abf3b723",
+      "business_id": "1bc4e008-3bd6-4ead-8955-e71ea899d313",
+      "title": "All About Cleaning Service Company \u2014 House cleaning in Ocean Springs",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

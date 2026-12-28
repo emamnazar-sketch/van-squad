@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "53c2a600-68b8-436e-a6c2-cbaf5764224a",
+      "name": "A Clean Slate LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 519-7457",
+      "website": "https://www.acscleaningservices.com/",
+      "service_zips": [
+        "39110"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "43c13f1e-07e1-4619-aa4f-63eb60d8cc25",
+      "name": "Trusty Joe Cleaning Service",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 374-2418",
+      "website": "https://trustyjoecleaningservice.com/madison-ms/",
+      "service_zips": [
+        "39110"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4ed5669c-a8ac-4ee6-975b-e42240cb9c80",
+      "name": "A Clean Solution",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 896-1809",
+      "website": "",
+      "service_zips": [
+        "39110"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "153da616-c15d-49a1-8f68-3ad3fab4d1e9",
+      "business_id": "53c2a600-68b8-436e-a6c2-cbaf5764224a",
+      "title": "A Clean Slate LLC \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f7698911-8b7a-4d08-89b0-6bdeac5a8505",
+      "business_id": "43c13f1e-07e1-4619-aa4f-63eb60d8cc25",
+      "title": "Trusty Joe Cleaning Service \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2d09e2b2-cbd4-4954-b8ed-cc3992815526",
+      "business_id": "4ed5669c-a8ac-4ee6-975b-e42240cb9c80",
+      "title": "A Clean Solution \u2014 House cleaning in Madison",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

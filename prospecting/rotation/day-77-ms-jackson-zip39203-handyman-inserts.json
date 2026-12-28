@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "bd5eda0d-210a-49da-9f5e-ac29229a8a98",
+      "name": "Walton Post Construction LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 502-3691",
+      "website": "https://waltonpostconstruction.com/",
+      "service_zips": [
+        "39203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "bab1f02e-a944-44f6-9002-de6d9468580d",
+      "name": "Chris Jenkins Services LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 955-9110",
+      "website": "https://cjrenovations21.wixsite.com/my-site-1",
+      "service_zips": [
+        "39203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "920d9ddf-ebc4-4032-ab7e-e9395e415fa4",
+      "name": "See Improvement",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 363-0344",
+      "website": "",
+      "service_zips": [
+        "39203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c502d595-649e-4910-9d63-8ba371998478",
+      "name": "Southern Handyman Services",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 750-6437",
+      "website": "",
+      "service_zips": [
+        "39203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c0e10e18-8917-4672-bb5c-351eb917c820",
+      "name": "Taylor's Remodeling",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 946-0549",
+      "website": "",
+      "service_zips": [
+        "39203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "001b5a25-a77b-4373-a393-4ce2b5f1511d",
+      "business_id": "bd5eda0d-210a-49da-9f5e-ac29229a8a98",
+      "title": "Walton Post Construction LLC \u2014 Handyman in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "265f6a33-d0f8-4f53-8b6d-d1c6bdb3fc91",
+      "business_id": "bab1f02e-a944-44f6-9002-de6d9468580d",
+      "title": "Chris Jenkins Services LLC \u2014 Handyman in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a184cc59-32e3-406c-afe4-5a983f431038",
+      "business_id": "920d9ddf-ebc4-4032-ab7e-e9395e415fa4",
+      "title": "See Improvement \u2014 Handyman in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9402a8dd-e1e2-42d0-a3b4-e4bbcb5c1821",
+      "business_id": "c502d595-649e-4910-9d63-8ba371998478",
+      "title": "Southern Handyman Services \u2014 Handyman in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "db4f202b-a54e-41ab-9d97-ee4f045cfa05",
+      "business_id": "c0e10e18-8917-4672-bb5c-351eb917c820",
+      "title": "Taylor's Remodeling \u2014 Handyman in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

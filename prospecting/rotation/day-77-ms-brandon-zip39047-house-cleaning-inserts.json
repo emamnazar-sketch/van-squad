@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "10bfe75e-d231-43ae-842b-0145d92fb67a",
+      "name": "Pro Clean Cleaning Solutions",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(769) 666-1719",
+      "website": "https://www.msproclean.com/",
+      "service_zips": [
+        "39047"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9a7ad76a-f186-4000-ab82-1e9ffcb4bd81",
+      "name": "Dust Busters",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 557-0033",
+      "website": "",
+      "service_zips": [
+        "39047"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "53cdd5d6-bfec-47de-945a-2390ae302991",
+      "name": "Bev's Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 572-0405",
+      "website": "",
+      "service_zips": [
+        "39047"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "53967aae-31a9-4ea7-88fc-2ec6bd97a731",
+      "name": "Professional Nature Cleaning & Organization",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(769) 348-7284",
+      "website": "",
+      "service_zips": [
+        "39047"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d47e87af-bdc2-424f-9859-ef925bb0e0a1",
+      "business_id": "10bfe75e-d231-43ae-842b-0145d92fb67a",
+      "title": "Pro Clean Cleaning Solutions \u2014 House cleaning in Brandon",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c92af0b9-6f71-4281-8c7f-9820982766a1",
+      "business_id": "9a7ad76a-f186-4000-ab82-1e9ffcb4bd81",
+      "title": "Dust Busters \u2014 House cleaning in Brandon",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d399bf8e-71bc-41b1-9208-c0d3d71cef95",
+      "business_id": "53cdd5d6-bfec-47de-945a-2390ae302991",
+      "title": "Bev's Cleaning Services \u2014 House cleaning in Brandon",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "af169a40-dc3d-46c2-b7dd-d825a0ad25a8",
+      "business_id": "53967aae-31a9-4ea7-88fc-2ec6bd97a731",
+      "title": "Professional Nature Cleaning & Organization \u2014 House cleaning in Brandon",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

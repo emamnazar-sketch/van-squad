@@ -1,0 +1,34 @@
+{
+  "businesses": [
+    {
+      "id": "5a7e714b-a800-4d3f-9fe2-bfb59190c60e",
+      "name": "Sparkle & Style",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 938-4001",
+      "website": "https://book.heygoldie.com/Sparkle-Style",
+      "service_zips": [
+        "39305"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "fddd2e8e-9216-4239-b93c-8d581e1a01f5",
+      "business_id": "5a7e714b-a800-4d3f-9fe2-bfb59190c60e",
+      "title": "Sparkle & Style \u2014 House cleaning in Meridian",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

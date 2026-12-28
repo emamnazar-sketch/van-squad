@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "696e753c-43ed-4e74-917a-7f3e61b071f8",
+      "name": "Every Last Detail LLC",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(662) 314-4888",
+      "website": "https://everylastdetailms.com/",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5d75c443-f799-4e70-ae7b-3bbae1d64771",
+      "name": "Jenco Detailing Services",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 942-8190",
+      "website": "https://jencodetailing.com/",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "63e3dd81-b948-4a91-9946-e32e7b9c18ef",
+      "name": "CarbonDrip Mobile Carwash & Detail",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 862-6353",
+      "website": "",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6d143177-b977-4bb4-ac27-7a99c2f0f089",
+      "name": "Quality First Mobile Detail",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 397-5898",
+      "website": "",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6bd4700e-dde8-43e7-9e20-9adc52695c84",
+      "name": "Dave's Mobile Car Wash",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 940-3081",
+      "website": "",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "780dbedb-b829-4cc0-a893-cfc98c87af37",
+      "name": "Magic Mirror Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 270-5832",
+      "website": "",
+      "service_zips": [
+        "39216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "e8a94f8c-dcd1-4979-aab3-b5601bcf3a3d",
+      "business_id": "696e753c-43ed-4e74-917a-7f3e61b071f8",
+      "title": "Every Last Detail LLC \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a22cb6ed-7af4-4e21-a87f-aa760105ae07",
+      "business_id": "5d75c443-f799-4e70-ae7b-3bbae1d64771",
+      "title": "Jenco Detailing Services \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c0000fef-1032-43e5-80d4-159c678e8355",
+      "business_id": "63e3dd81-b948-4a91-9946-e32e7b9c18ef",
+      "title": "CarbonDrip Mobile Carwash & Detail \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "657f0c15-b149-41fd-94e2-0ad8184ba2de",
+      "business_id": "6d143177-b977-4bb4-ac27-7a99c2f0f089",
+      "title": "Quality First Mobile Detail \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d55a7aa4-d781-497e-8d62-34415d74ed45",
+      "business_id": "6bd4700e-dde8-43e7-9e20-9adc52695c84",
+      "title": "Dave's Mobile Car Wash \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "00d6c279-a7f7-4ffe-a81d-b946fff2e599",
+      "business_id": "780dbedb-b829-4cc0-a893-cfc98c87af37",
+      "title": "Magic Mirror Mobile Detailing \u2014 Mobile auto detailing in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

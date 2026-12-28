@@ -2926,6 +2926,11 @@
   '61126': 'Rockford',
   '61821': 'Champaign',
   '62704': 'Springfield',
+  '39203': 'Jackson',
+  '39216': 'Jackson',
+  '39507': 'Gulfport',
+  '39531': 'Biloxi',
+  '39565': 'Vancleave',
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

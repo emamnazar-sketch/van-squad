@@ -1,0 +1,63 @@
+{
+  "businesses": [
+    {
+      "id": "66e97ae1-2fec-47f6-a96b-f06d39a7754a",
+      "name": "Durdens Maintenance Services LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(228) 235-3084",
+      "website": "",
+      "service_zips": [
+        "39507",
+        "39503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "83c7584f-14a3-49e1-ae40-145703907566",
+      "name": "Five Star Gulfport Handyman",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(228) 200-0903",
+      "website": "https://www.gulfporthandymanservices.com",
+      "service_zips": [
+        "39507"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "35184ace-465f-48c5-ac9d-fbc0bece377b",
+      "business_id": "66e97ae1-2fec-47f6-a96b-f06d39a7754a",
+      "title": "Durdens Maintenance Services LLC \u2014 Handyman in Gulfport",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ef09526d-7337-47ab-884f-75a037c4451e",
+      "business_id": "83c7584f-14a3-49e1-ae40-145703907566",
+      "title": "Five Star Gulfport Handyman \u2014 Handyman in Gulfport",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

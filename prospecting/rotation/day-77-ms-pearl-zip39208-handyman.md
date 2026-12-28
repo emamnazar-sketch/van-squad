@@ -1,0 +1,31 @@
+# Day 77 — Mississippi × Pearl × ZIP 39208 × Handyman
+
+Researched 2026-12-28, Day 77
+Cell: Mississippi | Pearl | ZIP 39208 | Handyman
+Status: PREPARED, NOT INSERTED — coordinator inserts centrally
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source |
+|---|---|---|---|---|---|---|---|
+| Home Time Handyman | (601) 594-3039 | Handyman | Pearl | https://hometimehandyman.com/ | brad@hometimehandyman.com — https://hometimehandyman.com/ | High — own site prints 601-594-3039 and its email, describes handyman/repair work at customers' homes, and lists Pearl explicitly under "Proudly Serving" (Jackson metro / Rankin County) | Business's own website https://hometimehandyman.com/ ; Google listing: Flowood, MS, Handyman, same phone |
+| Steady Home Maintenance | (601) 500-5040 | Handyman | Pearl | https://steadyhomemaintenance.com/ | info@steadyhomemaintenance.com — https://steadyhomemaintenance.com/ | Medium — own site prints (601) 500-5040 and its email and offers professional handyman / small home repairs, "Serving Flowood & Surrounding Areas"; Google listing category is Handyman (Flowood, adjacent to Pearl in Rankin County); Pearl is not named individually on its site, so Medium not High | Business's own website https://steadyhomemaintenance.com/ ; Google listing: 217 Katherine Dr, Flowood, MS, Handyman, same phone |
+| Barnes Carpentry & Home Improvement, LLC | (601) 316-3679 | Handyman | Pearl |  | None published found | Medium — BBB profile gives its Pearl address 164 Greenfield Ln, Pearl, MS 39208-9464, phone (601) 316-3679, and service area Rankin County, MS; Angi reviews describe it doing painting, electrical, plumbing, rotten-wood repair and shutters at customers' homes in Pearl; no own website found, so confirmation rests on BBB/Angi rather than its own site | BBB profile https://www.bbb.org/us/ms/pearl/profile/finish-carpentry/barnes-carpentry-home-improvement-llc-0523-235879066/more-info ; Angi Pearl listing, same business |
+| Magnolia Custom Innovations LLC | (601) 342-3946 | Handyman | Pearl |  | None published found | Medium — DIRT Finds / Google listing based in Pearl, MS with phone (601) 342-3946; its own HomeAdvisor business description says "we set out to do each home repair" (sheetrock, floors, cabinets, countertops, siding) and DIRT notes work covers the Pearl area with fence patches, floor repairs and room work at homes; no verifiable own website found (listing website link points to Google Maps), so website left blank | DIRT Finds http://dirttrades.com/finds/cabinets/ms/pearl/magnolia-custom-innovations-llc-p_axl8 ; HomeAdvisor business description, same business |
+| Crider's Maintenance Service | (601) 331-0607 | Handyman | Pearl |  | None published found | Medium — Google listing on Old Brandon Rd, Pearl, MS with local phone (601) 331-0607; Angi business description (20+ years in home maintenance, family owned) says "Crider Maintenance Service is your industry expert in Pearl" and "we will treat your home as we would treat our own"; HomeAdvisor lists it serving Pearl, MS; no own website found, so confirmation rests on listings rather than its own site | Google listing: Old Brandon Rd, Pearl, MS, phone +1 601-331-0607 ; Angi / HomeAdvisor listings, same business |
+
+## Dedupe / exclusion notes
+
+- Dedupe checked: every included name and phone was grep-searched against ~/workspace/van-squad/prospecting/rotation/day77-dump-opening.json (live DB opening dump) and across all files under ~/workspace/van-squad/prospecting/ (grep -r, formatted and unformatted phone forms). None of the five included businesses or their phones appear in the dump or any prior prospecting file.
+- Excluded — Mr. Handyman of Jackson, (601) 345-2120: own site has a dedicated Pearl page and local Byram address, but it is a national franchise chain (Neighborly / Mr. Handyman); Day 23 Mississippi precedent (Madison cell) excluded Mr. Handyman and Ace Handyman on franchise basis, so the same standard is applied here.
+- Excluded — Ace Handyman Services Madison Flowood, (601) 202-1882: national franchise chain (Ace Hardware), same Day 23 precedent; its own site also does not list Pearl among its served cities (Madison, Gluckstadt, Ridgeland, Flowood, Jackson, Brandon).
+- Excluded — Your Handyman Duties & Construction, (601) 401-4430: own site says its local handyman service line is "exclusively for McKinney and North Texas residents" and its Mississippi focus is pre-qualified custom outdoor structures / major projects — handyman work at a Pearl home is not confirmed from its own materials for Mississippi.
+- Excluded — M&M Construction Services LLC, (601) 750-2274, Pearl: own site is commercial/residential roofing and construction (GAF contractor), Google primary category Contractor — no handyman service confirmed.
+- Excluded — Jackson Area Handyman: BuildZoom listing only, phone (971) 600-8086 is a non-local (Oregon) area code with no local corroboration, and BuildZoom states its license is unverified.
+- Excluded — SDMG Enterprises LLC, Jackson: only published phone is toll-free (866) 815-7569 — toll-free-only, excluded (also noted Day 23).
+- Excluded — Odd Job Otter (oddjobotter.us) Pearl page and HomeAdvisor/Angi matching pages: lead-gen / matching platforms with no single local operator and no verifiable local phone for the platform itself.
+- No toll-free-only numbers were used; every included phone is a local 601 number found on a public source, preferring the business's own site where one exists.
+
+## ZIP note
+
+- No expansion to adjacent Jackson ZIP 39213 was needed: the cell yielded 5 qualifying, non-duplicate businesses serving Pearl 39208 (two Pearl-based, one Pearl-addressed, and two nearby Rankin County operators serving Pearl / surrounding areas).
+- service_zips in the inserts file is ["39208"] for every business: no included business published a specific list of service-area ZIPs on its own materials (Home Time Handyman and Your Handyman-style lists are city lists, not ZIP lists), so no ZIPs were invented beyond the target ZIP.
+- Published emails: Home Time Handyman and Steady Home Maintenance publish a business email on their own sites, so the leads file contains 2 entries.

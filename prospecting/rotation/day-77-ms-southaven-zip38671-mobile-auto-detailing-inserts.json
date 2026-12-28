@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "55ef693d-8669-4e22-a688-8557cc92a9fe",
+   "name": "Moore Mobile Auto Detailing",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(901) 486-2836",
+   "website": "",
+   "service_zips": [
+    "38671"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "088ac64e-33c6-42f9-b8cf-2f3e79465aa7",
+   "name": "Best Hands Hand Car Wash and Mobile Detail Service",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(662) 806-4587",
+   "website": "",
+   "service_zips": [
+    "38671"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "d188cb28-b9e1-4d8b-b518-5f1c669392ce",
+   "name": "A&A Professional Services",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(601) 790-1624",
+   "website": "http://www.aaprofessionalservices.com/",
+   "service_zips": [
+    "38671"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "9cd120c6-3d4b-4842-8d27-d454fbc13f49",
+   "name": "LT's Mobile Detailing",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(662) 288-3765",
+   "website": "",
+   "service_zips": [
+    "38671"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "f5ab461c-4336-4b1a-b664-9bced1b90237",
+   "business_id": "55ef693d-8669-4e22-a688-8557cc92a9fe",
+   "title": "Moore Mobile Auto Detailing \u2014 Mobile auto detailing in Southaven",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4df085c4-c8d6-441a-a779-6b4ab35c22c5",
+   "business_id": "088ac64e-33c6-42f9-b8cf-2f3e79465aa7",
+   "title": "Best Hands Hand Car Wash and Mobile Detail Service \u2014 Mobile auto detailing in Southaven",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "88e9958b-a890-4b0d-9987-2a1023fd5f47",
+   "business_id": "d188cb28-b9e1-4d8b-b518-5f1c669392ce",
+   "title": "A&A Professional Services \u2014 Mobile auto detailing in Southaven",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "4bd00e61-7d9d-49a1-9100-54b73768e664",
+   "business_id": "9cd120c6-3d4b-4842-8d27-d454fbc13f49",
+   "title": "LT's Mobile Detailing \u2014 Mobile auto detailing in Southaven",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

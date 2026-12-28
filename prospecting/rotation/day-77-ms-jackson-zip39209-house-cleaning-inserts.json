@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "d87ad1e0-634b-40f2-8b58-b587c2c4e4b3",
+      "name": "Cleaning Jackson",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 522-2522",
+      "website": "https://cleaningjackson.net/green-cleaning.html",
+      "service_zips": [
+        "39209"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "50bcff89-6418-4bbb-9e52-03f7af89d970",
+      "name": "The Clean Clean",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(769) 487-5908",
+      "website": "https://thecleanclean.net",
+      "service_zips": [
+        "39209"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "264b3227-3dec-442f-9c23-83c5d7779e07",
+      "name": "Maid For Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(601) 278-9413",
+      "website": "",
+      "service_zips": [
+        "39209"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "b625f2fe-d022-4c1e-aeb1-5b857e963168",
+      "business_id": "d87ad1e0-634b-40f2-8b58-b587c2c4e4b3",
+      "title": "Cleaning Jackson \u2014 House cleaning in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2f9ffdc0-3610-4d11-808c-fbfb289fe6db",
+      "business_id": "50bcff89-6418-4bbb-9e52-03f7af89d970",
+      "title": "The Clean Clean \u2014 House cleaning in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2471ba6f-3ca1-4174-8f4e-344fe10f2448",
+      "business_id": "264b3227-3dec-442f-9c23-83c5d7779e07",
+      "title": "Maid For Cleaning Services \u2014 House cleaning in Jackson",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
