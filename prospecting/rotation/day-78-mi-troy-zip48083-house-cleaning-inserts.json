@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "ff83642d-d1a8-47c0-ac23-94183ae36615",
+      "name": "Pure Shine Home Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 519-7300",
+      "website": "https://homecleaningserv.com/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "afbe07ca-7e73-4faf-8e4e-e19bdc94d275",
+      "name": "Elite Home Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 844-3191",
+      "website": "https://www.elitehomecleaning.net/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1d84e249-d522-49d3-90fc-cd791769e3cd",
+      "name": "Broom Hilda's Cleaning Service",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 547-4525",
+      "website": "https://broomhildascleaning.net/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a074a8b5-77ed-4d1e-8f8a-5e46aa217646",
+      "name": "Next Key Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 455-6001",
+      "website": "https://nextkeycleaning.com/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "64423f45-ec84-46b5-8030-b0e268c211a6",
+      "name": "DITA Pro Clean",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 971-4886",
+      "website": "https://ditaproclean.com/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b5a97a43-fb78-4de5-83f7-4ae5edc50ab2",
+      "name": "MIG Cleaning Organization",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 690-1078",
+      "website": "https://www.migcleaning.com/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "6a9234dc-43ca-49c3-9555-2e9c7403bf11",
+      "name": "D.O.L.L.S. Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 981-0814",
+      "website": "https://dollscleaning.com/",
+      "service_zips": [
+        "48083"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "4e626225-2aff-4d2d-b83e-989366a8662b",
+      "business_id": "ff83642d-d1a8-47c0-ac23-94183ae36615",
+      "title": "Pure Shine Home Cleaning \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dae3531d-ff52-40af-8478-0e5ff80d791b",
+      "business_id": "afbe07ca-7e73-4faf-8e4e-e19bdc94d275",
+      "title": "Elite Home Cleaning \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d74acba8-fcca-4ea3-b6d2-cf02d049c382",
+      "business_id": "1d84e249-d522-49d3-90fc-cd791769e3cd",
+      "title": "Broom Hilda's Cleaning Service \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8c4bae94-f10d-4efa-84d4-bfabfb01f640",
+      "business_id": "a074a8b5-77ed-4d1e-8f8a-5e46aa217646",
+      "title": "Next Key Cleaning \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0db1a957-bf92-47b6-9d64-a92c6cad3e42",
+      "business_id": "64423f45-ec84-46b5-8030-b0e268c211a6",
+      "title": "DITA Pro Clean \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dc0473c4-2263-49f9-9093-3e85e8ea0de0",
+      "business_id": "b5a97a43-fb78-4de5-83f7-4ae5edc50ab2",
+      "title": "MIG Cleaning Organization \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "400e5ade-3f47-4ed6-9851-bf79a5968f9a",
+      "business_id": "6a9234dc-43ca-49c3-9555-2e9c7403bf11",
+      "title": "D.O.L.L.S. Cleaning \u2014 House cleaning in Troy",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

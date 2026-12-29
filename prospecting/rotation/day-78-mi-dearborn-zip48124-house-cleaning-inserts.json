@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "bf919d66-1207-49d1-ab52-7f862784527c",
+      "name": "Beacon Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 247-0556",
+      "website": "https://beacon-cleaning.com/",
+      "service_zips": [
+        "48124"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "61d3022e-7b77-4a30-a77b-d56ef458adac",
+      "name": "KlearKlean",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 888-8130",
+      "website": "https://www.klearkleaner.com/",
+      "service_zips": [
+        "48124"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "13efc2e1-69e9-4d7b-ae61-f0154ea6e6e3",
+      "name": "Michigan Maids",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 743-6187",
+      "website": "http://www.michigan-maids.com/",
+      "service_zips": [
+        "48124"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a0a8a5d5-0bf6-43da-9b5a-21e9ede79a06",
+      "name": "Verde Luxe Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 892-0931",
+      "website": "https://verdeluxecleaning.com/",
+      "service_zips": [
+        "48124"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "0efd02c5-5482-4361-ad0f-e1fbb10f02ad",
+      "name": "Femme Alliance Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 372-8772",
+      "website": "https://femme-alliance-cleaning.wholebox27.chatgpt.site/",
+      "service_zips": [
+        "48124"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "11629d0e-a664-46db-9f3c-6f4efe2d519c",
+      "business_id": "bf919d66-1207-49d1-ab52-7f862784527c",
+      "title": "Beacon Cleaning \u2014 House cleaning in Dearborn",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "de5c4ebb-ed3c-470f-8d13-8c12812fabd3",
+      "business_id": "61d3022e-7b77-4a30-a77b-d56ef458adac",
+      "title": "KlearKlean \u2014 House cleaning in Dearborn",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c335528e-4029-45fa-8b36-33bc376a6f39",
+      "business_id": "13efc2e1-69e9-4d7b-ae61-f0154ea6e6e3",
+      "title": "Michigan Maids \u2014 House cleaning in Dearborn",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e11d4386-993a-496d-aa9d-9eb5bc288686",
+      "business_id": "a0a8a5d5-0bf6-43da-9b5a-21e9ede79a06",
+      "title": "Verde Luxe Cleaning \u2014 House cleaning in Dearborn",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6bca3249-9dbd-4c91-bff5-1c6c71fb7f93",
+      "business_id": "0efd02c5-5482-4361-ad0f-e1fbb10f02ad",
+      "title": "Femme Alliance Cleaning Services \u2014 House cleaning in Dearborn",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

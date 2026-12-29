@@ -1,0 +1,150 @@
+{
+ "businesses": [
+  {
+   "id": "11000bcf-248c-4216-8954-bbf7d8c19f19",
+   "name": "Chapin Detailing",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(517) 599-9076",
+   "website": "https://chapindetailing.com/",
+   "service_zips": [
+    "48912"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "6dd48776-b37e-4327-8e9d-063d3c82c7f1",
+   "name": "After Hours Car Detailing",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(517) 231-9272",
+   "website": "https://afterhourscardetailing.com/exterior-detailing/lansing",
+   "service_zips": [
+    "48912",
+    "48910",
+    "48911",
+    "48915",
+    "48933"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "c620709b-0722-429c-a2d1-f45f4528174d",
+   "name": "Fanatical Detail",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(517) 648-6425",
+   "website": "https://fanaticaldetail.com",
+   "service_zips": [
+    "48912"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "47eb8daf-7330-48e5-8a48-5b4245609471",
+   "name": "Bless Hands Car Detailing",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(517) 303-8134",
+   "website": "https://www.blesshands2020.com/",
+   "service_zips": [
+    "48912"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  },
+  {
+   "id": "7ab9b056-4cf7-4674-ba94-b4491c23e369",
+   "name": "AO Auto Solutions",
+   "category": "Mobile auto detailing",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "phone": "(989) 488-6773",
+   "website": "https://aoautosolutions.com/",
+   "service_zips": [
+    "48912"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "logo_url": "",
+   "travel_fee": 0,
+   "travel_radius_miles": 25
+  }
+ ],
+ "listings": [
+  {
+   "id": "fd9be32d-981f-4419-ae9c-62474ab1eddc",
+   "business_id": "11000bcf-248c-4216-8954-bbf7d8c19f19",
+   "title": "Chapin Detailing \u2014 Mobile auto detailing in Lansing",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "6e3311db-7b3a-4223-bef9-ce573d53cd5b",
+   "business_id": "6dd48776-b37e-4327-8e9d-063d3c82c7f1",
+   "title": "After Hours Car Detailing \u2014 Mobile auto detailing in Lansing",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "2833816f-52d7-4f80-b95b-d16605abb4ff",
+   "business_id": "c620709b-0722-429c-a2d1-f45f4528174d",
+   "title": "Fanatical Detail \u2014 Mobile auto detailing in Lansing",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "83b2f32b-2ab3-41cb-8363-54cf30a8223c",
+   "business_id": "47eb8daf-7330-48e5-8a48-5b4245609471",
+   "title": "Bless Hands Car Detailing \u2014 Mobile auto detailing in Lansing",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "08d08713-8a81-4211-87d2-6602a4816ee4",
+   "business_id": "7ab9b056-4cf7-4674-ba94-b4491c23e369",
+   "title": "AO Auto Solutions \u2014 Mobile auto detailing in Lansing",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

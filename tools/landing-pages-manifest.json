@@ -777,7 +777,7 @@
   "categorySlug": "handyman",
   "count": 3,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-columbia"
  },
  {
   "url": "https://vansquads.com/handyman/columbus/",
@@ -845,8 +845,8 @@
   "metroSlug": "detroit",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 10,
-  "zips": 68,
+  "count": 20,
+  "zips": 69,
   "blog": null
  },
  {
@@ -1005,8 +1005,8 @@
   "metroSlug": "grand-rapids",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 10,
-  "zips": 1,
+  "count": 15,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1995,8 +1995,8 @@
   "metroSlug": "ann-arbor",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 16,
-  "zips": 16,
+  "count": 21,
+  "zips": 17,
   "blog": null
  },
  {
@@ -2347,7 +2347,7 @@
   "categorySlug": "house-cleaning",
   "count": 7,
   "zips": 1,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-columbia"
  },
  {
   "url": "https://vansquads.com/house-cleaning/columbus/",
@@ -2435,8 +2435,8 @@
   "metroSlug": "detroit",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 15,
-  "zips": 16,
+  "count": 33,
+  "zips": 18,
   "blog": null
  },
  {
@@ -2570,6 +2570,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/house-cleaning/flint/",
+  "metro": "Flint",
+  "metroSlug": "flint",
+  "category": "House cleaning",
+  "categorySlug": "house-cleaning",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/house-cleaning/fort-collins/",
   "metro": "Fort Collins",
   "metroSlug": "fort-collins",
@@ -2625,8 +2635,8 @@
   "metroSlug": "grand-rapids",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 11,
-  "zips": 1,
+  "count": 17,
+  "zips": 2,
   "blog": null
  },
  {
@@ -3855,8 +3865,8 @@
   "metroSlug": "ann-arbor",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 4,
-  "zips": 1,
+  "count": 9,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4107,7 +4117,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 6,
   "zips": 2,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-columbia"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/columbus/",
@@ -4165,8 +4175,8 @@
   "metroSlug": "detroit",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 13,
-  "zips": 2,
+  "count": 22,
+  "zips": 7,
   "blog": null
  },
  {
@@ -4417,6 +4427,16 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 6,
   "zips": 1,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/mobile-auto-detailing/lansing/",
+  "metro": "Lansing",
+  "metroSlug": "lansing",
+  "category": "Mobile auto detailing",
+  "categorySlug": "mobile-auto-detailing",
+  "count": 5,
+  "zips": 5,
   "blog": null
  },
  {
@@ -6195,8 +6215,8 @@
   "metroSlug": "detroit",
   "category": "Pressure washing",
   "categorySlug": "pressure-washing",
-  "count": 5,
-  "zips": 1,
+  "count": 10,
+  "zips": 2,
   "blog": null
  },
  {

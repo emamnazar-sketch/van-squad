@@ -1,0 +1,149 @@
+{
+  "businesses": [
+    {
+      "id": "cb092b0c-da05-47f9-9840-817e6a9ce444",
+      "name": "P's Detailing Services",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 480-7201",
+      "website": "https://www.psdetailingservices.com/",
+      "service_zips": [
+        "48310"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e832766f-05a5-465f-b705-2c6acb0c1566",
+      "name": "Wings Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 572-4352",
+      "website": "https://www.wingsmobiledetailing.com/location/fraser-mi",
+      "service_zips": [
+        "48310"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "ed367a34-e574-4eaf-90fd-69874e8a61bd",
+      "name": "A&F Auto Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 330-9136",
+      "website": "https://anfautodetail.com/mobile-detailing/sterling-heights",
+      "service_zips": [
+        "48310",
+        "48312",
+        "48313",
+        "48314"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "91bd5bbe-593b-4db6-9b1d-851a77b3bbe2",
+      "name": "Jerry Clean Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 488-6304",
+      "website": "https://jerrycleanmobiledetailingmi.biz/mobile-detailing",
+      "service_zips": [
+        "48310"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "45f5fe70-7c5a-40a3-a6f4-bf7e6dc10c21",
+      "name": "Z's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 646-6365",
+      "website": "http://zs-mobile-detailing.designdetail.io/services/full-detailing",
+      "service_zips": [
+        "48310"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "4335751a-76a4-496b-a60f-3c01933ef483",
+      "business_id": "cb092b0c-da05-47f9-9840-817e6a9ce444",
+      "title": "P's Detailing Services \u2014 Mobile auto detailing in Sterling Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6d69e2ec-7776-4e4e-ab30-f530a5f28be7",
+      "business_id": "e832766f-05a5-465f-b705-2c6acb0c1566",
+      "title": "Wings Mobile Detailing \u2014 Mobile auto detailing in Sterling Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f32d80fb-8367-4d40-9bb5-d8159ca7914a",
+      "business_id": "ed367a34-e574-4eaf-90fd-69874e8a61bd",
+      "title": "A&F Auto Detailing \u2014 Mobile auto detailing in Sterling Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9f69cf3b-f31a-4dad-b517-b717e837d8e2",
+      "business_id": "91bd5bbe-593b-4db6-9b1d-851a77b3bbe2",
+      "title": "Jerry Clean Mobile Detailing \u2014 Mobile auto detailing in Sterling Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b879c471-03d4-4caf-9312-9b786cd755a7",
+      "business_id": "45f5fe70-7c5a-40a3-a6f4-bf7e6dc10c21",
+      "title": "Z's Mobile Detailing \u2014 Mobile auto detailing in Sterling Heights",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

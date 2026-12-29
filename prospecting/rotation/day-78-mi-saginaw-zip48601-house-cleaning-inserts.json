@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "2a8b5221-f0ee-4911-ab98-ee5ae208fb60",
+      "name": "Prime Shine Services, Inc.",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(989) 790-3800",
+      "website": "http://primeshinecleaning.com/",
+      "service_zips": [
+        "48601",
+        "48609"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "54e7a5fc-e7b4-4eec-a611-f7684ca56f5c",
+      "name": "Kingdom Building Cleaning Service",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(989) 475-3936",
+      "website": "https://kingdombuildingcleaningservice.godaddysites.com/",
+      "service_zips": [
+        "48601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2e8295b9-f82a-4f16-9faa-00eabbb19446",
+      "name": "Mrs. Clean's Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(989) 522-2829",
+      "website": "http://www.mrscleans.blogspot.com/",
+      "service_zips": [
+        "48601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5bb45544-bb93-4ad1-9eb6-4b297f3ddf93",
+      "name": "Tri City Housekeeping",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(989) 401-3636",
+      "website": "https://www.tricityhousekeeping.com",
+      "service_zips": [
+        "48601",
+        "48603"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c7c0e570-e695-4ffd-93d8-f8f6a6366d2c",
+      "name": "Fresh Haven Cleaning Solutions LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(989) 293-3099",
+      "website": "",
+      "service_zips": [
+        "48601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "378b66e5-882f-44fc-8d0e-6090f7de63b5",
+      "name": "Built From A SEED Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(810) 564-5717",
+      "website": "",
+      "service_zips": [
+        "48601"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "96d6468b-65ff-4a55-b297-5ab4e92048e1",
+      "business_id": "2a8b5221-f0ee-4911-ab98-ee5ae208fb60",
+      "title": "Prime Shine Services, Inc. \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a1eee0f0-af7a-4929-a0e4-d00733d76b7c",
+      "business_id": "54e7a5fc-e7b4-4eec-a611-f7684ca56f5c",
+      "title": "Kingdom Building Cleaning Service \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "365fb867-0028-446e-ad72-6dd82566b27b",
+      "business_id": "2e8295b9-f82a-4f16-9faa-00eabbb19446",
+      "title": "Mrs. Clean's Cleaning Services \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c7a21ad9-da47-47e6-9986-4f9f23b6e93e",
+      "business_id": "5bb45544-bb93-4ad1-9eb6-4b297f3ddf93",
+      "title": "Tri City Housekeeping \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5075ef57-b600-499d-9132-2c8c03fcba24",
+      "business_id": "c7c0e570-e695-4ffd-93d8-f8f6a6366d2c",
+      "title": "Fresh Haven Cleaning Solutions LLC \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0c69c712-fdd2-4670-b3d7-f41abd284ff0",
+      "business_id": "378b66e5-882f-44fc-8d0e-6090f7de63b5",
+      "title": "Built From A SEED Cleaning Services \u2014 House cleaning in Saginaw",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

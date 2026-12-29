@@ -37894,5 +37894,539 @@
   "image": "images/business/five-star-gulfport-handyman.jpg",
   "scene": "Handyman on a step ladder installing a ceiling light fixture in a bright kitchen",
   "created": "2026-12-28"
+ },
+ "a3dca6f8-840a-4332-a172-c54877de6b80": {
+  "business": "Best Auto Mobile Detailing",
+  "image": "images/business/best-auto-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "f5f81e16-c536-4b6b-9447-5ba0faa1b221": {
+  "business": "On The Go Detailing",
+  "image": "images/business/on-the-go-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "e51102e1-d25b-43e0-9215-c580bb4133b7": {
+  "business": "Dark Side Detailing",
+  "image": "images/business/dark-side-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5020675e-f635-4dac-a6c8-bf51411b24f2": {
+  "business": "GlossWorks Detailing",
+  "image": "images/business/glossworks-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "2c9f3a2a-ed1f-4429-b003-30553f01215f": {
+  "business": "Nikki's Cleaning Services LLC",
+  "image": "images/business/nikkis-cleaning-services-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "dd2c8850-4361-40d5-a64d-822a09023ac4": {
+  "business": "A Clean House by Suzann LLC",
+  "image": "images/business/a-clean-house-by-suzann-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "1761f550-7690-472b-90ca-eba1565797c0": {
+  "business": "Hustle & Bussell Cleaning Services",
+  "image": "images/business/hustle-bussell-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "9c38fce0-2df2-46f7-8a64-4bc22c611896": {
+  "business": "BnB Home Cleaning",
+  "image": "images/business/bnb-home-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "4ec3cb07-5a66-4238-b182-2d6285e970c6": {
+  "business": "Kenya Cleaning Services",
+  "image": "images/business/kenya-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "cfee1476-5774-4fbb-a760-1c9157122576": {
+  "business": "Michigan Cleaning Experts",
+  "image": "images/business/michigan-cleaning-experts.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "f8137dab-c089-4bf7-a2d2-8d2975de6226": {
+  "business": "ForEverClean Services",
+  "image": "images/business/foreverclean-services.jpg",
+  "scene": "Pressure washing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "563ee330-9a37-4147-87e1-f3156d79e5be": {
+  "business": "Macomb Power Washing Solutions",
+  "image": "images/business/macomb-power-washing-solutions.jpg",
+  "scene": "Pressure washing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "e5c58aad-4962-4bb7-9fa0-3b8e9e3c2b95": {
+  "business": "Detroit Power Washing",
+  "image": "images/business/detroit-power-washing.jpg",
+  "scene": "Pressure washing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "f658d30a-01fa-40e4-a462-19cc2d552cae": {
+  "business": "Wash'Em'Up Pressure Washing",
+  "image": "images/business/washemup-pressure-washing.jpg",
+  "scene": "Pressure washing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "4293bcf2-e7f5-4cd4-abab-b5baad30c1e5": {
+  "business": "Mobile Pressure Wash",
+  "image": "images/business/mobile-pressure-wash.jpg",
+  "scene": "Pressure washing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "fdeadb1c-9b9f-4446-9cd2-91522c70ce8f": {
+  "business": "Ecosavvy Handyman LLC",
+  "image": "images/business/ecosavvy-handyman-llc.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "547fc1da-e725-4114-b237-42fea4ab65e9": {
+  "business": "Marc of All Trades",
+  "image": "images/business/marc-of-all-trades.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c0593853-47c0-4c94-b9c9-531f92f1de56": {
+  "business": "Apex Maintenance Group",
+  "image": "images/business/apex-maintenance-group.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "aceb2284-241e-457a-9e95-414fd6e8899c": {
+  "business": "Metro Exterior Superior LLC",
+  "image": "images/business/metro-exterior-superior-llc.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "abd84f7d-889d-450e-987d-2b91fd668954": {
+  "business": "Wrench & Hammer Home Repairs",
+  "image": "images/business/wrench-hammer-home-repairs.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "ff83642d-d1a8-47c0-ac23-94183ae36615": {
+  "business": "Pure Shine Home Cleaning",
+  "image": "images/business/pure-shine-home-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "afbe07ca-7e73-4faf-8e4e-e19bdc94d275": {
+  "business": "Elite Home Cleaning",
+  "image": "images/business/elite-home-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "1d84e249-d522-49d3-90fc-cd791769e3cd": {
+  "business": "Broom Hilda's Cleaning Service",
+  "image": "images/business/broom-hildas-cleaning-service.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "a074a8b5-77ed-4d1e-8f8a-5e46aa217646": {
+  "business": "Next Key Cleaning",
+  "image": "images/business/next-key-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "64423f45-ec84-46b5-8030-b0e268c211a6": {
+  "business": "DITA Pro Clean",
+  "image": "images/business/dita-pro-clean.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "b5a97a43-fb78-4de5-83f7-4ae5edc50ab2": {
+  "business": "MIG Cleaning Organization",
+  "image": "images/business/mig-cleaning-organization.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "6a9234dc-43ca-49c3-9555-2e9c7403bf11": {
+  "business": "D.O.L.L.S. Cleaning",
+  "image": "images/business/dolls-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "61d23a45-f535-4da8-996d-7e6e6a0663ed": {
+  "business": "Maid Brigade of Oakland and Macomb Counties",
+  "image": "images/business/maid-brigade-of-oakland-and-macomb-counties.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "a44cbf3c-f867-4223-8ffa-831766bec5b6": {
+  "business": "Two Maids of Clinton Township",
+  "image": "images/business/two-maids-of-clinton-township.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "d9fdc5cb-44b5-47a6-b015-fde7ff5007a9": {
+  "business": "Clean Sweep Services LLC",
+  "image": "images/business/clean-sweep-services-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "b6124eac-6d3e-4173-ab87-54563a92fd59": {
+  "business": "Molly Maid of Macomb",
+  "image": "images/business/molly-maid-of-macomb.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c4c82b7a-d9b6-439e-98cb-7f1a0b985560": {
+  "business": "Final Touch Housekeeping",
+  "image": "images/business/final-touch-housekeeping.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "cb092b0c-da05-47f9-9840-817e6a9ce444": {
+  "business": "P's Detailing Services",
+  "image": "images/business/ps-detailing-services.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "e832766f-05a5-465f-b705-2c6acb0c1566": {
+  "business": "Wings Mobile Detailing",
+  "image": "images/business/wings-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "ed367a34-e574-4eaf-90fd-69874e8a61bd": {
+  "business": "A&F Auto Detailing",
+  "image": "images/business/af-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "91bd5bbe-593b-4db6-9b1d-851a77b3bbe2": {
+  "business": "Jerry Clean Mobile Detailing",
+  "image": "images/business/jerry-clean-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "45f5fe70-7c5a-40a3-a6f4-bf7e6dc10c21": {
+  "business": "Z's Mobile Detailing",
+  "image": "images/business/zs-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "005bfc87-9d3a-4757-a49f-4479c2694ef0": {
+  "business": "Precious Furs Mobile Pet Spa",
+  "image": "images/business/precious-furs-mobile-pet-spa.jpg",
+  "scene": "Mobile pet grooming working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "bf919d66-1207-49d1-ab52-7f862784527c": {
+  "business": "Beacon Cleaning",
+  "image": "images/business/beacon-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "61d3022e-7b77-4a30-a77b-d56ef458adac": {
+  "business": "KlearKlean",
+  "image": "images/business/klearklean.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "13efc2e1-69e9-4d7b-ae61-f0154ea6e6e3": {
+  "business": "Michigan Maids",
+  "image": "images/business/michigan-maids.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "a0a8a5d5-0bf6-43da-9b5a-21e9ede79a06": {
+  "business": "Verde Luxe Cleaning",
+  "image": "images/business/verde-luxe-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "0efd02c5-5482-4361-ad0f-e1fbb10f02ad": {
+  "business": "Femme Alliance Cleaning Services",
+  "image": "images/business/femme-alliance-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "68d7c5b7-6c16-4403-a85c-b75136722f73": {
+  "business": "Handy Man Dan Novi Llc",
+  "image": "images/business/handy-man-dan-novi-llc.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "b29fc2e5-0dd8-4b44-9cf8-287c1a8b64ba": {
+  "business": "Maintenance Mike Home Service",
+  "image": "images/business/maintenance-mike-home-service.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "deb62967-3926-4534-a6ac-8b8a09d3d72e": {
+  "business": "Duncan Handyman & Remodeling",
+  "image": "images/business/duncan-handyman-remodeling.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "7647f77b-65ff-433c-801b-d008565b10ac": {
+  "business": "Act One Home Improvement",
+  "image": "images/business/act-one-home-improvement.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "507f4760-e9ee-498d-b250-4bca4385492b": {
+  "business": "Multi Lakes Handyman Services",
+  "image": "images/business/multi-lakes-handyman-services.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "e9ed3222-83c9-4214-bee9-ae1e674d407a": {
+  "business": "Without A Mark Mobile Detailing & Cleaning Services LLC.",
+  "image": "images/business/without-a-mark-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "4725829d-12d4-4d68-934f-bfbc4b2172d9": {
+  "business": "Krazy Car Detailing Mobile LLC",
+  "image": "images/business/krazy-car-detailing-mobile-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "feadd6f7-afe7-4f6c-bdf7-82ae7ece634e": {
+  "business": "Mo's Auto Detailing",
+  "image": "images/business/mos-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "d7b47578-b50c-4080-bbd0-6ed452631588": {
+  "business": "Z's Auto Detailing",
+  "image": "images/business/zs-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "628f7eba-03cc-4294-83b0-87903fe4f0b2": {
+  "business": "Bob's Mobile Detailing",
+  "image": "images/business/bobs-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "27ad444e-9ba5-4cb0-bdc5-13b9c387dc58": {
+  "business": "Tessa Cleaning Services",
+  "image": "images/business/tessa-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "2fd6b4b8-194f-4674-80c2-d3249921d171": {
+  "business": "At Home Cleaning Co.",
+  "image": "images/business/at-home-cleaning-co.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c18ae369-74d3-4ef8-80ed-1a836db0de45": {
+  "business": "Cerva Cleaning Services LLC",
+  "image": "images/business/cerva-cleaning-services-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "621ce81a-0a9f-44a4-8e9e-5d70883aa60b": {
+  "business": "Purpose Driven Cleaning",
+  "image": "images/business/purpose-driven-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5879db12-2308-4d6c-aea8-204c8cd99dde": {
+  "business": "Affordable Cleaning Plus",
+  "image": "images/business/affordable-cleaning-plus.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "18b94ac7-e579-4233-94c9-553d49d0172f": {
+  "business": "Spick and Span LLC",
+  "image": "images/business/spick-and-span-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "8435b496-f576-481b-b8ad-c4a18995e461": {
+  "business": "Trusted Hands Services",
+  "image": "images/business/trusted-hands-services.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "20509839-d7c9-408e-a51b-c9c5ebb4e27a": {
+  "business": "Titan Home & Exterior Services",
+  "image": "images/business/titan-home-exterior-services.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5b065612-aeda-4cc1-8988-d3afbadd07e3": {
+  "business": "Fulton Homes Service Crew",
+  "image": "images/business/fulton-homes-service-crew.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5e86798b-790f-4cb1-a14c-2e1e407fc373": {
+  "business": "Buckland Property & Repair",
+  "image": "images/business/buckland-property-repair.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "e0dcbf17-bd00-4cda-aef8-e344d06e16fa": {
+  "business": "Shap 616",
+  "image": "images/business/shap-616.jpg",
+  "scene": "Handyman working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "11000bcf-248c-4216-8954-bbf7d8c19f19": {
+  "business": "Chapin Detailing",
+  "image": "images/business/chapin-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "6dd48776-b37e-4327-8e9d-063d3c82c7f1": {
+  "business": "After Hours Car Detailing",
+  "image": "images/business/after-hours-car-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c620709b-0722-429c-a2d1-f45f4528174d": {
+  "business": "Fanatical Detail",
+  "image": "images/business/fanatical-detail.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "47eb8daf-7330-48e5-8a48-5b4245609471": {
+  "business": "Bless Hands Car Detailing",
+  "image": "images/business/bless-hands-car-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "7ab9b056-4cf7-4674-ba94-b4491c23e369": {
+  "business": "AO Auto Solutions",
+  "image": "images/business/ao-auto-solutions.jpg",
+  "scene": "Mobile auto detailing working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "269b1d62-cc5e-4780-952e-17ef7f76b3e5": {
+  "business": "Pichey's Clean Rite",
+  "image": "images/business/picheys-clean-rite.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "9ba7eb62-2b66-4e87-8213-2426071a9b94": {
+  "business": "Molly Maid of Flint, Grand Blanc and Fenton",
+  "image": "images/business/molly-maid-of-flint-grand-blanc-and-fenton.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "60f80696-be28-400a-90d5-61857be8bf6d": {
+  "business": "Merry Maids of Genesee and North Oakland County",
+  "image": "images/business/merry-maids-of-genesee-and-north-oakland-county.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "dabb1ddd-391d-4f6a-a9de-9f38c0119db9": {
+  "business": "Xpress Maids",
+  "image": "images/business/xpress-maids.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "145ea81a-75e8-48ff-9310-f9d7979b1745": {
+  "business": "Premier Cleaning Specialists",
+  "image": "images/business/premier-cleaning-specialists.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "d7e7fb17-7dee-4e69-bf3a-4fdab0e74fa8": {
+  "business": "Molly Maid of Kalamazoo / Portage",
+  "image": "images/business/molly-maid-of-kalamazoo-portage.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "70ef318a-4731-487b-a069-d614eb36bdf1": {
+  "business": "The Cleaning Authority - Kalamazoo",
+  "image": "images/business/the-cleaning-authority-kalamazoo.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "fad75f29-db9d-4544-955b-b7185c1eef19": {
+  "business": "Expert Cleaning Services",
+  "image": "images/business/expert-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5ea9c37b-bf0a-41fc-b874-73c4913ebb7d": {
+  "business": "Orchard Cleaning Services",
+  "image": "images/business/orchard-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c00b218b-80ef-45ed-9691-6d92f70164ef": {
+  "business": "Mad Robot Cleaning Company",
+  "image": "images/business/mad-robot-cleaning-company.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "774bf7c8-b6e7-445f-8251-b58ae8fb2d71": {
+  "business": "Love What I Do Cleaning",
+  "image": "images/business/love-what-i-do-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "d336868f-4c93-489c-bbd8-e7092fd54638": {
+  "business": "Scrub Club Cleaning Service",
+  "image": "images/business/scrub-club-cleaning-service.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "1431ed9f-1705-4530-85fe-3afdfd53be1d": {
+  "business": "TC Performance Cleaning",
+  "image": "images/business/tc-performance-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "32aa1029-1bde-415d-923d-508c9b36d5c2": {
+  "business": "Stella Cleaning",
+  "image": "images/business/stella-cleaning.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "2a8b5221-f0ee-4911-ab98-ee5ae208fb60": {
+  "business": "Prime Shine Services, Inc.",
+  "image": "images/business/prime-shine-services-inc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "54e7a5fc-e7b4-4eec-a611-f7684ca56f5c": {
+  "business": "Kingdom Building Cleaning Service",
+  "image": "images/business/kingdom-building-cleaning-service.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "2e8295b9-f82a-4f16-9faa-00eabbb19446": {
+  "business": "Mrs. Clean's Cleaning Services",
+  "image": "images/business/mrs-cleans-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "5bb45544-bb93-4ad1-9eb6-4b297f3ddf93": {
+  "business": "Tri City Housekeeping",
+  "image": "images/business/tri-city-housekeeping.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "c7c0e570-e695-4ffd-93d8-f8f6a6366d2c": {
+  "business": "Fresh Haven Cleaning Solutions LLC",
+  "image": "images/business/fresh-haven-cleaning-solutions-llc.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
+ },
+ "378b66e5-882f-44fc-8d0e-6090f7de63b5": {
+  "business": "Built From A SEED Cleaning Services",
+  "image": "images/business/built-from-a-seed-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Michigan (Day 78)",
+  "created": "2026-12-29"
  }
 }

@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "68d7c5b7-6c16-4403-a85c-b75136722f73",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handy Man Dan Novi Llc",
+      "category": "Handyman",
+      "phone": "(248) 270-6761",
+      "website": "http://www.handydannovi.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "48375"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b29fc2e5-0dd8-4b44-9cf8-287c1a8b64ba",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maintenance Mike Home Service",
+      "category": "Handyman",
+      "phone": "(248) 826-3813",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "48375"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "deb62967-3926-4534-a6ac-8b8a09d3d72e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Duncan Handyman & Remodeling",
+      "category": "Handyman",
+      "phone": "(248) 960-8929",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "48375"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7647f77b-65ff-433c-801b-d008565b10ac",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Act One Home Improvement",
+      "category": "Handyman",
+      "phone": "(248) 613-2497",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "48375"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "507f4760-e9ee-498d-b250-4bca4385492b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Multi Lakes Handyman Services",
+      "category": "Handyman",
+      "phone": "(248) 971-5959",
+      "website": "https://multilakeshandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "48375"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "9ce4529d-075b-4f39-b193-6d1843bfb421",
+      "business_id": "68d7c5b7-6c16-4403-a85c-b75136722f73",
+      "title": "Handy Man Dan Novi Llc \u2014 Handyman in Novi",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c57a3a66-cef8-495b-a681-941aa32a10b1",
+      "business_id": "b29fc2e5-0dd8-4b44-9cf8-287c1a8b64ba",
+      "title": "Maintenance Mike Home Service \u2014 Handyman in Novi",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3a261061-69b5-484a-a565-dbbf1e37b3af",
+      "business_id": "deb62967-3926-4534-a6ac-8b8a09d3d72e",
+      "title": "Duncan Handyman & Remodeling \u2014 Handyman in Novi",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "995bc706-5b61-4e1d-a9da-6c0e664400d7",
+      "business_id": "7647f77b-65ff-433c-801b-d008565b10ac",
+      "title": "Act One Home Improvement \u2014 Handyman in Novi",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d47bb05a-3a4d-482a-abfd-71500980269e",
+      "business_id": "507f4760-e9ee-498d-b250-4bca4385492b",
+      "title": "Multi Lakes Handyman Services \u2014 Handyman in Novi",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

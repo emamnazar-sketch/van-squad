@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "a3dca6f8-840a-4332-a172-c54877de6b80",
+      "name": "Best Auto Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 801-4191",
+      "website": "https://www.bestautomdetailing.com/",
+      "service_zips": [
+        "48211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f5f81e16-c536-4b6b-9447-5ba0faa1b221",
+      "name": "On The Go Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 305-0564",
+      "website": "https://otgdetail.com/",
+      "service_zips": [
+        "48211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e51102e1-d25b-43e0-9215-c580bb4133b7",
+      "name": "Dark Side Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 644-9274",
+      "website": "https://www.darkside-detailing.com/",
+      "service_zips": [
+        "48211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5020675e-f635-4dac-a6c8-bf51411b24f2",
+      "name": "GlossWorks Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 396-0736",
+      "website": "https://glossworksdetailing.llc/",
+      "service_zips": [
+        "48211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "d5fd224f-14d0-4dd6-913d-0971c2c1558d",
+      "business_id": "a3dca6f8-840a-4332-a172-c54877de6b80",
+      "title": "Best Auto Mobile Detailing \u2014 Mobile auto detailing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72b55dc4-d7a2-4c57-b2c5-27fee8cbf0e1",
+      "business_id": "f5f81e16-c536-4b6b-9447-5ba0faa1b221",
+      "title": "On The Go Detailing \u2014 Mobile auto detailing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3df4d64a-d0ec-4bd7-bc35-8e8d00a50d40",
+      "business_id": "e51102e1-d25b-43e0-9215-c580bb4133b7",
+      "title": "Dark Side Detailing \u2014 Mobile auto detailing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2c596105-00fd-44f0-b8f7-a4035f14bc91",
+      "business_id": "5020675e-f635-4dac-a6c8-bf51411b24f2",
+      "title": "GlossWorks Detailing \u2014 Mobile auto detailing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

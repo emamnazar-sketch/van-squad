@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "2c9f3a2a-ed1f-4429-b003-30553f01215f",
+      "name": "Nikki's Cleaning Services LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(214) 264-4596",
+      "website": "https://www.nikkiscleaningservicesllc.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "dd2c8850-4361-40d5-a64d-822a09023ac4",
+      "name": "A Clean House by Suzann LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 277-1123",
+      "website": "https://www.acleanhousebysuzann.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "1761f550-7690-472b-90ca-eba1565797c0",
+      "name": "Hustle & Bussell Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 270-3056",
+      "website": "https://hustlenbussellcleaningservices.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9c38fce0-2df2-46f7-8a64-4bc22c611896",
+      "name": "BnB Home Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 356-7220",
+      "website": "https://www.bnbdetroit.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4ec3cb07-5a66-4238-b182-2d6285e970c6",
+      "name": "Kenya Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 455-7498",
+      "website": "https://www.kenyacleaningservices.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "cfee1476-5774-4fbb-a760-1c9157122576",
+      "name": "Michigan Cleaning Experts",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 217-6767",
+      "website": "http://michigancleaningexperts.com/",
+      "service_zips": [
+        "48214"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "6802575c-6cb9-4416-81b0-762c4876fc33",
+      "business_id": "2c9f3a2a-ed1f-4429-b003-30553f01215f",
+      "title": "Nikki's Cleaning Services LLC — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7183abc8-6ab1-4c34-bbf9-f6374e197569",
+      "business_id": "dd2c8850-4361-40d5-a64d-822a09023ac4",
+      "title": "A Clean House by Suzann LLC — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7575ef44-e4ea-426e-a4ea-262a0293c60e",
+      "business_id": "1761f550-7690-472b-90ca-eba1565797c0",
+      "title": "Hustle & Bussell Cleaning Services — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1a73556e-1af8-4569-be9a-4d9c810fc510",
+      "business_id": "9c38fce0-2df2-46f7-8a64-4bc22c611896",
+      "title": "BnB Home Cleaning — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "96a67545-17d5-44c7-b569-35f251b04b0d",
+      "business_id": "4ec3cb07-5a66-4238-b182-2d6285e970c6",
+      "title": "Kenya Cleaning Services — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "72c31ead-62b5-4f28-abd9-67ce04ef14dd",
+      "business_id": "cfee1476-5774-4fbb-a760-1c9157122576",
+      "title": "Michigan Cleaning Experts — House cleaning in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

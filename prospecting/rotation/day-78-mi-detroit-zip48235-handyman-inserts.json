@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "fdeadb1c-9b9f-4446-9cd2-91522c70ce8f",
+      "name": "Ecosavvy Handyman LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 918-5579",
+      "website": "https://ecosavvyhandymanllc.com/",
+      "service_zips": [
+        "48235"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "547fc1da-e725-4114-b237-42fea4ab65e9",
+      "name": "Marc of All Trades",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 252-9161",
+      "website": "https://www.handymanmarc.us/",
+      "service_zips": [
+        "48235"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c0593853-47c0-4c94-b9c9-531f92f1de56",
+      "name": "Apex Maintenance Group",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 394-9157",
+      "website": "https://www.apexmaintenance.us/",
+      "service_zips": [
+        "48235"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "aceb2284-241e-457a-9e95-414fd6e8899c",
+      "name": "Metro Exterior Superior LLC",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 783-6162",
+      "website": "https://exteriorsuperior.com/",
+      "service_zips": [
+        "48235"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "abd84f7d-889d-450e-987d-2b91fd668954",
+      "name": "Wrench & Hammer Home Repairs",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 645-1500",
+      "website": "http://wnhrp.com/",
+      "service_zips": [
+        "48235"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "39857722-f5d9-430e-8995-951fa04a4dd7",
+      "business_id": "fdeadb1c-9b9f-4446-9cd2-91522c70ce8f",
+      "title": "Ecosavvy Handyman LLC \u2014 Handyman in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ee032596-4b0c-4f43-b73b-b5866924d050",
+      "business_id": "547fc1da-e725-4114-b237-42fea4ab65e9",
+      "title": "Marc of All Trades \u2014 Handyman in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c58aa2a4-c4af-488d-88d5-1f8f93bf710e",
+      "business_id": "c0593853-47c0-4c94-b9c9-531f92f1de56",
+      "title": "Apex Maintenance Group \u2014 Handyman in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e7f9146c-13a7-47e4-9c24-dae91612a438",
+      "business_id": "aceb2284-241e-457a-9e95-414fd6e8899c",
+      "title": "Metro Exterior Superior LLC \u2014 Handyman in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a26fd9ca-64ad-4666-9733-6ea20fd984f7",
+      "business_id": "abd84f7d-889d-450e-987d-2b91fd668954",
+      "title": "Wrench & Hammer Home Repairs \u2014 Handyman in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

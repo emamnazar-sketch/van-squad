@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "f8137dab-c089-4bf7-a2d2-8d2975de6226",
+      "name": "ForEverClean Services",
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 279-8002",
+      "website": "https://forevercleanservcies.netlify.app/",
+      "service_zips": [
+        "48227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "563ee330-9a37-4147-87e1-f3156d79e5be",
+      "name": "Macomb Power Washing Solutions",
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 284-3810",
+      "website": "https://www.macombpowerwashing.com/commercial/detroit/",
+      "service_zips": [
+        "48227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e5c58aad-4962-4bb7-9fa0-3b8e9e3c2b95",
+      "name": "Detroit Power Washing",
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(313) 454-4085",
+      "website": "https://www.detroitpowerwashing.com",
+      "service_zips": [
+        "48227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "f658d30a-01fa-40e4-a462-19cc2d552cae",
+      "name": "Wash'Em'Up Pressure Washing",
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 508-5708",
+      "website": "https://washemuppressurewashing.com/",
+      "service_zips": [
+        "48227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4293bcf2-e7f5-4cd4-abab-b5baad30c1e5",
+      "name": "Mobile Pressure Wash",
+      "category": "Pressure washing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 961-0800",
+      "website": "https://www.ptpowerwashing.com/",
+      "service_zips": [
+        "48227"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "fda402f7-6450-47ac-82b8-302a97eb2b0e",
+      "business_id": "f8137dab-c089-4bf7-a2d2-8d2975de6226",
+      "title": "ForEverClean Services \u2014 Pressure washing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b040b49d-954f-44fb-aba9-7d96390fbd2c",
+      "business_id": "563ee330-9a37-4147-87e1-f3156d79e5be",
+      "title": "Macomb Power Washing Solutions \u2014 Pressure washing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "81962b40-78b7-42aa-b354-4a1815ae248f",
+      "business_id": "e5c58aad-4962-4bb7-9fa0-3b8e9e3c2b95",
+      "title": "Detroit Power Washing \u2014 Pressure washing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "33d84900-d8c6-4b43-ab90-1d3b763e8203",
+      "business_id": "f658d30a-01fa-40e4-a462-19cc2d552cae",
+      "title": "Wash'Em'Up Pressure Washing \u2014 Pressure washing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0d4fab81-31dc-47c9-9d5f-2042bd92172e",
+      "business_id": "4293bcf2-e7f5-4cd4-abab-b5baad30c1e5",
+      "title": "Mobile Pressure Wash \u2014 Pressure washing in Detroit",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

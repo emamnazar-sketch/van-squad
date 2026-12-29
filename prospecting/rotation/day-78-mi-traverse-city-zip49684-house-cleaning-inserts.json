@@ -1,0 +1,174 @@
+{
+ "businesses": [
+  {
+   "id": "5ea9c37b-bf0a-41fc-b874-73c4913ebb7d",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Orchard Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(231) 943-1489",
+   "website": "https://orchardcleaningservices.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "c00b218b-80ef-45ed-9691-6d92f70164ef",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Mad Robot Cleaning Company",
+   "category": "House cleaning",
+   "phone": "(231) 888-3085",
+   "website": "https://mad-robot.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "774bf7c8-b6e7-445f-8251-b58ae8fb2d71",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Love What I Do Cleaning",
+   "category": "House cleaning",
+   "phone": "(231) 632-6407",
+   "website": "https://www.lovewhatidocleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "d336868f-4c93-489c-bbd8-e7092fd54638",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Scrub Club Cleaning Service",
+   "category": "House cleaning",
+   "phone": "(231) 486-5427",
+   "website": "http://www.scrubclubcleaningservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "1431ed9f-1705-4530-85fe-3afdfd53be1d",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "TC Performance Cleaning",
+   "category": "House cleaning",
+   "phone": "(231) 944-0905",
+   "website": "https://www.tcpclean.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "32aa1029-1bde-415d-923d-508c9b36d5c2",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Stella Cleaning",
+   "category": "House cleaning",
+   "phone": "(231) 392-4229",
+   "website": "http://stellacleaning.net/homepage",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "49684"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "6a2bf8dc-5d7d-4efc-acbe-6f8cc9658ebd",
+   "business_id": "5ea9c37b-bf0a-41fc-b874-73c4913ebb7d",
+   "title": "Orchard Cleaning Services \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "de6a747f-2a2d-4e44-8511-a98f8b6f12e4",
+   "business_id": "c00b218b-80ef-45ed-9691-6d92f70164ef",
+   "title": "Mad Robot Cleaning Company \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "60b2ff06-58ca-4cdd-be74-748ed36e073f",
+   "business_id": "774bf7c8-b6e7-445f-8251-b58ae8fb2d71",
+   "title": "Love What I Do Cleaning \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "32060da4-a7a7-46b2-a5ac-5c7a5ae49acf",
+   "business_id": "d336868f-4c93-489c-bbd8-e7092fd54638",
+   "title": "Scrub Club Cleaning Service \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "cb6686f8-c134-4687-9473-fe06a20eebee",
+   "business_id": "1431ed9f-1705-4530-85fe-3afdfd53be1d",
+   "title": "TC Performance Cleaning \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "9e8051a2-7db2-496b-adb2-b785b43d91ce",
+   "business_id": "32aa1029-1bde-415d-923d-508c9b36d5c2",
+   "title": "Stella Cleaning \u2014 House cleaning in Traverse City",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

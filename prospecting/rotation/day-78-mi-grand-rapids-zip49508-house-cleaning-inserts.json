@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "27ad444e-9ba5-4cb0-bdc5-13b9c387dc58",
+      "name": "Tessa Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 304-2988",
+      "website": "https://tessacleaning.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "2fd6b4b8-194f-4674-80c2-d3249921d171",
+      "name": "At Home Cleaning Co.",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 676-7340",
+      "website": "https://athomeclean.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c18ae369-74d3-4ef8-80ed-1a836db0de45",
+      "name": "Cerva Cleaning Services LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 272-2635",
+      "website": "http://www.cervacleaningservices.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "621ce81a-0a9f-44a4-8e9e-5d70883aa60b",
+      "name": "Purpose Driven Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 862-8180",
+      "website": "https://purpose-driven-cleaning.ueniweb.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5879db12-2308-4d6c-aea8-204c8cd99dde",
+      "name": "Affordable Cleaning Plus",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 278-2119",
+      "website": "https://affordablecleaningplusllc.godaddysites.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "18b94ac7-e579-4233-94c9-553d49d0172f",
+      "name": "Spick and Span LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 970-0784",
+      "website": "http://spickanspan.com/",
+      "service_zips": [
+        "49508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "c29c456e-b1aa-4f8a-9761-fdf10f38bf8b",
+      "business_id": "27ad444e-9ba5-4cb0-bdc5-13b9c387dc58",
+      "title": "Tessa Cleaning Services \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a1ffc1df-69cb-499a-af31-aadeb569b26a",
+      "business_id": "2fd6b4b8-194f-4674-80c2-d3249921d171",
+      "title": "At Home Cleaning Co. \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1a3cbafa-1a01-4d00-8db7-5bab9d1249ab",
+      "business_id": "c18ae369-74d3-4ef8-80ed-1a836db0de45",
+      "title": "Cerva Cleaning Services LLC \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "54682464-cb12-4e68-870f-36384519e595",
+      "business_id": "621ce81a-0a9f-44a4-8e9e-5d70883aa60b",
+      "title": "Purpose Driven Cleaning \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c372fd65-0063-46fa-a35e-95928b9c77e6",
+      "business_id": "5879db12-2308-4d6c-aea8-204c8cd99dde",
+      "title": "Affordable Cleaning Plus \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5cfc49fe-7a89-42f3-8b4a-8cca6528deb0",
+      "business_id": "18b94ac7-e579-4233-94c9-553d49d0172f",
+      "title": "Spick and Span LLC \u2014 House cleaning in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

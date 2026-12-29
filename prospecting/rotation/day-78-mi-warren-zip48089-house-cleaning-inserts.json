@@ -1,0 +1,202 @@
+{
+  "businesses": [
+    {
+      "id": "721bebd0-8878-4271-89c4-0d0212b69de9",
+      "name": "Broom Hilda's Cleaning Service",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(248) 547-4525",
+      "website": "https://broomhildascleaning.net/warren",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "61d23a45-f535-4da8-996d-7e6e6a0663ed",
+      "name": "Maid Brigade of Oakland and Macomb Counties",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 286-6074",
+      "website": "https://oakland-macomb-county.maidbrigade.com/",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4c47f058-bcbc-4322-a3d3-2ef866cad92c",
+      "name": "D.O.L.L.S. Cleaning",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 981-0814",
+      "website": "https://dollscleaning.com/recurring-cleaning-services-in-macomb-county-mi/",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "a44cbf3c-f867-4223-8ffa-831766bec5b6",
+      "name": "Two Maids of Clinton Township",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 759-6990",
+      "website": "http://twomaidscleaning.com/clinton-township",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d9fdc5cb-44b5-47a6-b015-fde7ff5007a9",
+      "name": "Clean Sweep Services LLC",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 500-5255",
+      "website": "https://bestcleansweep.com/services/residential-cleaning/",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "b6124eac-6d3e-4173-ab87-54563a92fd59",
+      "name": "Molly Maid of Macomb",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 412-7207",
+      "website": "",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "c4c82b7a-d9b6-439e-98cb-7f1a0b985560",
+      "name": "Final Touch Housekeeping",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(586) 792-1441",
+      "website": "http://finaltouchhousekeepinginc.com/",
+      "service_zips": [
+        "48089"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "9ac2daa8-c343-43a2-89ca-7d8fa5c0d090",
+      "business_id": "721bebd0-8878-4271-89c4-0d0212b69de9",
+      "title": "Broom Hilda's Cleaning Service \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "304b98a3-4bf0-4af5-a208-024aff1ae517",
+      "business_id": "61d23a45-f535-4da8-996d-7e6e6a0663ed",
+      "title": "Maid Brigade of Oakland and Macomb Counties \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e05c6557-0265-46a1-af35-23e9fc9af106",
+      "business_id": "4c47f058-bcbc-4322-a3d3-2ef866cad92c",
+      "title": "D.O.L.L.S. Cleaning \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6c90d09a-c6e6-4c61-ac41-33d0a884c34f",
+      "business_id": "a44cbf3c-f867-4223-8ffa-831766bec5b6",
+      "title": "Two Maids of Clinton Township \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2de598f5-a47d-47fd-86e3-aeb7487036bd",
+      "business_id": "d9fdc5cb-44b5-47a6-b015-fde7ff5007a9",
+      "title": "Clean Sweep Services LLC \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "be36027e-d003-4a50-893f-d08b2fada93e",
+      "business_id": "b6124eac-6d3e-4173-ab87-54563a92fd59",
+      "title": "Molly Maid of Macomb \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "82f72143-48c6-4ea1-a74d-4858fd1cc3fc",
+      "business_id": "c4c82b7a-d9b6-439e-98cb-7f1a0b985560",
+      "title": "Final Touch Housekeeping \u2014 House cleaning in Warren",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

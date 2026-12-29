@@ -1,0 +1,34 @@
+{
+  "businesses": [
+    {
+      "id": "005bfc87-9d3a-4757-a49f-4479c2694ef0",
+      "name": "Precious Furs Mobile Pet Spa",
+      "category": "Mobile pet grooming",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 262-6262",
+      "website": "https://www.preciousfursmobilepetspa.com",
+      "service_zips": [
+        "48154"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "f1b3c919-6152-41ca-96f4-e18e91cc672f",
+      "business_id": "005bfc87-9d3a-4757-a49f-4479c2694ef0",
+      "title": "Precious Furs Mobile Pet Spa \u2014 Mobile pet grooming in Livonia",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

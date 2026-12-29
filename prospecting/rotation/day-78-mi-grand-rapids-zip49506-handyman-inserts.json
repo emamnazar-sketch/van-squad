@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "8435b496-f576-481b-b8ad-c4a18995e461",
+      "name": "Trusted Hands Services",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 558-2504",
+      "website": "https://trustedhandsmi.com/",
+      "service_zips": [
+        "49506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "20509839-d7c9-408e-a51b-c9c5ebb4e27a",
+      "name": "Titan Home & Exterior Services",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 419-0797",
+      "website": "https://www.titan-home-services.com/",
+      "service_zips": [
+        "49506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5b065612-aeda-4cc1-8988-d3afbadd07e3",
+      "name": "Fulton Homes Service Crew",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 333-0063",
+      "website": "https://fulton-homes.com/handyman-services/",
+      "service_zips": [
+        "49506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "5e86798b-790f-4cb1-a14c-2e1e407fc373",
+      "name": "Buckland Property & Repair",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 295-8679",
+      "website": "https://www.repairbuck.com",
+      "service_zips": [
+        "49506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "e0dcbf17-bd00-4cda-aef8-e344d06e16fa",
+      "name": "Shap 616",
+      "category": "Handyman",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(616) 780-8631",
+      "website": "https://shap-616.com/",
+      "service_zips": [
+        "49506"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "55640830-6987-4db0-a07c-37c4f4a59648",
+      "business_id": "8435b496-f576-481b-b8ad-c4a18995e461",
+      "title": "Trusted Hands Services \u2014 Handyman in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ab56fec0-2200-44b0-b567-41b6c92a00c3",
+      "business_id": "20509839-d7c9-408e-a51b-c9c5ebb4e27a",
+      "title": "Titan Home & Exterior Services \u2014 Handyman in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94f691ff-329d-423f-a8d0-071baa52436b",
+      "business_id": "5b065612-aeda-4cc1-8988-d3afbadd07e3",
+      "title": "Fulton Homes Service Crew \u2014 Handyman in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "95ad8946-a267-4389-b8a2-45c52814bd53",
+      "business_id": "5e86798b-790f-4cb1-a14c-2e1e407fc373",
+      "title": "Buckland Property & Repair \u2014 Handyman in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "27e10963-26f4-4347-b1a6-f66f3553dbd9",
+      "business_id": "e0dcbf17-bd00-4cda-aef8-e344d06e16fa",
+      "title": "Shap 616 \u2014 Handyman in Grand Rapids",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

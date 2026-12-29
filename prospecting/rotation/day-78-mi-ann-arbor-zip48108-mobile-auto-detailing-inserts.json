@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "e9ed3222-83c9-4214-bee9-ae1e674d407a",
+      "name": "Without A Mark Mobile Detailing & Cleaning Services LLC.",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 837-5820",
+      "website": "http://withoutamarkmobiledetailing.com/",
+      "service_zips": [
+        "48108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "4725829d-12d4-4d68-934f-bfbc4b2172d9",
+      "name": "Krazy Car Detailing Mobile LLC",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 210-5577",
+      "website": "http://krazycardetailing.com/",
+      "service_zips": [
+        "48108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "feadd6f7-afe7-4f6c-bdf7-82ae7ece634e",
+      "name": "Mo's Auto Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 726-4307",
+      "website": "https://www.mosautodetailing.com",
+      "service_zips": [
+        "48108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d7b47578-b50c-4080-bbd0-6ed452631588",
+      "name": "Z's Auto Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(810) 964-2639",
+      "website": "http://zsautodetailing.com/",
+      "service_zips": [
+        "48108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "628f7eba-03cc-4294-83b0-87903fe4f0b2",
+      "name": "Bob's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(734) 275-5246",
+      "website": "https://bobsmobiledetailing.com/car-detailing-howell-mi/",
+      "service_zips": [
+        "48108"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "ad303371-160d-41bc-80e9-f06553794016",
+      "business_id": "e9ed3222-83c9-4214-bee9-ae1e674d407a",
+      "title": "Without A Mark Mobile Detailing & Cleaning Services LLC. \u2014 Mobile auto detailing in Ann Arbor",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "caca28c6-4e52-43d7-89fc-3f616695ec1c",
+      "business_id": "4725829d-12d4-4d68-934f-bfbc4b2172d9",
+      "title": "Krazy Car Detailing Mobile LLC \u2014 Mobile auto detailing in Ann Arbor",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0000333d-e3b0-4b52-935d-a32d7fb9cc17",
+      "business_id": "feadd6f7-afe7-4f6c-bdf7-82ae7ece634e",
+      "title": "Mo's Auto Detailing \u2014 Mobile auto detailing in Ann Arbor",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "60b10c71-87af-4bfc-92ba-7d3714911edd",
+      "business_id": "d7b47578-b50c-4080-bbd0-6ed452631588",
+      "title": "Z's Auto Detailing \u2014 Mobile auto detailing in Ann Arbor",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dc25d380-6406-45d1-8f71-2e560a2c3309",
+      "business_id": "628f7eba-03cc-4294-83b0-87903fe4f0b2",
+      "title": "Bob's Mobile Detailing \u2014 Mobile auto detailing in Ann Arbor",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

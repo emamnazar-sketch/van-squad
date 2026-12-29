@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "dabb1ddd-391d-4f6a-a9de-9f38c0119db9",
+      "name": "Xpress Maids",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(269) 244-3424",
+      "website": "http://www.xpressmaids.com/",
+      "service_zips": [
+        "49001"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "145ea81a-75e8-48ff-9310-f9d7979b1745",
+      "name": "Premier Cleaning Specialists",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(269) 364-1192",
+      "website": "https://premiercleaningspecialists.com",
+      "service_zips": [
+        "49001"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "d7e7fb17-7dee-4e69-bf3a-4fdab0e74fa8",
+      "name": "Molly Maid of Kalamazoo / Portage",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(269) 464-4425",
+      "website": "https://www.mollymaid.com/locations/kalamazoo-portage/?cid=LSTL_MLY000192",
+      "service_zips": [
+        "49001"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "70ef318a-4731-487b-a069-d614eb36bdf1",
+      "name": "The Cleaning Authority - Kalamazoo",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(269) 924-0015",
+      "website": "https://www.thecleaningauthority.com/kalamazoo/our-cleaning-services/house-cleaning/",
+      "service_zips": [
+        "49001"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "fad75f29-db9d-4544-955b-b7185c1eef19",
+      "name": "Expert Cleaning Services",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(269) 349-1414",
+      "website": "https://www.calltheexperts.com/",
+      "service_zips": [
+        "49001"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "7775c4e4-ff40-49a2-aa11-c943fc55d0e5",
+      "business_id": "dabb1ddd-391d-4f6a-a9de-9f38c0119db9",
+      "title": "Xpress Maids \u2014 House cleaning in Kalamazoo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2f3e05fc-241d-4223-8718-c835a1527f14",
+      "business_id": "145ea81a-75e8-48ff-9310-f9d7979b1745",
+      "title": "Premier Cleaning Specialists \u2014 House cleaning in Kalamazoo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a79d53d9-0fde-48f8-a041-e7f3844845eb",
+      "business_id": "d7e7fb17-7dee-4e69-bf3a-4fdab0e74fa8",
+      "title": "Molly Maid of Kalamazoo / Portage \u2014 House cleaning in Kalamazoo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8551f795-7ea3-4131-85f0-3a3694d8d0bc",
+      "business_id": "70ef318a-4731-487b-a069-d614eb36bdf1",
+      "title": "The Cleaning Authority - Kalamazoo \u2014 House cleaning in Kalamazoo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "62e758dd-5742-46b4-b362-22a9f36623ca",
+      "business_id": "fad75f29-db9d-4544-955b-b7185c1eef19",
+      "title": "Expert Cleaning Services \u2014 House cleaning in Kalamazoo",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

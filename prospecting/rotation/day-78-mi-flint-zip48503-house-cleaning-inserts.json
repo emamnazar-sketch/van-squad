@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "269b1d62-cc5e-4780-952e-17ef7f76b3e5",
+      "name": "Pichey's Clean Rite",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(810) 235-7988",
+      "website": "https://www.picheyscleanrite.com/",
+      "service_zips": [
+        "48503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "9ba7eb62-2b66-4e87-8213-2426071a9b94",
+      "name": "Molly Maid of Flint, Grand Blanc and Fenton",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(810) 370-7676",
+      "website": "https://www.mollymaid.com/flint/",
+      "service_zips": [
+        "48503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    },
+    {
+      "id": "60f80696-be28-400a-90d5-61857be8bf6d",
+      "name": "Merry Maids of Genesee and North Oakland County",
+      "category": "House cleaning",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "phone": "(810) 696-8327",
+      "website": "https://merrymaids.com/home-cleaners-davison-mi",
+      "service_zips": [
+        "48503"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "logo_url": "",
+      "travel_fee": 0,
+      "travel_radius_miles": 25
+    }
+  ],
+  "listings": [
+    {
+      "id": "13c988fc-0da4-4514-b885-a936d9b14e39",
+      "business_id": "269b1d62-cc5e-4780-952e-17ef7f76b3e5",
+      "title": "Pichey's Clean Rite \u2014 House cleaning in Flint",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8a86259c-4c4a-40b7-a8ef-66d4c42e44bb",
+      "business_id": "9ba7eb62-2b66-4e87-8213-2426071a9b94",
+      "title": "Molly Maid of Flint, Grand Blanc and Fenton \u2014 House cleaning in Flint",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f5519948-9f0a-4e70-aa34-3e5363e96e0a",
+      "business_id": "60f80696-be28-400a-90d5-61857be8bf6d",
+      "title": "Merry Maids of Genesee and North Oakland County \u2014 House cleaning in Flint",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
