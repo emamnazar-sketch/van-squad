@@ -38428,5 +38428,587 @@
   "image": "images/business/built-from-a-seed-cleaning-services.jpg",
   "scene": "House cleaning working scene in Michigan (Day 78)",
   "created": "2026-12-29"
+ },
+ "957e96cf-e6d3-4408-b409-10c1a8788f74": {
+  "business": "Verdure Cleaning LLC",
+  "image": "images/business/verdure-cleaning-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "088b121b-cfda-44a5-b2db-d6f6e951c1b7": {
+  "business": "Indy Cleans",
+  "image": "images/business/indy-cleans.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ba86c7eb-42d7-4991-ba7d-80d5af8d27c7": {
+  "business": "Right The 1st Time",
+  "image": "images/business/right-the-1st-time.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "8227dd9e-63cb-45fc-9cfc-1a6808dba26e": {
+  "business": "Sunshine Clean Indy",
+  "image": "images/business/sunshine-clean-indy.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "5d828910-8e5c-4cf9-8e5a-eee638e518ad": {
+  "business": "Capital Clean Detailing",
+  "image": "images/business/capital-clean-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "58556ff5-b9a0-425e-93a5-d514e9227850": {
+  "business": "BYO Auto Detailing",
+  "image": "images/business/byo-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "de8cbae7-0622-4adb-a9a7-4f9cc9c17986": {
+  "business": "S.O.A.P. Mobile Detailing LLC",
+  "image": "images/business/soap-mobile-detailing-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "49934c44-a93d-4453-abca-7d8b08e659c2": {
+  "business": "Dirty Detailing, LLC",
+  "image": "images/business/dirty-detailing-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "b9242b71-5d88-4636-b78e-1ce0d224441b": {
+  "business": "D2 Auto Detailing",
+  "image": "images/business/d2-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "4227297a-3d23-452d-82a0-0b2c0e855097": {
+  "business": "Drift & Detail LLC",
+  "image": "images/business/drift-and-detail-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ac8fc2c4-c94b-44c4-be1b-9bb79b396171": {
+  "business": "Trusty Toolbox Handyman Services",
+  "image": "images/business/trusty-toolbox-handyman-services.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "630e765a-6377-4358-9704-fd511f476141": {
+  "business": "R&R's Handyman Services",
+  "image": "images/business/r-and-rs-handyman-services.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "768ad186-7b81-4641-b7bb-d220d75b0714": {
+  "business": "Noble Home Professionals",
+  "image": "images/business/noble-home-professionals.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "edd61c1e-93c5-4df4-aff5-5a64ab8d33c1": {
+  "business": "Browning Craftsman Services",
+  "image": "images/business/browning-craftsman-services.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "a6e8bc22-9e22-49da-92a2-7e72c94450be": {
+  "business": "Ace Handyman Services North Indianapolis",
+  "image": "images/business/ace-handyman-services-north-indianapolis.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "10fee324-cc76-472b-973e-0b2d10f6de53": {
+  "business": "Strong Hands Services, LLC",
+  "image": "images/business/strong-hands-services-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "dea50c6f-8f9e-4ae3-8bff-5d09960203db": {
+  "business": "SudsPro Pressure Washing LLC",
+  "image": "images/business/sudspro-pressure-washing-llc.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "cff41e79-de13-4163-9b5d-a758107f5b4c": {
+  "business": "Byrne Powerwashing",
+  "image": "images/business/byrne-powerwashing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "de18bf17-d516-4d73-8092-1f9ca92a086d": {
+  "business": "Premium Prowash",
+  "image": "images/business/premium-prowash.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "3751bba0-df80-48eb-990d-26d76a96ac59": {
+  "business": "Walden Window & Pressure Washing",
+  "image": "images/business/walden-window-and-pressure-washing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "f5d9e0c0-01fb-4c31-b992-56e72fba4298": {
+  "business": "White's Painting and Power Washing",
+  "image": "images/business/whites-painting-and-power-washing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ad09379b-25a3-427d-b5ee-b8ab60eb2a60": {
+  "business": "Squeegee Squad of Indianapolis",
+  "image": "images/business/squeegee-squad-of-indianapolis.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "7fc415e7-05ea-4f0d-bed8-387cc9a1b8b9": {
+  "business": "Midwest Pressure Washing Services",
+  "image": "images/business/midwest-pressure-washing-services.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "e24189b6-d737-4eb0-ad2a-3332f28a05d7": {
+  "business": "Bark & Mane of Greenwood and Avon",
+  "image": "images/business/bark-and-mane-of-greenwood-and-avon.jpg",
+  "scene": "Mobile pet grooming working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "6b28ae73-2313-4cc9-a159-8eedc2cae59e": {
+  "business": "Zoomin Groomin - Franklin Township",
+  "image": "images/business/zoomin-groomin-franklin-township.jpg",
+  "scene": "Mobile pet grooming working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "15189eeb-4956-445c-8c7b-41f38a1044f5": {
+  "business": "Sarah's Doggie Spaw LLC",
+  "image": "images/business/sarahs-doggie-spaw-llc.jpg",
+  "scene": "Mobile pet grooming working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "437d0daf-8b74-49e9-ba24-7545927f0171": {
+  "business": "Gabby's Glamour Pets Mobile Grooming LLC",
+  "image": "images/business/gabbys-glamour-pets-mobile-grooming-llc.jpg",
+  "scene": "Mobile pet grooming working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "e74517dc-f110-43c8-bb35-3e989e668c3d": {
+  "business": "Groom-N-Go",
+  "image": "images/business/groom-n-go.jpg",
+  "scene": "Mobile pet grooming working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "45c46418-47cf-435f-ae06-41c4340a2841": {
+  "business": "New Shine Auto Spa",
+  "image": "images/business/new-shine-auto-spa.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ef265f95-8973-4cfb-9e7f-59fd55e72672": {
+  "business": "Ramirez Mobile Detail",
+  "image": "images/business/ramirez-mobile-detail.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "80303702-fead-42ea-81ab-abfe030f85e0": {
+  "business": "Cruz's Mobile Detailing",
+  "image": "images/business/cruzs-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "4b8392fc-777c-46ad-a883-9f0b751dda7a": {
+  "business": "Rolink Haus Mobile Detailing",
+  "image": "images/business/rolink-haus-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1c7668ca-c760-48e8-8f0e-35a7d6cb6c0f": {
+  "business": "Hendrix Mobile Detailing",
+  "image": "images/business/hendrix-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "11342974-478d-4f1f-a237-2f39fba78b87": {
+  "business": "As You Wish Cleaning",
+  "image": "images/business/as-you-wish-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "2cfebd58-bbde-4e74-afde-1767ec0f557d": {
+  "business": "Plan B Cleaning",
+  "image": "images/business/plan-b-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "edd7a345-0f3c-4583-95bb-b1a78ff592ef": {
+  "business": "A-1 Quality Cleaning Service",
+  "image": "images/business/a-1-quality-cleaning-service.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "0fc3ad97-7b9b-4286-9a73-9bae4308527d": {
+  "business": "The Cleaning Authority - Fishers",
+  "image": "images/business/the-cleaning-authority-fishers.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "fc04c290-86c9-4989-9c54-ecde991961cd": {
+  "business": "Molly Maid of Carmel, Fishers and Geist",
+  "image": "images/business/molly-maid-of-carmel-fishers-and-geist.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "c38005eb-d043-4dc8-8c69-7397bccf0f0f": {
+  "business": "CleanUp Services Pro",
+  "image": "images/business/cleanup-services-pro.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "444077c0-d250-4d07-afba-df7fc01c1a69": {
+  "business": "The Maids in Hamilton County",
+  "image": "images/business/the-maids-in-hamilton-county.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "34860a53-4a25-497d-a521-37c8ab8f19f2": {
+  "business": "Handy Custom Care LLC",
+  "image": "images/business/handy-custom-care-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "0f59505d-b20c-47af-aa37-afa07edb9e35": {
+  "business": "AmeriServe LLC",
+  "image": "images/business/ameriserve-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1105123c-2dcf-44ca-a1bf-46e3d0f965bd": {
+  "business": "HandyPros",
+  "image": "images/business/handypros.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "607d3804-087d-4e1d-8ced-f5f47cc398ac": {
+  "business": "Matt's Handyman Service",
+  "image": "images/business/matts-handyman-service.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "9f307d59-91f9-4cf4-b7d0-8632e62d9f3a": {
+  "business": "Gregg's Handyman Service",
+  "image": "images/business/greggs-handyman-service.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "72a7bd32-8ab7-49b0-9a73-84f30b146fbf": {
+  "business": "Noble Home Improvement",
+  "image": "images/business/noble-home-improvement.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "06126cb1-f49f-44e0-b8ff-7d20cbeedd46": {
+  "business": "Nice! Detailing Co.",
+  "image": "images/business/nice-detailing-co.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "c92624c9-0e7b-4160-b572-bba870a67cd8": {
+  "business": "R J Detailing LLC",
+  "image": "images/business/r-j-detailing-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "dd542779-fe9b-48b8-b610-0ba34ef75b72": {
+  "business": "Edis Auto Detailing",
+  "image": "images/business/edis-auto-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "4b875996-54ab-48d1-ac63-60027ebb6a4d": {
+  "business": "No-H2O Indianapolis",
+  "image": "images/business/no-h2o-indianapolis.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "3636c464-62a2-4870-80d5-1db87cef424d": {
+  "business": "Apex Mobile Detailing LLC",
+  "image": "images/business/apex-mobile-detailing-llc.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1111fd87-bd7b-4fe1-b307-984534275d90": {
+  "business": "Happy Cleaning",
+  "image": "images/business/happy-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "be958286-d4c5-422b-90ea-032138e4bda4": {
+  "business": "All Season Cleaning",
+  "image": "images/business/all-season-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "7e5d26e7-a44b-4a36-b338-109e7b473d02": {
+  "business": "Fort Wayne Commercial Cleaning",
+  "image": "images/business/fort-wayne-commercial-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "703de2db-5fc1-41af-8711-52a1044704b6": {
+  "business": "Klean Freaks Cleaning LLC",
+  "image": "images/business/klean-freaks-cleaning-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "0dd67338-e9b0-4638-8880-18ba02b0408c": {
+  "business": "BINWILD",
+  "image": "images/business/binwild.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "2339cffe-e3cf-439d-b61a-bd6be4d43257": {
+  "business": "Neal Powerwashing",
+  "image": "images/business/neal-powerwashing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ee999542-54c6-4936-a28b-9434a3935cd2": {
+  "business": "Brave View",
+  "image": "images/business/brave-view.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "a87eb535-f94a-4d4e-bcf4-5456218028c8": {
+  "business": "Lux Lavare",
+  "image": "images/business/lux-lavare.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ba100b4c-d4cf-4c0f-8483-a239e53ced88": {
+  "business": "Hook and Ladder",
+  "image": "images/business/hook-and-ladder.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "993e4fac-f82f-465a-9675-c4c8f0a218c3": {
+  "business": "Elite Softwash Pressure Washing",
+  "image": "images/business/elite-softwash-pressure-washing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "41264e5c-bf55-4813-a44a-487f65f54b50": {
+  "business": "Flawless Glass Cleaning & Pressure Washing",
+  "image": "images/business/flawless-glass-cleaning-and-pressure-washing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "01305ec5-07b2-4bff-9378-98c493d665bc": {
+  "business": "Sleek Siding Pressure Washing",
+  "image": "images/business/sleek-siding-pressure-washing.jpg",
+  "scene": "Pressure washing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1f992b97-0ab2-40d1-8177-a16af5a010c9": {
+  "business": "Carr's Cars Mobile Wash and Ceramic Coating",
+  "image": "images/business/carrs-cars-mobile-wash-and-ceramic-coating.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "d2895e89-3866-4aaf-95fa-964dd8e73aba": {
+  "business": "Crystal Clear Mobile Detailing",
+  "image": "images/business/crystal-clear-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "052fec23-fc8b-4194-b4ad-7f4e81a9a946": {
+  "business": "Cole's Mobile Detailing",
+  "image": "images/business/coles-mobile-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "67ac80e7-9570-467f-beaa-915b50418b4c": {
+  "business": "TNT Auto Care",
+  "image": "images/business/tnt-auto-care.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "bb1ef2e6-c753-4491-9616-c6376a4f22a5": {
+  "business": "2 Way Detailing",
+  "image": "images/business/2-way-detailing.jpg",
+  "scene": "Mobile auto detailing working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "fc171630-9007-44a4-804d-56d491a65d02": {
+  "business": "Tony's Custom Service, LLC",
+  "image": "images/business/tonys-custom-service-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "9b688abd-fc0a-4644-9cd3-db30cb578613": {
+  "business": "Rabbit's Foot Handyman Services LLC",
+  "image": "images/business/rabbits-foot-handyman-services-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1e754e7c-70f4-4dfb-8bc8-c50c09d5f52d": {
+  "business": "G Enterprises",
+  "image": "images/business/g-enterprises.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ac9d5f6e-439f-4ad6-bda8-f9f2021906fb": {
+  "business": "Mr. Handyman of Northern St. Joseph and Elkhart Counties",
+  "image": "images/business/mr-handyman-of-northern-st-joseph-and-elkhart-counties.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "a33103c6-03b1-45fc-a15b-1b37a3a81ce9": {
+  "business": "HandyWorks, LLC",
+  "image": "images/business/handyworks-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ef581b52-7321-4fd4-be91-c9fe01d27500": {
+  "business": "Open Hands Handyman Services LLC",
+  "image": "images/business/open-hands-handyman-services-llc.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "749f55b1-0ab2-4a33-b801-60de5a3ec0f6": {
+  "business": "S&B Home Repair",
+  "image": "images/business/sandb-home-repair.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "48a97cd3-80db-4eb7-848f-183b98ac1293": {
+  "business": "Home Care & Repair",
+  "image": "images/business/home-care-and-repair.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "97b304e3-5b62-4223-9dc0-7084b51c1571": {
+  "business": "Tall Guy Handyman Services",
+  "image": "images/business/tall-guy-handyman-services.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "1d09e153-31d8-4ac0-94e6-3c87314fe3c8": {
+  "business": "Damon's Handyman Service",
+  "image": "images/business/damons-handyman-service.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "b8998156-817e-48d9-a9fe-6891b2eba54c": {
+  "business": "Call Happy Handyman",
+  "image": "images/business/call-happy-handyman.jpg",
+  "scene": "Handyman working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "29c9728c-d9bb-45a8-9c0c-a46bccb5c7ec": {
+  "business": "Tonya's Touch",
+  "image": "images/business/tonyas-touch.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "415ea96a-7713-4eda-8c68-44e58b05557b": {
+  "business": "True Shine Cleaning Pro LLC",
+  "image": "images/business/true-shine-cleaning-pro-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ce43d06c-0392-41e4-9e25-3dd8f12865aa": {
+  "business": "Modern Cleaning Services LLC",
+  "image": "images/business/modern-cleaning-services-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "2cf0fb3e-4791-4972-bb99-ee4c03232a8f": {
+  "business": "Abreu Cleaning Service LLC",
+  "image": "images/business/abreu-cleaning-service-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "c194e9d4-f2ea-45c5-b104-6c3a0adffa37": {
+  "business": "Zen Cleaning Services",
+  "image": "images/business/zen-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "ff9d8718-ec22-4b02-a214-af8ae28f7236": {
+  "business": "KCB Maids",
+  "image": "images/business/kcb-maids.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "77b10c50-6a5a-460e-a27e-006c77eb303a": {
+  "business": "CATYS Cleaning Service",
+  "image": "images/business/catys-cleaning-service.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "dc828fbf-519c-45b1-83b6-75bfcd8546e2": {
+  "business": "We Mean To Clean LLC",
+  "image": "images/business/we-mean-to-clean-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "a8dbc1e7-ae07-4d70-b233-f48150feebea": {
+  "business": "On The Ball Cleaning",
+  "image": "images/business/on-the-ball-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "08d6a43e-ed8d-48d8-a7f7-e5fc4425b66f": {
+  "business": "Cindy's Cleaning",
+  "image": "images/business/cindys-cleaning.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "b04f9654-ea00-474b-a9bb-0a30836d3d1d": {
+  "business": "Merry Maids of Central Indiana",
+  "image": "images/business/merry-maids-of-central-indiana.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "da2a0e99-5ba0-42c5-a2a9-3e73206dd525": {
+  "business": "The Handy Maids LLC",
+  "image": "images/business/the-handy-maids-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "2ac98f86-4051-4b48-b2fa-90059fb3b648": {
+  "business": "Cleaning With Purpose LLC",
+  "image": "images/business/cleaning-with-purpose-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "3f0edc65-8d40-4443-905c-914c453e7bda": {
+  "business": "Two Sisters Housekeeping Service",
+  "image": "images/business/two-sisters-housekeeping-service.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "fe63f089-8259-40c6-8287-06e4cccfb76a": {
+  "business": "Bees Knees Cleaning LLC",
+  "image": "images/business/bees-knees-cleaning-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "67539a0d-6cab-4f44-8402-f24dcebe8476": {
+  "business": "M.J. Price Cleaning Services",
+  "image": "images/business/m-j-price-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "a87ed636-eebb-4f73-83dc-78933c15982d": {
+  "business": "Purifico Cleaning Services",
+  "image": "images/business/purifico-cleaning-services.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
+ },
+ "5012e028-aaa7-4375-9920-2d59d9f24a5d": {
+  "business": "Clean Scene LLC",
+  "image": "images/business/clean-scene-llc.jpg",
+  "scene": "House cleaning working scene in Indiana (Day 79)",
+  "created": "2026-12-30"
  }
 }

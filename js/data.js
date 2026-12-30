@@ -2950,6 +2950,20 @@
   '95660': 'North Highlands',
   '95673': 'Rio Linda',
   '95746': 'Granite Bay',
+  '46013': 'Anderson',
+  '46034': 'Cicero',
+  '46040': 'Fortville',
+  '46048': 'Ingalls',
+  '46055': 'Mccordsville',
+  '46062': 'Noblesville',
+  '46064': 'Pendleton',
+  '46069': 'Sheridan',
+  '46901': 'Kokomo',
+  '47304': 'Muncie',
+  '47401': 'Bloomington',
+  '47711': 'Evansville',
+  '47802': 'Terre Haute',
+  '47904': 'Lafayette',
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
