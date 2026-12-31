@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "6ac93a86-7cd6-49d7-9d9d-c01935687ba2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "BAM Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 710-1320",
+      "website": "https://www.bamdetailingllc.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e079a754-de4c-4cf9-b40b-00f1787ab567",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "859 Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 469-3475",
+      "website": "https://booking.getdetaild.com/859mobiledetailing",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "25fc2584-f252-479f-b1d6-3eaffac3859b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Fuller Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 699-1127",
+      "website": "https://fullerautodetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "23bd6747-089c-4d71-ba83-8116b9a1bbeb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr Sparkle",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 277-2822",
+      "website": "https://www.mrsparkle-carwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40508"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "20160fa5-df18-486f-9f19-11a1bc56b50a",
+      "business_id": "6ac93a86-7cd6-49d7-9d9d-c01935687ba2",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3feb0118-3a23-4e96-89c3-9a7f8f9caa96",
+      "business_id": "e079a754-de4c-4cf9-b40b-00f1787ab567",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "07d94afb-d3a3-44f2-94ed-c8a6bb4f8516",
+      "business_id": "25fc2584-f252-479f-b1d6-3eaffac3859b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c5e89533-c8cc-4d8d-b166-ce2575272011",
+      "business_id": "23bd6747-089c-4d71-ba83-8116b9a1bbeb",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

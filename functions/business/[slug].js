@@ -2969,6 +2969,18 @@ var ZIP_NAMES = {
   '47711': 'Evansville',
   '47802': 'Terre Haute',
   '47904': 'Lafayette',
+  '40023': 'Fisherville',
+  '40202': 'Louisville',
+  '40203': 'Louisville',
+  '40208': 'Louisville',
+  '40210': 'Louisville',
+  '40211': 'Louisville',
+  '40212': 'Louisville',
+  '40213': 'Louisville',
+  '40215': 'Louisville',
+  '40216': 'Louisville',
+  '40217': 'Louisville',
+  '40229': 'Louisville',
 };
 /* --- Visibility build (2026-10-31): metros, primary city, blog cross-links.
    PREFIX_METRO mirrors tools/metro-map.mjs — keep the two in sync.
@@ -3400,9 +3412,11 @@ var ZIP_COORDS = {
   '39203':[32.3081,-90.2021],'39206':[32.37,-90.1738],'39208':[32.2604,-90.0897],'39209':[32.3184,-90.2446],'39211':[32.3739,-90.1293],'39212':[32.2435,-90.2612],
   '39216':[32.3386,-90.1708],'39232':[32.3299,-90.0915],'39301':[32.3574,-88.656],'39305':[32.4401,-88.6783],'39401':[31.3146,-89.3065],'39402':[31.3098,-89.3775],
   '39501':[30.3826,-89.0976],'39503':[30.4601,-89.0886],'39507':[30.3962,-89.0353],'39531':[30.4033,-88.9605],'39532':[30.511,-88.9681],'39564':[30.4404,-88.7801],
-  '39565':[30.5405,-88.6875],'40025':[38.2997,-85.6487],'40041':[38.2536,-85.6622],'40059':[38.356,-85.6083],'40204':[38.2369,-85.7249],'40205':[38.2222,-85.6885],
-  '40206':[38.2503,-85.7034],'40207':[38.2628,-85.6663],'40214':[38.1593,-85.778],'40218':[38.189,-85.654],'40219':[38.1381,-85.6953],'40220':[38.2149,-85.6245],
-  '40222':[38.2674,-85.6237],'40223':[38.2651,-85.5582],'40241':[38.3045,-85.5815],'40242':[38.2785,-85.594],'40243':[38.2422,-85.5353],'40245':[38.2683,-85.4845],
+  '39565':[30.5405,-88.6875],'40023':[38.1652,-85.4282],'40025':[38.2997,-85.6487],'40041':[38.2536,-85.6622],'40059':[38.356,-85.6083],'40202':[38.2507,-85.7476],
+  '40203':[38.2493,-85.7694],'40204':[38.2369,-85.7249],'40205':[38.2222,-85.6885],'40206':[38.2503,-85.7034],'40207':[38.2628,-85.6663],'40208':[38.22,-85.7648],
+  '40210':[38.2306,-85.7905],'40211':[38.242,-85.8127],'40212':[38.2651,-85.8045],'40213':[38.1839,-85.7106],'40214':[38.1593,-85.778],'40215':[38.1913,-85.7847],
+  '40216':[38.1865,-85.8335],'40217':[38.2174,-85.7404],'40218':[38.189,-85.654],'40219':[38.1381,-85.6953],'40220':[38.2149,-85.6245],'40222':[38.2674,-85.6237],
+  '40223':[38.2651,-85.5582],'40229':[38.0891,-85.6548],'40241':[38.3045,-85.5815],'40242':[38.2785,-85.594],'40243':[38.2422,-85.5353],'40245':[38.2683,-85.4845],
   '40272':[38.0846,-85.851],'40299':[38.1768,-85.5218],'40324':[38.2117,-84.5562],'40356':[37.8808,-84.5646],'40502':[38.0174,-84.4854],'40503':[38.001,-84.5282],
   '40504':[38.0406,-84.5433],'40505':[38.0612,-84.4583],'40506':[38.0287,-84.5075],'40507':[38.0464,-84.4953],'40508':[38.0513,-84.499],'40509':[38.0102,-84.4274],
   '40510':[38.0702,-84.591],'40511':[38.0932,-84.5007],'40513':[38.0139,-84.5815],'40514':[37.9833,-84.5767],'40515':[37.9651,-84.4708],'40516':[38.0544,-84.3548],
@@ -3709,7 +3723,7 @@ var ZIP_COORDS = {
   '98665':[45.6892,-122.6616],'98682':[45.6644,-122.5212],'98684':[45.6359,-122.5155],'99501':[61.2116,-149.8761],'99502':[61.1661,-149.96],'99503':[61.19,-149.8938],
   '99507':[61.1535,-149.8289],'99508':[61.206,-149.8101],'99518':[61.1549,-149.8866],'99567':[61.4098,-149.4537],'99577':[61.3114,-149.5085],'99611':[60.6145,-151.2546],
   '99654':[61.5923,-149.3959],'99669':[60.4818,-151.1358],'99701':[64.8378,-147.7164],'99709':[64.8544,-147.8469],'99801':[58.3628,-134.5294],
-};
+};;
 var STATE_BY_PREFIX = {
   '015':'Massachusetts','017':'Massachusetts','018':'Massachusetts','021':'Massachusetts','022':'Massachusetts','024':'Massachusetts',
   '028':'Rhode Island','029':'Rhode Island','030':'New Hampshire','031':'New Hampshire','032':'New Hampshire','033':'New Hampshire',
@@ -3776,7 +3790,7 @@ var STATE_BY_PREFIX = {
   '968':'Hawaii','970':'Oregon','971':'Oregon','972':'Oregon','980':'Washington','981':'Washington',
   '982':'Washington','984':'Washington','986':'Washington','995':'Alaska','996':'Alaska','997':'Alaska',
   '998':'Alaska',
-};
+};;
 
 
 function centroidOf(b) {
@@ -3928,7 +3942,7 @@ function pageShell(title, metaDesc, canonical, body, jsonLd, ogImage, headExtra)
     '<meta property="og:type" content="website">\n' +
     '<meta property="og:image" content="' + esc(ogImage || 'https://vansquads.com/img/logo.png') + '">\n' +
     '<link rel="icon" type="image/png" href="/img/favicon-512.png">\n' +
-    '<link rel="stylesheet" href="/css/styles.css?v=20261230d">\n' +
+    '<link rel="stylesheet" href="/css/styles.css?v=20261231a">\n' +
     (headExtra || '') +
     (jsonLd ? '<script type="application/ld+json">' + jsonLd + '</script>\n' : '') +
     '<style>' +
@@ -4165,7 +4179,7 @@ export async function onRequest({ request, env, params }) {
     '<script>(function(){' +
     'var box=document.getElementById("pv-email");if(!box)return;' +
     'var bid=box.getAttribute("data-business-id");if(!bid)return;' +
-    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261230d";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
+    'function loadCfg(){return new Promise(function(res){if(window.VS_CONFIG)return res();var s=document.createElement("script");s.src="/js/config.js?v=20261231a";s.onload=res;s.onerror=res;document.head.appendChild(s);});}' +
     'function loadLib(){return new Promise(function(res,rej){var s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js";s.onload=res;s.onerror=rej;document.head.appendChild(s);});}' +
     'loadCfg().then(loadLib).then(function(){' +
     'if(!window.supabase||!window.VS_CONFIG)return null;' +

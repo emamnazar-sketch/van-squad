@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "253c28b5-ef3c-4567-866e-64b0796bb883",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Action Jackson Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(502) 727-0044",
+      "website": "https://www.actionjacksonpools.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40215",
+        "40299"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6be24cb2-eb44-4a1d-94eb-bb5d9a7e0150",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Rojos Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(502) 442-7406",
+      "website": "http://www.prospectpools.org/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40215"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dee153d3-10ee-45cd-89e5-3e3bb8d993c3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Polis Pools",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(502) 357-3799",
+      "website": "https://www.polispools.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40215",
+        "40059"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "db21a2af-35df-4790-93be-f84b3b601ac6",
+      "business_id": "253c28b5-ef3c-4567-866e-64b0796bb883",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3e5fe930-ff86-4ffe-8502-f43cf27e9ad6",
+      "business_id": "6be24cb2-eb44-4a1d-94eb-bb5d9a7e0150",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1258db9a-c19a-481f-adc1-d85ecdcc3352",
+      "business_id": "dee153d3-10ee-45cd-89e5-3e3bb8d993c3",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

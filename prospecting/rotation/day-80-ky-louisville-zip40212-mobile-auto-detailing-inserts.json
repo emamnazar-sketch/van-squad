@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "c772311d-7b4a-4183-b9e4-85c2677a32a5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "DJ's Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 299-9334",
+      "website": "https://www.djsautodetailing.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d4af81d1-eaaf-42cc-93d5-6c4a7558dc5b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Will's Mobile Detailing & Ceramic Coating",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 930-5190",
+      "website": "https://willsmobiledetail.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d739b4a1-fba2-4816-81fb-a40efa617ad5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Redline Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 427-6871",
+      "website": "https://redlinelouisville.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b6078f2f-1682-4657-ad43-b80e53085d98",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wash Prime Mobile",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 685-9294",
+      "website": "https://washprimemobile.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "189f5543-25fe-4553-91a6-c4af2628ddc9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AD Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 498-7440",
+      "website": "https://admobiledetailing.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "6aeacbd4-b565-4772-a234-189dceabf785",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "A&J mobile detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 802-5176",
+      "website": "https://www.ajmobiledetail.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40212"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f14340e8-f620-43b0-beec-72a9ead2d573",
+      "business_id": "c772311d-7b4a-4183-b9e4-85c2677a32a5",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d5fdfb1e-7779-40ad-8a00-0be06d2d68ed",
+      "business_id": "d4af81d1-eaaf-42cc-93d5-6c4a7558dc5b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f6cff52b-e113-44dd-b8f6-f77b068de87d",
+      "business_id": "d739b4a1-fba2-4816-81fb-a40efa617ad5",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94dad939-c2f7-40f3-8992-2e26f7f7e003",
+      "business_id": "b6078f2f-1682-4657-ad43-b80e53085d98",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "15ce3a49-d11f-41e8-a9b5-520591f403f5",
+      "business_id": "189f5543-25fe-4553-91a6-c4af2628ddc9",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c5eeca2e-9722-4c57-91ac-41c2a147f80c",
+      "business_id": "6aeacbd4-b565-4772-a234-189dceabf785",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "bfefd3bb-4abc-49a9-8dba-98d2f98847df",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Sumak Wasi Cleaning",
+      "category": "House cleaning",
+      "phone": "(502) 936-4408",
+      "website": "http://www.sumakwasicleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9a715803-90e7-41c7-b152-733eb4bcc9ff",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pros Cleanup",
+      "category": "House cleaning",
+      "phone": "(502) 931-6480",
+      "website": "https://proscleanup.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "85f76282-c608-45ce-b4da-28626b6ac71a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Busy Brooms",
+      "category": "House cleaning",
+      "phone": "(502) 267-1444",
+      "website": "https://www.busybroomsky.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2af43365-01ea-4cbc-8a46-a9a914b4db16",
+      "business_id": "bfefd3bb-4abc-49a9-8dba-98d2f98847df",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "859f283c-d267-4c74-a740-1e6e76b42535",
+      "business_id": "9a715803-90e7-41c7-b152-733eb4bcc9ff",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c0e24e9-9aaf-405d-9cb3-98c7cff7540a",
+      "business_id": "85f76282-c608-45ce-b4da-28626b6ac71a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

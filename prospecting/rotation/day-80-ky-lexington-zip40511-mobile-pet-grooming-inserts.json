@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "fd19307f-3e21-45ef-b54b-21352bcda5ce",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cute Critters Mobile Pet Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(859) 277-4932",
+      "website": "https://cute-critters.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40511"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dec75071-1c2b-449a-a9f7-ac1047e96918",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Fancy Fur Mobile Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(859) 469-2016",
+      "website": "https://fancyfurgrooming.com/dog-grooming-services-lexington-ky/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40511"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b68dd219-a726-4f14-b1e0-cb9addcb0d24",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Holly Newton Pet Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(606) 356-2028",
+      "website": "https://www.facebook.com/110735175087915/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40511"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "61127587-c5d2-458b-b94e-c2734c5ec95f",
+      "business_id": "fd19307f-3e21-45ef-b54b-21352bcda5ce",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a92be342-9957-483c-a9be-95aac1e26336",
+      "business_id": "dec75071-1c2b-449a-a9f7-ac1047e96918",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "dc855034-43f0-4de0-8d49-0b41d6c62b11",
+      "business_id": "b68dd219-a726-4f14-b1e0-cb9addcb0d24",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

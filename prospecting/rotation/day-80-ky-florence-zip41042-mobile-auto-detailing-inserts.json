@@ -1,0 +1,176 @@
+{
+  "businesses": [
+    {
+      "id": "f31c36a1-f8d5-476c-be2e-36ebff83d004",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "True Colors Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 630-2814",
+      "website": "https://www.truecolorsdetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4829d2e7-620f-4dd1-b0ab-9a271e26e931",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Northern KY Auto Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 466-5213",
+      "website": "https://www.nkyautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1737791c-0c9a-44ce-b0e6-a4729b3735f1",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pearl's Auto Recon",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 938-3253",
+      "website": "https://www.pearlsautorecon.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "05d8b63c-5f69-4506-8793-a268b01acef7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "deets",
+      "category": "Mobile auto detailing",
+      "phone": "(513) 201-7342",
+      "website": "https://www.deetsforme.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042",
+        "41011"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3422de76-61f6-409e-8e13-6588544174d7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Top Shine Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(859) 212-3266",
+      "website": "https://www.topshinedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042",
+        "41005"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "643896ab-d22c-4963-86fa-cf27a56e4a1b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "J's Under Pressure Power Washing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 662-2003",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41042"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "84234313-06a8-4f07-92d5-09665b46f315",
+      "business_id": "f31c36a1-f8d5-476c-be2e-36ebff83d004",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "75b770e4-bbf2-4adc-b975-99139bfc0612",
+      "business_id": "4829d2e7-620f-4dd1-b0ab-9a271e26e931",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "304df34c-651a-426c-bca9-3e4ab050d0d2",
+      "business_id": "1737791c-0c9a-44ce-b0e6-a4729b3735f1",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ff629cd-9355-416e-8e8c-500379584a90",
+      "business_id": "05d8b63c-5f69-4506-8793-a268b01acef7",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ffb98548-6a5c-4503-abb3-3163b6528097",
+      "business_id": "3422de76-61f6-409e-8e13-6588544174d7",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "63b228b1-8e47-44c2-9689-36516c1b33db",
+      "business_id": "643896ab-d22c-4963-86fa-cf27a56e4a1b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

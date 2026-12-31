@@ -1,0 +1,118 @@
+{
+  "businesses": [
+    {
+      "id": "9be83bc9-78cb-402c-9503-afedf3091b16",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Connection of Lexington",
+      "category": "Handyman",
+      "phone": "(859) 276-1811",
+      "website": "https://handymanconnection.com/lexington/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40504"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "645d0570-89e9-48b0-8d2d-93e96d537f08",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Jack Of The Trade: Handyman Services",
+      "category": "Handyman",
+      "phone": "(859) 438-2150",
+      "website": "https://jackofthetradehandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40504"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "098b9548-026e-48d0-b7fe-5ff12a7882f0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tylers Handyman Service",
+      "category": "Handyman",
+      "phone": "(859) 559-1570",
+      "website": "http://www.tylershandymanservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40504"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "23c1f4af-2f48-450f-9899-0a72455412dd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "AG Home Services Handyman",
+      "category": "Handyman",
+      "phone": "(859) 777-4735",
+      "website": "http://aghomeservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40504"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "43d01287-88e0-4cba-8847-fb0861232150",
+      "business_id": "9be83bc9-78cb-402c-9503-afedf3091b16",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d1b180dd-cceb-4dc8-8dd7-3e3caefb8b9a",
+      "business_id": "645d0570-89e9-48b0-8d2d-93e96d537f08",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "84b36e47-5722-4f82-9a6c-402d24d635ad",
+      "business_id": "098b9548-026e-48d0-b7fe-5ff12a7882f0",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "1ffc529c-11ca-4e23-a35c-408f84723992",
+      "business_id": "23c1f4af-2f48-450f-9899-0a72455412dd",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

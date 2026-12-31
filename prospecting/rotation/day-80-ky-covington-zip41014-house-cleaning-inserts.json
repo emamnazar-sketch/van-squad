@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "efdeef80-58b7-4988-94fd-997ce9ee7abb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Merry Maids of Covington",
+      "category": "House cleaning",
+      "phone": "(859) 376-1753",
+      "website": "https://merrymaids.com/home-cleaners-covington-ky",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e32ee1ed-0be1-425b-a978-67bbc46d5040",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Tailored Home Solutions",
+      "category": "House cleaning",
+      "phone": "(859) 363-5546",
+      "website": "https://tailoredhomesolutions.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c6039c71-35f2-44eb-8ebb-879f658184a5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Molly Maid of Northern Kentucky and Southeast Cincinnati",
+      "category": "House cleaning",
+      "phone": "(859) 449-7159",
+      "website": "https://www.mollymaid.com/locations/northern-kentucky-southeast-cincinnati/?cid=LSTL_MLY000192",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4a85a3eb-a8f9-4636-90f2-6c1ac782cee3",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Regal Maid",
+      "category": "House cleaning",
+      "phone": "(859) 781-3300",
+      "website": "http://www.regalmaid.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "88adbe07-2d32-4dbb-bcfb-cc1796b24926",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Disinfecting For You, Inc.",
+      "category": "House cleaning",
+      "phone": "(859) 360-3910",
+      "website": "https://disinfectingforyou.wixstudio.com/disinfectingforyou",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "41014"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "f2c18c89-fa34-412b-a915-edf55de890e4",
+      "business_id": "efdeef80-58b7-4988-94fd-997ce9ee7abb",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "980d83c4-97a1-40e3-b3d7-623ac0816756",
+      "business_id": "e32ee1ed-0be1-425b-a978-67bbc46d5040",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bb2f07d4-a6fe-4e91-ac35-591d0e3f4e81",
+      "business_id": "c6039c71-35f2-44eb-8ebb-879f658184a5",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "454bb087-e6d1-4ac8-8dff-7e66251998e3",
+      "business_id": "4a85a3eb-a8f9-4636-90f2-6c1ac782cee3",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "252631b1-ab7a-4530-9dd6-8b7dad39883d",
+      "business_id": "88adbe07-2d32-4dbb-bcfb-cc1796b24926",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

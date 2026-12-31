@@ -1,0 +1,150 @@
+{
+  "businesses": [
+    {
+      "id": "df65f2a4-51cb-45a8-af08-ec5ca927b334",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "All in 1 Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(502) 627-0761",
+      "website": "http://allin1washing.com/services/commercial-pressure-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40216"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1592c23d-24cf-4dab-afb9-0fd88201e592",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HurriClean Pressure Washing & Sealing",
+      "category": "Pressure washing",
+      "phone": "(502) 664-1589",
+      "website": "https://hurricleanlouisville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40216",
+        "40023"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4c4c103c-7e20-43fb-b1bf-d5936cfaff55",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Green Goose Exterior Cleaning Inc",
+      "category": "Pressure washing",
+      "phone": "(502) 386-5961",
+      "website": "https://www.greengoosecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40216",
+        "40229"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "d38a6832-c9b3-424b-931c-cd313956a074",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Squeegee Squad of Louisville, KY",
+      "category": "Pressure washing",
+      "phone": "(502) 576-1463",
+      "website": "https://squeegeesquad.com/louisville-ky/residential/pressure-soft-washing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40216",
+        "40202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b4a0f249-0795-4f0d-89dd-dff015b01278",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Derby Pressure Wash",
+      "category": "Pressure washing",
+      "phone": "(502) 966-2564",
+      "website": "http://www.dpwservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40216",
+        "40219"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2a08bdcd-b2be-4d42-a219-f01bfc0069f2",
+      "business_id": "df65f2a4-51cb-45a8-af08-ec5ca927b334",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9a2d2ebd-5d7c-4e0a-86cd-09040592fa78",
+      "business_id": "1592c23d-24cf-4dab-afb9-0fd88201e592",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "96f64527-0077-4de2-95e0-2482203d21d8",
+      "business_id": "4c4c103c-7e20-43fb-b1bf-d5936cfaff55",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "68967905-2000-4572-bc52-dcc34a4f5361",
+      "business_id": "d38a6832-c9b3-424b-931c-cd313956a074",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bb229acc-c25a-4745-bf8d-e385ecfd9e96",
+      "business_id": "b4a0f249-0795-4f0d-89dd-dff015b01278",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

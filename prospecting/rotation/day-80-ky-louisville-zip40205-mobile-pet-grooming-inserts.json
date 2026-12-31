@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "0a70acbf-5ae4-4347-9dd0-10cc45759b07",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Scruffy to Fluffy",
+      "category": "Mobile pet grooming",
+      "phone": "(502) 234-6400",
+      "website": "https://www.scruffytofluffyky.com/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "10ac2b71-3781-4790-9e5f-78e40352eafb",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Woofie's of East Louisville",
+      "category": "Mobile pet grooming",
+      "phone": "(502) 362-7265",
+      "website": "https://www.woofies.com/east-louisville/services/mobile-pet-grooming/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "336d9ffc-5756-4687-bf72-951af46a318c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bark & Mane of Louisville NE",
+      "category": "Mobile pet grooming",
+      "phone": "(502) 741-7903",
+      "website": "https://www.barkandmane.com/pet-groomers/louisville-northeast-ky/pet-release-form/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40205"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "aecd4a5b-9512-4614-9e85-a25d9b099e7a",
+      "business_id": "0a70acbf-5ae4-4347-9dd0-10cc45759b07",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "5fb12f8c-f0ab-47bb-bca5-59eae4fec51c",
+      "business_id": "10ac2b71-3781-4790-9e5f-78e40352eafb",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3d4d8e5b-2fb1-447f-84cb-363175cdef8d",
+      "business_id": "336d9ffc-5756-4687-bf72-951af46a318c",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

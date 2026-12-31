@@ -39010,5 +39010,455 @@
   "image": "images/business/clean-scene-llc.jpg",
   "scene": "House cleaning working scene in Indiana (Day 79)",
   "created": "2026-12-30"
+ },
+ "9f9e6cf9-277c-4cba-9457-98ddbd51b886": {
+  "business": "Deep Blue Clean",
+  "image": "images/business/deep-blue-clean.jpg",
+  "scene": "Cleaner in blue wiping a white kitchen island with a yellow cloth, sunlit white kitchen, wide shot",
+  "created": "2026-12-31"
+ },
+ "cf3acb6a-520b-47ea-a242-4c533d0cad98": {
+  "business": "502 Star Cleaning Service",
+  "image": "images/business/502-star-cleaning-service.jpg",
+  "scene": "Cleaner vacuuming a light living-room carpet, sofa behind, daylight through large windows",
+  "created": "2026-12-31"
+ },
+ "ad2c8610-e1de-40c1-b1ac-fb798172d689": {
+  "business": "Premiere Cleaning",
+  "image": "images/business/premiere-cleaning.jpg",
+  "scene": "Cleaner wiping a large bathroom mirror above a white double vanity, bright white-tile bathroom",
+  "created": "2026-12-31"
+ },
+ "3253518c-54a6-4fd9-811a-2340e854b443": {
+  "business": "Falls City Cleaners",
+  "image": "images/business/falls-city-cleaners.jpg",
+  "scene": "Cleaner squeegeeing a tall living-room window, bucket on hardwood floor, brick fireplace home",
+  "created": "2026-12-31"
+ },
+ "2448faeb-e5d0-4bef-9e5e-7d1a8ee116b5": {
+  "business": "Cleanly Done",
+  "image": "images/business/cleanly-done.jpg",
+  "scene": "Cleaner vacuuming a light rug in a bright sunlit living room, sofa behind",
+  "created": "2026-12-31"
+ },
+ "f623e203-cc76-4623-b781-42ac9a00ccca": {
+  "business": "Maid In Louisville",
+  "image": "images/business/maid-in-louisville.jpg",
+  "scene": "Cleaner kneeling beside a white bathtub scrubbing the tub side with a yellow sponge, supply caddy on floor",
+  "created": "2026-12-31"
+ },
+ "3d980682-4eac-4a58-b62d-7abb8fada8ff": {
+  "business": "On The Spot Mobile Detailing",
+  "image": "images/business/on-the-spot-mobile-detailing.jpg",
+  "scene": "Detailer foam-cannon washing a white SUV in a driveway in front of a brick home",
+  "created": "2026-12-31"
+ },
+ "2af264ee-a20a-4c22-9ebf-f727b3dcc901": {
+  "business": "Monster Car Detailing",
+  "image": "images/business/monster-car-detailing.jpg",
+  "scene": "Detailer machine-polishing the hood of a dark blue sedan in a driveway, unbranded white van open behind",
+  "created": "2026-12-31"
+ },
+ "68b9ee0d-3816-4ada-8fa9-4a339cfe308b": {
+  "business": "Bluegrass Mobile Detailing",
+  "image": "images/business/bluegrass-mobile-detailing.jpg",
+  "scene": "Detailer vacuuming the rear seat of a white SUV through its open door in a brick-home driveway",
+  "created": "2026-12-31"
+ },
+ "118830be-62d8-428f-b80c-1e682a118e19": {
+  "business": "Merlin's Magic Mobile Detailing",
+  "image": "images/business/merlin-s-magic-mobile-detailing.jpg",
+  "scene": "Detailer foam-cannon washing a dark blue pickup truck in a driveway beside a green lawn",
+  "created": "2026-12-31"
+ },
+ "985e35c7-73e0-4806-8868-f0a7ec75cd51": {
+  "business": "TipTop Mobile Detail and Wash",
+  "image": "images/business/tiptop-mobile-detail-and-wash.jpg",
+  "scene": "Detailer hand-washing a plain red sedan with a soapy mitt on the roof, wash bucket at his feet",
+  "created": "2026-12-31"
+ },
+ "54263616-2945-47bb-a489-8c130d9d1ffd": {
+  "business": "High Bridge Development",
+  "image": "images/business/high-bridge-development.jpg",
+  "scene": "Handyman on a stepladder installing a porch light fixture beside a green front door, toolbox on porch",
+  "created": "2026-12-31"
+ },
+ "9d5d4b5e-e65a-4ae3-9e9d-15fbe9d4ae8a": {
+  "business": "Louisville Handyman & Remodeling",
+  "image": "images/business/louisville-handyman-remodeling.jpg",
+  "scene": "Handyman drilling a shelf bracket to mount a wooden wall shelf in a bright living room",
+  "created": "2026-12-31"
+ },
+ "bb915239-f8aa-45e9-a2dc-469b084110ce": {
+  "business": "Handyman Connection of Newburg",
+  "image": "images/business/handyman-connection-of-newburg.jpg",
+  "scene": "Handyman kneeling in a bright foyer, screwdriver on a brass hinge of an open wooden front door",
+  "created": "2026-12-31"
+ },
+ "2a28f332-5799-4316-a662-065e2737a89c": {
+  "business": "Huckleberry Handyman Services",
+  "image": "images/business/huckleberry-handyman-services.jpg",
+  "scene": "Handyman smoothing a drywall patch with a wide putty knife in a bright bedroom",
+  "created": "2026-12-31"
+ },
+ "b5055acd-3369-4a89-b85e-4355d0a4ec81": {
+  "business": "Huber Homes",
+  "image": "images/business/huber-homes.jpg",
+  "scene": "Handyman on a grounded step ladder installing a round ceiling light fixture in a bright kitchen",
+  "created": "2026-12-31"
+ },
+ "0a70acbf-5ae4-4347-9dd0-10cc45759b07": {
+  "business": "Scruffy to Fluffy",
+  "image": "images/business/scruffy-to-fluffy.jpg",
+  "scene": "Groomer brushing a small white fluffy dog on a portable grooming table in a sunlit driveway, unbranded white grooming van behind",
+  "created": "2026-12-31"
+ },
+ "10ac2b71-3781-4790-9e5f-78e40352eafb": {
+  "business": "Woofie's of East Louisville",
+  "image": "images/business/woofie-s-of-east-louisville.jpg",
+  "scene": "Groomer kneeling on a backyard lawn clipping a brown poodle's side coat with clippers, grooming tote beside her",
+  "created": "2026-12-31"
+ },
+ "336d9ffc-5756-4687-bf72-951af46a318c": {
+  "business": "Bark & Mane of Louisville NE",
+  "image": "images/business/bark-mane-of-louisville-ne.jpg",
+  "scene": "Groomer crouching on a front sidewalk brushing a seated German Shepherd's neck fur, unbranded dark van at curb",
+  "created": "2026-12-31"
+ },
+ "b7542368-3d00-4876-823a-0e88ddf7868d": {
+  "business": "Hydro Solutions Power And Soft Washing LLC",
+  "image": "images/business/hydro-solutions-power-and-soft-washing-llc.jpg",
+  "scene": "Worker pressure washing a concrete driveway, spray fan connecting wand tip to the wet concrete, wheeled washer unit beside him",
+  "created": "2026-12-31"
+ },
+ "41061908-9728-45e9-89bc-5ab754804b76": {
+  "business": "HydroCleanerz",
+  "image": "images/business/hydrocleanerz.jpg",
+  "scene": "Worker pressure washing a concrete driveway in front of a brick suburban home, unbranded washer unit beside him",
+  "created": "2026-12-31"
+ },
+ "de493f5c-1561-49cf-a962-a1e0bc8cc2ed": {
+  "business": "Powell's Pressure Washing",
+  "image": "images/business/powell-s-pressure-washing.jpg",
+  "scene": "Worker on a front lawn spraying the lower siding of a two-story brick-and-siding home, three-quarter side angle",
+  "created": "2026-12-31"
+ },
+ "13420795-d93a-4c95-806c-2c6ba1dc92dd": {
+  "business": "TLC Pressure Washing",
+  "image": "images/business/tlc-pressure-washing.jpg",
+  "scene": "Worker pressure washing wooden deck boards in a sunny backyard, low wide camera angle",
+  "created": "2026-12-31"
+ },
+ "9cbd365f-409e-4db8-9247-df013cfeaed9": {
+  "business": "Longevity Power Wash",
+  "image": "images/business/longevity-power-wash.jpg",
+  "scene": "Worker pressure washing a concrete sidewalk in front of a single-story brick home on a tree-lined street",
+  "created": "2026-12-31"
+ },
+ "253c28b5-ef3c-4567-866e-64b0796bb883": {
+  "business": "Action Jackson Pools",
+  "image": "images/business/action-jackson-pools.jpg",
+  "scene": "Worker skimming leaves from a rectangular backyard pool with a long skimmer pole, elevated wide angle",
+  "created": "2026-12-31"
+ },
+ "6be24cb2-eb44-4a1d-94eb-bb5d9a7e0150": {
+  "business": "Rojos Pool Service",
+  "image": "images/business/rojos-pool-service.jpg",
+  "scene": "Worker brushing the pool wall at the waterline from the deck with a long-handled brush, midday side view",
+  "created": "2026-12-31"
+ },
+ "dee153d3-10ee-45cd-89e5-3e3bb8d993c3": {
+  "business": "Polis Pools",
+  "image": "images/business/polis-pools.jpg",
+  "scene": "Worker kneeling at the pool edge holding a water-test vial over clear blue water, test kit open on the deck",
+  "created": "2026-12-31"
+ },
+ "bfefd3bb-4abc-49a9-8dba-98d2f98847df": {
+  "business": "Sumak Wasi Cleaning",
+  "image": "images/business/sumak-wasi-cleaning.jpg",
+  "scene": "Woman wiping a granite kitchen island counter with a white cloth in a bright white-cabinet kitchen",
+  "created": "2026-12-31"
+ },
+ "9a715803-90e7-41c7-b152-733eb4bcc9ff": {
+  "business": "Pros Cleanup",
+  "image": "images/business/pros-cleanup.jpg",
+  "scene": "Man dusting a wooden living-room bookshelf with a feather duster in a sunlit craftsman living room",
+  "created": "2026-12-31"
+ },
+ "85f76282-c608-45ce-b4da-28626b6ac71a": {
+  "business": "Busy Brooms",
+  "image": "images/business/busy-brooms.jpg",
+  "scene": "Woman smoothing a white duvet on a bed in a bright bedroom with wooden headboard",
+  "created": "2026-12-31"
+ },
+ "12968103-60ea-4ab9-ad26-b075329279c2": {
+  "business": "Legacy Repairs and Remodeling",
+  "image": "images/business/legacy-repairs-and-remodeling.jpg",
+  "scene": "Handyman kneeling in a bright bathroom laying a large floor tile, mortar bucket beside him",
+  "created": "2026-12-31"
+ },
+ "1dca5d01-0e0b-43ee-bde9-a889ddc52026": {
+  "business": "Handyman Ken",
+  "image": "images/business/handyman-ken.jpg",
+  "scene": "Handyman kneeling in a sunny side yard beside a brick house, wrench on an outdoor wall faucet",
+  "created": "2026-12-31"
+ },
+ "cf3f361c-5db4-4437-bde1-b31800396737": {
+  "business": "The Tenant Turn",
+  "image": "images/business/the-tenant-turn.jpg",
+  "scene": "Worker painting an empty rental living-room wall with an extension roller, drop cloth and paint tray on floor",
+  "created": "2026-12-31"
+ },
+ "c772311d-7b4a-4183-b9e4-85c2677a32a5": {
+  "business": "DJ's Detailing LLC",
+  "image": "images/business/dj-s-detailing-llc.jpg",
+  "scene": "Detailer drying the rear side window of a light blue hatchback with a blue microfiber cloth, rear three-quarter view",
+  "created": "2026-12-31"
+ },
+ "d4af81d1-eaaf-42cc-93d5-6c4a7558dc5b": {
+  "business": "Will's Mobile Detailing & Ceramic Coating",
+  "image": "images/business/will-s-mobile-detailing-ceramic-coating.jpg",
+  "scene": "Detailer crouched at an open home garage applying ceramic coating with a foam applicator pad on the front fender of a maroon SUV",
+  "created": "2026-12-31"
+ },
+ "d739b4a1-fba2-4816-81fb-a40efa617ad5": {
+  "business": "Redline Mobile Detailing",
+  "image": "images/business/redline-mobile-detailing.jpg",
+  "scene": "Detailer vacuuming the open cargo area of a blue station wagon, rear hatch raised, shop vacuum on pavement",
+  "created": "2026-12-31"
+ },
+ "b6078f2f-1682-4657-ad43-b80e53085d98": {
+  "business": "Wash Prime Mobile",
+  "image": "images/business/wash-prime-mobile.jpg",
+  "scene": "Detailer hand-washing the door panel of a dark green pickup truck with a soapy wash mitt, side profile",
+  "created": "2026-12-31"
+ },
+ "189f5543-25fe-4553-91a6-c4af2628ddc9": {
+  "business": "AD Detailing LLC",
+  "image": "images/business/ad-detailing-llc.jpg",
+  "scene": "Detailer hand-washing a silver sedan with a foam mitt on its door in a brick-home driveway",
+  "created": "2026-12-31"
+ },
+ "6aeacbd4-b565-4772-a234-189dceabf785": {
+  "business": "A&J mobile detailing",
+  "image": "images/business/a-j-mobile-detailing.jpg",
+  "scene": "Detailer machine-polishing the hood of a dark blue SUV in a craftsman-home driveway, side-angle wide shot",
+  "created": "2026-12-31"
+ },
+ "cf870378-f118-427f-a5e1-f849c47df32c": {
+  "business": "Goodwork Cleaning",
+  "image": "images/business/goodwork-cleaning.jpg",
+  "scene": "Woman in navy shirt and yellow gloves kneeling and scrubbing the side of a white bathtub with a sponge",
+  "created": "2026-12-31"
+ },
+ "daaea21c-3503-45b2-b2ee-faa58a55249a": {
+  "business": "Lovely Cleans",
+  "image": "images/business/lovely-cleans.jpg",
+  "scene": "Cleaner vacuuming a light living-room rug in a brick-fireplace home, doorway wide shot",
+  "created": "2026-12-31"
+ },
+ "dc290b10-5f60-4501-85f4-2a19b134e23a": {
+  "business": "Mia Cleaning And Painting Service LLC",
+  "image": "images/business/mia-cleaning-and-painting-service-llc.jpg",
+  "scene": "Cleaner smoothing fresh white bed linens in a bright airy bedroom, side-angle wide shot",
+  "created": "2026-12-31"
+ },
+ "6c1150d0-2964-4fbc-9424-d346c0c3accf": {
+  "business": "Maebys Cleaning Services LLC",
+  "image": "images/business/maebys-cleaning-services-llc.jpg",
+  "scene": "Cleaner wiping a large bathroom mirror with a blue cloth above a white vanity",
+  "created": "2026-12-31"
+ },
+ "df65f2a4-51cb-45a8-af08-ec5ca927b334": {
+  "business": "All in 1 Pressure Washing",
+  "image": "images/business/all-in-1-pressure-washing.jpg",
+  "scene": "Worker pressure washing a concrete driveway in front of a brick suburban home, three-quarter street angle",
+  "created": "2026-12-31"
+ },
+ "1592c23d-24cf-4dab-afb9-0fd88201e592": {
+  "business": "HurriClean Pressure Washing & Sealing",
+  "image": "images/business/hurriclean-pressure-washing-sealing.jpg",
+  "scene": "Worker pressure washing a wide concrete driveway in front of a brick suburban home, front three-quarter wide shot",
+  "created": "2026-12-31"
+ },
+ "4c4c103c-7e20-43fb-b1bf-d5936cfaff55": {
+  "business": "Green Goose Exterior Cleaning Inc",
+  "image": "images/business/green-goose-exterior-cleaning-inc.jpg",
+  "scene": "Worker soft-washing light house siding from a green backyard lawn with a long wand, side angle",
+  "created": "2026-12-31"
+ },
+ "d38a6832-c9b3-424b-931c-cd313956a074": {
+  "business": "Squeegee Squad of Louisville, KY",
+  "image": "images/business/squeegee-squad-of-louisville-ky.jpg",
+  "scene": "Worker pressure washing a wooden backyard deck, patio chairs stacked aside by a fence",
+  "created": "2026-12-31"
+ },
+ "b4a0f249-0795-4f0d-89dd-dff015b01278": {
+  "business": "Derby Pressure Wash",
+  "image": "images/business/derby-pressure-wash.jpg",
+  "scene": "Worker pressure washing a concrete front sidewalk to a brick home porch, low front angle",
+  "created": "2026-12-31"
+ },
+ "9e4b3aa3-87e6-4a94-965a-8d5f5da04647": {
+  "business": "Your Spotless Solutions",
+  "image": "images/business/your-spotless-solutions.jpg",
+  "scene": "Gloved cleaner kneeling beside a white bathtub scrubbing inside it with a long-handled brush",
+  "created": "2026-12-31"
+ },
+ "efdeef80-58b7-4988-94fd-997ce9ee7abb": {
+  "business": "Merry Maids of Covington",
+  "image": "images/business/merry-maids-of-covington.jpg",
+  "scene": "Woman in teal polo wiping a wooden brick-fireplace mantel with a yellow cloth in a sunlit historic Covington living room",
+  "created": "2026-12-31"
+ },
+ "e32ee1ed-0be1-425b-a978-67bbc46d5040": {
+  "business": "Tailored Home Solutions",
+  "image": "images/business/tailored-home-solutions.jpg",
+  "scene": "Man kneeling on a bath mat scrubbing the glass and tile of a walk-in shower with a sponge, viewed from the doorway",
+  "created": "2026-12-31"
+ },
+ "c6039c71-35f2-44eb-8ebb-879f658184a5": {
+  "business": "Molly Maid of Northern Kentucky and Southeast Cincinnati",
+  "image": "images/business/molly-maid-of-northern-kentucky-and-southeast-cincinnati.jpg",
+  "scene": "Woman kneeling in a bright white kitchen wiping the inside glass of an open oven door with a cloth",
+  "created": "2026-12-31"
+ },
+ "4a85a3eb-a8f9-4636-90f2-6c1ac782cee3": {
+  "business": "Regal Maid",
+  "image": "images/business/regal-maid.jpg",
+  "scene": "Woman squeegeeing a tall sunroom window pane, soapy bucket on the hardwood floor below, bright Victorian sunroom",
+  "created": "2026-12-31"
+ },
+ "88adbe07-2d32-4dbb-bcfb-cc1796b24926": {
+  "business": "Disinfecting For You, Inc.",
+  "image": "images/business/disinfecting-for-you-inc.jpg",
+  "scene": "Cleaner in plain gloves steam-mopping a bright kitchen tile floor, supply caddy beside her, doorway view",
+  "created": "2026-12-31"
+ },
+ "f31c36a1-f8d5-476c-be2e-36ebff83d004": {
+  "business": "True Colors Detailing",
+  "image": "images/business/true-colors-detailing.jpg",
+  "scene": "Detailer machine-polishing the hood of a blue sedan in a sunny driveway, eye-level side view",
+  "created": "2026-12-31"
+ },
+ "4829d2e7-620f-4dd1-b0ab-9a271e26e931": {
+  "business": "Northern KY Auto Detailing",
+  "image": "images/business/northern-ky-auto-detailing.jpg",
+  "scene": "Detailer kneeling to vacuum the rear seat of a silver SUV through its open door, shop vacuum on the driveway",
+  "created": "2026-12-31"
+ },
+ "1737791c-0c9a-44ce-b0e6-a4729b3735f1": {
+  "business": "Pearl's Auto Recon",
+  "image": "images/business/pearl-s-auto-recon.jpg",
+  "scene": "Detailer foam-cannon washing a white pickup truck's side in a sunny driveway, wide side view",
+  "created": "2026-12-31"
+ },
+ "05d8b63c-5f69-4506-8793-a268b01acef7": {
+  "business": "deets",
+  "image": "images/business/deets.jpg",
+  "scene": "Worker foam-cannon washing a white SUV in a brick-home driveway, morning sun, side view",
+  "created": "2026-12-31"
+ },
+ "3422de76-61f6-409e-8e13-6588544174d7": {
+  "business": "Top Shine Detailing",
+  "image": "images/business/top-shine-detailing.jpg",
+  "scene": "Worker vacuuming the gray fabric interior of a silver sedan through its open driver door, shop vacuum on driveway",
+  "created": "2026-12-31"
+ },
+ "643896ab-d22c-4963-86fa-cf27a56e4a1b": {
+  "business": "J's Under Pressure Power Washing",
+  "image": "images/business/j-s-under-pressure-power-washing.jpg",
+  "scene": "Worker pressure-washer rinsing a blue pickup truck, rear three-quarter view, washer unit on driveway",
+  "created": "2026-12-31"
+ },
+ "3855c0cb-9f16-4586-a25e-ec1ad5595a11": {
+  "business": "Kentucky Cleaning Services",
+  "image": "images/business/kentucky-cleaning-services.jpg",
+  "scene": "Cleaner vacuuming a light living-room rug in a traditional home with brick fireplace and large sunlit windows",
+  "created": "2026-12-31"
+ },
+ "bf8e5436-9de0-4d80-8014-cb0a3cf17059": {
+  "business": "Smile Cleaner LLC",
+  "image": "images/business/smile-cleaner-llc.jpg",
+  "scene": "Cleaner wiping a white kitchen island countertop with a green microfiber cloth in a bright modern farmhouse kitchen",
+  "created": "2026-12-31"
+ },
+ "0689d420-416a-46e9-85e3-f69a5579acf1": {
+  "business": "Cleaning Pros Lexington",
+  "image": "images/business/cleaning-pros-lexington.jpg",
+  "scene": "Cleaner flat-mopping a hardwood entryway in a craftsman-style home, mop bucket beside her",
+  "created": "2026-12-31"
+ },
+ "22b67a14-9416-4d27-99d4-97be8d7a2cde": {
+  "business": "Wildcat Clean Team",
+  "image": "images/business/wildcat-clean-team.jpg",
+  "scene": "Cleaner smoothing fresh white bed linens in a bright bedroom, viewed from the doorway",
+  "created": "2026-12-31"
+ },
+ "9be83bc9-78cb-402c-9503-afedf3091b16": {
+  "business": "Handyman Connection of Lexington",
+  "image": "images/business/handyman-connection-of-lexington.jpg",
+  "scene": "Worker drilling a new wooden front-porch railing post at a brick suburban home, wide exterior shot",
+  "created": "2026-12-31"
+ },
+ "645d0570-89e9-48b0-8d2d-93e96d537f08": {
+  "business": "Jack Of The Trade: Handyman Services",
+  "image": "images/business/jack-of-the-trade-handyman-services.jpg",
+  "scene": "Worker kneeling in a bright kitchen, screwdriver tightening a screw on an open white cabinet door",
+  "created": "2026-12-31"
+ },
+ "098b9548-026e-48d0-b7fe-5ff12a7882f0": {
+  "business": "Tylers Handyman Service",
+  "image": "images/business/tylers-handyman-service.jpg",
+  "scene": "Worker in a bright bathroom holding a yellow level across a chrome towel bar being installed",
+  "created": "2026-12-31"
+ },
+ "23c1f4af-2f48-450f-9899-0a72455412dd": {
+  "business": "AG Home Services Handyman",
+  "image": "images/business/ag-home-services-handyman.jpg",
+  "scene": "Worker on an extension ladder with feet grounded on the walkway, repairing the gutter at a two-story house roof edge",
+  "created": "2026-12-31"
+ },
+ "6ac93a86-7cd6-49d7-9d9d-c01935687ba2": {
+  "business": "BAM Mobile Detailing",
+  "image": "images/business/bam-mobile-detailing.jpg",
+  "scene": "Detailer foam-cannon washing a foam-covered white SUV in a brick-home driveway",
+  "created": "2026-12-31"
+ },
+ "e079a754-de4c-4cf9-b40b-00f1787ab567": {
+  "business": "859 Mobile Detailing",
+  "image": "images/business/859-mobile-detailing.jpg",
+  "scene": "Detailer vacuuming the front seat of a silver sedan through its open driver door, shop vacuum on driveway",
+  "created": "2026-12-31"
+ },
+ "25fc2584-f252-479f-b1d6-3eaffac3859b": {
+  "business": "Fuller Detailing",
+  "image": "images/business/fuller-detailing.jpg",
+  "scene": "Detailer machine-polishing the hood of a dark blue sedan, front three-quarter view in afternoon light",
+  "created": "2026-12-31"
+ },
+ "23bd6747-089c-4d71-ba83-8116b9a1bbeb": {
+  "business": "Mr Sparkle",
+  "image": "images/business/mr-sparkle.jpg",
+  "scene": "Detailer kneeling dressing the front tire of a red pickup truck with an applicator pad, low side view",
+  "created": "2026-12-31"
+ },
+ "fd19307f-3e21-45ef-b54b-21352bcda5ce": {
+  "business": "Cute Critters Mobile Pet Grooming",
+  "image": "images/business/cute-critters-mobile-pet-grooming.jpg",
+  "scene": "Groomer rinsing a brown-and-white spaniel with a handheld sprayer in a portable tub on a sunny driveway, unbranded white van behind",
+  "created": "2026-12-31"
+ },
+ "dec75071-1c2b-449a-a9f7-ac1047e96918": {
+  "business": "Fancy Fur Mobile Grooming",
+  "image": "images/business/fancy-fur-mobile-grooming.jpg",
+  "scene": "Groomer blow-drying a fluffy cream doodle on a grooming table inside a bright grooming van, viewed from the open rear doors",
+  "created": "2026-12-31"
+ },
+ "b68dd219-a726-4f14-b1e0-cb9addcb0d24": {
+  "business": "Holly Newton Pet Grooming",
+  "image": "images/business/holly-newton-pet-grooming.jpg",
+  "scene": "Groomer clipping a small black Scottish terrier with electric clippers on a portable table on a front lawn",
+  "created": "2026-12-31"
  }
 }

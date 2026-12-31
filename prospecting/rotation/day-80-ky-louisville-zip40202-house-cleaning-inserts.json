@@ -1,0 +1,178 @@
+{
+  "businesses": [
+    {
+      "id": "9f9e6cf9-277c-4cba-9457-98ddbd51b886",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Deep Blue Clean",
+      "category": "House cleaning",
+      "phone": "(502) 208-6655",
+      "website": "https://deepblueclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202",
+        "40222"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cf3acb6a-520b-47ea-a242-4c533d0cad98",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "502 Star Cleaning Service",
+      "category": "House cleaning",
+      "phone": "(502) 804-2333",
+      "website": "https://www.502starservices.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ad2c8610-e1de-40c1-b1ac-fb798172d689",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Premiere Cleaning",
+      "category": "House cleaning",
+      "phone": "(502) 454-6243",
+      "website": "https://www.louisvillepremierecleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202",
+        "40243"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3253518c-54a6-4fd9-811a-2340e854b443",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Falls City Cleaners",
+      "category": "House cleaning",
+      "phone": "(502) 208-3127",
+      "website": "https://www.fallscitycleaners.com/who-we-serve/residential-customers/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202",
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2448faeb-e5d0-4bef-9e5e-7d1a8ee116b5",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleanly Done",
+      "category": "House cleaning",
+      "phone": "(502) 443-1689",
+      "website": "https://cleanlydone.com/services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f623e203-cc76-4623-b781-42ac9a00ccca",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid In Louisville",
+      "category": "House cleaning",
+      "phone": "(502) 895-2067",
+      "website": "https://www.maidinlouisville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40202",
+        "40206"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5161ad36-8878-4f3a-8bab-07730cdd990d",
+      "business_id": "9f9e6cf9-277c-4cba-9457-98ddbd51b886",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "fcda85f5-3a9b-423f-93a4-8b842410d953",
+      "business_id": "cf3acb6a-520b-47ea-a242-4c533d0cad98",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b6869644-a6b3-4d21-b20f-545700f463aa",
+      "business_id": "ad2c8610-e1de-40c1-b1ac-fb798172d689",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "bf5654b2-d000-4d6e-97eb-efe5999ebc27",
+      "business_id": "3253518c-54a6-4fd9-811a-2340e854b443",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ff2f771f-8938-4810-be4a-dba954f01614",
+      "business_id": "2448faeb-e5d0-4bef-9e5e-7d1a8ee116b5",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "39357680-8691-46d9-8dd4-e882275b8a88",
+      "business_id": "f623e203-cc76-4623-b781-42ac9a00ccca",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

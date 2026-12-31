@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "3d980682-4eac-4a58-b62d-7abb8fada8ff",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "On The Spot Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 224-6554",
+      "website": "https://www.onthespotmobiledetailing.store/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2af264ee-a20a-4c22-9ebf-f727b3dcc901",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Monster Car Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 855-2590",
+      "website": "https://monstercardetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "68b9ee0d-3816-4ada-8fa9-4a339cfe308b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bluegrass Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 500-2031",
+      "website": "https://bmdlouisville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "118830be-62d8-428f-b80c-1e682a118e19",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Merlin's Magic Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 388-1160",
+      "website": "http://merlinsmagic502.net/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "985e35c7-73e0-4806-8868-f0a7ec75cd51",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TipTop Mobile Detail and Wash",
+      "category": "Mobile auto detailing",
+      "phone": "(502) 965-3604",
+      "website": "https://www.tiptopdetailing.com/contact",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40203"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "5a82140c-e18d-40ad-a273-a2865baa94bc",
+      "business_id": "3d980682-4eac-4a58-b62d-7abb8fada8ff",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "120806ad-08cb-43da-8c7a-27d67d81d983",
+      "business_id": "2af264ee-a20a-4c22-9ebf-f727b3dcc901",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d63e79f0-a615-4c22-a00e-90989c9f236b",
+      "business_id": "68b9ee0d-3816-4ada-8fa9-4a339cfe308b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4c0baa52-a142-4e1a-b681-e8b7bc05e667",
+      "business_id": "118830be-62d8-428f-b80c-1e682a118e19",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a029e84d-d353-4b03-ad00-c28288818898",
+      "business_id": "985e35c7-73e0-4806-8868-f0a7ec75cd51",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

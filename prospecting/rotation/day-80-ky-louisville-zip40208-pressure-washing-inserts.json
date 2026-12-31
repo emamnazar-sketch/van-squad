@@ -1,0 +1,150 @@
+{
+  "businesses": [
+    {
+      "id": "b7542368-3d00-4876-823a-0e88ddf7868d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hydro Solutions Power And Soft Washing LLC",
+      "category": "Pressure washing",
+      "phone": "(502) 599-0987",
+      "website": "https://kypressurewashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40208",
+        "40223"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "41061908-9728-45e9-89bc-5ab754804b76",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "HydroCleanerz",
+      "category": "Pressure washing",
+      "phone": "(502) 416-3276",
+      "website": "https://www.hydrocleanerz.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40208",
+        "40245"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "de493f5c-1561-49cf-a962-a1e0bc8cc2ed",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Powell's Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(502) 888-7100",
+      "website": "https://www.powellspressurewashing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40208",
+        "40299"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "13420795-d93a-4c95-806c-2c6ba1dc92dd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "TLC Pressure Washing",
+      "category": "Pressure washing",
+      "phone": "(502) 645-5810",
+      "website": "https://www.tlclouisville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40208"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9cbd365f-409e-4db8-9247-df013cfeaed9",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Longevity Power Wash",
+      "category": "Pressure washing",
+      "phone": "(502) 276-6309",
+      "website": "http://www.longevitypowerwash.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40208",
+        "40202"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "fe30bb2d-9bf2-466c-b42a-5ddf090af75f",
+      "business_id": "b7542368-3d00-4876-823a-0e88ddf7868d",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "091e3987-3285-4c56-8efd-9b678a70b017",
+      "business_id": "41061908-9728-45e9-89bc-5ab754804b76",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ab15ab46-cc04-4097-ad3f-676ea24139f2",
+      "business_id": "de493f5c-1561-49cf-a962-a1e0bc8cc2ed",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6be21161-8b6f-4a0e-890f-f1a9720089ac",
+      "business_id": "13420795-d93a-4c95-806c-2c6ba1dc92dd",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9c6f1679-5b47-4efa-9135-92a225ad99d3",
+      "business_id": "9cbd365f-409e-4db8-9247-df013cfeaed9",
+      "title": "Pressure washing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

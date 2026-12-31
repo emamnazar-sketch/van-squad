@@ -1,0 +1,118 @@
+{
+ "businesses": [
+  {
+   "id": "cf870378-f118-427f-a5e1-f849c47df32c",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Goodwork Cleaning",
+   "category": "House cleaning",
+   "phone": "(502) 754-7548",
+   "website": "https://goodworkcleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40213"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "daaea21c-3503-45b2-b2ee-faa58a55249a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Lovely Cleans",
+   "category": "House cleaning",
+   "phone": "(502) 509-2639",
+   "website": "http://lovelycleans.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40213"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "dc290b10-5f60-4501-85f4-2a19b134e23a",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Mia Cleaning And Painting Service LLC",
+   "category": "House cleaning",
+   "phone": "(502) 224-8633",
+   "website": "https://www.miacleaningandpaintingservice.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40213"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "6c1150d0-2964-4fbc-9424-d346c0c3accf",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Maebys Cleaning Services LLC",
+   "category": "House cleaning",
+   "phone": "(502) 291-9669",
+   "website": "https://maebyscleaning.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40213"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "0165b223-ba16-4d25-8e3e-995ed163dccc",
+   "business_id": "cf870378-f118-427f-a5e1-f849c47df32c",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "d986286c-1180-4d63-9441-c3afc0441765",
+   "business_id": "daaea21c-3503-45b2-b2ee-faa58a55249a",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "95f0bdde-7a03-4b29-98e0-09efbec64444",
+   "business_id": "dc290b10-5f60-4501-85f4-2a19b134e23a",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "0455b4b2-20ea-48dd-84da-d943ecb5af3a",
+   "business_id": "6c1150d0-2964-4fbc-9424-d346c0c3accf",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

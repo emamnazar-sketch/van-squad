@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "12968103-60ea-4ab9-ad26-b075329279c2",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Legacy Repairs and Remodeling",
+      "category": "Handyman",
+      "phone": "(502) 906-6959",
+      "website": "https://legacy-remodeling.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1dca5d01-0e0b-43ee-bde9-a889ddc52026",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Ken",
+      "category": "Handyman",
+      "phone": "(502) 520-4536",
+      "website": "https://www.callhandymanken.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cf3f361c-5db4-4437-bde1-b31800396737",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Tenant Turn",
+      "category": "Handyman",
+      "phone": "(502) 678-9060",
+      "website": "https://www.thetenantturn.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40211"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "3b06f61b-0918-43d4-a359-921cdd05a0ab",
+      "business_id": "12968103-60ea-4ab9-ad26-b075329279c2",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "73ffe413-8713-4a68-9e62-6abff970734e",
+      "business_id": "1dca5d01-0e0b-43ee-bde9-a889ddc52026",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0a4c2506-1e30-4fcd-8465-6ef39c651ae4",
+      "business_id": "cf3f361c-5db4-4437-bde1-b31800396737",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

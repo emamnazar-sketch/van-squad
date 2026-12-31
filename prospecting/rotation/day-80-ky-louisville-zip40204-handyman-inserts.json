@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "54263616-2945-47bb-a489-8c130d9d1ffd",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "High Bridge Development",
+      "category": "Handyman",
+      "phone": "(502) 861-6100",
+      "website": "https://highbridgedev.com/handyman-today/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "9d5d4b5e-e65a-4ae3-9e9d-15fbe9d4ae8a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Louisville Handyman & Remodeling",
+      "category": "Handyman",
+      "phone": "(502) 244-1501",
+      "website": "https://louhandyman.com/service-areas/highlands-louisville-ky/handyman-services/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "bb915239-f8aa-45e9-a2dc-469b084110ce",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Handyman Connection of Newburg",
+      "category": "Handyman",
+      "phone": "(502) 795-2225",
+      "website": "https://handymanconnection.com/newburg/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2a28f332-5799-4316-a662-065e2737a89c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Huckleberry Handyman Services",
+      "category": "Handyman",
+      "phone": "(502) 653-3384",
+      "website": "https://www.thehuckleberryhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b5055acd-3369-4a89-b85e-4355d0a4ec81",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Huber Homes",
+      "category": "Handyman",
+      "phone": "(502) 208-9358",
+      "website": "https://www.thehuberhomes.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "40204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "d56e5182-1e78-4743-a659-204b84c5a64d",
+      "business_id": "54263616-2945-47bb-a489-8c130d9d1ffd",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d9328c3f-0ae1-4539-b42c-c5d80d402a05",
+      "business_id": "9d5d4b5e-e65a-4ae3-9e9d-15fbe9d4ae8a",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "d05f0b70-0b6b-409c-ae33-d9abc578486d",
+      "business_id": "bb915239-f8aa-45e9-a2dc-469b084110ce",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0616ac0e-8684-488b-bdd6-a6c259b58d02",
+      "business_id": "2a28f332-5799-4316-a662-065e2737a89c",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "6b36d86a-12dd-4a8b-a22a-a2d2b978f2d7",
+      "business_id": "b5055acd-3369-4a89-b85e-4355d0a4ec81",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

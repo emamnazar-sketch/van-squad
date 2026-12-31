@@ -1,0 +1,121 @@
+{
+ "businesses": [
+  {
+   "id": "3855c0cb-9f16-4586-a25e-ec1ad5595a11",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Kentucky Cleaning Services",
+   "category": "House cleaning",
+   "phone": "(859) 351-0687",
+   "website": "http://www.kentuckycleaningservices.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40503"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "bf8e5436-9de0-4d80-8014-cb0a3cf17059",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Smile Cleaner LLC",
+   "category": "House cleaning",
+   "phone": "(859) 361-1486",
+   "website": "https://smilecleanerllc.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40503",
+    "40504"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "0689d420-416a-46e9-85e3-f69a5579acf1",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Cleaning Pros Lexington",
+   "category": "House cleaning",
+   "phone": "(859) 492-5419",
+   "website": "https://www.yourhousecleaningpros.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40503",
+    "40515"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  },
+  {
+   "id": "22b67a14-9416-4d27-99d4-97be8d7a2cde",
+   "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+   "name": "Wildcat Clean Team",
+   "category": "House cleaning",
+   "phone": "(859) 338-2081",
+   "website": "http://www.cleanteamlex.com/",
+   "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+   "service_zips": [
+    "40503",
+    "40356"
+   ],
+   "status": "active",
+   "is_sample": false,
+   "verified": false,
+   "email_verified": false,
+   "phone_verified": false,
+   "travel_radius_miles": 25,
+   "travel_fee": 0,
+   "logo_url": ""
+  }
+ ],
+ "listings": [
+  {
+   "id": "5ac29a96-4a41-4d34-8ba6-92d170d803fd",
+   "business_id": "3855c0cb-9f16-4586-a25e-ec1ad5595a11",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "a251e70c-9af9-4b5b-920e-e478a8dfa411",
+   "business_id": "bf8e5436-9de0-4d80-8014-cb0a3cf17059",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "82dd59f8-bd12-471a-816d-4ec1130dd201",
+   "business_id": "0689d420-416a-46e9-85e3-f69a5579acf1",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  },
+  {
+   "id": "1ac7d47f-9ca7-4684-9f27-36ac4d73338d",
+   "business_id": "22b67a14-9416-4d27-99d4-97be8d7a2cde",
+   "title": "House cleaning at your location",
+   "price_type": "quote",
+   "status": "active",
+   "is_sample": false
+  }
+ ]
+}

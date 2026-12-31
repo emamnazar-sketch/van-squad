@@ -2964,6 +2964,18 @@
   '47711': 'Evansville',
   '47802': 'Terre Haute',
   '47904': 'Lafayette',
+  '40023': 'Fisherville',
+  '40202': 'Louisville',
+  '40203': 'Louisville',
+  '40208': 'Louisville',
+  '40210': 'Louisville',
+  '40211': 'Louisville',
+  '40212': 'Louisville',
+  '40213': 'Louisville',
+  '40215': 'Louisville',
+  '40216': 'Louisville',
+  '40217': 'Louisville',
+  '40229': 'Louisville',
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 
