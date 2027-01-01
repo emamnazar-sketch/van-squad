@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "6bdaaf97-26ac-4925-8a12-9486e5e35994",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Scrub'n Bubbles",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 335-2068",
+      "website": "https://www.scrubnbubblesmobile.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "40197e0f-597b-4dac-9417-d0da4825ca69",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mid South Auto Details",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 609-4115",
+      "website": "https://www.midsouthautodetails.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "e4650ded-20a5-4901-b4a9-74add6377821",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Before and After Pressure Washing & Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 218-1713",
+      "website": "https://beforeandafterclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "f151f19c-0e7a-475a-a67d-3647a9cc355b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Father And Son's Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 513-7261",
+      "website": "https://father-son-s-mobile-detailing-an-ect.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "521defae-97b4-431f-a557-043808b5d34a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Legendary Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 483-8862",
+      "website": "https://legendarydetailingmemphis.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38104"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4ded33ed-6196-4020-ae01-30391e94537f",
+      "business_id": "6bdaaf97-26ac-4925-8a12-9486e5e35994",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "736fb3d4-e68c-4471-b50a-66f2ae129baf",
+      "business_id": "40197e0f-597b-4dac-9417-d0da4825ca69",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f7006779-8306-46ca-9042-56eca43f4694",
+      "business_id": "e4650ded-20a5-4901-b4a9-74add6377821",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ab348b57-44b5-44b9-a5ba-bb6b191f9bd9",
+      "business_id": "f151f19c-0e7a-475a-a67d-3647a9cc355b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e1ea980c-5d6c-460c-8e9c-91f5025fd825",
+      "business_id": "521defae-97b4-431f-a557-043808b5d34a",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

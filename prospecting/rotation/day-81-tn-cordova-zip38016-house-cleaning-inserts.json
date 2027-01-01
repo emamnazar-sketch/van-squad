@@ -1,0 +1,91 @@
+{
+  "businesses": [
+    {
+      "id": "a751835e-f68b-4e75-be49-5bb120f19394",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Two Maids of Cordova",
+      "category": "House cleaning",
+      "phone": "(901) 881-0990",
+      "website": "https://twomaidsandamop.com/cordova/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "1e057725-4a74-4e8d-a7cf-8e2470303e48",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Fabiola's Home Cleaning",
+      "category": "House cleaning",
+      "phone": "(901) 446-4082",
+      "website": "https://fabiolashomecleaning.com/memphis-house-cleaning/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38016",
+        "38018"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ebfbbde9-4ecd-4013-a8c3-e9e3cdb17b40",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Magic Broom",
+      "category": "House cleaning",
+      "phone": "(901) 446-2442",
+      "website": "https://magicbroomco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38016"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "8d710e78-3946-442c-b7fe-8780f1840ed0",
+      "business_id": "a751835e-f68b-4e75-be49-5bb120f19394",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7fc5a30a-6768-4f5a-8eb6-f33c5b9ed8dc",
+      "business_id": "1e057725-4a74-4e8d-a7cf-8e2470303e48",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "b8622cef-0043-48b7-92a9-edfe756341f0",
+      "business_id": "ebfbbde9-4ecd-4013-a8c3-e9e3cdb17b40",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

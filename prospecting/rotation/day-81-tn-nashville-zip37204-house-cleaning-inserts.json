@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "a3b54aaa-505e-4b55-92ea-6f7e03ae4067",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "We Clean Nashville",
+      "category": "House cleaning",
+      "phone": "(615) 864-0321",
+      "website": "https://wecleannashville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "18612489-0a20-4670-a3f1-d8536c66a61b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Splash Cleaning Company",
+      "category": "House cleaning",
+      "phone": "(615) 968-1196",
+      "website": "https://splashcleaningco.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7b39e336-cda5-438e-8aeb-1b9dbc10c198",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Latina's House Cleaning",
+      "category": "House cleaning",
+      "phone": "(615) 752-1932",
+      "website": "http://www.latinashousecleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "450aecf7-d0d9-4856-bdc3-9f095c6ae837",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "EZ Cleaning Solutions",
+      "category": "House cleaning",
+      "phone": "(423) 777-6725",
+      "website": "https://www.ezsoutherncleaning.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "aff4a4e7-ca14-4613-9b1e-2cd3b2dc5541",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Little Debbie 2 Rescue",
+      "category": "House cleaning",
+      "phone": "(615) 257-6177",
+      "website": "https://www.ld2rcleaningservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37204"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "da99b1c2-116d-4332-9dab-041690a7dd8d",
+      "business_id": "a3b54aaa-505e-4b55-92ea-6f7e03ae4067",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "2b80358c-767a-4916-95ed-c4a9c473a254",
+      "business_id": "18612489-0a20-4670-a3f1-d8536c66a61b",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "f8ba5845-b454-48bc-8907-dc0ddbcc39cf",
+      "business_id": "7b39e336-cda5-438e-8aeb-1b9dbc10c198",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "49776e7a-4bed-4b7a-8159-1bd16fabd7fc",
+      "business_id": "450aecf7-d0d9-4856-bdc3-9f095c6ae837",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "11193a9b-cec4-4fec-b288-12425657e071",
+      "business_id": "aff4a4e7-ca14-4613-9b1e-2cd3b2dc5541",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

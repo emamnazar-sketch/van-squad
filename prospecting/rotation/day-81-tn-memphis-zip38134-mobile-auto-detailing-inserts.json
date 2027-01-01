@@ -1,0 +1,119 @@
+{
+  "businesses": [
+    {
+      "id": "18336d37-908d-43de-a89c-26e5edbdf4f8",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pristine Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 486-4807",
+      "website": "https://pristineedetailing.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38134",
+        "38133"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7d230a69-687c-4e45-8414-6f960a15917f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "JLT Detailing Pros",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 281-6035",
+      "website": "https://www.jltproscleaning.com",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38134"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "59f966d8-0285-4c16-9958-72264d645409",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Wolf Grey Mobile Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(662) 782-3807",
+      "website": "https://www.wolfgreymobiledetailing.com/mobile-detailing-memphis",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38134"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "502d7ffa-286e-4bb9-95f1-059fbf791eff",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Shine Mobile Car Detailing Bartlett",
+      "category": "Mobile auto detailing",
+      "phone": "(901) 390-9486",
+      "website": "",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38134"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "08af8672-53e2-437d-8971-26fa4316c1d5",
+      "business_id": "18336d37-908d-43de-a89c-26e5edbdf4f8",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "38859812-6cd9-490e-9539-8f41210c5b40",
+      "business_id": "7d230a69-687c-4e45-8414-6f960a15917f",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "8b08d960-d801-4101-b604-56e412995792",
+      "business_id": "59f966d8-0285-4c16-9958-72264d645409",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "00190c37-0289-4ac9-b97d-b7a0f71b0d87",
+      "business_id": "502d7ffa-286e-4bb9-95f1-059fbf791eff",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

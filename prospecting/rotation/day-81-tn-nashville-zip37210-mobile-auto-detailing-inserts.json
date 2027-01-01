@@ -1,0 +1,174 @@
+{
+  "businesses": [
+    {
+      "id": "f2b16406-4ca0-4927-be2d-4a4b60bedc37",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nashville Luxury Auto Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(615) 240-7267",
+      "website": "https://www.nashvilleluxuryautodetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c3c75de9-2862-4ff3-b332-3a74e9a50b7b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Nashville Mobile Detail",
+      "category": "Mobile auto detailing",
+      "phone": "(615) 437-8389",
+      "website": "https://www.nashvillemobiledetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a338ddde-5e79-46d4-be71-aa9efdcfa1e6",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lemons and Luxuries Detailing",
+      "category": "Mobile auto detailing",
+      "phone": "(530) 845-2432",
+      "website": "https://www.lemonluxdetail.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "dfdbb30b-6b44-42aa-a91f-e31e55cef1c7",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MemoryShineMobile",
+      "category": "Mobile auto detailing",
+      "phone": "(773) 314-6925",
+      "website": "https://memoryshinemobile.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "ccfd27d1-bb3b-4c85-9a5a-9bad56cb9e0e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cody X",
+      "category": "Mobile auto detailing",
+      "phone": "(629) 234-7172",
+      "website": "https://cody-x.com/auto-detailing/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "2e4e2490-eb5d-4825-bf05-a86b5989a60c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Bartlett's Mobile Detailing LLC",
+      "category": "Mobile auto detailing",
+      "phone": "(615) 427-0230",
+      "website": "https://bartletts-mobile-detailing.square.site/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37210"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "d34b9ad6-7d39-48d6-9a23-df43e95616d0",
+      "business_id": "f2b16406-4ca0-4927-be2d-4a4b60bedc37",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "94e50a25-677d-41d5-894f-3b09ebd05d28",
+      "business_id": "c3c75de9-2862-4ff3-b332-3a74e9a50b7b",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "864bf628-98fd-475f-ac71-2b59bfd8208f",
+      "business_id": "a338ddde-5e79-46d4-be71-aa9efdcfa1e6",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9653e12e-3359-42a1-8cd6-c6d0543ec191",
+      "business_id": "dfdbb30b-6b44-42aa-a91f-e31e55cef1c7",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "0bff8ade-5f22-48dc-8c87-56d984ba8aec",
+      "business_id": "ccfd27d1-bb3b-4c85-9a5a-9bad56cb9e0e",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9c389dcb-da60-4c18-ac64-07b27541065c",
+      "business_id": "2e4e2490-eb5d-4825-bf05-a86b5989a60c",
+      "title": "Mobile auto detailing at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "businesses": [
+    {
+      "id": "0b82aabd-121e-4198-bf60-09a05fa8032a",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid To Do",
+      "category": "House cleaning",
+      "phone": "(865) 455-3010",
+      "website": "https://www.maidtodo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "0304147a-56aa-4a2d-a98c-2bb050757a19",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Knox Top Cleaners LLC",
+      "category": "House cleaning",
+      "phone": "(865) 200-8548",
+      "website": "https://knoxtopcleaners.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "aa1d9554-747e-4d24-93bd-cedeeec8d539",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Home Tender",
+      "category": "House cleaning",
+      "phone": "(865) 310-5371",
+      "website": "https://www.hometenderknox.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "244d4254-951b-4b8c-a282-893676005b9f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Simpli Kept",
+      "category": "House cleaning",
+      "phone": "(865) 229-6737",
+      "website": "https://simplikept.com/about",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b2a6ee58-52c6-4da4-9c42-2703c0cc3c39",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Top Knox Cleaning",
+      "category": "House cleaning",
+      "phone": "(865) 590-3082",
+      "website": "https://topknoxcleaning.com/how-much-does-a-deep-clean-cost-in-knoxville-2026-guide/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cbbe32b4-f2ab-4950-b630-b0f39e78ed31",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Status Glo Cleaning",
+      "category": "House cleaning",
+      "phone": "(865) 347-4541",
+      "website": "https://statusglo.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "09d152f8-ccd9-44b0-a6b0-7ba04c9104df",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kenley Cleaning",
+      "category": "House cleaning",
+      "phone": "(865) 384-3969",
+      "website": "https://kenleycleaning.com/contact/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7fab6dc8-b0c6-40f1-8599-f84f0bafabad",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "The Next Stop Co.",
+      "category": "House cleaning",
+      "phone": "(865) 824-8699",
+      "website": "https://www.thenextstopco.co",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "65c01d4b-7311-4ec6-9dfe-3125ad9f7901",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Maid It",
+      "category": "House cleaning",
+      "phone": "(865) 282-1470",
+      "website": "https://i-maidit.com/services",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37912"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "93692b33-ed05-46e5-8755-91e6dfba9483",
+      "business_id": "0b82aabd-121e-4198-bf60-09a05fa8032a",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "707733df-ec90-4bdd-8c3b-2353296ade9a",
+      "business_id": "0304147a-56aa-4a2d-a98c-2bb050757a19",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "ae20ab05-7459-4a7d-8ae7-5c4a47cf488d",
+      "business_id": "aa1d9554-747e-4d24-93bd-cedeeec8d539",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "32852e28-381f-4696-9d07-9bc00535f1bc",
+      "business_id": "244d4254-951b-4b8c-a282-893676005b9f",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4f88d71c-1d4e-48cc-a234-456bd4ac759f",
+      "business_id": "b2a6ee58-52c6-4da4-9c42-2703c0cc3c39",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "20508903-4221-4cd4-9a67-30365535296d",
+      "business_id": "cbbe32b4-f2ab-4950-b630-b0f39e78ed31",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "98a9b30e-5159-47bb-9c65-425929a24276",
+      "business_id": "09d152f8-ccd9-44b0-a6b0-7ba04c9104df",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "a0103f40-d26a-4080-86f2-9f2cccb4a3fa",
+      "business_id": "7fab6dc8-b0c6-40f1-8599-f84f0bafabad",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "42330f8e-d05b-468f-a883-14789c88382d",
+      "business_id": "65c01d4b-7311-4ec6-9dfe-3125ad9f7901",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

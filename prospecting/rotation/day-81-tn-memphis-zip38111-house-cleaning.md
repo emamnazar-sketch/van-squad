@@ -1,0 +1,47 @@
+# Day 81 — Tennessee | Memphis | ZIP 38111 | House cleaning
+
+Cell: TN / Memphis / 38111 / "House cleaning". Date: 2027-01-01. No adjacent-ZIP expansion was needed: 3 qualifying businesses found (the minimum). Memphis's established house-cleaning pool was largely consumed by the Day 27 Memphis 38117 cell (9 businesses, all now in the live DB) and by tonight's sibling Day 81 Memphis 38127 cell — see Dedupe skips. Every business below was verified from its own website / own materials first, then public listings, and deduped against /tmp/vs81/db-names-phones.txt (live DB, 6,637 rows) AND a grep of ~/workspace/van-squad/prospecting/ — no name or phone match for any included business. No business below publishes a service-ZIP list, so service_zips = ["38111"] only for each; city-level service areas were not converted into ZIPs.
+
+## Included (3)
+
+| Name | Phone | Category | City | Website | Published email + source | Confidence + reason | Source URL |
+|---|---|---|---|---|---|---|---|
+| Hurt Cleaning Services | (901) 531-0631 | House cleaning | Memphis | https://keisha-hurt-cleaning.ueniweb.com/ | None published — own site offers a message form only, no address printed | High — its own UENI site: "First-Rate Domestic Cleaner in Memphis… I specialise in regular cleaning as well as party and end-of-tenancy cleaning… If you need your family home or your flat sorted out, please give me a call on +19015310631," with its own address 2864 Eden Park, Memphis, TN 38111 — inside the target ZIP — and phone (901) 531-0631 on the site. (The sibling 38127 cell explicitly left this business to this 38111 cell for the same reason.) | https://keisha-hurt-cleaning.ueniweb.com/ |
+| Cleaning Maid Easy | (901) 857-0258 | House cleaning | Memphis | http://www.cleaningmaidez.com/ | hshirley@cleaningmaidez.com — own site footer contact block (http://www.cleaningmaidez.com/) | High — own site: "locally owned and operated professional home cleaning service" cleaning bathrooms/kitchens/bedrooms/living areas in customers' homes; its own Service Area list includes Memphis, TN (plus Germantown, Collierville, Cordova, Bartlett, Lakeland, Oakland); phone (901) 857-0258 and email printed in its own footer (12027 Macon Road, Collierville, TN 38017) | http://www.cleaningmaidez.com/ |
+| T&M Clean-Tech Services LLC | (901) 609-5344 | House cleaning | Memphis | https://tmcleantech.com/ | admin@tmcleantech.com — own site contact block (https://tmcleantech.com/) | Medium — own site: "Based in Memphis, TN," lists "Residential Cleaning" among its services (alongside commercial and move-in/move-out), with phone 901-609-5344 and email in its own contact block (5865 Ridgeway Center Pkwy Suite 300, Memphis, TN); kept at Medium because residential cleaning is one service among several on a move-out-heavy site and no service-area/ZIP list is published | https://tmcleantech.com/ |
+
+## Dedupe skips (already in DB / tonight's earlier cells — same name or same phone = skip)
+
+- **Kimmay Cleaning Services LLC ((901) 578-8361, kimmayservice@gmail.com on its own site https://www.kimmayservice.com/)** — SKIP, duplicate tonight: already INCLUDED in tonight's sibling Day 81 Memphis 38127 cell (day-81-tn-memphis-zip38127-house-cleaning.md / -inserts.json / -leads.json), same name and same phone. Its own site otherwise fully qualifies (Memphis residential regular/deep/move-in-out cleaning, phone and email on own site) — do not re-add; its lead was already collected in the 38127 cell.
+- **Clean Sweep of America ((901) 861-3967)**, **Memphis Maids ((901) 831-2077)**, **Not Just Dust Cleaning Services ((901) 656-2443)**, **The Cleaning Authority - Memphis ((901) 334-1065)**, **Merry Maids of Memphis ((901) 499-4105)**, **Molly Maid of Memphis ((901) 425-1078)**, **The Cleaning Lady 901, LLC ((901) 550-4634)**, **M.I.L. Cleaners of East Memphis and Germantown ((901) 899-7032)**, **TRUSTED Clean ((901) 337-4290)** — SKIP, duplicates: all already in the live DB from the Day 27 Memphis 38117 cell.
+- **Superior Janitorial Service ((901) 614-2064)** and **MemphisClean ((901) 488-6787)** — SKIP for this cell: already included in tonight's sibling Day 81 Memphis 38127 cell (same names/phones in its -inserts.json).
+
+## Exclusions
+
+- **TotalCare Cleaning (gototalcarecleaning.com; (901) 441-9511 on its own Memphis page, (888) 378-7451 on its homepage)** — EXCLUDED under the standing multi-cell precedent (Days 42, 43, 45, 48, 49, 57, 58, 63, 66, 68, 71, 72, 79 and tonight's 38127 cell): a national multi-market matching platform ("serving select markets across the U.S.", "We Match Your Professional") with no distinct local Memphis operator confirmed. Same flag as the 38127 cell: its Memphis page is present-tense, lists Midtown/Cooper-Young/East Memphis, and publishes the local 901 number — if the coordinator overrides the precedent for Memphis, this is the first business to add.
+- **Two Maids of Cordova ((901) 881-0990 on its Google listing; 890 Willow Tree Cir, Cordova, TN)** — EXCLUDED for this cell: its own location page (twomaidsandamop.com/cordova) fetched this run shows only the national (800) 355-3552 line, and its public service-area evidence covers Cordova / Bartlett / east suburbs — no evidence in its own materials that it serves 38111 (Midtown / University area). Same grounds as the 38127 cell's exclusion.
+- **Extended Arms Cleaning Contractors** — EXCLUDED: Google listing shows Permanently Closed, and two conflicting phones circulate ((901) 720-8208 vs (901) 604-1717).
+- **Pure Support Cleaning Services, LLC ((901) 626-6851)** — EXCLUDED: Google listing shows Permanently Closed.
+- **MyPro HouseKeeper** — EXCLUDED: only location found is Franklin, TN, listing Permanently Closed; no Memphis operator or local phone confirmed.
+- **MaidPro** — EXCLUDED: no Memphis location exists (nearest Mt. Juliet / Clarksville); no local Memphis operator.
+- **Heavenly Sunshine Cleaning Inc. ((662) 342-1203, Southaven, MS)** — EXCLUDED: its own site specializes in exterior property services (window, pressure washing, gutter, roof) — not general house cleaning (Day 81 38127 finding stands).
+- **PureNeta Cleaning Services ((901) 860-5138, purenetacleaning@gmail.com on its own Setmore booking page)** — EXCLUDED: its own booking page states it specializes in commercial janitorial, office maintenance, post-construction and apartment/realtor turnover services — residential house cleaning is not a confirmed service from its own materials.
+- **901 Cleaning Solutions** — EXCLUDED: conflicting public phones ((901) 563-4825 in its own posts vs (901) 779-0739 in its listing data), so no single verifiable phone.
+- **FreshSpace Cleaning Memphis ((901) 450-3717)** — EXCLUDED: a multi-city residential-cleaning marketplace / referral platform connecting homeowners with independent contractors (its own Memphis "Work With Us" page is a cleaning-partner application) — no local operator of its own.
+- **Kristal Kleer Residential & Specialty Cleaning ((901) 930-3639)** — EXCLUDED per the Day 77 / Day 81-38127 findings, which stand: its listed website could not be verified from its own materials in this run, so confirmation would rest on its LinkedIn page alone; Covington, TN based.
+- **Grime Time Cleaning** — EXCLUDED: only public phone found is toll-free (877) 815-1908; no local number or own site confirming Memphis residential service.
+- **CASAS Cleaning Services, Cleaning Solutions of TN ((901) 355-4646)** — EXCLUDED: no verifiable own website / materials confirming residential house cleaning (directory/BBB listings only).
+- **Que's Cleaning Service ((901) 438-6894), Monica's Cleaning Service, Ravon's Supreme Cleaning ((901) 334-8225), Cleaning Services Nicoles ((901) 831-7557), Maid 2 Clean Memphis ((901) 644-7293)** — EXCLUDED: phones appear only in listing aggregators with no verifiable own website / materials confirming residential house cleaning in Memphis (Day 27 precedent stands). Note: "Maid 2 Clean" businesses in the DB ((812) 606-2196, (570) 588-8944) are different out-of-state businesses; the Memphis one was excluded on verification grounds, not dedupe.
+- **Daniel Cleans ((901) 282-8045), Southern Power Wash ((901) 482-7031), Green Clean Team, SERVPRO locations, Access Facility Maintenance ((901) 351-4545), JAN-PRO of Memphis ((901) 683-4900)** — EXCLUDED: carpet/floor, exterior/pressure-washing, restoration, or commercial/janitorial specialties respectively — not general residential house cleaning (Day 27 precedents stand).
+- **Homeaglow / Thumbtack / Angi / Patriot Maids (referral agency, (855) 513-4538)** — EXCLUDED as sources/businesses: national lead-gen / referral platforms, no local operator.
+
+## Leads
+
+2 published emails collected (see matching -leads.json): Cleaning Maid Easy — hshirley@cleaningmaidez.com, from its own site footer; T&M Clean-Tech Services LLC — admin@tmcleantech.com, from its own site contact block. Emails are leads only — never written to business profiles. Hurt Cleaning Services publishes no email address (message form only), so none was recorded. Kimmay Cleaning Services LLC's email (kimmayservice@gmail.com) was already collected as a lead in tonight's 38127 cell and is not re-added here.
+
+## Files
+
+- day-81-tn-memphis-zip38111-house-cleaning-inserts.json — 3 businesses + 3 listings, validated with python3 -m json.tool
+- day-81-tn-memphis-zip38111-house-cleaning-leads.json — 2 leads, validated with python3 -m json.tool
+
+No database inserts were made; no files outside this cell's batch files were edited.

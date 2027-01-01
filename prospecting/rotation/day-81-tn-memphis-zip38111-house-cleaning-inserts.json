@@ -1,0 +1,90 @@
+{
+  "businesses": [
+    {
+      "id": "ed778000-0eb2-4b1b-8dbf-c7f22adfaa0e",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hurt Cleaning Services",
+      "category": "House cleaning",
+      "phone": "(901) 531-0631",
+      "website": "https://keisha-hurt-cleaning.ueniweb.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38111"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "8a134c48-8d4d-4356-9b1e-eb633838557d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Cleaning Maid Easy",
+      "category": "House cleaning",
+      "phone": "(901) 857-0258",
+      "website": "http://www.cleaningmaidez.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38111"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b9943e75-3b03-4c48-87c2-8944e830988b",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "T&M Clean-Tech Services LLC",
+      "category": "House cleaning",
+      "phone": "(901) 609-5344",
+      "website": "https://tmcleantech.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38111"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "6855f171-581c-44cb-90fc-c04d8fe5f8be",
+      "business_id": "ed778000-0eb2-4b1b-8dbf-c7f22adfaa0e",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3c4e1b0b-fffe-460f-b9f7-1a5933e78719",
+      "business_id": "8a134c48-8d4d-4356-9b1e-eb633838557d",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "c4caa256-7a54-4867-a5b4-77a14a770242",
+      "business_id": "b9943e75-3b03-4c48-87c2-8944e830988b",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

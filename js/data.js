@@ -2976,6 +2976,13 @@
   '40216': 'Louisville',
   '40217': 'Louisville',
   '40229': 'Louisville',
+    '37920': 'Knoxville',
+    '38104': 'Memphis',
+    '38111': 'Memphis',
+    '38112': 'Memphis',
+    '38118': 'Memphis',
+    '38122': 'Memphis',
+    '38127': 'Memphis',
 };
   var ALL_ZIPS = Object.keys(ZIP_NAMES);
 

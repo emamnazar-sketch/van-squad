@@ -3,7 +3,7 @@ slug: how-much-does-a-handyman-cost-in-louisville
 date: 2026-12-31
 category: Handyman
 audience: customers
-status: draft
+status: published
 series: city-visibility
 metro: Louisville, KY
 primary_keyword: "how much does a handyman cost in Louisville"

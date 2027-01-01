@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "e73ecb1f-d7d8-45e8-b48e-4888b21f0e5f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Jeanntt Grooming",
+      "category": "Mobile pet grooming",
+      "phone": "(615) 240-9234",
+      "website": "https://www.jeannttgrooming.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37217"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "7662e45d-dd0b-42f0-bea6-7416dff31f57",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Lustre & Leash",
+      "category": "Mobile pet grooming",
+      "phone": "(629) 221-1549",
+      "website": "https://lustreandleashpupco.netlify.app/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37217"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "b36cbcfa-6924-40df-a986-a0d96691f311",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hydrodog West Nashville",
+      "category": "Mobile pet grooming",
+      "phone": "(615) 235-5951",
+      "website": "https://hydrodog.com/lp/west-nashville/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37217"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c004a126-8fb4-4590-b86b-0f1a7b514027",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "High Country K9 LLC",
+      "category": "Mobile pet grooming",
+      "phone": "(629) 284-0942",
+      "website": "https://highcountryk9llc.com/mobile-grooming/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37217"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "fe4f2966-dba0-4414-b9e7-c81fec772e4c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Zoomin Groomin Brentwood",
+      "category": "Mobile pet grooming",
+      "phone": "(615) 434-4075",
+      "website": "https://www.zoomingroomin.com/locations/tennessee/brentwood/areas-served/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37217"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "4fc76b3a-7a21-4e2b-adee-27247159d14a",
+      "business_id": "e73ecb1f-d7d8-45e8-b48e-4888b21f0e5f",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "da935fdf-8dc7-4ad4-ba99-414a43790825",
+      "business_id": "7662e45d-dd0b-42f0-bea6-7416dff31f57",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "01350da3-79c3-4edb-bfac-13b9387215af",
+      "business_id": "b36cbcfa-6924-40df-a986-a0d96691f311",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "25908fa6-9a15-4de1-95b2-c71368f8734e",
+      "business_id": "c004a126-8fb4-4590-b86b-0f1a7b514027",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "e9292084-0628-40d7-9912-e90e850e3efb",
+      "business_id": "fe4f2966-dba0-4414-b9e7-c81fec772e4c",
+      "title": "Mobile pet grooming at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

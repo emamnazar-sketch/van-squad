@@ -1,0 +1,146 @@
+{
+  "businesses": [
+    {
+      "id": "1e1d8347-3947-4b85-8e4b-a5b32813171d",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "I'm Your Handyman",
+      "category": "Handyman",
+      "phone": "(865) 978-0489",
+      "website": "http://www.imyourhandymanknoxville.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37920"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "3e3600b4-7140-4025-ad7e-e98a0c9b1800",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Hard Knox Handyman",
+      "category": "Handyman",
+      "phone": "(865) 292-8502",
+      "website": "http://www.hardknoxhandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37920"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "aba413b2-6161-4615-9bd6-9e3067a22df0",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pinky's Handyman",
+      "category": "Handyman",
+      "phone": "(865) 800-0098",
+      "website": "https://pinkyshandyman.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37920"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "a74a71c1-bb1a-46ed-bac8-900d05ebfc5f",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Elder's Ace Handyman Services Knoxville",
+      "category": "Handyman",
+      "phone": "(865) 213-2078",
+      "website": "https://www.acehandymanservices.com/offices/west-knoxville",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37920"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4a2c53b6-e397-4fcb-87c0-119712189497",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Mr. Handyman of West Knoxville",
+      "category": "Handyman",
+      "phone": "(865) 409-0822",
+      "website": "https://www.mrhandyman.com/west-knoxville/?cid=LSTL_MHM000197",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "37920"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "44467212-ac38-4449-98e9-f15080d5bca6",
+      "business_id": "1e1d8347-3947-4b85-8e4b-a5b32813171d",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "111c6f3a-1fd0-474e-ab5e-b971f00c75e9",
+      "business_id": "3e3600b4-7140-4025-ad7e-e98a0c9b1800",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "3cdead1c-9aea-4c48-976a-7b85d068a93b",
+      "business_id": "aba413b2-6161-4615-9bd6-9e3067a22df0",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "4d6e21a4-82db-4d14-8bc7-7bdf37ab775a",
+      "business_id": "a74a71c1-bb1a-46ed-bac8-900d05ebfc5f",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "9e6c79c1-be92-4d97-a4fe-81ddb626475f",
+      "business_id": "4a2c53b6-e397-4fcb-87c0-119712189497",
+      "title": "Handyman at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

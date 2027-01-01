@@ -1,0 +1,92 @@
+{
+  "businesses": [
+    {
+      "id": "0fb9c7e8-2c18-4f95-9f79-0efe9f18192c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Kimmay Cleaning Services LLC",
+      "category": "House cleaning",
+      "phone": "(901) 578-8361",
+      "website": "https://www.kimmayservice.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38127",
+        "38122"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "51b6485a-3f85-42f9-8071-2e40459f228c",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Superior Janitorial Service",
+      "category": "House cleaning",
+      "phone": "(901) 614-2064",
+      "website": "https://superiorjanitorialservice.setmore.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38127"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "cb2f4d41-c1f1-4b94-8235-30bd2d31c792",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "MemphisClean",
+      "category": "House cleaning",
+      "phone": "(901) 488-6787",
+      "website": "https://www.memphisclean.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38127",
+        "38112"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "id": "2624f10d-8b06-4dac-9bfc-3c8fdfb1433e",
+      "business_id": "0fb9c7e8-2c18-4f95-9f79-0efe9f18192c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "7e8c7dcf-5436-44b5-9267-d2a930081657",
+      "business_id": "51b6485a-3f85-42f9-8071-2e40459f228c",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "id": "84ea1ebb-611b-4d42-99ee-4dcc6e66a109",
+      "business_id": "cb2f4d41-c1f1-4b94-8235-30bd2d31c792",
+      "title": "House cleaning at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}

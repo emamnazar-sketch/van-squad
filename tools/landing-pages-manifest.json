@@ -1245,8 +1245,8 @@
   "metroSlug": "knoxville",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 6,
-  "zips": 1,
+  "count": 11,
+  "zips": 2,
   "blog": null
  },
  {
@@ -1357,7 +1357,7 @@
   "categorySlug": "handyman",
   "count": 13,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-a-handyman-cost-in-louisville"
  },
  {
   "url": "https://vansquads.com/handyman/lubbock/",
@@ -1405,8 +1405,8 @@
   "metroSlug": "memphis",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 10,
-  "zips": 2,
+  "count": 15,
+  "zips": 4,
   "blog": null
  },
  {
@@ -1495,8 +1495,8 @@
   "metroSlug": "nashville",
   "category": "Handyman",
   "categorySlug": "handyman",
-  "count": 16,
-  "zips": 12,
+  "count": 21,
+  "zips": 13,
   "blog": null
  },
  {
@@ -2275,7 +2275,7 @@
   "metroSlug": "chattanooga",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 8,
+  "count": 12,
   "zips": 26,
   "blog": null
  },
@@ -2945,7 +2945,7 @@
   "metroSlug": "knoxville",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 13,
+  "count": 22,
   "zips": 16,
   "blog": null
  },
@@ -3067,7 +3067,7 @@
   "categorySlug": "house-cleaning",
   "count": 24,
   "zips": 20,
-  "blog": null
+  "blog": "how-much-does-house-cleaning-cost-in-louisville"
  },
  {
   "url": "https://vansquads.com/house-cleaning/lubbock/",
@@ -3135,8 +3135,8 @@
   "metroSlug": "memphis",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 19,
-  "zips": 16,
+  "count": 28,
+  "zips": 20,
   "blog": null
  },
  {
@@ -3245,7 +3245,7 @@
   "metroSlug": "nashville",
   "category": "House cleaning",
   "categorySlug": "house-cleaning",
-  "count": 19,
+  "count": 24,
   "zips": 22,
   "blog": null
  },
@@ -4065,8 +4065,8 @@
   "metroSlug": "chattanooga",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 5,
-  "zips": 1,
+  "count": 9,
+  "zips": 2,
   "blog": null
  },
  {
@@ -4527,7 +4527,7 @@
   "categorySlug": "mobile-auto-detailing",
   "count": 18,
   "zips": 3,
-  "blog": null
+  "blog": "how-much-does-mobile-car-detailing-cost-in-louisville"
  },
  {
   "url": "https://vansquads.com/mobile-auto-detailing/madison/",
@@ -4555,8 +4555,8 @@
   "metroSlug": "memphis",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 4,
-  "zips": 1,
+  "count": 13,
+  "zips": 4,
   "blog": null
  },
  {
@@ -4645,8 +4645,8 @@
   "metroSlug": "nashville",
   "category": "Mobile auto detailing",
   "categorySlug": "mobile-auto-detailing",
-  "count": 15,
-  "zips": 2,
+  "count": 21,
+  "zips": 3,
   "blog": null
  },
  {
@@ -5340,6 +5340,16 @@
   "blog": null
  },
  {
+  "url": "https://vansquads.com/mobile-pet-grooming/memphis/",
+  "metro": "Memphis",
+  "metroSlug": "memphis",
+  "category": "Mobile pet grooming",
+  "categorySlug": "mobile-pet-grooming",
+  "count": 3,
+  "zips": 1,
+  "blog": null
+ },
+ {
   "url": "https://vansquads.com/mobile-pet-grooming/miami/",
   "metro": "Miami",
   "metroSlug": "miami",
@@ -5385,8 +5395,8 @@
   "metroSlug": "nashville",
   "category": "Mobile pet grooming",
   "categorySlug": "mobile-pet-grooming",
-  "count": 7,
-  "zips": 3,
+  "count": 12,
+  "zips": 4,
   "blog": null
  },
  {
@@ -5827,6 +5837,16 @@
   "categorySlug": "pool-cleaning-maintenance",
   "count": 6,
   "zips": 4,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pool-cleaning-maintenance/memphis/",
+  "metro": "Memphis",
+  "metroSlug": "memphis",
+  "category": "Pool cleaning & maintenance",
+  "categorySlug": "pool-cleaning-maintenance",
+  "count": 4,
+  "zips": 1,
   "blog": null
  },
  {
@@ -6417,6 +6437,16 @@
   "categorySlug": "pressure-washing",
   "count": 15,
   "zips": 10,
+  "blog": null
+ },
+ {
+  "url": "https://vansquads.com/pressure-washing/memphis/",
+  "metro": "Memphis",
+  "metroSlug": "memphis",
+  "category": "Pressure washing",
+  "categorySlug": "pressure-washing",
+  "count": 5,
+  "zips": 3,
   "blog": null
  },
  {

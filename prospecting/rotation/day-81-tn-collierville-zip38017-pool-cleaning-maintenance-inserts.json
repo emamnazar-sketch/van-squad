@@ -1,0 +1,114 @@
+{
+  "businesses": [
+    {
+      "id": "5459ec23-0ae2-4b10-9efe-8a7674f3f6e4",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Elite Pool Service Inc.",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(901) 239-3882",
+      "website": "http://elitepoolonline.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38017"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "4e48d4b8-6316-4d1b-b0d2-464bf6aea748",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Pool Scouts of the Mid-South",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(901) 842-1747",
+      "website": "https://poolscouts.com/mid-south/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38017"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "eda0e684-b593-4633-b4d1-32e2aea53329",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "Goin' Swimmin' Pool Service",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(901) 861-6257",
+      "website": "https://www.goinswimmin.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38017"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    },
+    {
+      "id": "c97da087-5092-4f75-8f92-6f2632391615",
+      "owner_id": "18383f1b-31d7-4d6c-96d6-c62dabd77cab",
+      "name": "American Pool Techs",
+      "category": "Pool cleaning & maintenance",
+      "phone": "(901) 755-3000",
+      "website": "https://american-pooltechs.com/",
+      "description": "This profile was created from public business information. If you're the owner, claim it to verify and manage your details.",
+      "service_zips": [
+        "38017"
+      ],
+      "status": "active",
+      "is_sample": false,
+      "verified": false,
+      "email_verified": false,
+      "phone_verified": false,
+      "travel_radius_miles": 25,
+      "travel_fee": 0,
+      "logo_url": ""
+    }
+  ],
+  "listings": [
+    {
+      "business_id": "5459ec23-0ae2-4b10-9efe-8a7674f3f6e4",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "business_id": "4e48d4b8-6316-4d1b-b0d2-464bf6aea748",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "business_id": "eda0e684-b593-4633-b4d1-32e2aea53329",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    },
+    {
+      "business_id": "c97da087-5092-4f75-8f92-6f2632391615",
+      "title": "Pool cleaning & maintenance at your location",
+      "price_type": "quote",
+      "status": "active",
+      "is_sample": false
+    }
+  ]
+}
