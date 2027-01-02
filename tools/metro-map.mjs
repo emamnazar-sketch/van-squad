@@ -44,7 +44,7 @@ export const PREFIX_METRO = {
   '334': 'West Palm Beach', '335': 'Tampa', '336': 'Tampa', '337': 'St. Petersburg',
   '347': 'Orlando', '350': 'Birmingham', '351': 'Birmingham', '352': 'Birmingham',
   '354': 'Tuscaloosa', '356': 'Huntsville', '357': 'Huntsville', '358': 'Huntsville',
-  '361': 'Montgomery', '365': 'Mobile', '366': 'Mobile', '368': 'Auburn',
+  '361': 'Montgomery', '363': 'Dothan', '365': 'Mobile', '366': 'Mobile', '368': 'Auburn',
   '370': 'Nashville', '371': 'Nashville', '372': 'Nashville', '373': 'Chattanooga',
   '374': 'Chattanooga', '377': 'Knoxville', '378': 'Knoxville', '379': 'Knoxville',
   '380': 'Memphis', '381': 'Memphis', '386': 'Memphis', '388': 'Tupelo',

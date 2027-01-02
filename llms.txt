@@ -2,7 +2,7 @@
 
 > Van Squads (vansquads.com) is a directory of local mobile service businesses that travel to customers — "Local services. At your door." Customers browse by ZIP, compare packages with upfront prices, and send booking requests. Business owners list free: no listing fees, no commissions.
 
-Total active businesses: 6,715
+Total active businesses: 6,784
 
 ## Key pages
 
@@ -344,7 +344,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Deep cleaning in Atlanta (7 companies): https://vansquads.com/deep-cleaning/atlanta/
 - Deep cleaning in Austin (6 companies): https://vansquads.com/deep-cleaning/austin/
 - Deep cleaning in Baltimore (6 companies): https://vansquads.com/deep-cleaning/baltimore/
-- Deep cleaning in Birmingham (4 companies): https://vansquads.com/deep-cleaning/birmingham/
+- Deep cleaning in Birmingham (6 companies): https://vansquads.com/deep-cleaning/birmingham/
 - Deep cleaning in Boise (8 companies): https://vansquads.com/deep-cleaning/boise/
 - Deep cleaning in Boston (12 companies): https://vansquads.com/deep-cleaning/boston/
 - Deep cleaning in Charleston (3 companies): https://vansquads.com/deep-cleaning/charleston/
@@ -398,7 +398,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Handyman in Bennington (3 companies): https://vansquads.com/handyman/bennington/
 - Handyman in Bethlehem (5 companies): https://vansquads.com/handyman/bethlehem/
 - Handyman in Billings (3 companies): https://vansquads.com/handyman/billings/
-- Handyman in Birmingham (4 companies): https://vansquads.com/handyman/birmingham/
+- Handyman in Birmingham (8 companies): https://vansquads.com/handyman/birmingham/
 - Handyman in Bismarck (10 companies): https://vansquads.com/handyman/bismarck/
 - Handyman in Boise (19 companies): https://vansquads.com/handyman/boise/
 - Handyman in Boston (15 companies): https://vansquads.com/handyman/boston/
@@ -453,7 +453,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Handyman in Honolulu (6 companies): https://vansquads.com/handyman/honolulu/
 - Handyman in Houston (23 companies): https://vansquads.com/handyman/houston/
 - Handyman in Huntington (3 companies): https://vansquads.com/handyman/huntington/
-- Handyman in Huntsville (4 companies): https://vansquads.com/handyman/huntsville/
+- Handyman in Huntsville (9 companies): https://vansquads.com/handyman/huntsville/
 - Handyman in Indianapolis (24 companies): https://vansquads.com/handyman/indianapolis/
 - Handyman in Iowa City (6 companies): https://vansquads.com/handyman/iowa-city/
 - Handyman in Jackson (14 companies): https://vansquads.com/handyman/jackson/
@@ -530,6 +530,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Handyman in Topeka (5 companies): https://vansquads.com/handyman/topeka/
 - Handyman in Tulsa (11 companies): https://vansquads.com/handyman/tulsa/
 - Handyman in Tupelo (3 companies): https://vansquads.com/handyman/tupelo/
+- Handyman in Tuscaloosa (6 companies): https://vansquads.com/handyman/tuscaloosa/
 - Handyman in Vancouver (7 companies): https://vansquads.com/handyman/vancouver/
 - Handyman in Waco (5 companies): https://vansquads.com/handyman/waco/
 - Handyman in Wasilla (7 companies): https://vansquads.com/handyman/wasilla/
@@ -553,7 +554,7 @@ One page per city area and service with at least 3 listed companies — every co
 - House cleaning in Beckley (3 companies): https://vansquads.com/house-cleaning/beckley/
 - House cleaning in Bethlehem (12 companies): https://vansquads.com/house-cleaning/bethlehem/
 - House cleaning in Billings (9 companies): https://vansquads.com/house-cleaning/billings/
-- House cleaning in Birmingham (7 companies): https://vansquads.com/house-cleaning/birmingham/
+- House cleaning in Birmingham (11 companies): https://vansquads.com/house-cleaning/birmingham/
 - House cleaning in Bismarck (20 companies): https://vansquads.com/house-cleaning/bismarck/
 - House cleaning in Boise (51 companies): https://vansquads.com/house-cleaning/boise/
 - House cleaning in Boston (29 companies): https://vansquads.com/house-cleaning/boston/
@@ -586,6 +587,7 @@ One page per city area and service with at least 3 listed companies — every co
 - House cleaning in Denver (28 companies): https://vansquads.com/house-cleaning/denver/
 - House cleaning in Des Moines (29 companies): https://vansquads.com/house-cleaning/des-moines/
 - House cleaning in Detroit (33 companies): https://vansquads.com/house-cleaning/detroit/
+- House cleaning in Dothan (4 companies): https://vansquads.com/house-cleaning/dothan/
 - House cleaning in Dover (5 companies): https://vansquads.com/house-cleaning/dover/
 - House cleaning in Durham (9 companies): https://vansquads.com/house-cleaning/durham/
 - House cleaning in Eau Claire (4 companies): https://vansquads.com/house-cleaning/eau-claire/
@@ -619,7 +621,7 @@ One page per city area and service with at least 3 listed companies — every co
 - House cleaning in Hot Springs (4 companies): https://vansquads.com/house-cleaning/hot-springs/
 - House cleaning in Houston (19 companies): https://vansquads.com/house-cleaning/houston/
 - House cleaning in Huntington (5 companies): https://vansquads.com/house-cleaning/huntington/
-- House cleaning in Huntsville (3 companies): https://vansquads.com/house-cleaning/huntsville/
+- House cleaning in Huntsville (10 companies): https://vansquads.com/house-cleaning/huntsville/
 - House cleaning in Idaho Falls (5 companies): https://vansquads.com/house-cleaning/idaho-falls/
 - House cleaning in Indianapolis (28 companies): https://vansquads.com/house-cleaning/indianapolis/
 - House cleaning in Iowa City (4 companies): https://vansquads.com/house-cleaning/iowa-city/
@@ -660,7 +662,8 @@ One page per city area and service with at least 3 listed companies — every co
 - House cleaning in Milwaukee (30 companies): https://vansquads.com/house-cleaning/milwaukee/
 - House cleaning in Minneapolis (31 companies): https://vansquads.com/house-cleaning/minneapolis/
 - House cleaning in Missoula (6 companies): https://vansquads.com/house-cleaning/missoula/
-- House cleaning in Mobile (7 companies): https://vansquads.com/house-cleaning/mobile/
+- House cleaning in Mobile (11 companies): https://vansquads.com/house-cleaning/mobile/
+- House cleaning in Montgomery (8 companies): https://vansquads.com/house-cleaning/montgomery/
 - House cleaning in Morgantown (5 companies): https://vansquads.com/house-cleaning/morgantown/
 - House cleaning in Naperville (10 companies): https://vansquads.com/house-cleaning/naperville/
 - House cleaning in Nashua (6 companies): https://vansquads.com/house-cleaning/nashua/
@@ -734,7 +737,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Mobile auto detailing in Baltimore (25 companies): https://vansquads.com/mobile-auto-detailing/baltimore/
 - Mobile auto detailing in Baton Rouge (13 companies): https://vansquads.com/mobile-auto-detailing/baton-rouge/
 - Mobile auto detailing in Billings (4 companies): https://vansquads.com/mobile-auto-detailing/billings/
-- Mobile auto detailing in Birmingham (7 companies): https://vansquads.com/mobile-auto-detailing/birmingham/
+- Mobile auto detailing in Birmingham (13 companies): https://vansquads.com/mobile-auto-detailing/birmingham/
 - Mobile auto detailing in Bismarck (3 companies): https://vansquads.com/mobile-auto-detailing/bismarck/
 - Mobile auto detailing in Boise (20 companies): https://vansquads.com/mobile-auto-detailing/boise/
 - Mobile auto detailing in Boston (21 companies): https://vansquads.com/mobile-auto-detailing/boston/
@@ -778,7 +781,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Mobile auto detailing in Honolulu (8 companies): https://vansquads.com/mobile-auto-detailing/honolulu/
 - Mobile auto detailing in Houston (20 companies): https://vansquads.com/mobile-auto-detailing/houston/
 - Mobile auto detailing in Huntington (3 companies): https://vansquads.com/mobile-auto-detailing/huntington/
-- Mobile auto detailing in Huntsville (5 companies): https://vansquads.com/mobile-auto-detailing/huntsville/
+- Mobile auto detailing in Huntsville (11 companies): https://vansquads.com/mobile-auto-detailing/huntsville/
 - Mobile auto detailing in Indianapolis (24 companies): https://vansquads.com/mobile-auto-detailing/indianapolis/
 - Mobile auto detailing in Jackson (19 companies): https://vansquads.com/mobile-auto-detailing/jackson/
 - Mobile auto detailing in Jacksonville (9 companies): https://vansquads.com/mobile-auto-detailing/jacksonville/
@@ -802,6 +805,8 @@ One page per city area and service with at least 3 listed companies — every co
 - Mobile auto detailing in Minneapolis (17 companies): https://vansquads.com/mobile-auto-detailing/minneapolis/
 - Mobile auto detailing in Minot (3 companies): https://vansquads.com/mobile-auto-detailing/minot/
 - Mobile auto detailing in Missoula (5 companies): https://vansquads.com/mobile-auto-detailing/missoula/
+- Mobile auto detailing in Mobile (3 companies): https://vansquads.com/mobile-auto-detailing/mobile/
+- Mobile auto detailing in Montgomery (4 companies): https://vansquads.com/mobile-auto-detailing/montgomery/
 - Mobile auto detailing in Morgantown (3 companies): https://vansquads.com/mobile-auto-detailing/morgantown/
 - Mobile auto detailing in Naperville (5 companies): https://vansquads.com/mobile-auto-detailing/naperville/
 - Mobile auto detailing in Nashville (21 companies): https://vansquads.com/mobile-auto-detailing/nashville/
@@ -837,6 +842,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Mobile auto detailing in Tampa (9 companies): https://vansquads.com/mobile-auto-detailing/tampa/
 - Mobile auto detailing in Topeka (5 companies): https://vansquads.com/mobile-auto-detailing/topeka/
 - Mobile auto detailing in Tulsa (11 companies): https://vansquads.com/mobile-auto-detailing/tulsa/
+- Mobile auto detailing in Tuscaloosa (3 companies): https://vansquads.com/mobile-auto-detailing/tuscaloosa/
 - Mobile auto detailing in Vancouver (6 companies): https://vansquads.com/mobile-auto-detailing/vancouver/
 - Mobile auto detailing in Virginia Beach (7 companies): https://vansquads.com/mobile-auto-detailing/virginia-beach/
 - Mobile auto detailing in Wichita (13 companies): https://vansquads.com/mobile-auto-detailing/wichita/
@@ -866,6 +872,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Mobile pet grooming in Harrisburg (4 companies): https://vansquads.com/mobile-pet-grooming/harrisburg/
 - Mobile pet grooming in Hartford (3 companies): https://vansquads.com/mobile-pet-grooming/hartford/
 - Mobile pet grooming in Houston (14 companies): https://vansquads.com/mobile-pet-grooming/houston/
+- Mobile pet grooming in Huntsville (3 companies): https://vansquads.com/mobile-pet-grooming/huntsville/
 - Mobile pet grooming in Indianapolis (9 companies): https://vansquads.com/mobile-pet-grooming/indianapolis/
 - Mobile pet grooming in Kansas City (7 companies): https://vansquads.com/mobile-pet-grooming/kansas-city/
 - Mobile pet grooming in Las Vegas (12 companies): https://vansquads.com/mobile-pet-grooming/las-vegas/
@@ -950,7 +957,7 @@ One page per city area and service with at least 3 listed companies — every co
 - Pressure washing in Baltimore (12 companies): https://vansquads.com/pressure-washing/baltimore/
 - Pressure washing in Baton Rouge (7 companies): https://vansquads.com/pressure-washing/baton-rouge/
 - Pressure washing in Bethlehem (5 companies): https://vansquads.com/pressure-washing/bethlehem/
-- Pressure washing in Birmingham (8 companies): https://vansquads.com/pressure-washing/birmingham/
+- Pressure washing in Birmingham (12 companies): https://vansquads.com/pressure-washing/birmingham/
 - Pressure washing in Bismarck (4 companies): https://vansquads.com/pressure-washing/bismarck/
 - Pressure washing in Boise (11 companies): https://vansquads.com/pressure-washing/boise/
 - Pressure washing in Boston (12 companies): https://vansquads.com/pressure-washing/boston/
