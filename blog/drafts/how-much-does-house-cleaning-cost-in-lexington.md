@@ -1,0 +1,50 @@
+---
+title: "How much does house cleaning cost in Lexington?"
+slug: how-much-does-house-cleaning-cost-in-lexington
+date: 2027-01-02
+category: House cleaning
+audience: customers
+status: draft
+series: city-visibility
+metro: Lexington, KY
+primary_keyword: "how much does house cleaning cost in Lexington"
+supporting_keywords: house cleaning prices Lexington KY; house cleaning near me Lexington 40502; house cleaner hourly rate Lexington; two cleaner team cost Lexington; deep cleaning cost Lexington KY; move-out cleaning cost Lexington; house cleaning Hamburg Beaumont Lexington; house cleaning 40503 Lexington
+featured_business: Top Mops Cleaning Service — https://vansquads.com/business/top-mops-cleaning-service
+source_question: The title question is the standard cost question for this metro + category — the exact question Lexington cost pages answer in their own headings (LocalGoingRate's "House Cleaning Cost Lexington, KY 2027", HandLD's Lexington page). Lexington House cleaning verified live 2027-01-02 at 10 active listings covering Lexington ZIPs 40502–40517 (40502: 6 listings, 40503: 6, 40504: 3, 40507: 3, 40509: 3, 40515: 3, 40517: 3, others 1–2; category query by ZIP, distinct total 10). Confidence: High — a Lexington guide with a full price table (LocalGoingRate, January 2027), a Kentucky page with a Lexington row (MaidProfit), a Lexington adjusted-estimates page (HandLD, labeled adjusted in the post), a Kentucky guide with Lexington neighborhood bands (KentuckyBusinessesNearMe), and Care.com's Lexington average all publish numbers for this question.
+self_improvement_loop: Strongest signal from the last 7 published posts (Louisville deep cleaning, pool cleaning, mobile pet grooming, pressure washing, handyman, mobile auto detailing and house cleaning): defined-job price tables under each source's own name, short answers leading with two or three numbers, and a worked-math centerpiece (first-clean vs recurring, season-total, salon-to-van premium, per-sq-ft vs flat, flat-vs-hourly, one-side math, Derby deadline). Clearest weakness in those seven: every centerpiece priced a job or a visit — none priced the clock itself, even though house cleaning quotes mix per-cleaner hourly rates with flat visit prices and readers compare them as if they were the same unit. Improvement applied: a TEAM-CLOCK centerpiece — LocalGoingRate's Lexington company rate ($40/hr typical per cleaner) run through its own two-cleaner team rate ($75/hr typical) for about two hours to land at the same $150 typical as its flat 3-bed visit price, with a "how many cleaners, how long, what total" booking section. This centerpiece type was not used in any of the last seven posts.
+---
+
+# How much does house cleaning cost in Lexington?
+
+## The short answer
+
+A standard house clean in Lexington runs $110–$230 a visit for a 3-bed, 2-bath home, $150 typical, on LocalGoingRate's January 2027 Lexington guide. A deep clean runs $160–$360. An hourly quote needs a second number: $40 an hour is per cleaner, so a two-person team runs about $75 an hour on the same guide.
+
+## Body, FAQs, and structure
+
+Full body, one price table (21 sourced rows), a team-clock centerpiece with the per-cleaner rate run through the two-cleaner team rate to the flat visit typical, a source-count section, a Lexington ZIP-coverage, neighborhood-band and university-calendar section, and 5 FAQs are in the built post in js/blog.js under slug how-much-does-house-cleaning-cost-in-lexington (body 980 words excl. price table, incl. short answer and FAQs, 5 FAQs, banned-word scan clean). Local angles: the Kentucky guide's Lexington bands (Hamburg, Beaumont and the south side $120–$200 for a standard clean; north side and downtown $100–$170) and the May/August university move-out surges, plus the directory's Lexington clusters (40502: 6 listings; 40503: 6 listings; coverage across 40502–40517) named in the body.
+
+## Planned images
+
+- how-much-does-house-cleaning-cost-in-lexington-tiled-floor.jpg — "Floors set the clock. A two-cleaner team at about $75 an hour for two hours lands near the $150 typical visit price in Lexington." — hero, after the short-answer box. Scene checked against all published posts' image alts in js/blog.js: "tiled floor" at 0 prior alts, no collision.
+- how-much-does-house-cleaning-cost-in-lexington-sink-faucet.jpg — "Bathroom detail is cleaner-hours, not visit hours. Ask how many cleaners are coming before you compare an hourly quote." — mid-article, after the source-count section. "sink faucet" at 0 prior alts, no collision.
+- how-much-does-house-cleaning-cost-in-lexington-folding-towels.jpg — "Laundry is an add-on in Lexington, $9–$15 a load on LocalGoingRate's guide. Put it in writing before the visit, not after." — before the booking section. "folding towels" at 0 prior alts, no collision.
+
+All 3 images: simple, ultra-realistic, bright, one subject + at most one prop, three different people, each personally viewed against the logic checklist (single coherent scene; objects intact and connected — mop grounded and intact, faucet intact and connected, towel in both hands; anatomy plausible; consistent perspective and light; nothing floating, duplicated or fused) — PASS. Each ≤300KB (80KB / 69KB / 87KB), 896×1600, quality 74 progressive JPEG.
+
+## Disclosure
+
+Van Squads is here to help you find the right service for your home — we match you with the best possible local businesses in your area, and you book directly with the one you choose.
+
+## Sources (draft only — never on the published page)
+
+- LocalGoingRate, House Cleaning Cost Lexington, KY (Lexington page, January 2027 edition, modeled estimates by its own disclosure: standard clean, 3-bed / 2-bath home $110–$230, $150 typical; 1-bed $65–$140, $95 typical; 2-bed $85–$180, $120 typical; 4-bed $140–$310, $210 typical; deep clean, 3-bed $160–$360, $230 typical; move-out, 3-bed $170–$420, $280 typical; weekly $85–$180, $120 typical; every-two-weeks $95–$200, $130 typical; monthly $100–$220, $150 typical; company hourly $25–$60/hr per cleaner, $40 typical; two-cleaner team $50–$120/hr, $75 typical; independent $20–$35/hr, $25 typical; minimum per visit $85–$130, $110 typical; oven add-on $15–$45, fridge $15–$50, cabinets $25–$100, interior windows $3–$10, laundry $9–$15, baseboards $20–$65, extra room $15–$50; team example: a $40/hr company rate is per cleaner, two people run about $75/hr for the team, a 3-bed home takes the pair around 2 hours, about $150 in all; Lexington typical $150 is 14% below the US typical of $175) — https://localgoingrate.com/house-cleaning-cost-lexington
+- MaidProfit, How Much Do Cleaning Services Cost in Kentucky? (Kentucky page: Lexington row — hourly rate $22–$38 per cleaner, standard home cleaning $105–$230; Kentucky deep cleaning $190–$400, $285 average; move-out demand concentrated around Louisville and Lexington, college towns see seasonal spikes during summer) — https://www.maidprofit.com/cleaning-business-prices-in-kentucky
+- Care.com, Find housekeepers in Lexington, KY (Lexington page: the average rate for housekeepers in Lexington, KY is $18.84 per hour as of January 2027) — https://www.care.com/housekeepers/lexington-ky
+- HandLD, House Cleaning in Lexington (Lexington page, updated 2026, researched estimates adjusted for city size from national ranges by its own disclosure: apartment standard clean $100–$200, $140 typical; 3-bedroom standard clean $130–$280, $180 typical; deep clean $200–$450, $300 typical; move-in / move-out $250–$550, $360 typical) — https://handld.org/us/house-cleaning/lexington-kentucky/
+- KentuckyBusinessesNearMe, How Much Does House Cleaning Cost in Kentucky? 2026 Price Guide (Kentucky guide, September 29, 2026: standard 3-bed visit statewide $100–$190, deep $220–$400, move-out $250–$450; Lexington prices sit just below Louisville — Hamburg, Beaumont and the south side pay $120–$200 for a standard clean, north side and downtown $100–$170; Georgetown, Nicholasville and Richmond $95–$165; Lexington, Bowling Green, Richmond and Morehead see move-out surges every May and August around the university calendars) — https://www.kentuckybusinessesnearme.com/blog/how-much-does-house-cleaning-cost-in-kentucky-2026-price-guide
+- Directory verification: Supabase Van Squads businesses table, active House cleaning listings covering Lexington ZIPs, 2027-01-02 (10 listings: The Cleaning Authority - Lexington, Top Mops Cleaning Service, LexClean LLC, Two Maids Lexington, Merry Maids of Lexington, Prime Cleaning & Maintenance LLC, Kentucky Cleaning Services, Smile Cleaner LLC, Cleaning Pros Lexington, Wildcat Clean Team). Top Mops Cleaning Service picked: logo on file, covers 15 Lexington ZIPs (40502–40517, the most in this cell), not previously featured. Featured profile verified live by body: https://vansquads.com/business/top-mops-cleaning-service ("Top Mops Cleaning Service — House cleaning in Lexington | Van Squads").
+
+Research traps avoided: howmuchcosts.com's Lexington page puts house cleaning at $500–$4,400 a visit, $2,450 typical — far outside every other Lexington source and labeled a general planning range on its own page; it was deliberately NOT used. TotalCare Cleaning's Lexington rate card is an operator price list for the Lexington area — not used as a guide source, and no operator price is attributed to any directory listing; the featured section uses directory facts only. No price is attributed to Top Mops Cleaning Service or any other directory listing in this cell.
+Critiquer notes: Lexington figures split by who is counted — LocalGoingRate's $150 typical visit against HandLD's $180 typical for the same 3-bedroom size (adjusted estimates, labeled) and Care.com's $18.84/hr for individual housekeepers against company rates of $25–$60/hr per cleaner — all shown under their own source names instead of averaged, with the per-cleaner vs per-visit explanation as the centerpiece. LocalGoingRate's figures are modeled estimates by its own disclosure, stated in the body.
+Humanized gate: PASS — banned-word scan clean.

@@ -322,6 +322,7 @@ var STATIC_URLS = [
   ['https://vansquads.com/blog/how-much-does-mobile-car-detailing-cost-in-detroit/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-pressure-washing-cost-in-louisville/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-mobile-pet-grooming-cost-in-louisville/', 'monthly', '0.7'],
+  ['https://vansquads.com/blog/how-much-does-house-cleaning-cost-in-lexington/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-deep-cleaning-cost-in-louisville/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-pool-cleaning-cost-in-louisville/', 'monthly', '0.7'],
   ['https://vansquads.com/blog/how-much-does-pressure-washing-cost-in-detroit/', 'monthly', '0.7'],
